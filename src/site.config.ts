@@ -12,7 +12,7 @@ export const SITE = {
     entity: 'Wakanda Innovations Lab', // registered legal name of the company
     address: '', // registered office address
     // Where /contact messages go. Never printed on the page: the browser only sees an encoded copy.
-    contactEmail: 'wakandainnov@gmail.com',
+    contactEmail: 'help@wakandainnovationslab.com',
     // Optional form service (Formspree, Web3Forms...). When set, the form posts here and sends without
     // opening the visitor's email app. Left empty, "Send" opens their email app with the message filled in.
     formEndpoint: '',
