@@ -29,33 +29,32 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-11-28",
+  "syncedOn": "2026-11-30",
   "buzz": {
-    "collected": 1501,
+    "collected": 1510,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
-    "popularity": 0.6804
+    "popularity": 0.6872
   },
   "report": {
     "tracking": {
-      "start": "2025-11-30",
-      "end": "2026-11-26"
+      "start": "2025-12-01",
+      "end": "2026-11-28"
     },
     "sentiment": {
-      "positive": 336,
-      "neutral": 547,
-      "negative": 163
+      "positive": 337,
+      "neutral": 548,
+      "negative": 166
     },
-    "netSentiment": 2.06,
+    "netSentiment": 2.03,
     "awareness": {
       "level": "High",
-      "views": 350263479
+      "views": 350433669
     },
-    "reach": 881,
+    "reach": 889,
     "mentions": {
-      "total": 874,
+      "total": 878,
       "daily": [
-        1,
         1,
         0,
         0,
@@ -372,7 +371,7 @@
         0,
         15,
         17,
-        29,
+        30,
         25,
         11,
         12,
@@ -415,8 +414,10 @@
         2,
         0,
         1,
-        2,
-        68
+        3,
+        69,
+        1,
+        1
       ]
     },
     "regions": [
@@ -445,7 +446,7 @@
       "where": [
         [
           "Unknown",
-          62
+          61
         ],
         [
           "Andhra Telangana",
@@ -554,8 +555,8 @@
       },
       {
         "label": "Direction",
-        "posts": 9,
-        "score": 68,
+        "posts": 10,
+        "score": 64,
         "mood": "positive"
       },
       {

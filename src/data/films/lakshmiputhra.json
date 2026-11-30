@@ -25,31 +25,31 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-11-28",
+  "syncedOn": "2026-11-30",
   "buzz": {
-    "collected": 1096,
+    "collected": 1344,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
-    "popularity": 0.5053
+    "popularity": 0.4909
   },
   "report": {
     "tracking": {
       "start": "2026-01-03",
-      "end": "2026-11-27"
+      "end": "2026-11-28"
     },
     "sentiment": {
-      "positive": 337,
-      "neutral": 26,
-      "negative": 62
+      "positive": 505,
+      "neutral": 34,
+      "negative": 71
     },
-    "netSentiment": 5.44,
+    "netSentiment": 7.11,
     "awareness": {
       "level": "High",
-      "views": 21367974
+      "views": 22386106
     },
-    "reach": 520,
+    "reach": 652,
     "mentions": {
-      "total": 422,
+      "total": 607,
       "daily": [
         1,
         0,
@@ -378,29 +378,26 @@
         32,
         18,
         36,
-        50,
-        2
+        58,
+        76,
+        103
       ]
     },
     "regions": [
       [
         "Karnataka",
-        99
-      ],
-      [
-        "Tamil Nadu",
-        1
+        100
       ]
     ],
     "audience": {
       "where": [
         [
           "Karnataka",
-          83
+          72
         ],
         [
           "Unknown",
-          17
+          28
         ]
       ],
       "who": [
@@ -409,48 +406,64 @@
           67
         ],
         [
+          "Fan page",
+          13
+        ],
+        [
           "Official studio",
           11
         ],
         [
           "Media press",
-          11
+          9
         ],
         [
-          "Fan page",
-          10
+          "Verified celebrity influencer",
+          1
         ]
       ],
       "postType": [
         [
-          "Fan amplified promo",
-          46
+          "Organic opinion",
+          41
         ],
         [
-          "Organic opinion",
-          33
+          "Fan amplified promo",
+          39
         ],
         [
           "Official promo",
-          15
+          14
         ],
         [
           "News press coverage",
-          7
+          5
+        ],
+        [
+          "Trade box office update",
+          1
         ]
       ],
       "topics": [
         [
+          "General discussion",
+          53
+        ],
+        [
           "Music / songs",
-          36
+          24
         ],
         [
           "Acting / cast performance",
-          13
+          12
         ],
         [
           "Story",
-          7
+          8
+        ],
+        [
+          "Climax",
+          1
         ],
         [
           "Lead pair",
@@ -461,20 +474,26 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 145,
+        "posts": 149,
         "score": 76,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 52,
-        "score": 79,
+        "posts": 74,
+        "score": 80,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 29,
-        "score": 76,
+        "posts": 51,
+        "score": 77,
+        "mood": "positive"
+      },
+      {
+        "label": "Climax",
+        "posts": 7,
+        "score": 89,
         "mood": "positive"
       },
       {

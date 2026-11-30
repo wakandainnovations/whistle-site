@@ -25,31 +25,31 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-11-28",
+  "syncedOn": "2026-11-30",
   "buzz": {
-    "collected": 851,
+    "collected": 918,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
-    "popularity": 0.6659
+    "popularity": 0.7129
   },
   "report": {
     "tracking": {
       "start": "2026-04-17",
-      "end": "2026-11-26"
+      "end": "2026-11-28"
     },
     "sentiment": {
-      "positive": 202,
-      "neutral": 267,
-      "negative": 17
+      "positive": 239,
+      "neutral": 268,
+      "negative": 18
     },
-    "netSentiment": 11.88,
+    "netSentiment": 13.28,
     "awareness": {
       "level": "Medium",
-      "views": 1525326
+      "views": 1578687
     },
-    "reach": 297,
+    "reach": 310,
     "mentions": {
-      "total": 486,
+      "total": 525,
       "daily": [
         1,
         0,
@@ -274,7 +274,9 @@
         11,
         11,
         36,
-        18
+        18,
+        20,
+        19
       ]
     },
     "regions": [
@@ -287,29 +289,29 @@
       "where": [
         [
           "Unknown",
-          62
+          63
         ],
         [
           "Tamil Nadu",
-          38
+          37
         ]
       ],
       "who": [
         [
           "General public",
-          51
+          49
+        ],
+        [
+          "Media press",
+          20
         ],
         [
           "Official studio",
           19
         ],
         [
-          "Media press",
-          19
-        ],
-        [
           "Fan page",
-          11
+          12
         ]
       ],
       "postType": [
@@ -327,7 +329,7 @@
         ],
         [
           "News press coverage",
-          6
+          7
         ]
       ],
       "topics": [
@@ -337,7 +339,7 @@
         ],
         [
           "Music / songs",
-          10
+          9
         ],
         [
           "Story",
@@ -366,14 +368,14 @@
       },
       {
         "label": "Story",
-        "posts": 15,
+        "posts": 17,
         "score": 88,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 11,
-        "score": 86,
+        "posts": 12,
+        "score": 80,
         "mood": "positive"
       },
       {

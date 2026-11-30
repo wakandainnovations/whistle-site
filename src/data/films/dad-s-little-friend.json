@@ -21,31 +21,31 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-11-28",
+  "syncedOn": "2026-11-30",
   "buzz": {
-    "collected": 461,
+    "collected": 1300,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
-    "popularity": 0.0776
+    "popularity": 0.318
   },
   "report": {
     "tracking": {
       "start": "2026-10-28",
-      "end": "2026-11-27"
+      "end": "2026-11-28"
     },
     "sentiment": {
-      "positive": 103,
-      "neutral": 5,
-      "negative": 4
+      "positive": 105,
+      "neutral": 6,
+      "negative": 9
     },
-    "netSentiment": 25.75,
+    "netSentiment": 11.67,
     "awareness": {
       "level": "Medium",
-      "views": 4409390
+      "views": 4422157
     },
-    "reach": 347,
+    "reach": 1047,
     "mentions": {
-      "total": 112,
+      "total": 120,
       "daily": [
         4,
         9,
@@ -77,13 +77,18 @@
         8,
         3,
         45,
+        8,
         4
       ]
     },
     "regions": [
       [
         "Andhra Telangana",
-        100
+        98
+      ],
+      [
+        "Karnataka",
+        2
       ]
     ],
     "audience": {
@@ -94,65 +99,73 @@
         ],
         [
           "Andhra Telangana",
-          39
+          38
+        ],
+        [
+          "Karnataka",
+          1
         ]
       ],
       "who": [
         [
           "General public",
-          84
+          82
         ],
         [
           "Media press",
-          7
+          8
         ],
         [
           "Fan page",
-          5
+          4
         ],
         [
           "Official studio",
-          5
+          4
+        ],
+        [
+          "Verified celebrity influencer",
+          1
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          66
+          65
         ],
         [
           "Fan amplified promo",
-          23
+          22
         ],
         [
           "News press coverage",
-          6
+          7
         ],
         [
           "Official promo",
-          5
+          6
         ]
       ],
       "topics": [
         [
           "General discussion",
-          55
+          53
         ],
         [
           "Story",
-          17
+          19
         ],
         [
           "Music / songs",
-          15
+          13
         ],
         [
           "Acting / cast performance",
-          6
+          7
         ],
         [
           "Second half",
-          3
+          5
         ],
         [
           "Climax",
@@ -163,8 +176,8 @@
     "aspects": [
       {
         "label": "Story",
-        "posts": 17,
-        "score": 85,
+        "posts": 23,
+        "score": 78,
         "mood": "positive"
       },
       {
@@ -175,14 +188,14 @@
       },
       {
         "label": "Acting / cast performance",
-        "posts": 6,
-        "score": 90,
+        "posts": 8,
+        "score": 80,
         "mood": "positive"
       },
       {
         "label": "Second half",
-        "posts": 3,
-        "score": 88,
+        "posts": 6,
+        "score": 89,
         "mood": "positive"
       },
       {

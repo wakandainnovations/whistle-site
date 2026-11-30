@@ -24,31 +24,31 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-11-28",
+  "syncedOn": "2026-11-30",
   "buzz": {
-    "collected": 1347,
+    "collected": 1427,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
-    "popularity": 1.1607
+    "popularity": 1.029
   },
   "report": {
     "tracking": {
       "start": "2025-12-30",
-      "end": "2026-11-27"
+      "end": "2026-11-28"
     },
     "sentiment": {
-      "positive": 288,
-      "neutral": 87,
-      "negative": 279
+      "positive": 315,
+      "neutral": 91,
+      "negative": 280
     },
-    "netSentiment": 1.03,
+    "netSentiment": 1.13,
     "awareness": {
       "level": "High",
-      "views": 79611557
+      "views": 79877276
     },
-    "reach": 253,
+    "reach": 280,
     "mentions": {
-      "total": 645,
+      "total": 677,
       "daily": [
         1,
         0,
@@ -381,18 +381,19 @@
         5,
         6,
         94,
-        19,
-        4
+        21,
+        25,
+        9
       ]
     },
     "regions": [
       [
         "Tamil Nadu",
-        56
+        57
       ],
       [
         "Hindi Belt North India",
-        41
+        40
       ],
       [
         "Andhra Telangana",
@@ -429,7 +430,7 @@
       "who": [
         [
           "General public",
-          70
+          68
         ],
         [
           "Media press",
@@ -437,11 +438,11 @@
         ],
         [
           "Official studio",
-          9
+          10
         ],
         [
           "Fan page",
-          4
+          5
         ],
         [
           "Verified celebrity influencer",
@@ -451,7 +452,7 @@
       "postType": [
         [
           "Organic opinion",
-          52
+          51
         ],
         [
           "Fan amplified promo",
@@ -459,28 +460,28 @@
         ],
         [
           "Official promo",
-          19
+          20
         ],
         [
           "News press coverage",
-          6
+          7
         ]
       ],
       "topics": [
         [
           "General discussion",
-          69
+          68
         ],
         [
           "Story",
-          12
-        ],
-        [
-          "Music / songs",
-          9
+          11
         ],
         [
           "Acting / cast performance",
+          9
+        ],
+        [
+          "Music / songs",
           8
         ],
         [
@@ -496,8 +497,14 @@
     "aspects": [
       {
         "label": "Story",
-        "posts": 75,
+        "posts": 77,
         "score": 66,
+        "mood": "positive"
+      },
+      {
+        "label": "Acting / cast performance",
+        "posts": 64,
+        "score": 78,
         "mood": "positive"
       },
       {
@@ -507,15 +514,9 @@
         "mood": "neutral"
       },
       {
-        "label": "Acting / cast performance",
-        "posts": 54,
-        "score": 76,
-        "mood": "positive"
-      },
-      {
         "label": "Screenplay",
-        "posts": 7,
-        "score": 86,
+        "posts": 8,
+        "score": 83,
         "mood": "positive"
       },
       {
@@ -531,16 +532,22 @@
         "mood": "negative"
       },
       {
+        "label": "Direction",
+        "posts": 2,
+        "score": 58,
+        "mood": "negative"
+      },
+      {
         "label": "Lead pair",
         "posts": 2,
         "score": 56,
         "mood": "negative"
       },
       {
-        "label": "Direction",
+        "label": "Second half",
         "posts": 1,
-        "score": 28,
-        "mood": "negative"
+        "score": 92,
+        "mood": "positive"
       }
     ]
   }

@@ -24,31 +24,31 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-11-28",
+  "syncedOn": "2026-11-30",
   "buzz": {
-    "collected": 2545,
+    "collected": 3363,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
-    "popularity": 1.3545
+    "popularity": 1.4041
   },
   "report": {
     "tracking": {
       "start": "2026-07-31",
-      "end": "2026-11-27"
+      "end": "2026-11-28"
     },
     "sentiment": {
-      "positive": 174,
-      "neutral": 102,
-      "negative": 102
+      "positive": 211,
+      "neutral": 104,
+      "negative": 105
     },
-    "netSentiment": 1.71,
+    "netSentiment": 2.01,
     "awareness": {
       "level": "Medium",
-      "views": 2843861
+      "views": 2930138
     },
-    "reach": 126,
+    "reach": 158,
     "mentions": {
-      "total": 378,
+      "total": 420,
       "daily": [
         1,
         0,
@@ -169,7 +169,8 @@
         14,
         16,
         36,
-        2
+        29,
+        15
       ]
     },
     "regions": [
@@ -200,11 +201,11 @@
       "who": [
         [
           "General public",
-          45
+          47
         ],
         [
           "Fan page",
-          38
+          37
         ],
         [
           "Media press",
@@ -226,71 +227,75 @@
         ],
         [
           "Organic opinion",
-          32
+          33
         ],
         [
           "News press coverage",
-          9
+          8
         ],
         [
           "Official promo",
-          6
+          7
         ]
       ],
       "topics": [
         [
           "General discussion",
-          67
+          63
         ],
         [
           "Music / songs",
-          22
+          20
         ],
         [
           "Story",
-          6
+          10
         ],
         [
           "Acting / cast performance",
-          5
+          6
+        ],
+        [
+          "Lead pair",
+          1
         ]
       ]
     },
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 77,
-        "score": 75,
+        "posts": 82,
+        "score": 76,
         "mood": "neutral"
       },
       {
         "label": "Story",
-        "posts": 20,
-        "score": 71,
-        "mood": "neutral"
+        "posts": 42,
+        "score": 78,
+        "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 17,
-        "score": 61,
+        "posts": 26,
+        "score": 71,
+        "mood": "positive"
+      },
+      {
+        "label": "Lead pair",
+        "posts": 3,
+        "score": 89,
         "mood": "positive"
       },
       {
         "label": "Climax",
-        "posts": 1,
-        "score": 92,
-        "mood": "positive"
+        "posts": 2,
+        "score": 76,
+        "mood": "neutral"
       },
       {
         "label": "Direction",
         "posts": 1,
         "score": 96,
-        "mood": "positive"
-      },
-      {
-        "label": "Lead pair",
-        "posts": 1,
-        "score": 88,
         "mood": "positive"
       }
     ]

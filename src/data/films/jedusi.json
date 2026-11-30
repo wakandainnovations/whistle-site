@@ -23,31 +23,31 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-11-28",
+  "syncedOn": "2026-11-30",
   "buzz": {
-    "collected": 303,
+    "collected": 383,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
-    "popularity": 0.1922
+    "popularity": 0.2994
   },
   "report": {
     "tracking": {
       "start": "2026-06-30",
-      "end": "2026-11-27"
+      "end": "2026-11-28"
     },
     "sentiment": {
-      "positive": 85,
-      "neutral": 16,
-      "negative": 21
+      "positive": 131,
+      "neutral": 23,
+      "negative": 24
     },
-    "netSentiment": 4.05,
+    "netSentiment": 5.46,
     "awareness": {
       "level": "Medium",
-      "views": 869956
+      "views": 1075041
     },
-    "reach": 182,
+    "reach": 229,
     "mentions": {
-      "total": 122,
+      "total": 178,
       "daily": [
         1,
         0,
@@ -177,50 +177,51 @@
         0,
         0,
         1,
+        20,
+        6,
+        1,
+        0,
+        5,
+        1,
+        1,
         0,
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        13,
+        15,
         14,
         5,
         1,
         8,
-        3,
+        4,
         3,
         0,
         4,
         6,
         30,
-        10
+        24,
+        5
       ]
     },
     "regions": [
       [
         "Tamil Nadu",
-        98
+        99
       ],
       [
         "International",
-        2
+        1
       ]
     ],
     "audience": {
       "where": [
         [
-          "Tamil Nadu",
-          50
+          "Unknown",
+          52
         ],
         [
-          "Unknown",
-          49
+          "Tamil Nadu",
+          48
         ],
         [
           "International",
@@ -230,11 +231,11 @@
       "who": [
         [
           "General public",
-          69
+          72
         ],
         [
           "Media press",
-          19
+          16
         ],
         [
           "Official studio",
@@ -242,68 +243,78 @@
         ],
         [
           "Verified celebrity influencer",
-          6
+          4
         ],
         [
           "Fan page",
-          1
+          2
         ]
       ],
       "postType": [
         [
           "Fan amplified promo",
-          43
+          41
         ],
         [
           "Organic opinion",
-          24
-        ],
-        [
-          "News press coverage",
-          16
+          31
         ],
         [
           "Official promo",
-          16
+          14
+        ],
+        [
+          "News press coverage",
+          13
         ]
       ],
       "topics": [
         [
           "General discussion",
-          82
+          70
+        ],
+        [
+          "Music / songs",
+          15
         ],
         [
           "Acting / cast performance",
           8
         ],
         [
-          "Music / songs",
-          7
+          "Story",
+          6
         ],
         [
-          "Story",
-          4
+          "VFX",
+          1
         ]
       ]
     },
     "aspects": [
       {
-        "label": "Acting / cast performance",
-        "posts": 8,
-        "score": 71,
+        "label": "Music / songs",
+        "posts": 27,
+        "score": 87,
         "mood": "positive"
       },
       {
-        "label": "Music / songs",
-        "posts": 7,
-        "score": 91,
+        "label": "Acting / cast performance",
+        "posts": 15,
+        "score": 64,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 4,
-        "score": 69,
+        "posts": 11,
+        "score": 79,
         "mood": "positive"
+      },
+      {
+        "label": "VFX",
+        "posts": 1,
+        "score": 35,
+        "mood": "negative"
       }
     ]
   }

@@ -1,0 +1,35 @@
+{
+  "sample": false,
+  "auraId": 9000089,
+  "auraName": "Jaga Mecchida Maga",
+  "title": "Jaga Mecchida Maga",
+  "aka": [],
+  "titleConfirmed": true,
+  "language": "Kannada",
+  "industry": "south",
+  "year": 2026,
+  "releaseDate": "2026-12-04",
+  "featured": false,
+  "poster": "/posters/jaga-mecchida-maga.jpg",
+  "backdrop": null,
+  "trailer": null,
+  "director": "Hunsur Krishnamurthy",
+  "cast": [],
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "runtime": "2h 41m",
+  "tmdbId": null,
+  "watch": [],
+  "watchCheckedOn": null,
+  "watchPlaceholder": false,
+  "syncedOn": "2026-11-30",
+  "buzz": {
+    "collected": 0,
+    "trackFrom": "2026-12-02",
+    "trackUntil": "2026-12-06",
+    "popularity": 0.4333
+  },
+  "report": null
+}
