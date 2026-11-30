@@ -1,0 +1,35 @@
+{
+  "sample": false,
+  "auraId": 9000090,
+  "auraName": "Hubbali Hunters",
+  "title": "Hubbali Hunters",
+  "aka": [],
+  "titleConfirmed": true,
+  "language": "Kannada",
+  "industry": "south",
+  "year": 2026,
+  "releaseDate": "2026-12-11",
+  "featured": false,
+  "poster": "/posters/hubbali-hunters.jpg",
+  "backdrop": null,
+  "trailer": null,
+  "director": "Samarth Kadkol",
+  "cast": [],
+  "genres": [
+    "Horror",
+    "Comedy"
+  ],
+  "runtime": null,
+  "tmdbId": null,
+  "watch": [],
+  "watchCheckedOn": null,
+  "watchPlaceholder": false,
+  "syncedOn": "2026-11-30",
+  "buzz": {
+    "collected": 0,
+    "trackFrom": "2026-12-09",
+    "trackUntil": "2026-12-13",
+    "popularity": 0.159
+  },
+  "report": null
+}
