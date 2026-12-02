@@ -28,13 +28,16 @@ const PER_SIDE = 40; // posts sampled from each side (positive, negative)
 const PARALLEL = 4;
 const today = new Date().toISOString().slice(0, 10);
 
-/** Random sample of one film's posts with one sentiment, skipping posts that are only tags and handles. */
+/**
+ * Random sample of one film's genuine viewer posts with one sentiment, skipping posts that are only tags and
+ * handles, and the promotion the Whistle leaves out (view mention_signals, created by sync-aura.mjs).
+ */
 async function samplePosts(entityId, sentiment, limit) {
   const sql = `
     select coalesce(json_agg(t), '[]') from (
       select left(regexp_replace(m.content, '\\s+', ' ', 'g'), 400) as text, m.review_aspect_category as aspect
-      from mentions m join mention_entities e on e.mention_id = m.id
-      where e.managed_entity_id = ${Number(entityId)} and m.sentiment = '${sentiment}'
+      from mentions m join mention_entities e on e.mention_id = m.id join mention_signals s on s.mention_id = m.id
+      where e.managed_entity_id = ${Number(entityId)} and m.sentiment = '${sentiment}' and s.excluded_as is null
         and length(regexp_replace(m.content, '([@#]\\S+|https?://\\S+|\\s)', '', 'g')) >= 20
       order by random() limit ${Number(limit)}
     ) t`;
@@ -45,7 +48,8 @@ async function samplePosts(entityId, sentiment, limit) {
 async function countPosts(entityId) {
   const { stdout } = await run('psql', ['-d', DB, '-Atc',
     `select sentiment, count(*) from mentions m join mention_entities e on e.mention_id = m.id
-     where e.managed_entity_id = ${Number(entityId)} group by 1`]);
+     join mention_signals s on s.mention_id = m.id
+     where e.managed_entity_id = ${Number(entityId)} and s.excluded_as is null group by 1`]);
   const c = { POSITIVE: 0, NEGATIVE: 0, NEUTRAL: 0 };
   for (const line of stdout.trim().split('\n').filter(Boolean)) { const [k, v] = line.split('|'); c[k] = Number(v); }
   return c;

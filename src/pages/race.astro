@@ -7,26 +7,36 @@
 // The page is rebuilt after every sync. A film's "update" is a build in which its Whistle moved; the score
 // before that move comes from src/data/score-history.json (see src/lib/history.ts).
 import Layout from '../layouts/Layout.astro';
-import { getFilms } from '../lib/films';
-import { whistleScore, TIERS } from '../lib/score';
+import { getListedFilms } from '../lib/films';
+import { whistlePhases, whistleScore, totalPosts, TIERS, FEW_POSTS_TAG, MIN_GENUINE_POSTS } from '../lib/score';
 import { LANGUAGES } from '../site.config';
 import { inRace } from '../lib/now';
 import { scoreChanges } from '../lib/history';
 
 // AuraService movies with a release date and enough talk (hasEnoughTalk; upcoming ones too).
-// Sample films (made-up scores) stay out of the race.
-const raceFilms = (await getFilms())
+// Sample films (made-up scores) and films we stopped tracking as off-topic (trackingStopped) stay out.
+const raceFilms = (await getListedFilms())
   .filter(inRace)
   .map((f) => {
-    const s = f.data.report?.sentiment;
+    // Released films show their Current Whistle Score (posts from release day on), or their Whistle from all
+    // posts until MIN_GENUINE_POSTS genuine posts since release are in; upcoming ones their pre-release
+    // Whistle (whistlePhases). A film below MIN_GENUINE_POSTS genuine posts still races with the Whistle
+    // from the posts it has, marked `few` (dashed score, FEW_POSTS_TAG), as on its own page.
+    const r = f.data.report;
+    const ph = r ? whistlePhases(r, f.data.releaseDate) : null;
+    const few = ph?.head.kind === 'none' && totalPosts(ph.head.sentiment) > 0;
     return {
       id: f.id,
       title: f.data.title,
       language: f.data.language,
       release: f.data.releaseDate!,
       poster: f.data.poster ? f.data.poster.replace('/w500/', '/w185/') : null,
-      score: s ? whistleScore(s) : null,
-      posts: s ? s.positive + s.neutral + s.negative : 0,
+      score: ph?.head.score ?? (few ? whistleScore(ph!.head.sentiment) : null),
+      few,
+      label: ph?.head.label ?? null,
+      pre: ph?.head.kind === 'current' ? ph.pre : null, // shown beside the Current Whistle Score
+      // all posts, before and after release: drives "Loudest today" (posts in the last 24 hours)
+      posts: r ? r.screened?.all ?? totalPosts(r.sentiment) : 0,
     };
   });
 const { changes, builtAt } = scoreChanges(raceFilms.filter((f) => f.score !== null).map((f) => ({ id: f.id, score: f.score!, posts: f.posts })));
@@ -60,7 +70,7 @@ const tiers = TIERS.map((t) => ({ name: t.name, min: t.min, max: t.max, waves: t
           <div class="tl-track" id="track" aria-hidden="true"></div>
           <div class="today" id="today-marker" aria-hidden="true"><span>Today</span></div>
           {films.map((f) => (
-            <a class="pin" href={`/films/${f.id}`} data-id={f.id} data-lang={f.language} hidden aria-label={f.title}>
+            <a class:list={['pin', { few: f.few }]} href={`/films/${f.id}`} data-id={f.id} data-lang={f.language} hidden aria-label={f.few ? `${f.title} (${FEW_POSTS_TAG.toLowerCase()})` : f.title}>
               <span class="stem" aria-hidden="true"></span>
               <span class="dot" aria-hidden="true"></span>
               <span class="chip">
@@ -71,6 +81,8 @@ const tiers = TIERS.map((t) => ({ name: t.name, min: t.min, max: t.max, waves: t
                 <span class="pop" aria-hidden="true">
                   <b class="pop-title">{f.title}</b>
                   <span class="pop-when" data-when></span>
+                  {f.label && <span class="pop-phase">{f.label}{f.pre !== null && <> · Pre-release {f.pre}%</>}</span>}
+                  {f.few && <span class="pop-few">{FEW_POSTS_TAG}: fewer than {MIN_GENUINE_POSTS} so far</span>}
                   <span class="pop-row"><span class="pop-tier" data-tier></span><span class="pop-chg" data-chg></span></span>
                 </span>
               </span>
@@ -80,8 +92,9 @@ const tiers = TIERS.map((t) => ({ name: t.name, min: t.min, max: t.max, waves: t
       </div>
       <p class="wrap tl-hint">← Scroll for earlier and later months →</p>
       <div class="wrap tl-legend">
-        <span><i class="lg released"></i>In theatres: Whistle from the crowd</span>
+        <span><i class="lg released"></i>In theatres: Current Whistle Score, from posts since release</span>
         <span><i class="lg upcoming"></i>Coming soon: pre-release buzz</span>
+        <span><i class="lg few"></i>Dashed score: very few genuine posts, can still swing</span>
         <span class="lg-tip">Point at a poster for details</span>
       </div>
     </section>
@@ -129,8 +142,8 @@ const tiers = TIERS.map((t) => ({ name: t.name, min: t.min, max: t.max, waves: t
   </main>
 </Layout>
 
-<script is:inline define:vars={{ films, tiers, builtAt }}>
-  window.__RACE = { films, tiers, builtAt };
+<script is:inline define:vars={{ films, tiers, builtAt, fewTag: FEW_POSTS_TAG }}>
+  window.__RACE = { films, tiers, builtAt, fewTag };
 </script>
 
 <style is:global>
@@ -167,6 +180,11 @@ const tiers = TIERS.map((t) => ({ name: t.name, min: t.min, max: t.max, waves: t
   .race-page .pin.upcoming .chip img { border: 2px dashed color-mix(in srgb, var(--bar) 75%, var(--line)); }
   .race-page .chip-score { position: absolute; left: 50%; bottom: -9px; transform: translateX(-50%); padding: 2px 7px 1px; border-radius: 7px; background: var(--bg); border: 1px solid var(--line); font-family: var(--font-display); font-weight: 900; font-size: 16px; line-height: 1.1; white-space: nowrap; }
   .race-page .chip-score small { font-size: .6em; }
+  .race-page .pin.few .chip-score, .race-page .lb li.few .sc { border: 1px dashed var(--muted); border-radius: 7px; }
+  .race-page .lb li.few .sc { padding: 0 4px; }
+  .race-page .lb li.few .bar i { opacity: .45; }
+  .race-page .pop-few { font-family: var(--font-mono); font-size: 10px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  .race-page .lg.few { border: 1px dashed var(--muted); background: transparent; }
   .race-page .chip-score.soon { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding: 3px 6px 2px; }
   .race-page .noposter { display: grid; place-items: center; width: 56px; height: 84px; padding: 4px; border-radius: 8px; border: 2px dashed var(--line); background: var(--surface-2); font-size: 9px; line-height: 1.15; text-align: center; overflow: hidden; color: var(--muted); }
   .race-page .tl-track .gap { position: absolute; top: 50%; transform: translate(-50%, -50%); display: flex; flex-direction: column; align-items: center; z-index: 1; }
@@ -191,6 +209,7 @@ const tiers = TIERS.map((t) => ({ name: t.name, min: t.min, max: t.max, waves: t
   .race-page .pop-when { font-size: 12px; color: var(--muted); }
   .race-page .pop-row { display: flex; justify-content: space-between; gap: 8px; font-size: 12px; margin-top: 2px; }
   .race-page .pop-tier { color: var(--gold-text); font-weight: 600; }
+  .race-page .pop-phase { font-size: 11.5px; color: var(--faint); }
   .race-page .pop-chg { font-family: var(--font-mono); color: var(--faint); }
   .race-page .pop-chg.up { color: var(--pos); }
   .race-page .pop-chg.down { color: var(--neg); }
@@ -259,9 +278,9 @@ const tiers = TIERS.map((t) => ({ name: t.name, min: t.min, max: t.max, waves: t
 </style>
 
 <script>
-  type Film = { id: string; title: string; language: string; release: string; poster: string | null; score: number | null; posts: number; prev: number | null; changedAt: string | null; postsDay: number };
+  type Film = { id: string; title: string; language: string; release: string; poster: string | null; score: number | null; few: boolean; posts: number; prev: number | null; changedAt: string | null; postsDay: number };
   type Tier = { name: string; min: number; max: number; waves: number };
-  const { films, tiers, builtAt } = (window as any).__RACE as { films: Film[]; tiers: Tier[]; builtAt: string };
+  const { films, tiers, builtAt, fewTag } = (window as any).__RACE as { films: Film[]; tiers: Tier[]; builtAt: string; fewTag: string };
 
   const DAY = 864e5;
   const utc = (iso: string) => Date.parse(`${iso}T00:00:00Z`);
@@ -459,8 +478,10 @@ const tiers = TIERS.map((t) => ({ name: t.name, min: t.min, max: t.max, waves: t
       <span class="sc num"><b></b><small>%</small></span>
       <span class="chg num"></span></a>`;
     li.querySelector('.nm b')!.textContent = f.title;
-    li.querySelector('.nm span')!.textContent = `${f.language} · ${when(f)}`;
+    li.querySelector('.nm span')!.textContent = `${f.language} · ${when(f)}${f.few ? ` · ${fewTag}` : ''}`;
     li.classList.toggle('upcoming', days(f) > 0);
+    li.classList.toggle('few', f.few);
+    if (f.few) li.title = `${fewTag}: the score can still swing a lot`;
     lb.append(li);
     rows.set(f.id, li);
   }
@@ -503,7 +524,7 @@ const tiers = TIERS.map((t) => ({ name: t.name, min: t.min, max: t.max, waves: t
   function renderPins() {
     for (const pin of pins) {
       const st = snap.get(pin.dataset.id!);
-      if (!st) { pin.querySelector('[data-tier]')!.textContent = 'Score coming soon'; continue; }
+      if (!st) { pin.querySelector('[data-tier]')!.textContent = 'Too few genuine posts yet'; continue; }
       const tier = tierFor(st.now);
       pin.querySelector('[data-live]')!.textContent = String(st.now);
       pin.querySelector<HTMLElement>('.chip-score')!.dataset.band = String(tier.waves);

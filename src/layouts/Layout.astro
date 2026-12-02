@@ -1,11 +1,11 @@
 ---
 import '../styles/global.css';
-import { getFilms } from '../lib/films';
+import { getFilms, isListed } from '../lib/films';
 import Logo from '../components/Logo.astro';
 import FramehouseLockup from '../components/FramehouseLockup.astro';
 import Waves from '../components/Waves.astro';
 import { SITE, LANGUAGES } from '../site.config';
-import { TIERS, whistleScore, tierFor, scoreLabel } from '../lib/score';
+import { TIERS, filmWhistle, tierFor, scoreLabel } from '../lib/score';
 import { recentByScore } from '../lib/now';
 import { PLATFORMS } from '../lib/watch';
 
@@ -37,10 +37,10 @@ const home = import.meta.env.BASE_URL;
 
 // Data for the header menus
 const films = await getFilms();
-const scoreOf = (f: (typeof films)[number]) => (f.data.report ? whistleScore(f.data.report.sentiment) : -1);
-const scored = films.filter((f) => f.data.report).sort((a, b) => scoreOf(b) - scoreOf(a));
+const scoreOf = (f: (typeof films)[number]) => (f.data.report ? filmWhistle(f.data.report.sentiment) ?? -1 : -1);
+const scored = films.filter((f) => scoreOf(f) >= 0).sort((a, b) => scoreOf(b) - scoreOf(a));
 // the same film the homepage leads with: in theatres or coming soon, most traction and most positive
-const spot = recentByScore(films, 1, { fill: true })[0] ?? scored[0];
+const spot = recentByScore(films.filter(isListed), 1, { fill: true })[0] ?? scored.find(isListed) ?? scored[0];
 const spotScore = scoreOf(spot);
 const langCount = (l: string) => films.filter((f) => f.data.language === l).length;
 const bandCount = (t: (typeof TIERS)[number]) => scored.filter((f) => scoreOf(f) >= t.min && scoreOf(f) <= t.max).length;
@@ -259,6 +259,39 @@ const here = Astro.url.pathname.replace(/\/$/, '');
       :root[data-theme="light"] .wakanda { filter: invert(1) hue-rotate(180deg); }
       @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .wakanda { filter: invert(1) hue-rotate(180deg); } }
     </style>
+
+    <script is:inline>
+      // Analytics beacon (see scripts/analytics/server.mjs). Page loads are logged by the server; this only
+      // reports what happens without a reload: URL changes from filters ('view') and clicks on the main
+      // toggles ('ui'). Anonymous; the visitor id lives in an HttpOnly first-party cookie the page can't read.
+      (() => {
+        if (navigator.globalPrivacyControl || navigator.doNotTrack === '1') return;
+        const send = (k, p, l) => { try { navigator.sendBeacon('/_w/e', JSON.stringify({ k, p, l })); } catch {} };
+        const here = () => location.pathname + location.search;
+        let last = here(), timer;
+        for (const m of ['pushState', 'replaceState']) {
+          const orig = history[m];
+          history[m] = function () {
+            const out = orig.apply(this, arguments);
+            clearTimeout(timer);
+            // wait for the visitor to settle (typing in search, clicking through filters)
+            timer = setTimeout(() => { if (here() !== last) { last = here(); send('view', last); } }, 1500);
+            return out;
+          };
+        }
+        // data-* attribute on a control -> what to call it in the dashboard
+        const CONTROLS = { show: 'race show', rlang: 'race language', pick: 'picks platform', langPick: 'picks language', langf: 'films language', band: 'films band', pro: 'pro', track: 'click' };
+        const sel = '[data-show],[data-rlang],[data-pick],[data-lang-pick],[data-langf],[data-band],[data-pro],.locked,[data-track],[data-copy],[data-copy-from]';
+        document.addEventListener('click', (e) => {
+          const el = e.target instanceof Element && e.target.closest(sel);
+          if (!el) return;
+          const key = Object.keys(CONTROLS).find((k) => k in el.dataset);
+          const label = key ? `${CONTROLS[key]}=${el.dataset[key] || el.textContent.trim().slice(0, 40)}`
+            : el.matches('.locked') ? 'pro=locked' : 'copy';
+          send('ui', here(), label);
+        }, true);
+      })();
+    </script>
 
     <script>
       // Copy buttons: <button data-copy="text"> or data-copy-from="#id">, with an optional data-done="#id" message.

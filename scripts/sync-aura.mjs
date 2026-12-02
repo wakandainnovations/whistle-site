@@ -10,16 +10,19 @@
 //   AURA_USERNAME=...
 //   AURA_PASSWORD=...
 //   AURA_BASE_URL=http://localhost:8080   (optional, this is the default)
+//   AURA_DB=aura                          (optional) psql database with `mentions`, for the screened counts
 //
 // What comes from where (the same endpoints aura-radix's New UI panels use):
-//   Whistle %                    /dashboard/{id}/platform-mentions  positive / neutral / negative counts; the site
-//                                works out the score from them (src/lib/score.ts)
+//   Whistle %                    psql `mentions` + view mention_signals (scripts/sql/mention-signals.sql): positive /
+//                                neutral / negative counts of genuine viewer posts only, each copied caption once
+//                                (screenedCounts); the site works out the score from them (src/lib/score.ts)
 //   "5x more cheers"             /dashboard/{id}/stats/avg          netSentimentScore (positive ÷ negative)
 //   Trailer and clip views       /dashboard/{id}/awareness
 //   Different people posted      /dashboard/{id}/reach-direct
 //   When people were talking     /dashboard/sentiment-over-time-range, the past year, one total per day
 //   Loudest day                  the busiest day in that same year of daily totals
-//   Out of every 100 posts       /dashboard/{id}/platform-mentions  positive / neutral / negative counts
+//   Pre-release / Current      the same screened counts, split at the release day (screenedCounts)
+//   Out of every 100 posts       the same screened counts
 //   What got people talking      /dashboard/{id}/review-aspect-breakdown   ("Mention Drivers", Volume)
 //   Where the noise came from    /dashboard/{id}/audience-pulse            ("Top Regions by Buzz")
 //   Who was talking              /dashboard/{id}/content-intent-breakdown  ("Top Drivers")
@@ -32,6 +35,8 @@
 import { readFile, writeFile, readdir, mkdir, rm } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const FILMS_DIR = path.join(ROOT, 'src/data/films');
@@ -42,6 +47,10 @@ const LOOKBACK_DAYS = 365; // the loudest day is the busiest day within this win
 // so the year is fetched in chunks of this many days
 const DAILY_CHUNK_DAYS = 91;
 const CONCURRENCY = 4;
+const AURA_DB = process.env.AURA_DB || 'aura'; // local Postgres holding `mentions`, for the screened counts
+const SIGNALS_SQL = path.join(ROOT, 'scripts/sql/mention-signals.sql');
+let signalsReady = false; // set once mention_signals is (re)created this run
+const execFileP = promisify(execFile);
 
 const args = process.argv.slice(2);
 const only = args.includes('--only') ? args[args.indexOf('--only') + 1] : null;
@@ -216,6 +225,59 @@ async function fetchDaily(id, start, end, warnings) {
   return answers.flatMap((a) => a?.entities?.[0]?.sentiments ?? []);
 }
 
+/**
+ * The posts the Whistle is worked out from, counted in psql (database AURA_DB, default aura): the film's rows
+ * in `mentions`, leaving out
+ *   - promotion: anything view mention_signals marks (scripts/sql/mention-signals.sql): posts the sentiment
+ *     analyser flags as promotional, the film's own team, news / box office / ticket posts, Instagram
+ *     captions tagging 3+ accounts. The site promises "genuine user review posts" only.
+ *   - off-topic: posts the analyser classified as not about the film (excluded_as 'irrelevant'), which a
+ *     generic title (Train, Father, Mr. Jack) pulls in by the thousand. Counted in screened.irrelevant, and
+ *     left out of screened.all too, since they aren't the film's talk.
+ *   - copies: one caption pasted by many accounts (paid meme-page campaigns) counts once.
+ * `sentiment` is what is left; `phases` splits it at the release day (post_date is stored in India time, so
+ * release day is the Indian calendar day), for the pre-release Whistle and the Current Whistle Score
+ * (src/lib/score.ts whistlePhases); `screened` says how many posts there were and how many were left out.
+ * null if psql fails.
+ */
+async function screenedCounts(id, releaseDate, warnings) {
+  if (!signalsReady || !Number.isInteger(id)) return null;
+  const dated = typeof releaseDate === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(releaseDate);
+  const phase = dated ? `CASE WHEN post_date >= DATE '${releaseDate}' THEN 'post' ELSE 'pre' END` : `'pre'`;
+  const sql = `WITH p AS (
+      SELECT m.post_date, m.sentiment, s.excluded_as,
+        row_number() OVER (PARTITION BY CASE WHEN length(s.caption_key) >= 30 THEN s.caption_key ELSE m.id::text END
+                           ORDER BY m.post_date, m.id) AS copy_no
+      FROM mention_entities me JOIN mentions m ON m.id = me.mention_id JOIN mention_signals s ON s.mention_id = m.id
+      WHERE me.managed_entity_id = ${id})
+    SELECT ${phase},
+      CASE WHEN excluded_as IS NOT NULL THEN excluded_as WHEN copy_no > 1 THEN 'copies' ELSE lower(sentiment) END,
+      count(*)
+    FROM p GROUP BY 1, 2`;
+  try {
+    const { stdout } = await execFileP('psql', ['-d', AURA_DB, '-v', 'ON_ERROR_STOP=1', '-AtF', '|', '-c', sql]);
+    const zero = () => ({ positive: 0, neutral: 0, negative: 0 });
+    const ph = { pre: zero(), post: zero() };
+    const screened = { all: 0, promotional: 0, copies: 0, irrelevant: 0 };
+    for (const line of stdout.trim().split('\n').filter(Boolean)) {
+      const [when, kind, n] = line.split('|');
+      // off-topic posts only matched the title's words: not the film's posts, so not in `all` (talk) either
+      if (kind !== 'irrelevant') screened.all += Number(n);
+      if (kind in ph[when]) ph[when][kind] += Number(n);
+      else if (kind in screened) screened[kind] += Number(n);
+    }
+    const sentiment = {
+      positive: ph.pre.positive + ph.post.positive,
+      neutral: ph.pre.neutral + ph.post.neutral,
+      negative: ph.pre.negative + ph.post.negative,
+    };
+    return { sentiment, phases: dated ? ph : null, screened };
+  } catch (e) {
+    warnings.push(`screened counts: ${e.message.split('\n')[0]}`);
+    return null;
+  }
+}
+
 /** One total per day, trimmed to the days that had any talk. */
 function dailyMentions(items) {
   const byDay = new Map();
@@ -341,21 +403,35 @@ async function syncFilm({ movie, slug, stats, release }) {
   const releaseDate = m.releaseDate ?? existing?.releaseDate ?? null;
   const language = m.language ?? existing?.language ?? 'Tamil';
 
-  const sentiment = sentimentCounts(platform);
-  const posts = sentiment.positive + sentiment.neutral + sentiment.negative;
+  // AuraService's totals decide whether the film has a report at all; the Whistle uses the screened counts.
+  // If psql can't be read this run, the last screened counts in the film file are kept, so a score never
+  // falls back to counting promotion.
+  const auraSentiment = sentimentCounts(platform);
+  const posts = auraSentiment.positive + auraSentiment.neutral + auraSentiment.negative;
+  const counted = posts > 0
+    ? (await screenedCounts(id, releaseDate, warnings))
+      ?? (existing?.report?.screened ? { sentiment: existing.report.sentiment, phases: existing.report.phases ?? null, screened: existing.report.screened } : null)
+    : null;
+  if (posts > 0 && !counted) warnings.push('no screened counts: Whistle counts every post this run');
+  const sentiment = counted?.sentiment ?? auraSentiment;
   const series = dailyMentions(overTime);
 
   let report = null;
   if (posts > 0) {
     const { top, where } = regions(pulse);
     // positive ÷ negative, straight from AuraService's Net Sentiment Score when it has one
-    const net = sentiment.negative > 0
-      ? +(stats?.netSentimentScore || sentiment.positive / sentiment.negative).toFixed(2)
+    const net = auraSentiment.negative > 0
+      ? +(stats?.netSentimentScore || auraSentiment.positive / auraSentiment.negative).toFixed(2)
       : null;
     const tracking = series ?? { start: addDays(today, -89), end: today, daily: [] };
     report = {
       tracking: { start: tracking.start, end: tracking.end },
+      // genuine viewer posts only (screenedCounts); every scored post if psql has never been readable
       sentiment,
+      // the same, split at release: null without a release date or without screened counts
+      phases: counted?.phases ?? null,
+      // { all, promotional, copies, irrelevant }: posts read and how many were left out; null without screened counts
+      screened: counted?.screened ?? null,
       netSentiment: net,
       awareness: { level: awareness?.awarenessLevel ?? 'Unknown', views: awareness?.totalViews ?? 0 },
       reach: reach?.uniqueUsers ?? 0,
@@ -411,19 +487,31 @@ async function syncFilm({ movie, slug, stats, release }) {
       trackUntil: release.trackUntil ?? null,
       popularity: release.popularity ?? null,
     } : null,
+    // true when the collector stopped tracking the film because most posts its keywords found weren't
+    // about it (AuraService lowRelevance, e.g. "Relax", "High"). Such a film stays on /films and its own
+    // page (searchable) but is kept off the homepage and the Whistle Race. If the tracked-releases call
+    // failed this run (or an older AuraService doesn't send lowRelevance), the previous value is kept.
+    trackingStopped: release?.lowRelevance ?? existing?.trackingStopped ?? false,
     report,
   };
 
   await writeFile(path.join(FILMS_DIR, `${slug}.json`), `${JSON.stringify(film, null, 2)}\n`);
-  // For the log only: positive ÷ all posts. The Whistle itself is worked out by the site (src/lib/score.ts)
-  const score = posts ? Math.round((sentiment.positive / posts) * 100) : null;
-  return { slug, title: film.title, posts, score, warnings, poster: !!poster };
+  // For the log only: positive ÷ genuine posts. The Whistle itself is worked out by the site (src/lib/score.ts)
+  const genuine = sentiment.positive + sentiment.neutral + sentiment.negative;
+  const score = posts && genuine ? Math.round((sentiment.positive / genuine) * 100) : null;
+  return { slug, title: film.title, posts: genuine, score, warnings, poster: !!poster };
 }
 
 // ---------- main ----------
 
 async function main() {
   await login();
+  try {
+    await execFileP('psql', ['-d', AURA_DB, '-q', '-v', 'ON_ERROR_STOP=1', '-f', SIGNALS_SQL]);
+    signalsReady = true;
+  } catch (e) {
+    console.log(`  ! mention_signals: ${e.message.split('\n')[0]} (keeping each film's last screened counts)`);
+  }
   await mkdir(POSTERS_DIR, { recursive: true });
 
   const movies = await request('/entities/movie');
@@ -463,7 +551,7 @@ async function main() {
 
   const results = await pool(targets, CONCURRENCY, async (t) => {
     const r = await syncFilm(t);
-    const score = r.score === null ? 'score coming soon' : `${r.score}% positive from ${r.posts} posts`;
+    const score = r.score === null ? 'score coming soon' : `${r.score}% positive from ${r.posts} genuine posts`;
     console.log(`  ${r.slug.padEnd(34)} ${score}${r.poster ? '' : ' · no poster'}`);
     r.warnings.forEach((w) => console.log(`      ! ${w}`));
     return r;

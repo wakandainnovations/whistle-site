@@ -2,12 +2,12 @@
 import type { APIRoute, GetStaticPaths } from 'astro';
 import { getFilms } from '../../lib/films';
 import type { CollectionEntry } from 'astro:content';
-import { whistleScore, tierFor, scoreLabel } from '../../lib/score';
+import { whistleScore, hasWhistle, tierFor, scoreLabel } from '../../lib/score';
 
 export const getStaticPaths: GetStaticPaths = async () => {
   const films = await getFilms();
-  // Only scored films get a badge
-  return films.filter((film) => film.data.report).map((film) => ({ params: { slug: film.id }, props: { film } }));
+  // Only films with a Whistle (500+ genuine posts) get a badge
+  return films.filter((film) => film.data.report && hasWhistle(film.data.report.sentiment)).map((film) => ({ params: { slug: film.id }, props: { film } }));
 };
 
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);

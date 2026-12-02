@@ -1,6 +1,7 @@
 ---
-// /privacy. Written to match what the site actually does today: no accounts, no forms, no analytics,
-// no advertising. If any of that changes (sign-ups, Whistle Pro, analytics), update this page first.
+// /privacy. Written to match what the site actually does today: no accounts, no advertising, and
+// first-party analytics (scripts/analytics/server.mjs: the `wid` cookie, hashed IPs, 400-day retention).
+// If any of that changes (sign-ups, Whistle Pro, third-party analytics), update this page first.
 import Legal from '../layouts/Legal.astro';
 import Fill from '../components/Fill.astro';
 import { SITE } from '../site.config';
@@ -24,7 +25,7 @@ const sections = [
     <h2>In short</h2>
     <ul>
       <li>You don't need an account. We only get personal details if you choose to write to us.</li>
-      <li>We don't run advertising or tracking cookies.</li>
+      <li>We don't run advertising or third-party tracking. We count visits ourselves with one anonymous first-party cookie, and turn it off if your browser sends Global Privacy Control or Do Not Track.</li>
       <li>Whistle scores are built from public posts. We publish totals, percentages and an AI-written summary, never individual posts or who wrote them.</li>
     </ul>
   </div>
@@ -37,7 +38,7 @@ const sections = [
   <section id="visit">
     <h2>When you visit</h2>
     <p>Like any website, the server that delivers our pages receives technical details with each request: your IP address, browser and device type, the page you asked for, the page that linked you here, and the time. Our hosting provider, <Fill value={L.host} label="hosting provider and server location" />, keeps these in short-lived logs so the site can run and be protected from abuse. We don't combine them with anything else or use them to identify you.</p>
-    <p>Searching, filtering, using the badge builder and copying links all happen in your browser. None of it is sent to us.</p>
+    <p>Searching, filtering, using the badge builder and copying links all happen in your browser. To learn which parts of the site people use, we record which pages and views you open (for example a films filter such as "Tamil, highest Whistle"), which main buttons you press, the page that linked you here, your device type and country, and when. We store a scrambled (hashed) form of your IP address, never the address itself. This is tied to the anonymous visitor id described under <a href="#cookies">Cookies</a>, not to your name or any account.</p>
     <p>If you write to us through the <a href="/contact">contact form</a>, we receive your name, email address and message. We use them only to reply to you, and delete them once the conversation is finished, unless the law requires us to keep them.</p>
   </section>
 
@@ -63,12 +64,13 @@ const sections = [
 
   <section id="cookies">
     <h2>Cookies</h2>
-    <p>{SITE.brand} doesn't set cookies, and we don't use analytics or advertising trackers. YouTube may set cookies once you play a trailer. If we add analytics later, we'll update this page and ask for your consent where the law requires it.</p>
+    <p>{SITE.brand} sets one cookie of its own, <code>wid</code>. It holds a random id, so we can tell a returning visitor from a new one and count how many people use each page. It contains no personal details, isn't shared with anyone, can't be read by other sites, and expires after about 13 months. If your browser sends Global Privacy Control or Do Not Track, we don't set it and the visit is counted without an id. You can also delete it or block cookies in your browser at any time, and the site works the same without it.</p>
+    <p>We don't use advertising cookies or third-party analytics. YouTube may set cookies once you play a trailer.</p>
   </section>
 
   <section id="keep">
     <h2>How long we keep data</h2>
-    <p>Server logs are kept for a short period by our hosting provider and then deleted. Collected posts are kept as described above. The aggregated statistics behind each score are kept for as long as the film is listed.</p>
+    <p>Server logs are kept for a short period by our hosting provider and then deleted. Visit records (pages viewed, the anonymous visitor id and hashed IP) are deleted after 400 days. Collected posts are kept as described above. The aggregated statistics behind each score are kept for as long as the film is listed.</p>
   </section>
 
   <section id="rights">

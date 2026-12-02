@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Whistle Analytics</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f6f5f2; --surface: #ffffff; --line: #e4e1da; --grid: #eeebe5;
+    --text: #191919; --muted: #666666;
+    --s-new: #257de0; --s-ret: #f47230;
+    --accent: #b07800;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --bg: #111111; --surface: #191919; --line: #2c2c2c; --grid: #242424;
+      --text: #efefef; --muted: #9c9c9c;
+      --s-new: #338ced; --s-ret: #e76624;
+      --accent: #f8b840;
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #111111; --surface: #191919; --line: #2c2c2c; --grid: #242424;
+    --text: #efefef; --muted: #9c9c9c;
+    --s-new: #338ced; --s-ret: #e76624;
+    --accent: #f8b840;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 24px 16px 64px; }
+  header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
+  h1 { font-size: 22px; margin: 0; letter-spacing: -.01em; }
+  h1 span { color: var(--accent); }
+  h2 { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 10px; }
+  .meta { color: var(--muted); font-size: 12.5px; }
+  .range { display: flex; gap: 4px; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 3px; }
+  .range button { border: 0; background: transparent; color: var(--muted); font: inherit; font-size: 13px; padding: 5px 12px; border-radius: 999px; cursor: pointer; }
+  .range button[aria-pressed="true"] { background: var(--text); color: var(--surface); }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; margin-bottom: 18px; }
+  .tile { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+  .tile b { display: block; font-size: 26px; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+  .tile span { color: var(--muted); font-size: 12.5px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; min-width: 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 14px; margin-top: 14px; }
+  .legend { display: flex; gap: 16px; font-size: 12.5px; color: var(--muted); margin-bottom: 8px; }
+  .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+  .chart { position: relative; }
+  .chart svg { display: block; width: 100%; height: 220px; overflow: visible; }
+  .chart .axis { fill: var(--muted); font-size: 11px; }
+  .chart .gridline { stroke: var(--grid); stroke-width: 1; }
+  .tip { position: absolute; pointer-events: none; background: var(--text); color: var(--surface); font-size: 12px; padding: 6px 9px; border-radius: 8px; white-space: nowrap; transform: translate(-50%, -100%); margin-top: -8px; opacity: 0; transition: opacity .1s; }
+  .tip.on { opacity: 1; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { text-align: left; font-weight: 500; color: var(--muted); font-size: 12px; padding: 4px 6px; border-bottom: 1px solid var(--line); }
+  td { padding: 5px 6px; border-bottom: 1px solid var(--grid); vertical-align: top; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  td.p { word-break: break-all; }
+  .scroll { overflow-x: auto; }
+  .empty { color: var(--muted); font-size: 13px; padding: 8px 0; }
+  .wide { grid-column: 1 / -1; }
+  .err { background: #c0392b; color: #fff; padding: 10px 14px; border-radius: 10px; margin-bottom: 14px; }
+  details { margin-top: 8px; }
+  summary { cursor: pointer; color: var(--muted); font-size: 12.5px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Whistle <span>analytics</span></h1>
+      <div class="meta" id="meta">Loading…</div>
+    </div>
+    <div class="range" role="group" aria-label="Date range">
+      <button type="button" data-days="1">24h</button>
+      <button type="button" data-days="7">7d</button>
+      <button type="button" data-days="30">30d</button>
+      <button type="button" data-days="90">90d</button>
+      <button type="button" data-days="365">1y</button>
+    </div>
+  </header>
+  <div id="err" class="err" hidden></div>
+
+  <section class="tiles" id="tiles"></section>
+
+  <section class="card">
+    <h2>Visitors per day</h2>
+    <div class="legend"><span><i style="background:var(--s-new)"></i>New</span><span><i style="background:var(--s-ret)"></i>Returning</span></div>
+    <div class="chart" id="chart"><svg id="svg" role="img" aria-label="New and returning visitors per day"></svg><div class="tip" id="tip"></div></div>
+    <details><summary>Show as table</summary><div class="scroll" id="daily-table"></div></details>
+  </section>
+
+  <div class="grid">
+    <section class="card"><h2>Most viewed pages</h2><div class="scroll" id="pages"></div></section>
+    <section class="card"><h2>Page types</h2><div class="scroll" id="routes"></div></section>
+    <section class="card"><h2>APIs &amp; data endpoints</h2><div class="scroll" id="apis"></div></section>
+    <section class="card"><h2>Top endpoint URLs</h2><div class="scroll" id="apiTop"></div></section>
+    <section class="card wide"><h2>In-page views &amp; controls</h2><div class="scroll" id="views"></div></section>
+    <section class="card"><h2>Where visitors come from</h2><div class="scroll" id="referrers"></div></section>
+    <section class="card"><h2>Countries</h2><div class="scroll" id="countries"></div></section>
+    <section class="card"><h2>Devices</h2><div class="scroll" id="devices"></div></section>
+    <section class="card"><h2>Bots &amp; link previews</h2><div class="scroll" id="bots"></div></section>
+    <section class="card wide"><h2>Most active visitors</h2><div class="scroll" id="visitors"></div></section>
+  </div>
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const fmt = (n) => Number(n ?? 0).toLocaleString('en-IN');
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+function table(el, rows, cols) {
+  if (!rows.length) { el.innerHTML = '<div class="empty">Nothing yet in this range.</div>'; return; }
+  el.innerHTML = `<table><thead><tr>${cols.map((c) => `<th class="${c.n ? 'n' : ''}">${c.h}</th>`).join('')}</tr></thead><tbody>${
+    rows.map((r) => `<tr>${cols.map((c) => `<td class="${c.n ? 'n' : c.p ? 'p' : ''}">${c.n ? fmt(r[c.k]) : esc(r[c.k])}</td>`).join('')}</tr>`).join('')
+  }</tbody></table>`;
+}
+
+function tiles(s) {
+  const t = [
+    ['Unique visitors', s.visitors], ['New visitors', s.new_visitors], ['Returning visitors', s.returning_visitors],
+    ['Came back 2+ times', s.multi_visit_visitors], ['Page views', s.page_views], ['API calls', s.api_calls],
+    ['Bot hits', s.bot_hits], ['Visitors, all time', s.all_time_visitors],
+  ];
+  $('tiles').innerHTML = t.map(([l, v]) => `<div class="tile"><b>${fmt(v)}</b><span>${l}</span></div>`).join('');
+}
+
+function chart(daily) {
+  const svg = $('svg'), tip = $('tip');
+  const W = svg.clientWidth || 800, H = 220, L = 34, B = 22, T = 6;
+  const max = Math.max(1, ...daily.map((d) => +d.new_visitors + +d.returning_visitors));
+  const nice = (() => { const p = 10 ** Math.floor(Math.log10(max)); return Math.ceil(max / p) * p; })();
+  const y = (v) => H - B - (v / nice) * (H - B - T);
+  const slot = (W - L) / daily.length, bw = Math.max(2, Math.min(28, slot - 2));
+  const ticks = [0, nice / 2, nice];
+  const every = Math.ceil(daily.length / Math.max(1, Math.floor((W - L) / 70)));
+  let html = ticks.map((t) => `<line class="gridline" x1="${L}" x2="${W}" y1="${y(t)}" y2="${y(t)}"/><text class="axis" x="${L - 6}" y="${y(t) + 4}" text-anchor="end">${fmt(t)}</text>`).join('');
+  daily.forEach((d, i) => {
+    const x = L + i * slot + (slot - bw) / 2, n = +d.new_visitors, r = +d.returning_visitors;
+    const r4 = Math.min(4, bw / 2);
+    // returning at the base, new stacked on top, a 2px surface gap between them
+    if (r) html += `<rect x="${x}" y="${y(r)}" width="${bw}" height="${H - B - y(r)}" rx="${r4}" fill="var(--s-ret)"/>`;
+    if (n) { const top = y(r + n), base = r ? y(r) - 2 : H - B; html += `<rect x="${x}" y="${top}" width="${bw}" height="${Math.max(1, base - top)}" rx="${r4}" fill="var(--s-new)"/>`; }
+    if (i % every === 0) html += `<text class="axis" x="${x + bw / 2}" y="${H - 6}" text-anchor="middle">${d.day.slice(5)}</text>`;
+    html += `<rect data-i="${i}" x="${L + i * slot}" y="${T}" width="${slot}" height="${H - B - T}" fill="transparent"/>`;
+  });
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  svg.innerHTML = html;
+  svg.onmousemove = (e) => {
+    const i = e.target.dataset?.i; if (i == null) { tip.classList.remove('on'); return; }
+    const d = daily[i], box = $('chart').getBoundingClientRect();
+    tip.innerHTML = `<b>${d.day}</b><br>New ${fmt(d.new_visitors)} · Returning ${fmt(d.returning_visitors)}<br>Page views ${fmt(d.page_views)}`;
+    tip.style.left = `${Math.min(box.width - 80, Math.max(80, e.clientX - box.left))}px`;
+    tip.style.top = `${e.clientY - box.top}px`;
+    tip.classList.add('on');
+  };
+  svg.onmouseleave = () => tip.classList.remove('on');
+  table($('daily-table'), [...daily].reverse(), [
+    { h: 'Day', k: 'day' }, { h: 'New', k: 'new_visitors', n: 1 }, { h: 'Returning', k: 'returning_visitors', n: 1 }, { h: 'Page views', k: 'page_views', n: 1 },
+  ]);
+}
+
+let days = 30;
+try { days = +localStorage.getItem('wa-days') || 30; } catch {}
+let last;
+
+async function load() {
+  document.querySelectorAll('[data-days]').forEach((b) => b.setAttribute('aria-pressed', String(+b.dataset.days === days)));
+  try {
+    const res = await fetch(`/admin/analytics/data?days=${days}`, { cache: 'no-store' });
+    const d = await res.json();
+    if (d.error) throw new Error(d.error);
+    $('err').hidden = true;
+    last = d;
+    $('meta').textContent = `Last ${days === 1 ? '24 hours' : days + ' days'} · humans only unless noted · ${d.tz} · updated ${new Date(d.generated).toLocaleTimeString()}${d.pending ? ` · ${d.pending} event(s) waiting to be saved` : ''}`;
+    tiles(d.summary);
+    chart(d.daily);
+    table($('pages'), d.pages, [{ h: 'Page', k: 'path', p: 1 }, { h: 'Views', k: 'views', n: 1 }, { h: 'Visitors', k: 'visitors', n: 1 }]);
+    table($('routes'), d.routes, [{ h: 'Page type', k: 'route', p: 1 }, { h: 'Views', k: 'views', n: 1 }, { h: 'Visitors', k: 'visitors', n: 1 }]);
+    table($('apis'), d.apis, [{ h: 'Endpoint', k: 'route', p: 1 }, { h: 'Calls', k: 'calls', n: 1 }, { h: 'Callers', k: 'callers', n: 1 }, { h: 'Bot calls', k: 'bot_calls', n: 1 }, { h: 'Errors', k: 'errors', n: 1 }]);
+    table($('apiTop'), d.apiTop, [{ h: 'URL', k: 'path', p: 1 }, { h: 'Calls', k: 'calls', n: 1 }, { h: 'Callers', k: 'callers', n: 1 }]);
+    table($('views'), d.views, [{ h: 'Kind', k: 'kind' }, { h: 'View or control', k: 'what', p: 1 }, { h: 'Times', k: 'times', n: 1 }, { h: 'Visitors', k: 'visitors', n: 1 }]);
+    table($('referrers'), d.referrers, [{ h: 'Source', k: 'source', p: 1 }, { h: 'Views', k: 'views', n: 1 }, { h: 'Visitors', k: 'visitors', n: 1 }]);
+    table($('countries'), d.countries, [{ h: 'Country', k: 'country' }, { h: 'Visitors', k: 'visitors', n: 1 }, { h: 'Views', k: 'views', n: 1 }]);
+    table($('devices'), d.devices, [{ h: 'Device', k: 'device' }, { h: 'Visitors', k: 'visitors', n: 1 }, { h: 'Views', k: 'views', n: 1 }]);
+    table($('bots'), d.bots, [{ h: 'Agent', k: 'agent', p: 1 }, { h: 'Hits', k: 'hits', n: 1 }]);
+    table($('visitors'), d.visitors, [
+      { h: 'Visitor', k: 'id' }, { h: 'First seen', k: 'first_seen' }, { h: 'Last seen', k: 'last_seen' }, { h: 'Visits', k: 'visits', n: 1 },
+      { h: 'Pages', k: 'page_views', n: 1 }, { h: 'Device', k: 'device' }, { h: 'Country', k: 'country' }, { h: 'Landed on', k: 'first_path', p: 1 },
+    ]);
+  } catch (e) {
+    $('err').textContent = `Couldn't load metrics: ${e.message}`;
+    $('err').hidden = false;
+  }
+}
+
+document.querySelectorAll('[data-days]').forEach((b) => b.addEventListener('click', () => {
+  days = +b.dataset.days;
+  try { localStorage.setItem('wa-days', String(days)); } catch {}
+  load();
+}));
+addEventListener('resize', () => last && chart(last.daily));
+load();
+setInterval(load, 60000);
+</script>
+</body>
+</html>

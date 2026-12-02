@@ -13,3 +13,12 @@ export const isShown = (f: Film) => hasEnoughTalk(f);
 export async function getFilms(): Promise<Film[]> {
   return getCollection('films', isShown);
 }
+
+// The homepage and the Whistle Race leave out films the collector stopped tracking as off-topic
+// (trackingStopped: its keywords mostly found posts about something else, e.g. "Relax", "High").
+// /films, search and the film pages still use getFilms(), so those films stay findable.
+export const isListed = (f: Film) => !f.data.trackingStopped;
+
+export async function getListedFilms(): Promise<Film[]> {
+  return (await getFilms()).filter(isListed);
+}

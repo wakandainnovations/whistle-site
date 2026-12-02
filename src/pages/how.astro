@@ -8,10 +8,10 @@
 import Layout from '../layouts/Layout.astro';
 import { getFilms } from '../lib/films';
 import Waves from '../components/Waves.astro';
-import { TIERS, whistleScore, scoreLabel, sentimentShares, PRIOR_MEAN, PRIOR_WEIGHT, NEUTRAL_LOW, NEUTRAL_HIGH } from '../lib/score';
+import { TIERS, whistleScore, hasWhistle, scoreLabel, sentimentShares, PRIOR_MEAN, PRIOR_WEIGHT, NEUTRAL_LOW, NEUTRAL_HIGH, MIN_GENUINE_POSTS } from '../lib/score';
 
 const all = await getFilms();
-const scored = all.filter((f) => f.data.report);
+const scored = all.filter((f) => f.data.report && hasWhistle(f.data.report.sentiment)); // films with a Whistle
 const featured = scored.find((f) => f.data.featured) ?? scored[0];
 const fr = featured.data.report!;
 const fScore = whistleScore(fr.sentiment);
@@ -82,6 +82,7 @@ const TRACKED = [
           <h2>Move the crowd</h2>
           <p>Drag the sliders. Cheers push the Whistle up and complaints pull it down. A post on the fence counts as part of a cheer: a third for a film with up to {NEUTRAL_LOW.posts.toLocaleString('en-US')} posts, rising to half from {NEUTRAL_HIGH.posts.toLocaleString('en-US')} posts. Some are lukewarm verdicts, many are just news, and a film with little talk has to earn its Whistle with outright cheers.</p>
           <p>Every film starts at the typical film's {Math.round(PRIOR_MEAN * 100)}%, worth {PRIOR_WEIGHT} posts. A handful of posts barely moves it; thousands make the score the film's own. Try it with small numbers.</p>
+          <p>Only genuine viewer posts count. We leave out promotion, the film's own team, news and box office posts, and a caption pasted by many accounts counts once. A film is ranked and listed with its Whistle once {MIN_GENUINE_POSTS} genuine posts are in; before that its own page shows the score tagged as resting on very few posts, because a handful of posts is too easily one paid campaign.</p>
           <p class="real">The real thing: <b>{featured.data.title}</b>'s talk was {fShares.positive}% cheers, {fShares.negative}% complaints and {fShares.neutral}% on the fence, which is a <b>{scoreLabel(fScore)}</b>.</p>
           <button class="btn" type="button" id="try-real" data-pos={fr.sentiment.positive} data-neg={fr.sentiment.negative} data-neu={fr.sentiment.neutral}>Load {featured.data.title}'s numbers</button>
         </div>

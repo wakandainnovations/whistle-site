@@ -2,26 +2,26 @@
 import type { CollectionEntry } from 'astro:content';
 import Poster from './Poster.astro';
 import WatchChips from './WatchChips.astro';
-import { whistleScore, tierFor } from '../lib/score';
+import { filmWhistle, tierFor, FEW_POSTS_SHORT } from '../lib/score';
 import { talkOf, scoreSolid } from '../lib/now';
 
 interface Props { film: CollectionEntry<'films'> }
 const { film } = Astro.props;
 const f = film.data;
 const r = f.report;
-const score = r ? whistleScore(r.sentiment) : null;
+const score = r ? filmWhistle(r.sentiment) : null; // null below MIN_GENUINE_POSTS genuine posts
 const searchText = `${f.title} ${f.aka.join(' ')} ${f.language} ${f.director ?? ''} ${f.cast.join(' ')} ${f.genres.join(' ')}`.toLowerCase();
 ---
 <article class="card" data-search={searchText} data-lang={f.language} data-score={score ?? -1} data-posts={talkOf(film)}
   data-solid={String(scoreSolid(film))}
   data-release={f.releaseDate ?? `${f.year}-01-01`} data-watch={f.watch.join('|')}>
   <a class="card-link" href={`/films/${film.id}`}>
-    <Poster language={f.language} year={f.year} title={f.title} poster={f.poster} score={score}
+    <Poster language={f.language} year={f.year} title={f.title} poster={f.poster} score={score} pending={r ? FEW_POSTS_SHORT : 'Soon'}
       label={f.titleConfirmed ? f.title : undefined} />
     <div>
       <div class="t">{f.title}</div>
       <div class="m">
-        {score !== null ? `${tierFor(score).name} · ${f.language} · ${f.year}` : `${f.language} · ${f.year} · Score coming soon`}
+        {score !== null ? `${tierFor(score).name} · ${f.language} · ${f.year}` : `${f.language} · ${f.year} · ${r ? 'Too few genuine posts yet' : 'Score coming soon'}`}
       </div>
       {f.sample && <div class="m"><span class="sample-tag">Sample</span></div>}
     </div>

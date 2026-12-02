@@ -9,13 +9,24 @@ import { z } from 'astro/zod';
 
 const share = z.tuple([z.string(), z.number().min(0).max(100)]);
 
+const sentiment = z.object({
+  positive: z.number().int().min(0),
+  neutral: z.number().int().min(0),
+  negative: z.number().int().min(0),
+});
+
 const report = z.object({
   tracking: z.object({ start: z.string(), end: z.string() }),
-  sentiment: z.object({
-    positive: z.number().int().min(0),
-    neutral: z.number().int().min(0),
-    negative: z.number().int().min(0),
-  }),
+  // Genuine viewer posts only: promotion, the film's team, news / box office posts and copies of one caption
+  // are left out (scripts/sync-aura.mjs screenedCounts). The Whistle is worked out from these.
+  sentiment,
+  // `sentiment` split at the release date: posts before release day, and from release day on.
+  // null for a film with no release date. See whistlePhases in src/lib/score.ts.
+  phases: z.object({ pre: sentiment, post: sentiment }).nullable().default(null),
+  // Every sentiment-scored post about the film, and how many of them `sentiment` leaves out. `irrelevant`
+  // counts off-topic posts that only matched the title's words; they are not in `all`. null for a
+  // film synced before screening existed (its `sentiment` then counts every post).
+  screened: z.object({ all: z.number().int().min(0), promotional: z.number().int().min(0), copies: z.number().int().min(0), irrelevant: z.number().int().min(0).default(0) }).nullable().default(null),
   // Positive ÷ negative (AuraService's Net Sentiment Score). null when nobody complained.
   netSentiment: z.number().nullable(),
   awareness: z.object({ level: z.string(), views: z.number().int().min(0) }),
@@ -59,6 +70,9 @@ const films = defineCollection({
       trackUntil: z.string().nullable(),
       popularity: z.number().nullable(),
     }).nullable().default(null),
+    // true = the collector stopped tracking it as off-topic (most posts its keywords found weren't about
+    // the film). Kept off the homepage and the Whistle Race; still on /films, searchable, with its page.
+    trackingStopped: z.boolean().default(false),
     title: z.string(),
     // Other names people search for, e.g. ["GD Naidu"]
     aka: z.array(z.string()).default([]),

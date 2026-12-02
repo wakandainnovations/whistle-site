@@ -15,7 +15,7 @@ import Waves from '../../components/Waves.astro';
 import CrowdMood from '../../components/CrowdMood.astro';
 import Locked from '../../components/Locked.astro';
 import { plain, plainDriver, inTen, buzzWord, cheersPerBoo } from '../../lib/plain';
-import { TIERS, whistleScore, tierFor, scoreLabel, compact, formatDate, daysBetween, sentimentShares } from '../../lib/score';
+import { TIERS, filmWhistle, whistlePhases, MIN_GENUINE_POSTS, FEW_POSTS_TAG, totalPosts, whistleScore, tierFor, scoreLabel, compact, formatDate, daysBetween, sentimentShares } from '../../lib/score';
 import { dailyBuzz } from '../../lib/buzz';
 import { filmSummary } from '../../lib/summary';
 
@@ -29,10 +29,16 @@ const f = film.data;
 const r = f.report;
 // as of the build; a film whose release is still ahead shows its pre-release buzz
 const upcoming = !!f.releaseDate && Date.parse(`${f.releaseDate}T00:00:00Z`) > Date.now();
-const score = r ? whistleScore(r.sentiment) : null;
+// The headline is the Current Whistle Score (posts from release day on) once the film is out, else the
+// pre-release Whistle; the other one is shown beside it (whistlePhases in lib/score.ts). Each needs
+// MIN_GENUINE_POSTS genuine viewer posts. With fewer (but some), this page still shows the Whistle from
+// them, tagged FEW_POSTS_TAG (fewPosts); lists, the Race and the badge leave such a film unscored.
+const phases = r ? whistlePhases(r, f.releaseDate) : null;
+const fewPosts = phases?.head.kind === 'none' && totalPosts(phases.head.sentiment) > 0;
+const score = phases?.head.score ?? (fewPosts ? whistleScore(phases!.head.sentiment) : null);
 const tier = score !== null ? tierFor(score) : null;
 // The site never shows post or poster counts: shares and buzz (lib/buzz.ts) only
-const shares = r ? sentimentShares(r.sentiment) : null;
+const shares = phases ? sentimentShares(phases.head.sentiment) : null;
 const buzz = r ? dailyBuzz(film, films) : [];
 const peakBuzz = buzz.length ? Math.round(Math.max(...buzz)) : 0;
 const longDate = { month: 'short', day: 'numeric', year: 'numeric' } as const;
@@ -127,8 +133,8 @@ const breadcrumbLd = {
 // "If you liked the buzz on this": well-scored films sharing a genre, same language first
 const shared = (x: CollectionEntry<'films'>) => x.data.genres.filter((g) => f.genres.includes(g)).length;
 const similar = films
-  .filter((x) => x.id !== film.id && x.data.report && whistleScore(x.data.report.sentiment) >= 70)
-  .map((x) => ({ x, rank: (x.data.language === f.language ? 2 : 0) + shared(x) + whistleScore(x.data.report!.sentiment) / 100 }))
+  .filter((x) => x.id !== film.id && x.data.report && (filmWhistle(x.data.report.sentiment) ?? 0) >= 70)
+  .map((x) => ({ x, rank: (x.data.language === f.language ? 2 : 0) + shared(x) + filmWhistle(x.data.report!.sentiment)! / 100 }))
   .filter(({ x }) => shared(x) > 0 || x.data.language === f.language)
   .sort((a, b) => b.rank - a.rank)
   .slice(0, 4)
@@ -177,16 +183,29 @@ const verdict = r && score !== null ? filmSummary(film.id, r, score, upcoming) :
 
           {score !== null && tier ? (
             <div class="ticket scorebox">
-              <span class="mono">Whistle Score</span>
+              <span class="mono">{phases!.head.label}</span>
               <Dial score={score} size={190} />
               <div class="score-meta">
                 <TierChip score={score} />
-                <span class="basis">How much of the public talk cheered it</span>
+                {fewPosts && <span class="few-tag" title={`Fewer than ${MIN_GENUINE_POSTS} genuine viewer posts so far, so this score can still swing a lot.`}>{FEW_POSTS_TAG}</span>}
+                <span class="basis">{phases!.head.kind === 'current' ? 'How much of the talk since release cheered it' : phases!.head.kind === 'pre' ? 'How much of the talk before release cheered it' : 'How much of the public talk cheered it'}</span>
               </div>
+              {r!.phases && (
+                <dl class="phase-row">
+                  <div class:list={{ on: phases!.head.kind === 'pre' }}>
+                    <dt>Pre-release Whistle</dt>
+                    <dd class="num">{phases!.pre !== null ? <>{phases!.pre}<small>%</small></> : <span class="na">{upcoming ? 'Not enough posts yet' : 'Not enough posts'}</span>}</dd>
+                  </div>
+                  <div class:list={{ on: phases!.head.kind === 'current' }}>
+                    <dt>Current Whistle Score</dt>
+                    <dd class="num">{phases!.current !== null ? <>{phases!.current}<small>%</small></> : <span class="na">{upcoming ? 'After release' : 'Not enough posts since release yet'}</span>}</dd>
+                  </div>
+                </dl>
+              )}
               <div class="perf" aria-hidden="true"></div>
               <div class="actions">
                 <button class="btn" type="button" data-copy={new URL(`/films/${film.id}`, Astro.site).href} data-done="#shared">Copy link</button>
-                <a class="btn" href={`/creators?film=${film.id}#badge`}>Get the badge</a>
+                {!fewPosts && <a class="btn" href={`/creators?film=${film.id}#badge`}>Get the badge</a>}
               </div>
               <span class="copied" id="shared" hidden>Link copied</span>
             </div>
@@ -194,8 +213,10 @@ const verdict = r && score !== null ? filmSummary(film.id, r, score, upcoming) :
             <div class="ticket scorebox pending">
               <span class="mono">Whistle Score</span>
               <div class="pending-dial" aria-hidden="true"><span>?</span></div>
-              <span class="tier muted-tier">Score coming soon</span>
-              <span class="basis">We're counting the posts from the month before release to the month after.</span>
+              <span class="tier muted-tier">{r ? 'Not enough talk yet' : 'Score coming soon'}</span>
+              <span class="basis">{r
+                ? `A Whistle needs at least ${MIN_GENUINE_POSTS} genuine viewer posts. Promotion, news and copied captions don't count.`
+                : "We're counting the posts from the month before release to the month after."}</span>
               <div class="perf" aria-hidden="true"></div>
               <div class="actions">
                 <button class="btn" type="button" data-copy={new URL(`/films/${film.id}`, Astro.site).href} data-done="#shared">Copy link</button>
@@ -298,8 +319,9 @@ const verdict = r && score !== null ? filmSummary(film.id, r, score, upcoming) :
             <div class="panel method">
               <div>
                 <div class="panel-head" style="margin-bottom:10px"><div><h3>How we got {score}%</h3></div></div>
-                <p>We read the public posts about {f.title}. <b>{shares!.positive}%</b> cheered the film, <b>{shares!.negative}%</b> complained, and {shares!.neutral}% didn't take a side.</p>
+                <p>We read the public posts about {f.title}{phases!.head.kind === 'current' ? ' from its release day on' : phases!.head.kind === 'pre' ? ' before its release' : ''}, leaving out promotion, the film's own team, news and box office posts, and counting a caption copied by many accounts once. <b>{shares!.positive}%</b> cheered the film, <b>{shares!.negative}%</b> complained, and {shares!.neutral}% didn't take a side.</p>
                 <p>Counting the on-the-fence posts as part of a cheer, that is <b>{scoreLabel(score)}</b>.</p>
+                {fewPosts && <p>That rests on fewer than {MIN_GENUINE_POSTS} genuine posts, so it can still move a lot. Until it has {MIN_GENUINE_POSTS}, {f.title} isn't ranked or listed with a score anywhere else on Whistle.</p>}
               </div>
               <div>
                 <div class="panel-head" style="margin-bottom:10px"><div><h3>What the whistles mean</h3></div></div>
@@ -343,6 +365,14 @@ const verdict = r && score !== null ? filmSummary(film.id, r, score, upcoming) :
   .backdrop::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, color-mix(in srgb, var(--bg) 35%, transparent) 0%, var(--bg) 92%), linear-gradient(90deg, var(--bg) 0%, transparent 60%); }
   .has-backdrop .film-hero { padding-block: 32px 56px; }
   .score-meta { display: flex; flex-direction: column; gap: 10px; align-items: center; }
+  .few-tag { font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; padding: 3px 8px 2px; border-radius: 6px; border: 1px dashed var(--muted); color: var(--muted); }
+  .phase-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; width: 100%; margin: 4px 0 0; }
+  .phase-row div { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 6px; border-radius: 10px; border: 1px solid var(--line); text-align: center; }
+  .phase-row div.on { border-color: color-mix(in srgb, var(--gold) 55%, var(--line)); }
+  .phase-row dt { font-family: var(--font-mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--faint); }
+  .phase-row dd { margin: 0; font-family: var(--font-display); font-weight: 900; font-size: 22px; line-height: 1.1; }
+  .phase-row dd small { font-size: .55em; }
+  .phase-row .na { font-family: var(--font-body, inherit); font-weight: 500; font-size: 12px; color: var(--muted); }
   .credits { margin: 18px 0 0; display: flex; flex-wrap: wrap; gap: 8px 28px; }
   .credits div { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
   .credits dt { font-family: var(--font-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--faint); }

@@ -1,7 +1,7 @@
 // What the homepage leads with: films in theatres now or releasing soon, ranked by traction and by how
 // positive the talk is. Used by the homepage carousel and the "Featured" spot in the Films menu.
 import type { CollectionEntry } from 'astro:content';
-import { whistleScore } from './score';
+import { filmWhistle, hasWhistle, totalPosts } from './score';
 
 type Film = CollectionEntry<'films'>;
 
@@ -11,16 +11,19 @@ export const COMING_SOON_DAYS = 30; // and as "coming soon" this long before it
 // A film the collector tracks is on the site (and in the Whistle Race) with more collected posts than this
 // (talkOf). See hasEnoughTalk.
 export const MIN_COLLECTED_SHOWN = 1000;
-// A Whistle % is promoted or banded only with more sentiment-scored posts than this (scoreSolid). It is
-// also the bar for being on the site at all for a film the collector doesn't track (no buzz).
+// The bar for being on the site at all for a film the collector doesn't track (no buzz): more
+// sentiment-scored posts than this. (A Whistle itself needs MIN_GENUINE_POSTS genuine posts, score.ts.)
 export const MIN_POSTS_SHOWN = 100;
 export const TALKED_SOON_DAYS = 7;
 export const RECENT_DAYS = 60; // the homepage leads with films released in the last two months // "Most talked about" also takes films releasing within a week
 
+// Every sentiment-scored post, promotion included: how much talk there is. The Whistle counts only the
+// genuine ones (report.sentiment).
 const posts = (f: Film) => {
-  const s = f.data.report?.sentiment;
-  return s ? s.positive + s.neutral + s.negative : 0;
+  const r = f.data.report;
+  return r ? r.screened?.all ?? totalPosts(r.sentiment) : 0;
 };
+const whistleOf = (f: Film) => (f.data.report ? filmWhistle(f.data.report.sentiment) : null);
 
 /** Days from today to release: negative = already out. null without a release date. */
 export function daysToRelease(f: Film, today = Date.now()): number | null {
@@ -41,7 +44,7 @@ export function isNowOrSoon(f: Film, today = Date.now()) {
  */
 export function nowRank(f: Film) {
   const r = f.data.report;
-  return r ? whistleScore(r.sentiment) * Math.log10(1 + posts(f)) : 0;
+  return r ? (whistleOf(f) ?? 0) * Math.log10(1 + posts(f)) : 0;
 }
 
 /** "In theatres · day 5", "Out tomorrow", "Out in 10 days" */
@@ -85,7 +88,7 @@ export function isRecent(f: Film, today = Date.now()) {
  */
 export function recentByScore(films: Film[], n = Infinity, { fill = false, today = Date.now() } = {}): Film[] {
   const eligible = films.filter((f) => f.data.report && f.data.poster && scoreSolid(f));
-  const score = (f: Film) => whistleScore(f.data.report!.sentiment);
+  const score = (f: Film) => whistleOf(f) ?? 0;
   const byScore = (a: Film, b: Film) => score(b) - score(a);
   const recent = eligible.filter((f) => isRecent(f, today));
   const picks = [...recent.filter((f) => !f.data.sample).sort(byScore), ...recent.filter((f) => f.data.sample).sort(byScore)];
@@ -140,10 +143,10 @@ export function inRace(f: Film) {
 }
 
 /**
- * A film's Whistle % can be promoted (carousel, "Top scores" ticker, Picks, the Race teaser's leaders)
- * only when more than MIN_POSTS_SHOWN sentiment-scored posts are behind it. A film with plenty of
- * collected posts but few scored ones (100% from 3 posts) stays on the site, just not up front.
+ * A film's Whistle % can be shown, promoted (carousel, "Top scores" ticker, Picks, the Race teaser's
+ * leaders) or banded only when it has one: MIN_GENUINE_POSTS genuine viewer posts behind it (hasWhistle).
+ * A film with plenty of posts that are mostly promotion stays on the site, just without a score.
  */
 export function scoreSolid(f: Film) {
-  return !!f.data.report && posts(f) > MIN_POSTS_SHOWN;
+  return !!f.data.report && hasWhistle(f.data.report.sentiment);
 }

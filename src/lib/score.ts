@@ -29,6 +29,12 @@ export type Sentiment = { positive: number; neutral: number; negative: number };
 // 2. Bayesian average. Every film starts from the catalog's typical score μ, worth m posts. A film with
 //    20 posts sits near μ; one with 2,000 is almost entirely its own. So the more posts we read, the
 //    more the score is the film's own.
+// 3. Only genuine viewer posts count. The sync leaves out promotion, the film's own team, news and box
+//    office posts, and counts a caption pasted by many accounts once (report.sentiment, see
+//    scripts/sync-aura.mjs screenedCounts). A Whistle is listed, ranked and promoted only once at least
+//    MIN_GENUINE_POSTS of them are in (hasWhistle): a small film's few posts are too easily one paid
+//    campaign. Below that the film's own page still shows it, tagged FEW_POSTS_TAG; elsewhere the film
+//    carries the FEW_POSTS_SHORT tag instead of a number.
 
 /** Every sentiment-scored post: the evidence behind a Whistle. */
 export const totalPosts = (s: Sentiment) => s.positive + s.neutral + s.negative;
@@ -48,17 +54,27 @@ export function neutralWeight(posts: number): number {
 /** m: how many posts the catalog prior is worth. Past this, a film's own posts outweigh it. */
 export const PRIOR_WEIGHT = 50;
 
+/** A Whistle is listed, ranked and promoted only with at least this many genuine viewer posts behind it. */
+export const MIN_GENUINE_POSTS = 250;
+/** Shown with a Whistle worked out from fewer than MIN_GENUINE_POSTS genuine posts (film page only). */
+export const FEW_POSTS_TAG = 'Very few genuine posts';
+/** Where a film has posts but too few genuine ones for a listed Whistle (cards, boards, Race). */
+export const FEW_POSTS_SHORT = 'Few posts';
+/** Enough genuine posts to show a Whistle (MIN_GENUINE_POSTS). */
+export const hasWhistle = (s: Sentiment) => totalPosts(s) >= MIN_GENUINE_POSTS;
+
 const cheers = (s: Sentiment) => s.positive + neutralWeight(totalPosts(s)) * s.neutral;
 
 // μ: the typical film's share, each real film counted once (so blockbusters don't set it), worked out
 // from the film files at build time. Sample films (invented numbers) and films with no posts are left
-// out. Falls back to 0.65 before there are any real films.
+// out, and so are films below MIN_GENUINE_POSTS (no Whistle of their own). Falls back to 0.65 before there
+// are any such films.
 const filmFiles = import.meta.glob<{ sample?: boolean; report?: { sentiment: Sentiment } | null }>(
   '../data/films/*.json',
   { eager: true, import: 'default' },
 );
 const ratios = Object.values(filmFiles)
-  .filter((f) => !f.sample && f.report && totalPosts(f.report.sentiment) > 0)
+  .filter((f) => !f.sample && f.report && hasWhistle(f.report.sentiment))
   .map((f) => cheers(f.report!.sentiment) / totalPosts(f.report!.sentiment));
 export const PRIOR_MEAN = ratios.length ? ratios.reduce((a, b) => a + b, 0) / ratios.length : 0.65;
 
@@ -66,15 +82,60 @@ export const PRIOR_MEAN = ratios.length ? ratios.reduce((a, b) => a + b, 0) / ra
 export const whistleShare = (s: Sentiment, mean = PRIOR_MEAN) =>
   (cheers(s) + PRIOR_WEIGHT * mean) / (totalPosts(s) + PRIOR_WEIGHT);
 
-/** The Whistle, 0-100. See the formula above. */
+/** The Whistle, 0-100, from any counts. See the formula above. Pages show filmWhistle instead. */
 export function whistleScore(s: Sentiment): number {
   return Math.round(whistleShare(s) * 100);
+}
+
+/** The Whistle lists and cards show for these counts: null below MIN_GENUINE_POSTS (FEW_POSTS_SHORT). */
+export function filmWhistle(s: Sentiment): number | null {
+  return hasWhistle(s) ? whistleScore(s) : null;
 }
 
 /** ± points around the Whistle (95% interval): about ±11 from 20 posts, ±2 from 1,000. */
 export function whistleMargin(s: Sentiment): number {
   const p = whistleShare(s);
   return Math.round(196 * Math.sqrt((p * (1 - p)) / (totalPosts(s) + PRIOR_WEIGHT)));
+}
+
+// ---------- pre-release vs current ----------
+//
+// Each film's posts are split at its release date (report.phases, from scripts/sync-aura.mjs) and each
+// half gets its own Whistle, worked out with the formula above:
+//   pre      posts before release day: the pre-release buzz
+//   current  posts from release day on: the "Current Whistle Score", what the crowd says having seen it
+// Each needs MIN_GENUINE_POSTS genuine posts of its own. The headline is the Current Whistle Score once the
+// film is out and has enough posts since release. A released film without that falls back to the Whistle
+// from all its posts if those reach MIN_GENUINE_POSTS. An upcoming film shows its pre-release Whistle. With
+// neither, there is no listed score ('none'): head.sentiment is then all its genuine posts (pre-release
+// ones for an upcoming film), which the film page still scores, tagged FEW_POSTS_TAG. A film without
+// phases (no release date) has its single Whistle or none.
+
+export type HeadKind = 'current' | 'pre' | 'overall' | 'none';
+export type Phases = {
+  pre: number | null; // null below MIN_GENUINE_POSTS pre-release posts
+  current: number | null; // null until there are MIN_GENUINE_POSTS posts from release day on
+  // `sentiment` is what the headline is (or, for 'none', would be) worked out from; `score` is null for 'none'
+  head: { kind: HeadKind; label: string; sentiment: Sentiment; score: number | null };
+};
+export const HEAD_LABEL: Record<HeadKind, string> = { current: 'Current Whistle Score', pre: 'Pre-release Whistle', overall: 'Whistle Score', none: 'Whistle Score' };
+
+export function whistlePhases(
+  report: { sentiment: Sentiment; phases?: { pre: Sentiment; post: Sentiment } | null },
+  releaseDate: string | null,
+  now = Date.now(),
+): Phases {
+  const head = (kind: HeadKind, sentiment: Sentiment) =>
+    ({ kind, label: HEAD_LABEL[kind], sentiment, score: kind === 'none' ? null : whistleScore(sentiment) });
+  const overall = filmWhistle(report.sentiment);
+  const ph = report.phases;
+  if (!ph) return { pre: null, current: null, head: head(overall !== null ? 'overall' : 'none', report.sentiment) };
+  const released = !!releaseDate && Date.parse(`${releaseDate}T00:00:00Z`) <= now;
+  const pre = filmWhistle(ph.pre);
+  const current = released ? filmWhistle(ph.post) : null;
+  if (current !== null) return { pre, current, head: head('current', ph.post) };
+  if (released) return { pre, current, head: head(overall !== null ? 'overall' : 'none', report.sentiment) };
+  return { pre, current, head: head(pre !== null ? 'pre' : 'none', ph.pre) };
 }
 
 export function tierFor(score: number): Tier {

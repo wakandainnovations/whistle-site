@@ -1,6 +1,6 @@
 ---
 import type { CollectionEntry } from 'astro:content';
-import { getFilms } from '../lib/films';
+import { getFilms, isListed } from '../lib/films';
 import Layout from '../layouts/Layout.astro';
 import Poster from '../components/Poster.astro';
 import Ticker from '../components/Ticker.astro';
@@ -9,23 +9,27 @@ import TierChip from '../components/TierChip.astro';
 import WatchChips from '../components/WatchChips.astro';
 import Sparkline from '../components/Sparkline.astro';
 import { SITE, LANGUAGES } from '../site.config';
-import { TIERS, whistleScore, tierFor, scoreLabel, sentimentShares, releaseTimeline } from '../lib/score';
+import { TIERS, filmWhistle, FEW_POSTS_SHORT, tierFor, scoreLabel, sentimentShares, releaseTimeline } from '../lib/score';
 import { plain } from '../lib/plain';
 import { recentByScore, RECENT_DAYS, runLabel, mostTalked, inRace, scoreSolid, daysToRelease } from '../lib/now';
 
 type Film = CollectionEntry<'films'>;
 const all = await getFilms();
-const scoreOf = (f: Film) => (f.data.report ? whistleScore(f.data.report.sentiment) : -1);
-const byScore = [...all].filter((f) => f.data.report).sort((a, b) => scoreOf(b) - scoreOf(a));
-// Scores worth promoting: more than 100 sentiment-scored posts behind the % (src/lib/now.ts)
-const topScores = byScore.filter(scoreSolid);
-const byNewest = [...all].sort((a, b) => (b.data.releaseDate ?? '').localeCompare(a.data.releaseDate ?? ''));
+// What the homepage puts forward. Films the collector stopped tracking as off-topic (trackingStopped,
+// e.g. "Relax", "High") are left out of every row here; the counts that link to /films still include
+// them, since /films (and its search) still lists them.
+const listed = all.filter(isListed);
+const scoreOf = (f: Film) => (f.data.report ? filmWhistle(f.data.report.sentiment) ?? -1 : -1); // -1: no Whistle yet
+const byScore = [...all].filter((f) => scoreOf(f) >= 0).sort((a, b) => scoreOf(b) - scoreOf(a));
+// Scores worth promoting: 500+ genuine posts behind the % (scoreSolid, src/lib/now.ts)
+const topScores = byScore.filter((f) => isListed(f) && scoreSolid(f));
+const byNewest = [...listed].sort((a, b) => (b.data.releaseDate ?? '').localeCompare(a.data.releaseDate ?? ''));
 
 // The homepage leads with films released in the last RECENT_DAYS days, highest Whistle first
 // (recentByScore in src/lib/now.ts). Real AuraService films come before sample films.
-const recent = recentByScore(all);
+const recent = recentByScore(listed);
 // Hero carousel: the top six of those, topped up with the latest older releases if there are fewer
-const fan = recentByScore(all, 6, { fill: true });
+const fan = recentByScore(listed, 6, { fill: true });
 const featured = fan[0];
 const glowOf = (f: Film) => f.data.backdrop ?? f.data.poster ?? '';
 const glow = glowOf(featured) || byNewest.find((f) => f.data.backdrop)?.data.backdrop;
@@ -48,7 +52,7 @@ const platforms = [...platformCounts.entries()].sort((a, b) => b[1] - a[1]).map(
 // the ones running now, released in the last RUNNING_DAYS days (today is day 1), by Whistle; the top
 // three with a poster show. The site rebuilds with every sync, so "today" stays current.
 const RUNNING_DAYS = 7;
-const raceFilms = all.filter(inRace);
+const raceFilms = listed.filter(inRace);
 const isRunning = (f: Film) => { const d = daysToRelease(f); return d !== null && d <= 0 && d > -RUNNING_DAYS; };
 const running = topScores.filter((f) => inRace(f) && isRunning(f));
 const raceTop = running.filter((f) => f.data.poster).slice(0, 3);
@@ -57,7 +61,7 @@ const raceTop = running.filter((f) => f.data.poster).slice(0, 3);
 // These render extra films so the language filter still has some to show; only the first few matching
 // ones are visible (TALKED_SHOWN, SHOWCASE_SHOWN, applied in the script below).
 const TALKED_SHOWN = 5, SHOWCASE_SHOWN = 4;
-const talked = mostTalked(all, 40);
+const talked = mostTalked(listed, 40);
 const showcase = byNewest.filter((f) => f.data.backdrop && f.data.trailer).slice(0, 40);
 
 // Language filter shared by Picks, Most talked and Trailers. It offers only languages with at least one
@@ -244,7 +248,9 @@ const whyLine = (f: Film) => {
                     <span class="board-spark">{d.report && (() => { const t = releaseTimeline(d.report.mentions.daily, d.report.tracking.start, d.report.tracking.end, d.releaseDate); return <Sparkline values={t.values.slice(t.winStart, t.winEnd + 1)} mark={t.release === null ? null : t.release - t.winStart} />; })()}</span>
                     {s >= 0
                       ? <span class="board-score num" data-waves={tierFor(s).waves}>{s}%<small>Whistle</small></span>
-                      : <span class="board-score num">Soon<small>Whistle</small></span>}
+                      : d.report
+                        ? <span class="board-score few">{FEW_POSTS_SHORT}<small>for a Whistle</small></span>
+                        : <span class="board-score num">Soon<small>Whistle</small></span>}
                   </a>
                 </li>
               );
@@ -265,7 +271,7 @@ const whyLine = (f: Film) => {
                 <a class="still" href={`/films/${film.id}#trailer`} data-lang={d.language} hidden={i >= SHOWCASE_SHOWN}>
                   <img src={d.backdrop!} alt="" loading="lazy" />
                   <span class="still-shade"></span>
-                  <span class="still-chip">{s >= 0 ? <><b class="num">{s}%</b> Whistle</> : 'Score coming soon'}</span>
+                  <span class="still-chip">{s >= 0 ? <><b class="num">{s}%</b> Whistle</> : d.report ? 'Too few genuine posts yet' : 'Score coming soon'}</span>
                   <span class="still-body">
                     <span class="still-title">{d.title}</span>
                     <span class="still-play"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="var(--gold)" /><path d="M9.5 7.5v9l7-4.5z" fill="var(--gold-ink)" /></svg>Watch {d.trailer!.kind}</span>
@@ -449,6 +455,7 @@ const whyLine = (f: Film) => {
   .board-meta { font-size: 12.5px; color: var(--muted); }
   .board-score { font-family: var(--font-display); font-weight: 900; font-size: 26px; text-align: right; }
   .board-score[data-waves="3"], .board-score[data-waves="2"] { color: var(--gold-text); }
+  .board-score.few { font-size: 15px; line-height: 1.1; color: var(--muted); }
   .board-score small { display: block; font-family: var(--font-mono); font-weight: 500; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--faint); margin-top: 2px; }
   .reel { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
   .still { position: relative; display: block; aspect-ratio: 4 / 3; max-width: 100%; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); text-decoration: none; color: #fff; isolation: isolate; transition: transform .3s ease, box-shadow .3s; }
