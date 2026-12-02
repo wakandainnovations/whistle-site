@@ -24,31 +24,50 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-11-30",
+  "syncedOn": "2026-12-02",
   "buzz": {
     "collected": 7788,
     "trackFrom": "2026-11-18",
     "trackUntil": "2026-11-22",
     "popularity": 11.4547
   },
+  "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-01-19",
       "end": "2026-11-22"
     },
     "sentiment": {
-      "positive": 4860,
-      "neutral": 1226,
-      "negative": 987
+      "positive": 2396,
+      "neutral": 307,
+      "negative": 474
     },
-    "netSentiment": 4.92,
+    "phases": {
+      "pre": {
+        "positive": 1124,
+        "neutral": 139,
+        "negative": 254
+      },
+      "post": {
+        "positive": 1272,
+        "neutral": 168,
+        "negative": 220
+      }
+    },
+    "screened": {
+      "all": 6575,
+      "promotional": 3357,
+      "copies": 41,
+      "irrelevant": 0
+    },
+    "netSentiment": 5.62,
     "awareness": {
       "level": "High",
-      "views": 59615148
+      "views": 59590675
     },
     "reach": 2024,
     "mentions": {
-      "total": 7073,
+      "total": 6575,
       "daily": [
         1,
         0,
@@ -354,16 +373,16 @@
         401,
         458,
         737,
-        3054,
-        1218,
-        525,
-        5
+        2857,
+        993,
+        452,
+        2
       ]
     },
     "regions": [
       [
         "Andhra Telangana",
-        81
+        82
       ],
       [
         "Kerala",
@@ -416,11 +435,11 @@
       "who": [
         [
           "General public",
-          77
+          78
         ],
         [
           "Media press",
-          12
+          11
         ],
         [
           "Fan page",
@@ -432,13 +451,13 @@
         ],
         [
           "Verified celebrity influencer",
-          2
+          1
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          66
+          67
         ],
         [
           "Fan amplified promo",
@@ -446,7 +465,7 @@
         ],
         [
           "News press coverage",
-          8
+          7
         ],
         [
           "Official promo",
@@ -464,7 +483,7 @@
       "topics": [
         [
           "General discussion",
-          73
+          72
         ],
         [
           "Acting / cast performance",
@@ -491,19 +510,19 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 747,
+        "posts": 727,
         "score": 88,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 376,
-        "score": 80,
+        "posts": 357,
+        "score": 81,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 303,
+        "posts": 294,
         "score": 88,
         "mood": "positive"
       },
@@ -515,14 +534,14 @@
       },
       {
         "label": "Screenplay",
-        "posts": 121,
+        "posts": 120,
         "score": 84,
         "mood": "positive"
       },
       {
         "label": "Lead pair",
-        "posts": 74,
-        "score": 87,
+        "posts": 73,
+        "score": 88,
         "mood": "positive"
       },
       {
@@ -545,8 +564,8 @@
       },
       {
         "label": "VFX",
-        "posts": 13,
-        "score": 74,
+        "posts": 12,
+        "score": 72,
         "mood": "positive"
       },
       {

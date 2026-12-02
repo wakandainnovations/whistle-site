@@ -24,31 +24,50 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-11-30",
+  "syncedOn": "2026-12-02",
   "buzz": {
     "collected": 3363,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 1.4041
   },
+  "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-07-31",
       "end": "2026-11-28"
     },
     "sentiment": {
-      "positive": 211,
-      "neutral": 104,
-      "negative": 105
+      "positive": 29,
+      "neutral": 3,
+      "negative": 24
     },
-    "netSentiment": 2.01,
+    "phases": {
+      "pre": {
+        "positive": 27,
+        "neutral": 2,
+        "negative": 21
+      },
+      "post": {
+        "positive": 2,
+        "neutral": 1,
+        "negative": 3
+      }
+    },
+    "screened": {
+      "all": 329,
+      "promotional": 272,
+      "copies": 1,
+      "irrelevant": 0
+    },
+    "netSentiment": 2.85,
     "awareness": {
       "level": "Medium",
-      "views": 2930138
+      "views": 2946422
     },
     "reach": 158,
     "mentions": {
-      "total": 420,
+      "total": 329,
       "daily": [
         1,
         0,
@@ -122,7 +141,7 @@
         0,
         0,
         0,
-        7,
+        6,
         6,
         0,
         0,
@@ -160,17 +179,17 @@
         0,
         0,
         0,
-        22,
-        47,
-        102,
-        25,
-        31,
+        21,
+        27,
+        42,
         8,
-        14,
-        16,
-        36,
         29,
-        15
+        9,
+        10,
+        20,
+        44,
+        29,
+        16
       ]
     },
     "regions": [
@@ -187,11 +206,11 @@
       "where": [
         [
           "Tamil Nadu",
-          77
+          80
         ],
         [
           "Unknown",
-          22
+          19
         ],
         [
           "Hindi Belt North India",
@@ -201,7 +220,7 @@
       "who": [
         [
           "General public",
-          47
+          42
         ],
         [
           "Fan page",
@@ -209,11 +228,11 @@
         ],
         [
           "Media press",
-          13
+          17
         ],
         [
           "Official studio",
-          3
+          4
         ],
         [
           "Verified celebrity influencer",
@@ -223,40 +242,44 @@
       "postType": [
         [
           "Fan amplified promo",
-          52
+          49
         ],
         [
           "Organic opinion",
-          33
+          31
         ],
         [
           "News press coverage",
-          8
+          12
         ],
         [
           "Official promo",
-          7
+          8
         ]
       ],
       "topics": [
         [
           "General discussion",
-          63
+          51
         ],
         [
           "Music / songs",
-          20
+          25
         ],
         [
           "Story",
-          10
+          15
         ],
         [
           "Acting / cast performance",
-          6
+          7
         ],
         [
           "Lead pair",
+          1
+        ],
+        [
+          "Climax",
           1
         ]
       ]
@@ -264,26 +287,26 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 82,
+        "posts": 75,
         "score": 76,
         "mood": "neutral"
       },
       {
         "label": "Story",
-        "posts": 42,
-        "score": 78,
+        "posts": 44,
+        "score": 77,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 26,
+        "posts": 21,
         "score": 71,
         "mood": "positive"
       },
       {
         "label": "Lead pair",
         "posts": 3,
-        "score": 89,
+        "score": 91,
         "mood": "positive"
       },
       {

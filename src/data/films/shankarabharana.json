@@ -24,31 +24,50 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-11-30",
+  "syncedOn": "2026-12-02",
   "buzz": {
     "collected": 1592,
     "trackFrom": "2026-11-18",
     "trackUntil": "2026-11-22",
     "popularity": 0.9361
   },
+  "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-02-14",
       "end": "2026-11-22"
     },
     "sentiment": {
-      "positive": 371,
-      "neutral": 158,
-      "negative": 166
+      "positive": 135,
+      "neutral": 40,
+      "negative": 72
     },
-    "netSentiment": 2.23,
+    "phases": {
+      "pre": {
+        "positive": 62,
+        "neutral": 23,
+        "negative": 35
+      },
+      "post": {
+        "positive": 73,
+        "neutral": 17,
+        "negative": 37
+      }
+    },
+    "screened": {
+      "all": 640,
+      "promotional": 390,
+      "copies": 3,
+      "irrelevant": 0
+    },
+    "netSentiment": 2.12,
     "awareness": {
-      "level": "High",
-      "views": 84790553
+      "level": "Medium",
+      "views": 19782260
     },
     "reach": 1253,
     "mentions": {
-      "total": 695,
+      "total": 640,
       "daily": [
         1,
         0,
@@ -122,7 +141,7 @@
         0,
         0,
         0,
-        1,
+        0,
         0,
         0,
         0,
@@ -159,71 +178,6 @@
         0,
         1,
         0,
-        1,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         0,
         0,
         0,
@@ -258,6 +212,71 @@
         0,
         0,
         0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -276,8 +295,8 @@
         0,
         0,
         0,
-        1,
-        1,
+        0,
+        0,
         0,
         0,
         0,
@@ -302,7 +321,7 @@
         2,
         1,
         0,
-        2,
+        1,
         0,
         2,
         2,
@@ -320,24 +339,24 @@
         0,
         40,
         17,
-        13,
-        8,
+        11,
+        6,
         3,
         12,
         15,
         13,
         57,
-        65,
-        176,
-        120,
-        109,
-        3
+        64,
+        166,
+        117,
+        78,
+        2
       ]
     },
     "regions": [
       [
         "Karnataka",
-        95
+        94
       ],
       [
         "Andhra Telangana",
@@ -352,7 +371,7 @@
       "where": [
         [
           "Karnataka",
-          75
+          76
         ],
         [
           "Unknown",
@@ -361,38 +380,42 @@
         [
           "Andhra Telangana",
           3
+        ],
+        [
+          "Hindi Belt North India",
+          1
         ]
       ],
       "who": [
         [
           "General public",
-          63
+          65
         ],
         [
           "Media press",
-          25
+          24
         ],
         [
           "Fan page",
           5
         ],
         [
-          "Verified celebrity influencer",
-          4
+          "Official studio",
+          3
         ],
         [
-          "Official studio",
+          "Verified celebrity influencer",
           3
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          58
+          57
         ],
         [
           "Fan amplified promo",
-          17
+          18
         ],
         [
           "News press coverage",
@@ -417,11 +440,11 @@
           4
         ],
         [
-          "Music / songs",
+          "Direction",
           2
         ],
         [
-          "Direction",
+          "Music / songs",
           2
         ],
         [
@@ -433,26 +456,26 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 41,
-        "score": 73,
-        "mood": "positive"
-      },
-      {
-        "label": "Story",
-        "posts": 27,
+        "posts": 40,
         "score": 75,
         "mood": "positive"
       },
       {
-        "label": "Music / songs",
-        "posts": 17,
-        "score": 70,
+        "label": "Story",
+        "posts": 25,
+        "score": 74,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 16,
-        "score": 78,
+        "posts": 15,
+        "score": 77,
+        "mood": "positive"
+      },
+      {
+        "label": "Music / songs",
+        "posts": 13,
+        "score": 71,
         "mood": "positive"
       },
       {
@@ -482,7 +505,7 @@
       {
         "label": "Second half",
         "posts": 4,
-        "score": 85,
+        "score": 87,
         "mood": "positive"
       },
       {

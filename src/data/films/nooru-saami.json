@@ -28,17 +28,36 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-11-30",
+  "syncedOn": "2026-12-02",
   "buzz": null,
+  "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-06-06",
       "end": "2026-07-27"
     },
     "sentiment": {
-      "positive": 710,
-      "neutral": 214,
+      "positive": 28,
+      "neutral": 3,
       "negative": 0
+    },
+    "phases": {
+      "pre": {
+        "positive": 23,
+        "neutral": 3,
+        "negative": 0
+      },
+      "post": {
+        "positive": 5,
+        "neutral": 0,
+        "negative": 0
+      }
+    },
+    "screened": {
+      "all": 923,
+      "promotional": 888,
+      "copies": 4,
+      "irrelevant": 0
     },
     "netSentiment": null,
     "awareness": {
@@ -47,7 +66,7 @@
     },
     "reach": 1735,
     "mentions": {
-      "total": 924,
+      "total": 923,
       "daily": [
         44,
         55,
@@ -59,7 +78,7 @@
         131,
         65,
         40,
-        58,
+        57,
         0,
         0,
         0,

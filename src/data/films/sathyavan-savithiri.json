@@ -24,37 +24,56 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-11-30",
+  "syncedOn": "2026-12-02",
   "buzz": {
     "collected": 2157,
     "trackFrom": "2026-11-18",
     "trackUntil": "2026-11-22",
     "popularity": 2.5417
   },
+  "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-10-15",
       "end": "2026-11-22"
     },
     "sentiment": {
-      "positive": 451,
-      "neutral": 70,
-      "negative": 233
+      "positive": 153,
+      "neutral": 19,
+      "negative": 71
     },
-    "netSentiment": 1.94,
+    "phases": {
+      "pre": {
+        "positive": 81,
+        "neutral": 4,
+        "negative": 29
+      },
+      "post": {
+        "positive": 72,
+        "neutral": 15,
+        "negative": 42
+      }
+    },
+    "screened": {
+      "all": 714,
+      "promotional": 470,
+      "copies": 1,
+      "irrelevant": 0
+    },
+    "netSentiment": 1.68,
     "awareness": {
-      "level": "High",
-      "views": 10882375
+      "level": "Medium",
+      "views": 10868292
     },
     "reach": 539,
     "mentions": {
-      "total": 754,
+      "total": 714,
       "daily": [
         1,
-        7,
+        5,
         1,
         1,
-        1,
+        0,
         0,
         1,
         0,
@@ -78,17 +97,17 @@
         0,
         1,
         1,
-        5,
+        4,
         19,
         7,
         15,
-        61,
-        65,
-        127,
-        145,
-        151,
-        127,
-        10
+        60,
+        64,
+        126,
+        135,
+        147,
+        109,
+        9
       ]
     },
     "regions": [
@@ -117,7 +136,7 @@
       "where": [
         [
           "Tamil Nadu",
-          61
+          62
         ],
         [
           "Unknown",
@@ -133,10 +152,6 @@
         ],
         [
           "Karnataka",
-          1
-        ],
-        [
-          "Kerala",
           1
         ]
       ],
@@ -165,33 +180,29 @@
       "postType": [
         [
           "Organic opinion",
-          47
+          48
         ],
         [
           "News press coverage",
-          24
+          25
         ],
         [
           "Fan amplified promo",
-          20
+          19
         ],
         [
           "Official promo",
           8
-        ],
-        [
-          "Trade box office update",
-          1
         ]
       ],
       "topics": [
         [
           "General discussion",
-          64
+          61
         ],
         [
           "Acting / cast performance",
-          15
+          16
         ],
         [
           "Music / songs",
@@ -203,7 +214,7 @@
         ],
         [
           "Climax",
-          3
+          4
         ],
         [
           "Direction",
@@ -214,8 +225,8 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 113,
-        "score": 76,
+        "posts": 109,
+        "score": 77,
         "mood": "positive"
       },
       {
@@ -226,14 +237,14 @@
       },
       {
         "label": "Story",
-        "posts": 43,
-        "score": 82,
+        "posts": 39,
+        "score": 84,
         "mood": "positive"
       },
       {
         "label": "Climax",
         "posts": 26,
-        "score": 81,
+        "score": 82,
         "mood": "positive"
       },
       {
@@ -255,15 +266,15 @@
         "mood": "positive"
       },
       {
-        "label": "Lead pair",
-        "posts": 8,
-        "score": 61,
-        "mood": "negative"
-      },
-      {
         "label": "Second half",
         "posts": 8,
         "score": 91,
+        "mood": "positive"
+      },
+      {
+        "label": "Lead pair",
+        "posts": 7,
+        "score": 66,
         "mood": "positive"
       }
     ]

@@ -25,42 +25,61 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-11-30",
+  "syncedOn": "2026-12-02",
   "buzz": {
     "collected": 4336,
     "trackFrom": "2026-11-18",
     "trackUntil": "2026-11-22",
     "popularity": 40.8047
   },
+  "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-11-13",
       "end": "2026-11-22"
     },
     "sentiment": {
-      "positive": 1921,
-      "neutral": 860,
-      "negative": 892
+      "positive": 914,
+      "neutral": 208,
+      "negative": 597
     },
-    "netSentiment": 2.15,
+    "phases": {
+      "pre": {
+        "positive": 446,
+        "neutral": 111,
+        "negative": 299
+      },
+      "post": {
+        "positive": 468,
+        "neutral": 97,
+        "negative": 298
+      }
+    },
+    "screened": {
+      "all": 3578,
+      "promotional": 1845,
+      "copies": 14,
+      "irrelevant": 0
+    },
+    "netSentiment": 2.11,
     "awareness": {
       "level": "High",
-      "views": 111623395
+      "views": 111613144
     },
     "reach": 448,
     "mentions": {
-      "total": 3673,
+      "total": 3578,
       "daily": [
         7,
         60,
         246,
-        173,
-        212,
-        146,
-        2112,
-        580,
-        123,
-        14
+        171,
+        211,
+        145,
+        2057,
+        570,
+        104,
+        7
       ]
     },
     "regions": [
@@ -123,15 +142,15 @@
       "who": [
         [
           "General public",
-          77
-        ],
-        [
-          "Media press",
-          10
+          78
         ],
         [
           "Fan page",
           10
+        ],
+        [
+          "Media press",
+          9
         ],
         [
           "Official studio",
@@ -145,18 +164,18 @@
       "postType": [
         [
           "Organic opinion",
-          66
+          67
         ],
         [
           "Fan amplified promo",
           21
         ],
         [
-          "Official promo",
-          6
+          "News press coverage",
+          5
         ],
         [
-          "News press coverage",
+          "Official promo",
           5
         ],
         [
@@ -186,7 +205,7 @@
           3
         ],
         [
-          "Second half",
+          "Screenplay",
           1
         ]
       ]
@@ -194,19 +213,19 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 566,
+        "posts": 549,
         "score": 82,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 257,
+        "posts": 251,
         "score": 78,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 143,
+        "posts": 140,
         "score": 62,
         "mood": "positive"
       },
@@ -217,16 +236,16 @@
         "mood": "positive"
       },
       {
-        "label": "Second half",
-        "posts": 52,
-        "score": 55,
-        "mood": "negative"
-      },
-      {
         "label": "Screenplay",
         "posts": 52,
         "score": 61,
         "mood": "positive"
+      },
+      {
+        "label": "Second half",
+        "posts": 50,
+        "score": 56,
+        "mood": "negative"
       },
       {
         "label": "Direction",
@@ -243,13 +262,13 @@
       {
         "label": "Climax",
         "posts": 31,
-        "score": 67,
+        "score": 68,
         "mood": "positive"
       },
       {
         "label": "Lead pair",
         "posts": 10,
-        "score": 74,
+        "score": 76,
         "mood": "positive"
       },
       {

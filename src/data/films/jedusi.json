@@ -23,31 +23,50 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-11-30",
+  "syncedOn": "2026-12-02",
   "buzz": {
     "collected": 383,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 0.2994
   },
+  "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-06-30",
       "end": "2026-11-28"
     },
     "sentiment": {
-      "positive": 131,
-      "neutral": 23,
-      "negative": 24
+      "positive": 10,
+      "neutral": 2,
+      "negative": 22
     },
-    "netSentiment": 5.46,
+    "phases": {
+      "pre": {
+        "positive": 7,
+        "neutral": 0,
+        "negative": 11
+      },
+      "post": {
+        "positive": 3,
+        "neutral": 2,
+        "negative": 11
+      }
+    },
+    "screened": {
+      "all": 166,
+      "promotional": 132,
+      "copies": 0,
+      "irrelevant": 0
+    },
+    "netSentiment": 0.73,
     "awareness": {
       "level": "Medium",
-      "views": 1075041
+      "views": 1282669
     },
-    "reach": 229,
+    "reach": 222,
     "mentions": {
-      "total": 178,
+      "total": 165,
       "daily": [
         1,
         0,
@@ -173,148 +192,130 @@
         0,
         0,
         0,
-        12,
-        0,
-        0,
-        1,
-        20,
         6,
+        0,
+        0,
         1,
+        7,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        2,
         0,
         5,
-        1,
-        1,
-        0,
-        0,
-        0,
-        0,
-        15,
-        14,
         5,
-        1,
+        2,
+        0,
         8,
-        4,
         3,
-        0,
+        3,
         4,
-        6,
-        30,
-        24,
-        5
+        4,
+        12,
+        45,
+        36,
+        7
       ]
     },
     "regions": [
       [
         "Tamil Nadu",
-        99
-      ],
-      [
-        "International",
-        1
+        100
       ]
     ],
     "audience": {
       "where": [
         [
-          "Unknown",
-          52
-        ],
-        [
           "Tamil Nadu",
-          48
+          60
         ],
         [
-          "International",
-          1
+          "Unknown",
+          40
         ]
       ],
       "who": [
         [
           "General public",
-          72
+          47
         ],
         [
           "Media press",
-          16
+          35
         ],
         [
           "Official studio",
-          6
+          7
         ],
         [
           "Verified celebrity influencer",
-          4
+          7
         ],
         [
           "Fan page",
-          2
+          5
         ]
       ],
       "postType": [
         [
-          "Fan amplified promo",
-          41
-        ],
-        [
           "Organic opinion",
-          31
-        ],
-        [
-          "Official promo",
-          14
+          30
         ],
         [
           "News press coverage",
-          13
+          27
+        ],
+        [
+          "Fan amplified promo",
+          22
+        ],
+        [
+          "Official promo",
+          20
         ]
       ],
       "topics": [
         [
           "General discussion",
-          70
-        ],
-        [
-          "Music / songs",
-          15
+          72
         ],
         [
           "Acting / cast performance",
-          8
+          10
+        ],
+        [
+          "Music / songs",
+          9
         ],
         [
           "Story",
-          6
-        ],
-        [
-          "VFX",
-          1
+          9
         ]
       ]
     },
     "aspects": [
       {
-        "label": "Music / songs",
-        "posts": 27,
-        "score": 87,
-        "mood": "positive"
-      },
-      {
         "label": "Acting / cast performance",
-        "posts": 15,
-        "score": 64,
+        "posts": 12,
+        "score": 70,
         "mood": "positive"
       },
       {
-        "label": "Story",
-        "posts": 11,
+        "label": "Music / songs",
+        "posts": 10,
         "score": 79,
         "mood": "positive"
       },
       {
-        "label": "VFX",
-        "posts": 1,
-        "score": 35,
-        "mood": "negative"
+        "label": "Story",
+        "posts": 10,
+        "score": 85,
+        "mood": "positive"
       }
     ]
   }

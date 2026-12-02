@@ -24,31 +24,50 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-11-30",
+  "syncedOn": "2026-12-02",
   "buzz": {
     "collected": 7991,
     "trackFrom": "2026-11-17",
     "trackUntil": "2026-11-21",
     "popularity": 4.1731
   },
+  "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-09-05",
       "end": "2026-11-21"
     },
     "sentiment": {
-      "positive": 3666,
-      "neutral": 993,
-      "negative": 1558
+      "positive": 2190,
+      "neutral": 325,
+      "negative": 865
     },
-    "netSentiment": 2.35,
+    "phases": {
+      "pre": {
+        "positive": 748,
+        "neutral": 195,
+        "negative": 315
+      },
+      "post": {
+        "positive": 1442,
+        "neutral": 130,
+        "negative": 550
+      }
+    },
+    "screened": {
+      "all": 5966,
+      "promotional": 2554,
+      "copies": 32,
+      "irrelevant": 0
+    },
+    "netSentiment": 2.79,
     "awareness": {
       "level": "High",
-      "views": 35244002
+      "views": 35168804
     },
     "reach": 3273,
     "mentions": {
-      "total": 6217,
+      "total": 5966,
       "daily": [
         1,
         0,
@@ -124,9 +143,9 @@
         139,
         208,
         670,
-        2824,
-        1571,
-        716,
+        2798,
+        1455,
+        607,
         14
       ]
     },
@@ -152,11 +171,11 @@
       "where": [
         [
           "Andhra Telangana",
-          54
+          55
         ],
         [
           "Unknown",
-          43
+          42
         ],
         [
           "Tamil Nadu",
@@ -192,11 +211,11 @@
       "postType": [
         [
           "Organic opinion",
-          74
+          75
         ],
         [
           "Fan amplified promo",
-          10
+          9
         ],
         [
           "Official promo",
@@ -208,7 +227,7 @@
         ],
         [
           "Trade box office update",
-          3
+          2
         ],
         [
           "Ticket merch marketplace",
@@ -218,7 +237,7 @@
       "topics": [
         [
           "General discussion",
-          76
+          75
         ],
         [
           "Acting / cast performance",
@@ -234,7 +253,7 @@
         ],
         [
           "Music / songs",
-          2
+          3
         ],
         [
           "Screenplay",
@@ -245,8 +264,8 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 660,
-        "score": 81,
+        "posts": 658,
+        "score": 82,
         "mood": "positive"
       },
       {

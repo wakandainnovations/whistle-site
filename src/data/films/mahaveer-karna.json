@@ -25,12 +25,410 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-11-30",
+  "syncedOn": "2026-12-02",
   "buzz": {
-    "collected": 0,
+    "collected": 624,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 0.4368
+    "popularity": 0.4983
   },
-  "report": null
+  "trackingStopped": false,
+  "report": {
+    "tracking": {
+      "start": "2026-04-17",
+      "end": "2026-11-20"
+    },
+    "sentiment": {
+      "positive": 20,
+      "neutral": 8,
+      "negative": 121
+    },
+    "phases": {
+      "pre": {
+        "positive": 20,
+        "neutral": 8,
+        "negative": 121
+      },
+      "post": {
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0
+      }
+    },
+    "screened": {
+      "all": 311,
+      "promotional": 159,
+      "copies": 3,
+      "irrelevant": 0
+    },
+    "netSentiment": 0.55,
+    "awareness": {
+      "level": "Medium",
+      "views": 2302501
+    },
+    "reach": 437,
+    "mentions": {
+      "total": 250,
+      "daily": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        73,
+        21,
+        7,
+        3,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        43,
+        11,
+        5,
+        0,
+        0,
+        0,
+        0,
+        17,
+        13,
+        3,
+        2,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        18,
+        7,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "regions": [
+      [
+        "Tamil Nadu",
+        40
+      ],
+      [
+        "Hindi Belt North India",
+        31
+      ],
+      [
+        "Andhra Telangana",
+        26
+      ],
+      [
+        "Kerala",
+        2
+      ],
+      [
+        "Karnataka",
+        1
+      ]
+    ],
+    "audience": {
+      "where": [
+        [
+          "Unknown",
+          38
+        ],
+        [
+          "Tamil Nadu",
+          25
+        ],
+        [
+          "Hindi Belt North India",
+          19
+        ],
+        [
+          "Andhra Telangana",
+          16
+        ],
+        [
+          "Kerala",
+          1
+        ],
+        [
+          "Karnataka",
+          1
+        ]
+      ],
+      "who": [
+        [
+          "General public",
+          73
+        ],
+        [
+          "Official studio",
+          11
+        ],
+        [
+          "Media press",
+          10
+        ],
+        [
+          "Fan page",
+          6
+        ]
+      ],
+      "postType": [
+        [
+          "Organic opinion",
+          54
+        ],
+        [
+          "Fan amplified promo",
+          24
+        ],
+        [
+          "Official promo",
+          13
+        ],
+        [
+          "News press coverage",
+          8
+        ]
+      ],
+      "topics": [
+        [
+          "General discussion",
+          58
+        ],
+        [
+          "VFX",
+          17
+        ],
+        [
+          "Story",
+          13
+        ],
+        [
+          "Acting / cast performance",
+          10
+        ],
+        [
+          "Direction",
+          2
+        ]
+      ]
+    },
+    "aspects": [
+      {
+        "label": "VFX",
+        "posts": 51,
+        "score": 35,
+        "mood": "negative"
+      },
+      {
+        "label": "Story",
+        "posts": 39,
+        "score": 44,
+        "mood": "negative"
+      },
+      {
+        "label": "Acting / cast performance",
+        "posts": 31,
+        "score": 63,
+        "mood": "positive"
+      },
+      {
+        "label": "Direction",
+        "posts": 5,
+        "score": 73,
+        "mood": "neutral"
+      },
+      {
+        "label": "Screenplay",
+        "posts": 1,
+        "score": 92,
+        "mood": "positive"
+      }
+    ]
+  }
 }

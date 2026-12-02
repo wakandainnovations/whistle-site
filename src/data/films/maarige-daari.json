@@ -25,31 +25,50 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-11-30",
+  "syncedOn": "2026-12-02",
   "buzz": {
     "collected": 553,
     "trackFrom": "2026-11-18",
     "trackUntil": "2026-11-22",
     "popularity": 0.1821
   },
+  "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-03-11",
       "end": "2026-11-22"
     },
     "sentiment": {
-      "positive": 152,
-      "neutral": 20,
-      "negative": 106
+      "positive": 28,
+      "neutral": 2,
+      "negative": 27
     },
-    "netSentiment": 1.43,
+    "phases": {
+      "pre": {
+        "positive": 22,
+        "neutral": 0,
+        "negative": 11
+      },
+      "post": {
+        "positive": 6,
+        "neutral": 2,
+        "negative": 16
+      }
+    },
+    "screened": {
+      "all": 234,
+      "promotional": 177,
+      "copies": 0,
+      "irrelevant": 0
+    },
+    "netSentiment": 1.33,
     "awareness": {
       "level": "Medium",
-      "views": 6410057
+      "views": 6409993
     },
     "reach": 415,
     "mentions": {
-      "total": 254,
+      "total": 210,
       "daily": [
         1,
         0,
@@ -270,7 +289,7 @@
         0,
         0,
         0,
-        1,
+        0,
         0,
         0,
         0,
@@ -289,7 +308,7 @@
         3,
         1,
         0,
-        2,
+        1,
         1,
         0,
         0,
@@ -305,15 +324,15 @@
         55,
         15,
         18,
-        34,
-        78,
+        32,
+        38,
         3
       ]
     },
     "regions": [
       [
         "Karnataka",
-        95
+        96
       ],
       [
         "Kannataka",
@@ -321,18 +340,26 @@
       ],
       [
         "Kannada",
-        2
+        1
+      ],
+      [
+        "Kannada Film Industry",
+        1
+      ],
+      [
+        "Kannada South India",
+        1
       ]
     ],
     "audience": {
       "where": [
         [
           "Karnataka",
-          89
+          90
         ],
         [
           "Unknown",
-          7
+          6
         ],
         [
           "Kannataka",
@@ -340,105 +367,107 @@
         ],
         [
           "Kannada",
-          2
+          1
+        ],
+        [
+          "Kannada Film Industry",
+          1
+        ],
+        [
+          "Kannada South India",
+          1
         ]
       ],
       "who": [
         [
           "General public",
-          53
+          55
         ],
         [
           "Media press",
-          22
+          19
         ],
         [
           "Official studio",
-          13
+          14
         ],
         [
           "Fan page",
-          8
+          9
         ],
         [
           "Verified celebrity influencer",
-          4
+          3
         ]
       ],
       "postType": [
         [
-          "Official promo",
-          34
+          "Organic opinion",
+          37
         ],
         [
-          "Organic opinion",
-          34
+          "Official promo",
+          29
         ],
         [
           "Fan amplified promo",
-          27
+          28
         ],
         [
           "News press coverage",
-          5
+          6
         ]
       ],
       "topics": [
         [
           "General discussion",
-          71
-        ],
-        [
-          "Story",
-          8
+          75
         ],
         [
           "Acting / cast performance",
           7
         ],
         [
+          "Direction",
+          6
+        ],
+        [
           "Music / songs",
           6
         ],
         [
-          "Direction",
-          5
+          "Story",
+          4
         ],
         [
-          "Screenplay",
-          2
+          "VFX",
+          1
         ]
       ]
     },
     "aspects": [
       {
-        "label": "Story",
-        "posts": 21,
-        "score": 50,
-        "mood": "negative"
-      },
-      {
         "label": "Acting / cast performance",
-        "posts": 19,
-        "score": 71,
-        "mood": "positive"
-      },
-      {
-        "label": "Music / songs",
-        "posts": 16,
-        "score": 74,
+        "posts": 15,
+        "score": 67,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 15,
-        "score": 72,
+        "posts": 13,
+        "score": 74,
         "mood": "positive"
       },
       {
-        "label": "Screenplay",
-        "posts": 5,
-        "score": 34,
+        "label": "Music / songs",
+        "posts": 12,
+        "score": 75,
+        "mood": "positive"
+      },
+      {
+        "label": "Story",
+        "posts": 8,
+        "score": 50,
         "mood": "negative"
       },
       {
@@ -451,6 +480,12 @@
         "label": "First half",
         "posts": 1,
         "score": 20,
+        "mood": "negative"
+      },
+      {
+        "label": "Screenplay",
+        "posts": 1,
+        "score": 25,
         "mood": "negative"
       }
     ]

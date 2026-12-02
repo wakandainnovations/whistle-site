@@ -24,12 +24,243 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-11-30",
+  "syncedOn": "2026-12-02",
   "buzz": {
-    "collected": 0,
+    "collected": 700,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 0.2935
+    "popularity": 0.2813
   },
-  "report": null
+  "trackingStopped": false,
+  "report": {
+    "tracking": {
+      "start": "2026-09-24",
+      "end": "2026-12-01"
+    },
+    "sentiment": {
+      "positive": 18,
+      "neutral": 6,
+      "negative": 12
+    },
+    "phases": {
+      "pre": {
+        "positive": 18,
+        "neutral": 6,
+        "negative": 12
+      },
+      "post": {
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0
+      }
+    },
+    "screened": {
+      "all": 178,
+      "promotional": 142,
+      "copies": 0,
+      "irrelevant": 0
+    },
+    "netSentiment": 2.92,
+    "awareness": {
+      "level": "Medium",
+      "views": 5119382
+    },
+    "reach": 0,
+    "mentions": {
+      "total": 178,
+      "daily": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        1,
+        0,
+        0,
+        14,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        12,
+        0,
+        11,
+        5,
+        7,
+        4,
+        25,
+        75,
+        13
+      ]
+    },
+    "regions": [
+      [
+        "Karnataka",
+        99
+      ],
+      [
+        "Hindi Belt North India",
+        1
+      ],
+      [
+        "Tamil Nadu",
+        1
+      ]
+    ],
+    "audience": {
+      "where": [
+        [
+          "Karnataka",
+          80
+        ],
+        [
+          "Unknown",
+          19
+        ],
+        [
+          "Hindi Belt North India",
+          1
+        ],
+        [
+          "Tamil Nadu",
+          1
+        ]
+      ],
+      "who": [
+        [
+          "General public",
+          60
+        ],
+        [
+          "Official studio",
+          19
+        ],
+        [
+          "Media press",
+          11
+        ],
+        [
+          "Fan page",
+          9
+        ],
+        [
+          "Verified celebrity influencer",
+          1
+        ]
+      ],
+      "postType": [
+        [
+          "Organic opinion",
+          35
+        ],
+        [
+          "Fan amplified promo",
+          33
+        ],
+        [
+          "Official promo",
+          28
+        ],
+        [
+          "News press coverage",
+          4
+        ]
+      ],
+      "topics": [
+        [
+          "General discussion",
+          68
+        ],
+        [
+          "Music / songs",
+          23
+        ],
+        [
+          "Story",
+          5
+        ],
+        [
+          "Acting / cast performance",
+          3
+        ],
+        [
+          "VFX",
+          1
+        ]
+      ]
+    },
+    "aspects": [
+      {
+        "label": "Music / songs",
+        "posts": 18,
+        "score": 67,
+        "mood": "positive"
+      },
+      {
+        "label": "Story",
+        "posts": 4,
+        "score": 56,
+        "mood": "negative"
+      },
+      {
+        "label": "Acting / cast performance",
+        "posts": 2,
+        "score": 57,
+        "mood": "negative"
+      },
+      {
+        "label": "VFX",
+        "posts": 1,
+        "score": 88,
+        "mood": "positive"
+      }
+    ]
+  }
 }

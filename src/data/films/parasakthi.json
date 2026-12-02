@@ -37,36 +37,55 @@
   ],
   "watchCheckedOn": "2026-11-16",
   "watchPlaceholder": false,
-  "syncedOn": "2026-11-30",
+  "syncedOn": "2026-12-02",
   "buzz": null,
+  "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-01-17",
       "end": "2026-01-29"
     },
     "sentiment": {
-      "positive": 6,
-      "neutral": 4,
-      "negative": 9
+      "positive": 1,
+      "neutral": 2,
+      "negative": 6
     },
-    "netSentiment": 0.67,
+    "phases": {
+      "pre": {
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0
+      },
+      "post": {
+        "positive": 1,
+        "neutral": 2,
+        "negative": 6
+      }
+    },
+    "screened": {
+      "all": 16,
+      "promotional": 7,
+      "copies": 0,
+      "irrelevant": 0
+    },
+    "netSentiment": 0.71,
     "awareness": {
       "level": "Low",
       "views": 0
     },
     "reach": 1729,
     "mentions": {
-      "total": 19,
+      "total": 16,
       "daily": [
         1,
         5,
         1,
         0,
         0,
-        1,
         0,
         0,
-        9,
+        0,
+        7,
         1,
         0,
         0,
@@ -116,24 +135,20 @@
       ],
       "topics": [
         [
-          "General discussion",
-          59
-        ],
-        [
           "Lead pair",
-          12
+          14
         ],
         [
           "Music / songs",
-          12
+          14
         ],
         [
           "Story",
-          12
+          14
         ],
         [
           "Acting / cast performance",
-          6
+          7
         ]
       ]
     },

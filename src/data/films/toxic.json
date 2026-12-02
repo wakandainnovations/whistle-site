@@ -31,50 +31,46 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-11-30",
+  "syncedOn": "2026-12-02",
   "buzz": null,
+  "trackingStopped": false,
   "report": {
     "tracking": {
-      "start": "2026-07-31",
+      "start": "2026-08-23",
       "end": "2026-09-06"
     },
     "sentiment": {
-      "positive": 1,
-      "neutral": 1,
-      "negative": 3
+      "positive": 0,
+      "neutral": 0,
+      "negative": 2
     },
-    "netSentiment": 0.33,
+    "phases": {
+      "pre": {
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0
+      },
+      "post": {
+        "positive": 0,
+        "neutral": 0,
+        "negative": 2
+      }
+    },
+    "screened": {
+      "all": 4,
+      "promotional": 2,
+      "copies": 0,
+      "irrelevant": 0
+    },
+    "netSentiment": 0.5,
     "awareness": {
       "level": "High",
       "views": 40008
     },
-    "reach": 2372,
+    "reach": 1265,
     "mentions": {
-      "total": 5,
+      "total": 4,
       "daily": [
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         1,
         0,
         0,

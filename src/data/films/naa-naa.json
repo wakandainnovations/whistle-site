@@ -31,46 +31,8 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-11-30",
+  "syncedOn": "2026-12-02",
   "buzz": null,
-  "report": {
-    "tracking": {
-      "start": "2026-07-26",
-      "end": "2026-07-30"
-    },
-    "sentiment": {
-      "positive": 0,
-      "neutral": 0,
-      "negative": 2
-    },
-    "netSentiment": 0,
-    "awareness": {
-      "level": "Low",
-      "views": 0
-    },
-    "reach": 1494,
-    "mentions": {
-      "total": 2,
-      "daily": [
-        1,
-        0,
-        0,
-        0,
-        1
-      ]
-    },
-    "regions": [],
-    "audience": {
-      "where": [],
-      "who": [],
-      "postType": [],
-      "topics": [
-        [
-          "General discussion",
-          100
-        ]
-      ]
-    },
-    "aspects": []
-  }
+  "trackingStopped": false,
+  "report": null
 }

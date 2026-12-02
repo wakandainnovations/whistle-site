@@ -25,31 +25,50 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-11-30",
+  "syncedOn": "2026-12-02",
   "buzz": {
     "collected": 1093,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 0.405
   },
+  "trackingStopped": true,
   "report": {
     "tracking": {
-      "start": "2026-06-07",
+      "start": "2026-05-12",
       "end": "2026-11-26"
     },
     "sentiment": {
-      "positive": 248,
-      "neutral": 7,
-      "negative": 44
+      "positive": 18,
+      "neutral": 1,
+      "negative": 56
     },
-    "netSentiment": 5.64,
+    "phases": {
+      "pre": {
+        "positive": 18,
+        "neutral": 1,
+        "negative": 56
+      },
+      "post": {
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0
+      }
+    },
+    "screened": {
+      "all": 170,
+      "promotional": 95,
+      "copies": 0,
+      "irrelevant": 0
+    },
+    "netSentiment": 0.25,
     "awareness": {
       "level": "High",
-      "views": 932679551
+      "views": 965144004
     },
-    "reach": 831,
+    "reach": 684,
     "mentions": {
-      "total": 298,
+      "total": 169,
       "daily": [
         1,
         0,
@@ -69,6 +88,79 @@
         0,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         1,
         0,
         0,
@@ -95,241 +187,180 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
         0,
         2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        3,
+        2,
+        2,
+        0,
+        1,
+        1,
+        1,
+        2,
+        6,
+        4,
+        2,
+        1,
+        5,
+        0,
+        1,
         2,
         4,
         3,
-        1,
-        3,
-        0,
-        1,
-        2,
-        5,
-        3,
-        3,
         6,
-        2,
-        2,
-        1,
-        3,
-        12,
-        19,
-        26,
-        70,
-        119,
+        8,
+        41,
+        63,
         1
       ]
     },
     "regions": [
       [
         "Hindi Belt North India",
-        90
+        84
       ],
       [
         "Andhra Telangana",
-        4
+        9
       ],
       [
         "Tamil Nadu",
-        4
-      ],
-      [
-        "Kerala",
-        1
+        7
       ]
     ],
     "audience": {
       "where": [
         [
           "Unknown",
-          68
+          73
         ],
         [
           "Hindi Belt North India",
-          29
+          23
         ],
         [
           "Andhra Telangana",
-          1
+          2
         ],
         [
           "Tamil Nadu",
-          1
+          2
         ]
       ],
       "who": [
         [
           "General public",
-          98
+          95
         ],
         [
           "Fan page",
           2
+        ],
+        [
+          "Media press",
+          1
+        ],
+        [
+          "Verified celebrity influencer",
+          1
+        ],
+        [
+          "Official studio",
+          1
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          83
+          75
         ],
         [
           "Fan amplified promo",
-          16
+          19
         ],
         [
           "News press coverage",
+          5
+        ],
+        [
+          "Official promo",
           1
         ]
       ],
       "topics": [
         [
           "General discussion",
-          67
+          72
         ],
         [
           "Music / songs",
-          31
-        ],
-        [
-          "Acting / cast performance",
-          1
-        ],
-        [
-          "Story",
-          1
+          28
         ]
       ]
     },
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 90,
-        "score": 82,
+        "posts": 19,
+        "score": 75,
         "mood": "positive"
-      },
-      {
-        "label": "Acting / cast performance",
-        "posts": 2,
-        "score": 95,
-        "mood": "positive"
-      },
-      {
-        "label": "Story",
-        "posts": 2,
-        "score": 93,
-        "mood": "positive"
-      },
-      {
-        "label": "Screenplay",
-        "posts": 1,
-        "score": 65,
-        "mood": "neutral"
       }
     ]
   }

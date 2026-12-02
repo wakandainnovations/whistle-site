@@ -25,41 +25,60 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-11-30",
+  "syncedOn": "2026-12-02",
   "buzz": {
     "collected": 2176,
     "trackFrom": "2026-11-06",
     "trackUntil": "2026-11-20",
     "popularity": 2.8092
   },
+  "trackingStopped": true,
   "report": {
     "tracking": {
       "start": "2026-11-11",
       "end": "2026-11-19"
     },
     "sentiment": {
-      "positive": 129,
-      "neutral": 61,
-      "negative": 225
+      "positive": 71,
+      "neutral": 29,
+      "negative": 93
     },
-    "netSentiment": 0.57,
+    "phases": {
+      "pre": {
+        "positive": 2,
+        "neutral": 0,
+        "negative": 2
+      },
+      "post": {
+        "positive": 69,
+        "neutral": 29,
+        "negative": 91
+      }
+    },
+    "screened": {
+      "all": 328,
+      "promotional": 134,
+      "copies": 1,
+      "irrelevant": 0
+    },
+    "netSentiment": 0.93,
     "awareness": {
       "level": "Medium",
       "views": 6120645
     },
     "reach": 429,
     "mentions": {
-      "total": 415,
+      "total": 328,
       "daily": [
         1,
         16,
         52,
         32,
-        47,
-        61,
+        44,
+        60,
         70,
-        47,
-        89
+        45,
+        8
       ]
     },
     "regions": [
@@ -150,15 +169,15 @@
       "topics": [
         [
           "General discussion",
-          79
+          73
         ],
         [
           "Acting / cast performance",
-          8
+          11
         ],
         [
           "Story",
-          7
+          8
         ],
         [
           "Direction",
@@ -166,7 +185,7 @@
         ],
         [
           "Screenplay",
-          1
+          2
         ],
         [
           "Music / songs",
@@ -183,8 +202,8 @@
       },
       {
         "label": "Story",
-        "posts": 28,
-        "score": 56,
+        "posts": 26,
+        "score": 57,
         "mood": "negative"
       },
       {
