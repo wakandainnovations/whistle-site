@@ -24,7 +24,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
     "collected": 1349,
     "trackFrom": "2026-11-18",
@@ -362,18 +362,18 @@
         ],
         [
           "Story",
-          7
+          8
         ],
         [
           "Music / songs",
           6
         ],
         [
-          "Runtime",
+          "Direction",
           3
         ],
         [
-          "Direction",
+          "Runtime",
           3
         ]
       ]
@@ -381,38 +381,44 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 64,
-        "score": 70,
-        "mood": "positive"
-      },
-      {
-        "label": "Story",
-        "posts": 53,
-        "score": 54,
-        "mood": "negative"
-      },
-      {
-        "label": "Music / songs",
-        "posts": 47,
+        "posts": 66,
         "score": 68,
         "mood": "positive"
       },
       {
-        "label": "Runtime",
-        "posts": 23,
-        "score": 58,
-        "mood": "neutral"
-      },
-      {
-        "label": "Direction",
-        "posts": 21,
-        "score": 40,
+        "label": "Story",
+        "posts": 66,
+        "score": 50,
         "mood": "negative"
       },
       {
+        "label": "Music / songs",
+        "posts": 49,
+        "score": 66,
+        "mood": "positive"
+      },
+      {
+        "label": "Direction",
+        "posts": 24,
+        "score": 39,
+        "mood": "negative"
+      },
+      {
+        "label": "Runtime",
+        "posts": 24,
+        "score": 57,
+        "mood": "neutral"
+      },
+      {
         "label": "Screenplay",
-        "posts": 17,
-        "score": 44,
+        "posts": 19,
+        "score": 43,
+        "mood": "negative"
+      },
+      {
+        "label": "First half",
+        "posts": 10,
+        "score": 53,
         "mood": "negative"
       },
       {
@@ -422,9 +428,9 @@
         "mood": "positive"
       },
       {
-        "label": "First half",
-        "posts": 9,
-        "score": 57,
+        "label": "Climax",
+        "posts": 3,
+        "score": 56,
         "mood": "negative"
       },
       {
@@ -432,12 +438,6 @@
         "posts": 3,
         "score": 75,
         "mood": "positive"
-      },
-      {
-        "label": "Climax",
-        "posts": 2,
-        "score": 69,
-        "mood": "negative"
       }
     ]
   }

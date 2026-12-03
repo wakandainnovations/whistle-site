@@ -1,0 +1,36 @@
+{
+  "sample": false,
+  "auraId": 9000095,
+  "auraName": "Love Bite",
+  "title": "Love Bite",
+  "aka": [],
+  "titleConfirmed": true,
+  "language": "Tamil",
+  "industry": "south",
+  "year": 2026,
+  "releaseDate": "2026-12-18",
+  "featured": false,
+  "poster": null,
+  "backdrop": null,
+  "trailer": null,
+  "director": "Selvin Raj Xavier",
+  "cast": [],
+  "genres": [
+    "Horror",
+    "Comedy"
+  ],
+  "runtime": null,
+  "tmdbId": null,
+  "watch": [],
+  "watchCheckedOn": null,
+  "watchPlaceholder": false,
+  "syncedOn": "2026-12-03",
+  "buzz": {
+    "collected": 0,
+    "trackFrom": "2026-12-16",
+    "trackUntil": "2026-12-20",
+    "popularity": 0.5123
+  },
+  "trackingStopped": false,
+  "report": null
+}

@@ -25,7 +25,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
     "collected": 918,
     "trackFrom": "2026-11-25",
@@ -41,7 +41,7 @@
     "sentiment": {
       "positive": 44,
       "neutral": 3,
-      "negative": 7
+      "negative": 6
     },
     "phases": {
       "pre": {
@@ -52,23 +52,23 @@
       "post": {
         "positive": 8,
         "neutral": 1,
-        "negative": 3
+        "negative": 2
       }
     },
     "screened": {
-      "all": 518,
-      "promotional": 464,
+      "all": 504,
+      "promotional": 451,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 5.28,
+    "netSentiment": 8.12,
     "awareness": {
       "level": "Medium",
-      "views": 1616163
+      "views": 1595195
     },
     "reach": 310,
     "mentions": {
-      "total": 518,
+      "total": 504,
       "daily": [
         1,
         0,
@@ -273,13 +273,13 @@
         22,
         13,
         20,
-        7,
-        7,
-        14,
+        6,
+        5,
         13,
-        24,
-        24,
-        21,
+        13,
+        22,
+        17,
+        20,
         20
       ]
     },
@@ -311,7 +311,7 @@
         ],
         [
           "Official studio",
-          19
+          20
         ],
         [
           "Fan page",
@@ -325,15 +325,15 @@
         ],
         [
           "Official promo",
-          31
+          32
         ],
         [
           "Organic opinion",
-          23
+          22
         ],
         [
           "News press coverage",
-          9
+          8
         ]
       ],
       "topics": [
@@ -343,11 +343,11 @@
         ],
         [
           "Music / songs",
-          8
+          7
         ],
         [
           "Story",
-          4
+          3
         ],
         [
           "Acting / cast performance",
@@ -362,27 +362,27 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 38,
-        "score": 76,
+        "posts": 37,
+        "score": 77,
         "mood": "neutral"
       },
       {
         "label": "Story",
-        "posts": 18,
-        "score": 85,
+        "posts": 17,
+        "score": 88,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 10,
-        "score": 87,
+        "posts": 11,
+        "score": 81,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 4,
-        "score": 79,
-        "mood": "neutral"
+        "posts": 6,
+        "score": 66,
+        "mood": "negative"
       },
       {
         "label": "Screenplay",

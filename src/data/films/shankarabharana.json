@@ -24,7 +24,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
     "collected": 1592,
     "trackFrom": "2026-11-18",
@@ -62,7 +62,7 @@
     },
     "netSentiment": 2.12,
     "awareness": {
-      "level": "Medium",
+      "level": "High",
       "views": 19782260
     },
     "reach": 1253,
@@ -474,8 +474,8 @@
       },
       {
         "label": "Music / songs",
-        "posts": 13,
-        "score": 71,
+        "posts": 14,
+        "score": 68,
         "mood": "positive"
       },
       {

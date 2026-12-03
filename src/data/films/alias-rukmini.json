@@ -24,29 +24,29 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
-    "collected": 1584,
+    "collected": 2268,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 1.8711
+    "popularity": 2.4524
   },
   "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-08-03",
-      "end": "2026-12-02"
+      "end": "2026-12-03"
     },
     "sentiment": {
-      "positive": 179,
-      "neutral": 35,
-      "negative": 130
+      "positive": 306,
+      "neutral": 144,
+      "negative": 267
     },
     "phases": {
       "pre": {
-        "positive": 179,
-        "neutral": 35,
-        "negative": 130
+        "positive": 306,
+        "neutral": 144,
+        "negative": 267
       },
       "post": {
         "positive": 0,
@@ -55,19 +55,19 @@
       }
     },
     "screened": {
-      "all": 890,
-      "promotional": 535,
-      "copies": 11,
+      "all": 1302,
+      "promotional": 571,
+      "copies": 14,
       "irrelevant": 0
     },
-    "netSentiment": 1.83,
+    "netSentiment": 2.15,
     "awareness": {
       "level": "High",
-      "views": 30727121
+      "views": 35314326
     },
-    "reach": 891,
+    "reach": 1368,
     "mentions": {
-      "total": 889,
+      "total": 1301,
       "daily": [
         1,
         0,
@@ -177,41 +177,38 @@
         1,
         1,
         1,
-        2,
+        0,
         0,
         0,
         0,
         1,
         1,
-        11,
+        8,
+        16,
+        9,
+        33,
         18,
-        15,
-        36,
-        27,
-        528,
-        126,
-        104
+        472,
+        86,
+        180,
+        457
       ]
     },
     "regions": [
       [
         "Andhra Telangana",
-        93
-      ],
-      [
-        "International",
-        3
+        95
       ],
       [
         "Tamil Nadu",
         2
       ],
       [
-        "Karnataka",
+        "International",
         1
       ],
       [
-        "Hindi Belt North India",
+        "Karnataka",
         1
       ]
     ],
@@ -219,29 +216,29 @@
       "where": [
         [
           "Andhra Telangana",
-          54
+          63
         ],
         [
           "Unknown",
-          42
-        ],
-        [
-          "International",
-          2
+          33
         ],
         [
           "Tamil Nadu",
+          2
+        ],
+        [
+          "International",
           1
         ]
       ],
       "who": [
         [
           "General public",
-          78
+          83
         ],
         [
           "Media press",
-          13
+          10
         ],
         [
           "Fan page",
@@ -249,7 +246,7 @@
         ],
         [
           "Official studio",
-          3
+          2
         ],
         [
           "Verified celebrity influencer",
@@ -259,23 +256,23 @@
       "postType": [
         [
           "Organic opinion",
-          61
+          72
         ],
         [
           "Fan amplified promo",
-          19
+          15
         ],
         [
           "News press coverage",
-          9
+          7
         ],
         [
           "Official promo",
-          6
+          4
         ],
         [
           "Trade box office update",
-          3
+          1
         ],
         [
           "Ticket merch marketplace",
@@ -285,60 +282,84 @@
       "topics": [
         [
           "General discussion",
-          70
+          77
         ],
         [
           "Acting / cast performance",
-          11
+          7
         ],
         [
           "Music / songs",
-          8
+          6
         ],
         [
           "Story",
-          8
+          4
         ],
         [
-          "Direction",
-          1
+          "Screenplay",
+          2
         ],
         [
-          "Lead pair",
-          1
+          "Climax",
+          2
         ]
       ]
     },
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 9,
-        "score": 88,
+        "posts": 48,
+        "score": 76,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 7,
-        "score": 87,
+        "posts": 38,
+        "score": 82,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 7,
-        "score": 58,
-        "mood": "neutral"
+        "posts": 25,
+        "score": 62,
+        "mood": "positive"
+      },
+      {
+        "label": "Screenplay",
+        "posts": 12,
+        "score": 92,
+        "mood": "positive"
+      },
+      {
+        "label": "Climax",
+        "posts": 11,
+        "score": 92,
+        "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 1,
-        "score": 96,
+        "posts": 6,
+        "score": 81,
         "mood": "positive"
       },
       {
         "label": "Lead pair",
-        "posts": 1,
-        "score": 92,
+        "posts": 5,
+        "score": 89,
         "mood": "positive"
+      },
+      {
+        "label": "First half",
+        "posts": 3,
+        "score": 80,
+        "mood": "positive"
+      },
+      {
+        "label": "Runtime",
+        "posts": 1,
+        "score": 60,
+        "mood": "neutral"
       }
     ]
   }

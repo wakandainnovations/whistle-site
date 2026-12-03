@@ -25,7 +25,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
     "collected": 553,
     "trackFrom": "2026-11-18",
@@ -433,7 +433,7 @@
         ],
         [
           "Music / songs",
-          6
+          5
         ],
         [
           "Story",
@@ -448,14 +448,14 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 15,
-        "score": 67,
+        "posts": 16,
+        "score": 65,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 13,
-        "score": 74,
+        "posts": 15,
+        "score": 70,
         "mood": "positive"
       },
       {
@@ -466,8 +466,8 @@
       },
       {
         "label": "Story",
-        "posts": 8,
-        "score": 50,
+        "posts": 10,
+        "score": 48,
         "mood": "negative"
       },
       {

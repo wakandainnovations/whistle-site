@@ -23,7 +23,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
     "collected": 3214,
     "trackFrom": "2026-11-25",
@@ -39,34 +39,34 @@
     "sentiment": {
       "positive": 374,
       "neutral": 55,
-      "negative": 441
+      "negative": 433
     },
     "phases": {
       "pre": {
         "positive": 193,
         "neutral": 26,
-        "negative": 161
+        "negative": 159
       },
       "post": {
         "positive": 181,
         "neutral": 29,
-        "negative": 280
+        "negative": 274
       }
     },
     "screened": {
-      "all": 2007,
-      "promotional": 1125,
-      "copies": 12,
+      "all": 1871,
+      "promotional": 998,
+      "copies": 11,
       "irrelevant": 0
     },
-    "netSentiment": 1.4,
+    "netSentiment": 1.76,
     "awareness": {
       "level": "High",
-      "views": 24505379
+      "views": 24304954
     },
     "reach": 799,
     "mentions": {
-      "total": 2007,
+      "total": 1871,
       "daily": [
         26,
         2,
@@ -420,19 +420,19 @@
         29,
         90,
         152,
-        84,
-        79,
-        65,
-        116,
-        471,
-        353,
-        73
+        75,
+        58,
+        57,
+        91,
+        456,
+        320,
+        48
       ]
     },
     "regions": [
       [
         "Kerala",
-        72
+        74
       ],
       [
         "Tamil Nadu",
@@ -440,34 +440,38 @@
       ],
       [
         "Hindi Belt North India",
-        10
+        9
       ],
       [
         "Andhra Telangana",
-        4
+        3
       ],
       [
         "International",
-        2
+        1
+      ],
+      [
+        "Karnataka",
+        1
       ]
     ],
     "audience": {
       "where": [
         [
           "Unknown",
-          44
+          45
         ],
         [
           "Kerala",
-          40
+          41
         ],
         [
           "Tamil Nadu",
-          7
+          6
         ],
         [
           "Hindi Belt North India",
-          6
+          5
         ],
         [
           "Andhra Telangana",
@@ -485,11 +489,11 @@
         ],
         [
           "Media press",
-          14
+          13
         ],
         [
           "Official studio",
-          6
+          7
         ],
         [
           "Fan page",
@@ -503,33 +507,33 @@
       "postType": [
         [
           "Organic opinion",
-          56
+          59
         ],
         [
           "Fan amplified promo",
-          22
+          21
         ],
         [
           "Official promo",
-          10
+          11
         ],
         [
           "News press coverage",
-          7
+          8
         ],
         [
           "Trade box office update",
-          4
+          1
         ]
       ],
       "topics": [
         [
           "General discussion",
-          62
+          67
         ],
         [
           "Acting / cast performance",
-          13
+          11
         ],
         [
           "Story",
@@ -537,7 +541,7 @@
         ],
         [
           "Music / songs",
-          5
+          4
         ],
         [
           "Climax",
@@ -545,45 +549,45 @@
         ],
         [
           "Direction",
-          3
+          2
         ]
       ]
     },
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 185,
-        "score": 84,
+        "posts": 209,
+        "score": 78,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 102,
-        "score": 73,
+        "posts": 124,
+        "score": 67,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 73,
-        "score": 71,
+        "posts": 83,
+        "score": 67,
         "mood": "neutral"
       },
       {
         "label": "Climax",
-        "posts": 48,
-        "score": 89,
+        "posts": 49,
+        "score": 88,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 41,
-        "score": 83,
+        "posts": 42,
+        "score": 82,
         "mood": "positive"
       },
       {
         "label": "VFX",
-        "posts": 32,
-        "score": 79,
+        "posts": 33,
+        "score": 78,
         "mood": "positive"
       },
       {
@@ -593,27 +597,27 @@
         "mood": "positive"
       },
       {
-        "label": "Screenplay",
-        "posts": 19,
-        "score": 62,
-        "mood": "negative"
-      },
-      {
         "label": "Second half",
-        "posts": 17,
-        "score": 77,
+        "posts": 21,
+        "score": 68,
         "mood": "positive"
       },
       {
+        "label": "Screenplay",
+        "posts": 21,
+        "score": 58,
+        "mood": "negative"
+      },
+      {
         "label": "Lead pair",
-        "posts": 5,
-        "score": 76,
+        "posts": 6,
+        "score": 70,
         "mood": "positive"
       },
       {
         "label": "Runtime",
-        "posts": 4,
-        "score": 75,
+        "posts": 5,
+        "score": 63,
         "mood": "positive"
       }
     ]

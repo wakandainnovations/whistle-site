@@ -24,7 +24,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
     "collected": 383,
     "trackFrom": "2026-11-25",
@@ -34,19 +34,19 @@
   "trackingStopped": false,
   "report": {
     "tracking": {
-      "start": "2026-08-22",
+      "start": "2026-10-29",
       "end": "2026-11-28"
     },
     "sentiment": {
       "positive": 5,
       "neutral": 0,
-      "negative": 7
+      "negative": 6
     },
     "phases": {
       "pre": {
         "positive": 4,
         "neutral": 0,
-        "negative": 7
+        "negative": 6
       },
       "post": {
         "positive": 1,
@@ -55,19 +55,19 @@
       }
     },
     "screened": {
-      "all": 73,
-      "promotional": 61,
+      "all": 65,
+      "promotional": 54,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 1.39,
+    "netSentiment": 1.95,
     "awareness": {
       "level": "High",
-      "views": 47022397
+      "views": 47015856
     },
     "reach": 241,
     "mentions": {
-      "total": 73,
+      "total": 65,
       "daily": [
         1,
         0,
@@ -82,92 +82,24 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        6,
-        8,
+        5,
+        7,
         3,
         1,
         2,
         0,
         0,
         0,
-        1,
-        2,
         0,
         2,
-        3,
+        0,
+        0,
+        2,
         2,
         6,
         16,
         15,
-        4
+        3
       ]
     },
     "regions": [
@@ -180,39 +112,39 @@
       "where": [
         [
           "Unknown",
-          51
+          57
         ],
         [
           "Tamil Nadu",
-          49
+          43
         ]
       ],
       "who": [
         [
           "General public",
-          48
+          49
         ],
         [
           "Media press",
-          47
+          45
         ],
         [
           "Fan page",
-          5
+          6
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          41
+          43
         ],
         [
           "News press coverage",
-          32
+          29
         ],
         [
           "Fan amplified promo",
-          16
+          17
         ],
         [
           "Official promo",
@@ -221,16 +153,20 @@
       ],
       "topics": [
         [
-          "Climax",
-          19
+          "General discussion",
+          52
         ],
         [
           "Music / songs",
-          17
+          18
+        ],
+        [
+          "Climax",
+          15
         ],
         [
           "Story",
-          11
+          9
         ],
         [
           "Acting / cast performance",
@@ -239,24 +175,20 @@
         [
           "Direction",
           2
-        ],
-        [
-          "Screenplay",
-          2
         ]
       ]
     },
     "aspects": [
       {
-        "label": "Climax",
-        "posts": 10,
-        "score": 88,
+        "label": "Music / songs",
+        "posts": 12,
+        "score": 70,
         "mood": "positive"
       },
       {
-        "label": "Music / songs",
-        "posts": 9,
-        "score": 79,
+        "label": "Climax",
+        "posts": 10,
+        "score": 88,
         "mood": "positive"
       },
       {

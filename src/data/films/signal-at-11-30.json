@@ -24,7 +24,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
     "collected": 3363,
     "trackFrom": "2026-11-25",
@@ -55,19 +55,19 @@
       }
     },
     "screened": {
-      "all": 329,
-      "promotional": 272,
+      "all": 326,
+      "promotional": 269,
       "copies": 1,
       "irrelevant": 0
     },
-    "netSentiment": 2.85,
+    "netSentiment": 3,
     "awareness": {
       "level": "Medium",
-      "views": 2946422
+      "views": 2946197
     },
     "reach": 158,
     "mentions": {
-      "total": 329,
+      "total": 326,
       "daily": [
         1,
         0,
@@ -183,11 +183,11 @@
         27,
         42,
         8,
-        29,
+        28,
         9,
         10,
         20,
-        44,
+        42,
         29,
         16
       ]
@@ -246,11 +246,11 @@
         ],
         [
           "Organic opinion",
-          31
+          32
         ],
         [
           "News press coverage",
-          12
+          11
         ],
         [
           "Official promo",
@@ -260,15 +260,15 @@
       "topics": [
         [
           "General discussion",
-          51
+          54
         ],
         [
           "Music / songs",
-          25
+          23
         ],
         [
           "Story",
-          15
+          13
         ],
         [
           "Acting / cast performance",
@@ -287,7 +287,7 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 75,
+        "posts": 76,
         "score": 76,
         "mood": "neutral"
       },
@@ -299,8 +299,8 @@
       },
       {
         "label": "Acting / cast performance",
-        "posts": 21,
-        "score": 71,
+        "posts": 24,
+        "score": 67,
         "mood": "positive"
       },
       {
@@ -317,9 +317,9 @@
       },
       {
         "label": "Direction",
-        "posts": 1,
-        "score": 96,
-        "mood": "positive"
+        "posts": 2,
+        "score": 73,
+        "mood": "negative"
       }
     ]
   }

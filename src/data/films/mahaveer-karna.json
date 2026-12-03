@@ -25,29 +25,29 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
-    "collected": 624,
+    "collected": 626,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 0.4983
+    "popularity": 0.5439
   },
   "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-04-17",
-      "end": "2026-11-20"
+      "end": "2026-12-02"
     },
     "sentiment": {
       "positive": 20,
       "neutral": 8,
-      "negative": 121
+      "negative": 117
     },
     "phases": {
       "pre": {
         "positive": 20,
         "neutral": 8,
-        "negative": 121
+        "negative": 117
       },
       "post": {
         "positive": 0,
@@ -56,19 +56,19 @@
       }
     },
     "screened": {
-      "all": 311,
-      "promotional": 159,
-      "copies": 3,
+      "all": 271,
+      "promotional": 124,
+      "copies": 2,
       "irrelevant": 0
     },
-    "netSentiment": 0.55,
+    "netSentiment": 0.69,
     "awareness": {
       "level": "Medium",
-      "views": 2302501
+      "views": 2210972
     },
-    "reach": 437,
+    "reach": 438,
     "mentions": {
-      "total": 250,
+      "total": 221,
       "daily": [
         3,
         0,
@@ -136,7 +136,7 @@
         0,
         0,
         0,
-        2,
+        1,
         1,
         0,
         0,
@@ -196,8 +196,8 @@
         0,
         0,
         0,
-        73,
-        21,
+        61,
+        18,
         7,
         3,
         1,
@@ -227,15 +227,15 @@
         0,
         0,
         0,
-        43,
-        11,
-        5,
+        42,
+        10,
+        1,
         0,
         0,
         0,
         0,
-        17,
-        13,
+        16,
+        10,
         3,
         2,
         0,
@@ -255,7 +255,7 @@
         0,
         0,
         0,
-        1,
+        0,
         0,
         0,
         0,
@@ -265,10 +265,10 @@
         0,
         1,
         18,
-        7,
+        6,
         0,
         0,
-        3,
+        1,
         0,
         0,
         0,
@@ -282,6 +282,18 @@
         0,
         0,
         1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -293,19 +305,19 @@
     "regions": [
       [
         "Tamil Nadu",
-        40
+        41
       ],
       [
         "Hindi Belt North India",
-        31
+        32
       ],
       [
         "Andhra Telangana",
-        26
+        24
       ],
       [
         "Kerala",
-        2
+        3
       ],
       [
         "Karnataka",
@@ -316,19 +328,19 @@
       "where": [
         [
           "Unknown",
-          38
+          42
         ],
         [
           "Tamil Nadu",
-          25
+          24
         ],
         [
           "Hindi Belt North India",
-          19
+          18
         ],
         [
           "Andhra Telangana",
-          16
+          14
         ],
         [
           "Kerala",
@@ -342,43 +354,43 @@
       "who": [
         [
           "General public",
-          73
+          70
         ],
         [
           "Official studio",
-          11
+          12
         ],
         [
           "Media press",
-          10
+          11
         ],
         [
           "Fan page",
-          6
+          7
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          54
+          58
         ],
         [
           "Fan amplified promo",
-          24
+          18
         ],
         [
           "Official promo",
-          13
+          14
         ],
         [
           "News press coverage",
-          8
+          9
         ]
       ],
       "topics": [
         [
           "General discussion",
-          58
+          55
         ],
         [
           "VFX",
@@ -386,22 +398,22 @@
         ],
         [
           "Story",
-          13
+          14
         ],
         [
           "Acting / cast performance",
-          10
+          11
         ],
         [
           "Direction",
-          2
+          1
         ]
       ]
     },
     "aspects": [
       {
         "label": "VFX",
-        "posts": 51,
+        "posts": 47,
         "score": 35,
         "mood": "negative"
       },
@@ -413,14 +425,14 @@
       },
       {
         "label": "Acting / cast performance",
-        "posts": 31,
-        "score": 63,
+        "posts": 30,
+        "score": 64,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 5,
-        "score": 73,
+        "posts": 4,
+        "score": 81,
         "mood": "neutral"
       },
       {

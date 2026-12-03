@@ -25,7 +25,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
     "collected": 924,
     "trackFrom": "2026-11-25",
@@ -41,13 +41,13 @@
     "sentiment": {
       "positive": 111,
       "neutral": 3,
-      "negative": 29
+      "negative": 28
     },
     "phases": {
       "pre": {
         "positive": 90,
         "neutral": 3,
-        "negative": 21
+        "negative": 20
       },
       "post": {
         "positive": 21,
@@ -56,19 +56,19 @@
       }
     },
     "screened": {
-      "all": 323,
-      "promotional": 175,
+      "all": 294,
+      "promotional": 147,
       "copies": 5,
       "irrelevant": 0
     },
-    "netSentiment": 3.46,
+    "netSentiment": 6.11,
     "awareness": {
       "level": "Medium",
-      "views": 4725014
+      "views": 4660786
     },
     "reach": 497,
     "mentions": {
-      "total": 285,
+      "total": 258,
       "daily": [
         1,
         0,
@@ -331,7 +331,7 @@
         0,
         0,
         0,
-        1,
+        0,
         0,
         0,
         0,
@@ -347,46 +347,46 @@
         0,
         0,
         6,
-        2,
+        1,
         0,
         10,
         4,
         0,
-        5,
-        3,
+        4,
+        1,
         0,
         4,
-        4,
-        12,
-        27,
-        15,
+        3,
+        9,
+        24,
+        11,
         11,
         15,
-        60,
-        46,
-        38,
-        9
+        55,
+        44,
+        35,
+        8
       ]
     },
     "regions": [
       [
         "Andhra Telangana",
-        99
+        98
       ],
       [
         "Tamil Nadu",
-        1
+        2
       ]
     ],
     "audience": {
       "where": [
         [
           "Andhra Telangana",
-          63
+          64
         ],
         [
           "Unknown",
-          36
+          35
         ],
         [
           "Tamil Nadu",
@@ -418,29 +418,25 @@
       "postType": [
         [
           "Organic opinion",
-          60
+          63
         ],
         [
           "Fan amplified promo",
-          22
+          19
         ],
         [
           "News press coverage",
-          11
+          10
         ],
         [
           "Official promo",
           7
-        ],
-        [
-          "Trade box office update",
-          1
         ]
       ],
       "topics": [
         [
           "General discussion",
-          69
+          68
         ],
         [
           "Acting / cast performance",
@@ -448,7 +444,7 @@
         ],
         [
           "Music / songs",
-          8
+          9
         ],
         [
           "Story",
@@ -463,20 +459,20 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 31,
-        "score": 81,
+        "posts": 32,
+        "score": 79,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 24,
-        "score": 89,
+        "posts": 26,
+        "score": 85,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 22,
-        "score": 84,
+        "posts": 23,
+        "score": 82,
         "mood": "positive"
       },
       {

@@ -24,50 +24,50 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
-    "collected": 957,
+    "collected": 2325,
     "trackFrom": "2026-12-01",
     "trackUntil": "2026-12-05",
-    "popularity": 1.2334
+    "popularity": 1.3294
   },
   "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-06-27",
-      "end": "2026-12-02"
+      "end": "2026-12-03"
     },
     "sentiment": {
-      "positive": 27,
-      "neutral": 10,
-      "negative": 102
+      "positive": 234,
+      "neutral": 87,
+      "negative": 131
     },
     "phases": {
       "pre": {
-        "positive": 27,
-        "neutral": 10,
-        "negative": 102
+        "positive": 80,
+        "neutral": 16,
+        "negative": 89
       },
       "post": {
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0
+        "positive": 154,
+        "neutral": 71,
+        "negative": 42
       }
     },
     "screened": {
-      "all": 302,
-      "promotional": 162,
-      "copies": 1,
+      "all": 705,
+      "promotional": 246,
+      "copies": 7,
       "irrelevant": 0
     },
-    "netSentiment": 0.6,
+    "netSentiment": 2.6,
     "awareness": {
       "level": "Medium",
-      "views": 7360405
+      "views": 10855643
     },
-    "reach": 611,
+    "reach": 1660,
     "mentions": {
-      "total": 302,
+      "total": 705,
       "daily": [
         1,
         0,
@@ -209,38 +209,39 @@
         0,
         0,
         0,
-        10,
         7,
-        3,
+        7,
+        1,
+        0,
         0,
         0,
         1,
-        2,
-        26,
-        15,
-        9,
-        9,
-        6,
+        22,
+        13,
+        8,
+        7,
         4,
-        19,
-        30,
-        56,
+        3,
+        15,
+        23,
         43,
-        40,
-        15
+        31,
+        29,
+        355,
+        129
       ]
     },
     "regions": [
       [
         "Kerala",
-        98
+        96
+      ],
+      [
+        "Tamil Nadu",
+        2
       ],
       [
         "International",
-        1
-      ],
-      [
-        "Hindi Belt North India",
         1
       ]
     ],
@@ -248,73 +249,77 @@
       "where": [
         [
           "Kerala",
-          76
+          80
         ],
         [
           "Unknown",
-          23
+          17
+        ],
+        [
+          "Tamil Nadu",
+          2
         ],
         [
           "International",
-          1
-        ],
-        [
-          "Hindi Belt North India",
           1
         ]
       ],
       "who": [
         [
           "General public",
-          82
-        ],
-        [
-          "Fan page",
-          7
+          84
         ],
         [
           "Media press",
-          7
+          10
+        ],
+        [
+          "Fan page",
+          4
         ],
         [
           "Official studio",
-          3
+          2
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          55
+          78
         ],
         [
           "Fan amplified promo",
-          31
+          11
         ],
         [
           "News press coverage",
-          8
+          6
         ],
         [
           "Official promo",
-          5
+          3
+        ],
+        [
+          "Trade box office update",
+          2
         ]
       ],
       "topics": [
         [
           "General discussion",
-          53
+          52
         ],
         [
           "Acting / cast performance",
-          16
+          18
+        ],
+        [
+          "Music / songs",
+          11
         ],
         [
           "Story",
           11
-        ],
-        [
-          "Music / songs",
-          9
         ],
         [
           "Direction",
@@ -322,34 +327,34 @@
         ],
         [
           "Screenplay",
-          3
+          2
         ]
       ]
     },
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 19,
-        "score": 65,
-        "mood": "positive"
-      },
-      {
-        "label": "Story",
-        "posts": 13,
-        "score": 70,
-        "mood": "positive"
+        "posts": 37,
+        "score": 52,
+        "mood": "negative"
       },
       {
         "label": "Music / songs",
-        "posts": 11,
-        "score": 81,
-        "mood": "positive"
+        "posts": 22,
+        "score": 60,
+        "mood": "negative"
+      },
+      {
+        "label": "Story",
+        "posts": 22,
+        "score": 56,
+        "mood": "negative"
       },
       {
         "label": "Direction",
-        "posts": 4,
-        "score": 75,
-        "mood": "positive"
+        "posts": 6,
+        "score": 64,
+        "mood": "negative"
       },
       {
         "label": "Screenplay",
@@ -359,12 +364,18 @@
       },
       {
         "label": "VFX",
-        "posts": 3,
-        "score": 46,
+        "posts": 4,
+        "score": 58,
         "mood": "negative"
       },
       {
         "label": "Climax",
+        "posts": 1,
+        "score": 30,
+        "mood": "negative"
+      },
+      {
+        "label": "Runtime",
         "posts": 1,
         "score": 30,
         "mood": "negative"

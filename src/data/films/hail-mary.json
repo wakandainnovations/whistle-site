@@ -28,7 +28,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
     "collected": 1105,
     "trackFrom": "2026-11-24",
@@ -38,19 +38,19 @@
   "trackingStopped": true,
   "report": {
     "tracking": {
-      "start": "2026-11-15",
+      "start": "2026-11-17",
       "end": "2026-11-18"
     },
     "sentiment": {
       "positive": 0,
       "neutral": 0,
-      "negative": 108
+      "negative": 0
     },
     "phases": {
       "pre": {
         "positive": 0,
         "neutral": 0,
-        "negative": 108
+        "negative": 0
       },
       "post": {
         "positive": 0,
@@ -59,93 +59,60 @@
       }
     },
     "screened": {
-      "all": 130,
-      "promotional": 22,
+      "all": 3,
+      "promotional": 3,
       "copies": 0,
       "irrelevant": 0
     },
     "netSentiment": 0,
     "awareness": {
-      "level": "High",
-      "views": 40167185
+      "level": "Medium",
+      "views": 936754
     },
     "reach": 737,
     "mentions": {
-      "total": 130,
+      "total": 3,
       "daily": [
-        1,
-        0,
-        3,
-        126
+        2,
+        1
       ]
     },
     "regions": [
       [
-        "International",
-        73
-      ],
-      [
         "Kerala",
-        27
+        100
       ]
     ],
     "audience": {
       "where": [
         [
-          "Unknown",
-          92
-        ],
-        [
-          "International",
-          6
-        ],
-        [
           "Kerala",
-          2
+          100
         ]
       ],
       "who": [
         [
           "General public",
-          99
-        ],
-        [
-          "Media press",
-          1
+          100
         ]
       ],
       "postType": [
         [
-          "Organic opinion",
-          89
-        ],
-        [
           "Fan amplified promo",
-          9
+          67
         ],
         [
-          "News press coverage",
-          2
+          "Organic opinion",
+          33
         ]
       ],
       "topics": [
         [
           "General discussion",
-          99
-        ],
-        [
-          "Story",
-          1
+          100
         ]
       ]
     },
-    "aspects": [
-      {
-        "label": "Story",
-        "posts": 1,
-        "score": 42,
-        "mood": "negative"
-      }
-    ]
+    "aspects": []
   }
 }

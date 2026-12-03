@@ -29,29 +29,29 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
-    "collected": 1541,
+    "collected": 1845,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 2.5493
+    "popularity": 3.0015
   },
   "trackingStopped": false,
   "report": {
     "tracking": {
-      "start": "2026-10-20",
-      "end": "2026-12-01"
+      "start": "2026-08-04",
+      "end": "2026-12-03"
     },
     "sentiment": {
-      "positive": 11,
-      "neutral": 14,
-      "negative": 30
+      "positive": 20,
+      "neutral": 26,
+      "negative": 39
     },
     "phases": {
       "pre": {
-        "positive": 11,
-        "neutral": 14,
-        "negative": 30
+        "positive": 20,
+        "neutral": 26,
+        "negative": 39
       },
       "post": {
         "positive": 0,
@@ -60,205 +60,296 @@
       }
     },
     "screened": {
-      "all": 178,
-      "promotional": 123,
+      "all": 254,
+      "promotional": 169,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 1.31,
+    "netSentiment": 1.24,
     "awareness": {
       "level": "High",
-      "views": 34650375
+      "views": 75088846
     },
-    "reach": 31,
+    "reach": 81,
     "mentions": {
-      "total": 178,
+      "total": 254,
       "daily": [
         1,
-        3,
         1,
         1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         1,
-        3,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0,
         1,
         1,
         1,
         0,
-        3,
-        0,
-        10,
-        11,
+        7,
+        7,
         1,
+        1,
+        1,
+        0,
+        0,
+        2,
+        2,
+        2,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
         4,
-        2,
-        1,
         3,
-        2,
         1,
-        2,
-        0,
-        0,
-        2,
-        2,
-        0,
-        0,
-        2,
-        0,
-        0,
         0,
         5,
-        3,
-        0,
-        0,
-        16,
-        12,
-        14,
-        13,
-        3,
-        32,
-        21
+        4,
+        5,
+        5,
+        10,
+        28,
+        52,
+        73,
+        10
       ]
     },
     "regions": [
       [
         "Tamil Nadu",
-        86
-      ],
-      [
-        "Andhra Telangana",
-        10
+        84
       ],
       [
         "Hindi Belt North India",
-        4
+        13
+      ],
+      [
+        "Karnataka",
+        2
+      ],
+      [
+        "Andhra Telangana",
+        1
       ]
     ],
     "audience": {
       "where": [
         [
           "Tamil Nadu",
-          52
+          70
         ],
         [
           "Unknown",
-          39
-        ],
-        [
-          "Andhra Telangana",
-          6
+          17
         ],
         [
           "Hindi Belt North India",
+          11
+        ],
+        [
+          "Karnataka",
           2
+        ],
+        [
+          "Andhra Telangana",
+          1
         ]
       ],
       "who": [
         [
           "General public",
-          94
-        ],
-        [
-          "Official studio",
-          2
-        ],
-        [
-          "Fan page",
-          2
-        ],
-        [
-          "Bot spam",
-          1
+          72
         ],
         [
           "Media press",
-          1
+          20
         ],
         [
-          "Verified celebrity influencer",
-          1
+          "Official studio",
+          4
+        ],
+        [
+          "Fan page",
+          4
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          50
+          48
         ],
         [
           "Fan amplified promo",
-          47
-        ],
-        [
-          "Official promo",
-          2
+          26
         ],
         [
           "News press coverage",
-          1
+          21
+        ],
+        [
+          "Official promo",
+          5
         ]
       ],
       "topics": [
         [
+          "General discussion",
+          57
+        ],
+        [
           "Acting / cast performance",
-          26
+          21
         ],
         [
           "Story",
-          11
-        ],
-        [
-          "Direction",
           9
         ],
         [
+          "Direction",
+          8
+        ],
+        [
           "Music / songs",
-          4
+          1
         ],
         [
           "Screenplay",
-          2
-        ],
-        [
-          "VFX",
-          2
+          1
         ]
       ]
     },
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 15,
-        "score": 64,
+        "posts": 32,
+        "score": 67,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 6,
-        "score": 59,
-        "mood": "neutral"
+        "posts": 14,
+        "score": 47,
+        "mood": "negative"
       },
       {
         "label": "Direction",
-        "posts": 5,
-        "score": 81,
+        "posts": 12,
+        "score": 82,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
         "posts": 2,
-        "score": 84,
-        "mood": "positive"
+        "score": 40,
+        "mood": "negative"
       },
       {
         "label": "Screenplay",
-        "posts": 1,
-        "score": 12,
+        "posts": 2,
+        "score": 33,
         "mood": "negative"
       },
       {
         "label": "VFX",
-        "posts": 1,
-        "score": 28,
+        "posts": 2,
+        "score": 27,
         "mood": "negative"
+      },
+      {
+        "label": "Climax",
+        "posts": 1,
+        "score": 32,
+        "mood": "negative"
+      },
+      {
+        "label": "Runtime",
+        "posts": 1,
+        "score": 63,
+        "mood": "neutral"
       }
     ]
   }

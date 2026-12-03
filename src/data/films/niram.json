@@ -24,7 +24,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
     "collected": 1801,
     "trackFrom": "2026-11-25",
@@ -40,34 +40,34 @@
     "sentiment": {
       "positive": 205,
       "neutral": 9,
-      "negative": 169
+      "negative": 156
     },
     "phases": {
       "pre": {
         "positive": 187,
         "neutral": 8,
-        "negative": 163
+        "negative": 153
       },
       "post": {
         "positive": 18,
         "neutral": 1,
-        "negative": 6
+        "negative": 3
       }
     },
     "screened": {
-      "all": 865,
-      "promotional": 455,
+      "all": 823,
+      "promotional": 426,
       "copies": 27,
       "irrelevant": 0
     },
-    "netSentiment": 1.25,
+    "netSentiment": 1.44,
     "awareness": {
       "level": "High",
-      "views": 61079927
+      "views": 61077438
     },
     "reach": 1079,
     "mentions": {
-      "total": 814,
+      "total": 772,
       "daily": [
         1,
         0,
@@ -307,16 +307,16 @@
         0,
         2,
         8,
-        10,
+        9,
         5,
         3,
-        7,
+        6,
         5,
         1,
         7,
         1,
         1,
-        2,
+        1,
         0,
         1,
         4,
@@ -422,23 +422,23 @@
         18,
         25,
         4,
-        32,
-        24,
-        15,
-        68,
-        66,
-        62,
-        14
+        30,
+        21,
+        13,
+        51,
+        54,
+        60,
+        13
       ]
     },
     "regions": [
       [
         "Kerala",
-        62
+        61
       ],
       [
         "Tamil Nadu",
-        36
+        37
       ],
       [
         "International",
@@ -453,7 +453,7 @@
       "where": [
         [
           "Kerala",
-          50
+          49
         ],
         [
           "Tamil Nadu",
@@ -461,7 +461,7 @@
         ],
         [
           "Unknown",
-          19
+          20
         ],
         [
           "International",
@@ -475,7 +475,7 @@
       "who": [
         [
           "General public",
-          70
+          69
         ],
         [
           "Media press",
@@ -483,11 +483,11 @@
         ],
         [
           "Official studio",
-          10
+          11
         ],
         [
           "Fan page",
-          6
+          7
         ],
         [
           "Verified celebrity influencer",
@@ -497,11 +497,11 @@
       "postType": [
         [
           "Organic opinion",
-          57
+          58
         ],
         [
           "Fan amplified promo",
-          20
+          19
         ],
         [
           "Official promo",
@@ -515,7 +515,7 @@
       "topics": [
         [
           "General discussion",
-          59
+          60
         ],
         [
           "Story",
@@ -523,11 +523,11 @@
         ],
         [
           "Music / songs",
-          11
+          10
         ],
         [
           "Acting / cast performance",
-          10
+          9
         ],
         [
           "Lead pair",
@@ -535,33 +535,33 @@
         ],
         [
           "Screenplay",
-          2
+          1
         ]
       ]
     },
     "aspects": [
       {
         "label": "Story",
-        "posts": 119,
+        "posts": 120,
         "score": 77,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 84,
-        "score": 79,
+        "posts": 86,
+        "score": 78,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 76,
+        "posts": 75,
         "score": 58,
         "mood": "negative"
       },
       {
         "label": "Lead pair",
-        "posts": 21,
-        "score": 78,
+        "posts": 22,
+        "score": 76,
         "mood": "positive"
       },
       {

@@ -24,7 +24,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
     "collected": 1724,
     "trackFrom": "2026-11-25",
@@ -40,13 +40,13 @@
     "sentiment": {
       "positive": 9,
       "neutral": 0,
-      "negative": 41
+      "negative": 45
     },
     "phases": {
       "pre": {
         "positive": 9,
         "neutral": 0,
-        "negative": 41
+        "negative": 45
       },
       "post": {
         "positive": 0,
@@ -55,19 +55,19 @@
       }
     },
     "screened": {
-      "all": 79,
-      "promotional": 29,
+      "all": 67,
+      "promotional": 13,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 0.2,
+    "netSentiment": 0.25,
     "awareness": {
       "level": "Medium",
       "views": 4739296
     },
     "reach": 0,
     "mentions": {
-      "total": 79,
+      "total": 67,
       "daily": [
         1,
         1,
@@ -117,34 +117,34 @@
         0,
         0,
         1,
+        2,
+        10,
+        4,
+        4,
         3,
-        12,
-        7,
-        5,
-        6,
-        5,
-        36
+        4,
+        35
       ]
     },
     "regions": [
       [
         "Karnataka",
-        94
+        93
       ],
       [
         "Hindi Belt North India",
-        3
+        4
       ],
       [
         "Tamil Nadu",
-        3
+        4
       ]
     ],
     "audience": {
       "where": [
         [
           "Unknown",
-          60
+          58
         ],
         [
           "Karnataka",
@@ -152,57 +152,67 @@
         ],
         [
           "Hindi Belt North India",
-          1
+          2
         ],
         [
           "Tamil Nadu",
-          1
+          2
         ]
       ],
       "who": [
         [
           "General public",
-          96
+          99
         ],
         [
           "Fan page",
-          4
+          1
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          81
+          85
         ],
         [
           "Fan amplified promo",
-          19
+          15
         ]
       ],
       "topics": [
         [
           "General discussion",
-          77
-        ],
-        [
-          "Direction",
-          9
-        ],
-        [
-          "Screenplay",
-          5
+          87
         ],
         [
           "Story",
-          5
+          4
+        ],
+        [
+          "Direction",
+          3
         ],
         [
           "VFX",
-          5
+          3
+        ],
+        [
+          "Music / songs",
+          1
+        ],
+        [
+          "Screenplay",
+          1
         ]
       ]
     },
     "aspects": [
+      {
+        "label": "Story",
+        "posts": 3,
+        "score": 30,
+        "mood": "negative"
+      },
       {
         "label": "Direction",
         "posts": 2,
@@ -210,22 +220,22 @@
         "mood": "positive"
       },
       {
+        "label": "VFX",
+        "posts": 2,
+        "score": 57,
+        "mood": "negative"
+      },
+      {
+        "label": "Music / songs",
+        "posts": 1,
+        "score": 42,
+        "mood": "negative"
+      },
+      {
         "label": "Screenplay",
         "posts": 1,
         "score": 12,
         "mood": "negative"
-      },
-      {
-        "label": "Story",
-        "posts": 1,
-        "score": 15,
-        "mood": "negative"
-      },
-      {
-        "label": "VFX",
-        "posts": 1,
-        "score": 88,
-        "mood": "positive"
       }
     ]
   }

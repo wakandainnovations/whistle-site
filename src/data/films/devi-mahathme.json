@@ -24,29 +24,29 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
-    "collected": 746,
+    "collected": 825,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 0.3451
+    "popularity": 0.3618
   },
   "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-02-26",
-      "end": "2026-12-02"
+      "end": "2026-12-03"
     },
     "sentiment": {
-      "positive": 74,
-      "neutral": 5,
-      "negative": 20
+      "positive": 65,
+      "neutral": 3,
+      "negative": 21
     },
     "phases": {
       "pre": {
-        "positive": 74,
-        "neutral": 5,
-        "negative": 20
+        "positive": 65,
+        "neutral": 3,
+        "negative": 21
       },
       "post": {
         "positive": 0,
@@ -55,19 +55,19 @@
       }
     },
     "screened": {
-      "all": 355,
-      "promotional": 253,
+      "all": 347,
+      "promotional": 255,
       "copies": 3,
       "irrelevant": 0
     },
-    "netSentiment": 6,
+    "netSentiment": 8.33,
     "awareness": {
       "level": "Medium",
-      "views": 2430385
+      "views": 2139694
     },
-    "reach": 498,
+    "reach": 548,
     "mentions": {
-      "total": 344,
+      "total": 337,
       "daily": [
         1,
         0,
@@ -183,9 +183,9 @@
         7,
         21,
         4,
-        1,
+        0,
         2,
-        2,
+        1,
         1,
         0,
         0,
@@ -197,87 +197,59 @@
         0,
         0,
         0,
+        0,
+        0,
+        0,
+        1,
+        0,
         1,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         1,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        15,
-        15,
         4,
-        5,
-        1,
-        1,
-        0,
-        1,
-        0,
-        0,
-        1,
         1,
         1,
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        39,
-        1,
-        2,
         0,
         0,
         0,
@@ -291,14 +263,42 @@
         0,
         0,
         0,
-        2,
+        0,
+        0,
+        0,
+        0,
+        0,
         1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        38,
+        0,
         1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         2,
-        2,
+        1,
+        0,
+        0,
         1,
         1,
+        1,
+        0,
         0,
         0,
         0,
@@ -319,12 +319,12 @@
         0,
         0,
         0,
-        1,
         0,
         0,
         0,
         0,
-        19,
+        0,
+        18,
         0,
         0,
         1,
@@ -340,15 +340,16 @@
         0,
         22,
         9,
-        2,
+        1,
         8,
         8,
-        6,
         4,
+        3,
         6,
-        13,
-        75,
-        2
+        8,
+        103,
+        24,
+        3
       ]
     },
     "regions": [
@@ -365,11 +366,11 @@
       "where": [
         [
           "Karnataka",
-          77
+          78
         ],
         [
           "Unknown",
-          22
+          21
         ],
         [
           "Tamil Nadu",
@@ -379,51 +380,59 @@
       "who": [
         [
           "General public",
-          81
+          74
         ],
         [
           "Media press",
-          13
+          17
         ],
         [
           "Fan page",
-          3
+          5
         ],
         [
           "Official studio",
-          3
+          4
+        ],
+        [
+          "Verified celebrity influencer",
+          1
         ]
       ],
       "postType": [
         [
-          "Fan amplified promo",
-          48
-        ],
-        [
           "Organic opinion",
-          40
+          44
         ],
         [
-          "Official promo",
-          6
+          "Fan amplified promo",
+          41
         ],
         [
           "News press coverage",
-          5
+          8
+        ],
+        [
+          "Official promo",
+          7
         ]
       ],
       "topics": [
         [
+          "General discussion",
+          58
+        ],
+        [
           "Acting / cast performance",
-          35
+          30
         ],
         [
           "Music / songs",
-          9
+          8
         ],
         [
           "Story",
-          4
+          3
         ],
         [
           "Direction",
@@ -434,26 +443,32 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 70,
-        "score": 90,
+        "posts": 89,
+        "score": 89,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 19,
-        "score": 91,
+        "posts": 23,
+        "score": 84,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 9,
-        "score": 82,
+        "posts": 10,
+        "score": 75,
         "mood": "positive"
       },
       {
         "label": "Direction",
         "posts": 3,
         "score": 84,
+        "mood": "positive"
+      },
+      {
+        "label": "Climax",
+        "posts": 1,
+        "score": 96,
         "mood": "positive"
       }
     ]

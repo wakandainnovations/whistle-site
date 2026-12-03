@@ -24,29 +24,29 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
-    "collected": 700,
+    "collected": 925,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 0.2813
+    "popularity": 0.3063
   },
   "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-09-24",
-      "end": "2026-12-01"
+      "end": "2026-12-03"
     },
     "sentiment": {
-      "positive": 18,
-      "neutral": 6,
-      "negative": 12
+      "positive": 15,
+      "neutral": 2,
+      "negative": 14
     },
     "phases": {
       "pre": {
-        "positive": 18,
-        "neutral": 6,
-        "negative": 12
+        "positive": 15,
+        "neutral": 2,
+        "negative": 14
       },
       "post": {
         "positive": 0,
@@ -55,19 +55,19 @@
       }
     },
     "screened": {
-      "all": 178,
-      "promotional": 142,
+      "all": 165,
+      "promotional": 134,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 2.92,
+    "netSentiment": 3.93,
     "awareness": {
       "level": "Medium",
-      "views": 5119382
+      "views": 5260235
     },
-    "reach": 0,
+    "reach": 8,
     "mentions": {
-      "total": 178,
+      "total": 165,
       "daily": [
         1,
         0,
@@ -75,7 +75,7 @@
         0,
         0,
         0,
-        0,
+        2,
         0,
         0,
         0,
@@ -112,7 +112,7 @@
         1,
         0,
         0,
-        14,
+        12,
         0,
         0,
         0,
@@ -131,19 +131,25 @@
         0,
         12,
         0,
-        11,
+        9,
         5,
-        7,
+        5,
         4,
         25,
-        75,
-        13
+        58,
+        14,
+        6,
+        1
       ]
     },
     "regions": [
       [
         "Karnataka",
-        99
+        98
+      ],
+      [
+        "Andhra Telangana",
+        1
       ],
       [
         "Hindi Belt North India",
@@ -158,11 +164,15 @@
       "where": [
         [
           "Karnataka",
-          80
+          79
         ],
         [
           "Unknown",
           19
+        ],
+        [
+          "Andhra Telangana",
+          1
         ],
         [
           "Hindi Belt North India",
@@ -176,19 +186,19 @@
       "who": [
         [
           "General public",
-          60
+          53
         ],
         [
           "Official studio",
-          19
+          21
         ],
         [
           "Media press",
-          11
+          13
         ],
         [
           "Fan page",
-          9
+          12
         ],
         [
           "Verified celebrity influencer",
@@ -197,41 +207,45 @@
       ],
       "postType": [
         [
-          "Organic opinion",
-          35
+          "Fan amplified promo",
+          32
         ],
         [
-          "Fan amplified promo",
-          33
+          "Organic opinion",
+          32
         ],
         [
           "Official promo",
-          28
+          30
         ],
         [
           "News press coverage",
-          4
+          5
         ]
       ],
       "topics": [
         [
           "General discussion",
-          68
+          80
         ],
         [
           "Music / songs",
-          23
-        ],
-        [
-          "Story",
-          5
+          14
         ],
         [
           "Acting / cast performance",
-          3
+          2
+        ],
+        [
+          "Story",
+          2
         ],
         [
           "VFX",
+          1
+        ],
+        [
+          "Screenplay",
           1
         ]
       ]
@@ -239,26 +253,32 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 18,
+        "posts": 22,
+        "score": 62,
+        "mood": "positive"
+      },
+      {
+        "label": "Acting / cast performance",
+        "posts": 3,
         "score": 67,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 4,
-        "score": 56,
-        "mood": "negative"
-      },
-      {
-        "label": "Acting / cast performance",
-        "posts": 2,
-        "score": 57,
+        "posts": 3,
+        "score": 55,
         "mood": "negative"
       },
       {
         "label": "VFX",
-        "posts": 1,
+        "posts": 2,
         "score": 88,
+        "mood": "positive"
+      },
+      {
+        "label": "Screenplay",
+        "posts": 1,
+        "score": 92,
         "mood": "positive"
       }
     ]

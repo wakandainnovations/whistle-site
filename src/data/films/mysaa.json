@@ -25,7 +25,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
     "collected": 2962,
     "trackFrom": "2026-11-25",
@@ -41,13 +41,13 @@
     "sentiment": {
       "positive": 483,
       "neutral": 22,
-      "negative": 237
+      "negative": 226
     },
     "phases": {
       "pre": {
         "positive": 483,
         "neutral": 22,
-        "negative": 230
+        "negative": 219
       },
       "post": {
         "positive": 0,
@@ -56,19 +56,19 @@
       }
     },
     "screened": {
-      "all": 1852,
-      "promotional": 1098,
+      "all": 1781,
+      "promotional": 1038,
       "copies": 12,
       "irrelevant": 0
     },
-    "netSentiment": 1.74,
+    "netSentiment": 1.96,
     "awareness": {
       "level": "High",
-      "views": 62465930
+      "views": 62438076
     },
     "reach": 1939,
     "mentions": {
-      "total": 1837,
+      "total": 1766,
       "daily": [
         1,
         0,
@@ -344,17 +344,17 @@
         0,
         2,
         4,
-        36,
+        35,
+        13,
+        10,
+        13,
         15,
-        13,
-        13,
-        17,
         10,
         12,
         5,
         1,
         1,
-        5,
+        4,
         0,
         0,
         0,
@@ -405,20 +405,20 @@
         51,
         163,
         359,
-        430,
-        227,
-        90,
-        64,
-        37,
-        35,
-        65,
-        4
+        421,
+        214,
+        81,
+        52,
+        33,
+        31,
+        55,
+        3
       ]
     },
     "regions": [
       [
         "Andhra Telangana",
-        81
+        82
       ],
       [
         "Hindi Belt North India",
@@ -426,7 +426,7 @@
       ],
       [
         "Karnataka",
-        5
+        4
       ],
       [
         "Kerala",
@@ -441,11 +441,11 @@
       "where": [
         [
           "Andhra Telangana",
-          45
+          47
         ],
         [
           "Unknown",
-          44
+          43
         ],
         [
           "Hindi Belt North India",
@@ -453,7 +453,7 @@
         ],
         [
           "Karnataka",
-          3
+          2
         ],
         [
           "Kerala",
@@ -489,7 +489,7 @@
       "postType": [
         [
           "Organic opinion",
-          54
+          55
         ],
         [
           "Fan amplified promo",
@@ -506,12 +506,16 @@
       ],
       "topics": [
         [
+          "General discussion",
+          52
+        ],
+        [
           "Music / songs",
-          28
+          25
         ],
         [
           "Acting / cast performance",
-          21
+          18
         ],
         [
           "Story",
@@ -519,27 +523,27 @@
         ],
         [
           "Direction",
-          2
+          1
         ]
       ]
     },
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 418,
-        "score": 84,
-        "mood": "positive"
-      },
-      {
-        "label": "Acting / cast performance",
-        "posts": 311,
+        "posts": 438,
         "score": 82,
         "mood": "positive"
       },
       {
+        "label": "Acting / cast performance",
+        "posts": 323,
+        "score": 80,
+        "mood": "positive"
+      },
+      {
         "label": "Story",
-        "posts": 36,
-        "score": 55,
+        "posts": 39,
+        "score": 53,
         "mood": "negative"
       },
       {
@@ -556,21 +560,21 @@
       },
       {
         "label": "Lead pair",
-        "posts": 6,
-        "score": 80,
+        "posts": 5,
+        "score": 88,
         "mood": "positive"
+      },
+      {
+        "label": "Runtime",
+        "posts": 3,
+        "score": 66,
+        "mood": "negative"
       },
       {
         "label": "Screenplay",
         "posts": 3,
         "score": 50,
         "mood": "negative"
-      },
-      {
-        "label": "Runtime",
-        "posts": 1,
-        "score": 97,
-        "mood": "positive"
       }
     ]
   }

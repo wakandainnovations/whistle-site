@@ -23,29 +23,29 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
-    "collected": 1326,
+    "collected": 1745,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 0.1862
+    "popularity": 0.2481
   },
   "trackingStopped": false,
   "report": {
     "tracking": {
-      "start": "2026-08-28",
-      "end": "2026-12-01"
+      "start": "2026-07-09",
+      "end": "2026-12-02"
     },
     "sentiment": {
-      "positive": 21,
+      "positive": 42,
       "neutral": 0,
-      "negative": 9
+      "negative": 10
     },
     "phases": {
       "pre": {
-        "positive": 21,
+        "positive": 42,
         "neutral": 0,
-        "negative": 9
+        "negative": 10
       },
       "post": {
         "positive": 0,
@@ -54,20 +54,70 @@
       }
     },
     "screened": {
-      "all": 129,
-      "promotional": 99,
+      "all": 227,
+      "promotional": 175,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 4.86,
+    "netSentiment": 11.44,
     "awareness": {
       "level": "Medium",
-      "views": 4025152
+      "views": 4106345
     },
-    "reach": 0,
+    "reach": 1,
     "mentions": {
-      "total": 128,
+      "total": 226,
       "daily": [
+        20,
+        20,
+        1,
+        0,
+        1,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         1,
         0,
         0,
@@ -149,10 +199,10 @@
         0,
         0,
         10,
-        6,
+        4,
         1,
         2,
-        1,
+        0,
         2,
         1,
         0,
@@ -162,97 +212,124 @@
         1,
         3,
         7,
-        61,
+        59,
+        53,
         2
       ]
     },
     "regions": [
       [
         "Tamil Nadu",
-        98
+        99
       ],
       [
         "Andhra Telangana",
-        2
+        1
+      ],
+      [
+        "Hindi Belt North India",
+        1
       ]
     ],
     "audience": {
       "where": [
         [
-          "Unknown",
-          54
-        ],
-        [
           "Tamil Nadu",
-          45
+          69
         ],
         [
-          "Andhra Telangana",
-          1
+          "Unknown",
+          30
         ]
       ],
       "who": [
         [
           "General public",
-          71
+          82
         ],
         [
           "Official studio",
-          13
+          8
         ],
         [
           "Media press",
-          10
+          6
         ],
         [
           "Verified celebrity influencer",
-          5
+          3
         ],
         [
           "Fan page",
-          2
+          1
         ]
       ],
       "postType": [
         [
-          "Organic opinion",
-          43
+          "Fan amplified promo",
+          42
         ],
         [
-          "Fan amplified promo",
-          29
+          "Organic opinion",
+          42
         ],
         [
           "Official promo",
-          21
+          12
         ],
         [
           "News press coverage",
-          7
+          4
         ]
       ],
       "topics": [
         [
+          "General discussion",
+          51
+        ],
+        [
           "Music / songs",
-          48
+          36
         ],
         [
           "Acting / cast performance",
-          11
+          9
+        ],
+        [
+          "Story",
+          3
         ]
       ]
     },
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 30,
-        "score": 83,
+        "posts": 76,
+        "score": 85,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 7,
-        "score": 89,
+        "posts": 20,
+        "score": 87,
+        "mood": "positive"
+      },
+      {
+        "label": "Story",
+        "posts": 6,
+        "score": 87,
+        "mood": "positive"
+      },
+      {
+        "label": "Direction",
+        "posts": 1,
+        "score": 88,
+        "mood": "positive"
+      },
+      {
+        "label": "Lead pair",
+        "posts": 1,
+        "score": 82,
         "mood": "positive"
       }
     ]

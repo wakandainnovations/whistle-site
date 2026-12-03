@@ -21,7 +21,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
     "collected": 1300,
     "trackFrom": "2026-11-25",
@@ -31,112 +31,44 @@
   "trackingStopped": false,
   "report": {
     "tracking": {
-      "start": "2026-08-21",
+      "start": "2026-10-28",
       "end": "2026-11-28"
     },
     "sentiment": {
       "positive": 34,
       "neutral": 0,
-      "negative": 27
+      "negative": 5
     },
     "phases": {
       "pre": {
         "positive": 24,
         "neutral": 0,
-        "negative": 7
+        "negative": 4
       },
       "post": {
         "positive": 10,
         "neutral": 0,
-        "negative": 20
+        "negative": 1
       }
     },
     "screened": {
-      "all": 118,
-      "promotional": 53,
+      "all": 89,
+      "promotional": 46,
       "copies": 4,
       "irrelevant": 0
     },
-    "netSentiment": 1.85,
+    "netSentiment": 6.73,
     "awareness": {
       "level": "Medium",
-      "views": 4441483
+      "views": 4359691
     },
     "reach": 539,
     "mentions": {
-      "total": 118,
+      "total": 89,
       "daily": [
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         2,
         3,
-        2,
+        1,
         1,
         0,
         0,
@@ -157,15 +89,15 @@
         0,
         0,
         0,
-        8,
         7,
+        4,
         1,
         1,
-        10,
+        8,
         3,
-        47,
-        13,
-        12
+        46,
+        4,
+        1
       ]
     },
     "regions": [
@@ -181,12 +113,12 @@
     "audience": {
       "where": [
         [
-          "Unknown",
-          54
+          "Andhra Telangana",
+          49
         ],
         [
-          "Andhra Telangana",
-          45
+          "Unknown",
+          49
         ],
         [
           "Karnataka",
@@ -196,19 +128,19 @@
       "who": [
         [
           "General public",
-          80
+          73
         ],
         [
           "Media press",
-          10
+          13
         ],
         [
           "Official studio",
-          5
+          7
         ],
         [
           "Fan page",
-          4
+          6
         ],
         [
           "Verified celebrity influencer",
@@ -218,49 +150,45 @@
       "postType": [
         [
           "Organic opinion",
-          71
-        ],
-        [
-          "Fan amplified promo",
-          11
+          70
         ],
         [
           "News press coverage",
+          12
+        ],
+        [
+          "Fan amplified promo",
           9
         ],
         [
           "Official promo",
-          8
-        ],
-        [
-          "Personal introduction",
-          1
+          9
         ]
       ],
       "topics": [
         [
-          "General discussion",
-          58
-        ],
-        [
           "Story",
-          18
+          21
         ],
         [
           "Music / songs",
-          8
+          9
         ],
         [
           "Acting / cast performance",
-          7
+          8
         ],
         [
           "Second half",
-          6
+          7
         ],
         [
           "Direction",
           2
+        ],
+        [
+          "Climax",
+          1
         ]
       ]
     },
@@ -268,7 +196,7 @@
       {
         "label": "Story",
         "posts": 19,
-        "score": 82,
+        "score": 83,
         "mood": "positive"
       },
       {

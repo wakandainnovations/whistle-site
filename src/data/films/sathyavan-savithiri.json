@@ -24,7 +24,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
     "collected": 2157,
     "trackFrom": "2026-11-18",
@@ -198,11 +198,11 @@
       "topics": [
         [
           "General discussion",
-          61
+          63
         ],
         [
           "Acting / cast performance",
-          16
+          15
         ],
         [
           "Music / songs",
@@ -237,8 +237,8 @@
       },
       {
         "label": "Story",
-        "posts": 39,
-        "score": 84,
+        "posts": 40,
+        "score": 82,
         "mood": "positive"
       },
       {

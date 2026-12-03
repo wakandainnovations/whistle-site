@@ -24,12 +24,12 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
-    "collected": 877,
+    "collected": 1250,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 0.9358
+    "popularity": 1.1999
   },
   "trackingStopped": false,
   "report": {
@@ -38,15 +38,15 @@
       "end": "2026-12-02"
     },
     "sentiment": {
-      "positive": 51,
-      "neutral": 2,
-      "negative": 26
+      "positive": 25,
+      "neutral": 3,
+      "negative": 22
     },
     "phases": {
       "pre": {
-        "positive": 51,
-        "neutral": 2,
-        "negative": 26
+        "positive": 25,
+        "neutral": 3,
+        "negative": 22
       },
       "post": {
         "positive": 0,
@@ -55,19 +55,19 @@
       }
     },
     "screened": {
-      "all": 210,
-      "promotional": 131,
+      "all": 157,
+      "promotional": 107,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 2.25,
+    "netSentiment": 2.88,
     "awareness": {
-      "level": "Medium",
-      "views": 22539341
+      "level": "High",
+      "views": 22774862
     },
-    "reach": 646,
+    "reach": 5,
     "mentions": {
-      "total": 210,
+      "total": 157,
       "daily": [
         2,
         1,
@@ -75,30 +75,8 @@
         3,
         0,
         0,
-        1,
-        1,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        2,
         0,
         0,
         0,
@@ -115,58 +93,80 @@
         1,
         2,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
         1,
         0,
         2,
         0,
         2,
-        24,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
         2,
         1,
+        5,
+        2,
         4,
-        1,
-        0,
-        0,
-        0,
+        3,
         0,
         0,
         1,
-        5,
+        1,
+        0,
+        1,
+        0,
         3,
         3,
-        5,
-        2,
-        5,
-        2,
-        1,
-        0,
-        1,
-        2,
-        1,
-        1,
-        1,
-        3,
-        5,
         6,
         4,
-        10,
-        7,
-        4,
-        4,
-        7,
-        37,
-        35,
-        4
+        5,
+        8,
+        3,
+        2,
+        5,
+        34,
+        32,
+        7
       ]
     },
     "regions": [
       [
         "Kerala",
-        95
+        97
       ],
       [
         "Tamil Nadu",
-        3
+        1
       ],
       [
         "Andhra Telangana",
@@ -181,29 +181,37 @@
       "where": [
         [
           "Kerala",
-          79
+          85
         ],
         [
           "Unknown",
-          17
+          13
         ],
         [
           "Tamil Nadu",
-          3
+          1
+        ],
+        [
+          "Andhra Telangana",
+          1
+        ],
+        [
+          "Karnataka",
+          1
         ]
       ],
       "who": [
         [
           "General public",
-          74
+          64
         ],
         [
           "Media press",
-          16
+          22
         ],
         [
           "Fan page",
-          7
+          10
         ],
         [
           "Official studio",
@@ -217,15 +225,15 @@
       "postType": [
         [
           "Organic opinion",
-          51
+          49
         ],
         [
           "Fan amplified promo",
-          27
+          23
         ],
         [
           "News press coverage",
-          16
+          22
         ],
         [
           "Official promo",
@@ -235,49 +243,49 @@
       "topics": [
         [
           "General discussion",
-          67
+          77
         ],
         [
           "Acting / cast performance",
-          14
+          10
         ],
         [
           "Music / songs",
-          14
-        ],
-        [
-          "Direction",
-          3
+          7
         ],
         [
           "Story",
           3
+        ],
+        [
+          "Direction",
+          2
         ]
       ]
     },
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 10,
+        "posts": 15,
         "score": 62,
-        "mood": "negative"
+        "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 10,
-        "score": 83,
+        "posts": 11,
+        "score": 84,
+        "mood": "positive"
+      },
+      {
+        "label": "Story",
+        "posts": 5,
+        "score": 68,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 2,
-        "score": 60,
-        "mood": "negative"
-      },
-      {
-        "label": "Story",
-        "posts": 2,
-        "score": 85,
+        "posts": 3,
+        "score": 69,
         "mood": "positive"
       }
     ]

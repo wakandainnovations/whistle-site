@@ -21,7 +21,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
     "collected": 2533,
     "trackFrom": "2026-11-25",
@@ -31,19 +31,19 @@
   "trackingStopped": true,
   "report": {
     "tracking": {
-      "start": "2026-03-24",
+      "start": "2026-09-30",
       "end": "2026-11-26"
     },
     "sentiment": {
       "positive": 17,
       "neutral": 0,
-      "negative": 27
+      "negative": 23
     },
     "phases": {
       "pre": {
         "positive": 17,
         "neutral": 0,
-        "negative": 27
+        "negative": 23
       },
       "post": {
         "positive": 0,
@@ -52,19 +52,19 @@
       }
     },
     "screened": {
-      "all": 81,
-      "promotional": 37,
+      "all": 62,
+      "promotional": 22,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 0.72,
+    "netSentiment": 1.21,
     "awareness": {
       "level": "Medium",
-      "views": 11808805
+      "views": 11808807
     },
     "reach": 0,
     "mentions": {
-      "total": 72,
+      "total": 56,
       "daily": [
         1,
         0,
@@ -98,197 +98,7 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        11,
+        10,
         1,
         1,
         1,
@@ -303,12 +113,12 @@
         0,
         0,
         0,
-        1,
+        0,
         1,
         3,
         2,
-        6,
-        22,
+        3,
+        17,
         3,
         0,
         1,
@@ -319,7 +129,7 @@
     "regions": [
       [
         "Andhra Telangana",
-        77
+        76
       ],
       [
         "Hindi Belt North India",
@@ -327,36 +137,36 @@
       ],
       [
         "Tamil Nadu",
-        9
+        10
       ]
     ],
     "audience": {
       "where": [
         [
           "Unknown",
-          73
+          66
         ],
         [
           "Andhra Telangana",
-          21
+          26
         ],
         [
           "Hindi Belt North India",
-          4
+          5
         ],
         [
           "Tamil Nadu",
-          2
+          3
         ]
       ],
       "who": [
         [
           "General public",
-          93
+          92
         ],
         [
           "Media press",
-          5
+          6
         ],
         [
           "Official studio",
@@ -366,33 +176,41 @@
       "postType": [
         [
           "Organic opinion",
-          69
+          73
         ],
         [
           "Fan amplified promo",
-          22
-        ],
-        [
-          "Official promo",
-          4
+          18
         ],
         [
           "News press coverage",
-          2
+          3
+        ],
+        [
+          "Official promo",
+          3
         ],
         [
           "Trade box office update",
-          2
+          3
         ]
       ],
       "topics": [
         [
+          "General discussion",
+          53
+        ],
+        [
           "Music / songs",
-          41
+          35
         ],
         [
           "Acting / cast performance",
-          7
+          6
+        ],
+        [
+          "Direction",
+          2
         ],
         [
           "Lead pair",
@@ -407,14 +225,20 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 24,
-        "score": 70,
+        "posts": 22,
+        "score": 74,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
         "posts": 4,
         "score": 62,
+        "mood": "negative"
+      },
+      {
+        "label": "Direction",
+        "posts": 1,
+        "score": 28,
         "mood": "negative"
       },
       {

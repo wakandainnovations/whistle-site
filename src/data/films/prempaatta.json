@@ -24,7 +24,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
     "collected": 1194,
     "trackFrom": "2026-11-25",
@@ -40,7 +40,7 @@
     "sentiment": {
       "positive": 99,
       "neutral": 5,
-      "negative": 138
+      "negative": 134
     },
     "phases": {
       "pre": {
@@ -51,23 +51,23 @@
       "post": {
         "positive": 55,
         "neutral": 2,
-        "negative": 109
+        "negative": 105
       }
     },
     "screened": {
-      "all": 815,
-      "promotional": 571,
+      "all": 762,
+      "promotional": 522,
       "copies": 2,
       "irrelevant": 0
     },
-    "netSentiment": 1.47,
+    "netSentiment": 1.86,
     "awareness": {
       "level": "Medium",
-      "views": 14864785
+      "views": 12358589
     },
     "reach": 836,
     "mentions": {
-      "total": 798,
+      "total": 745,
       "daily": [
         1,
         0,
@@ -311,13 +311,13 @@
         21,
         102,
         41,
-        7,
-        25,
-        39,
-        106,
-        150,
-        131,
-        43
+        4,
+        22,
+        33,
+        90,
+        147,
+        122,
+        30
       ]
     },
     "regions": [
@@ -348,15 +348,15 @@
       "who": [
         [
           "General public",
-          60
+          59
         ],
         [
           "Fan page",
-          20
+          21
         ],
         [
           "Media press",
-          13
+          12
         ],
         [
           "Official studio",
@@ -370,11 +370,11 @@
       "postType": [
         [
           "Organic opinion",
-          46
+          47
         ],
         [
           "Fan amplified promo",
-          33
+          32
         ],
         [
           "Official promo",
@@ -383,28 +383,24 @@
         [
           "News press coverage",
           9
-        ],
-        [
-          "Trade box office update",
-          2
         ]
       ],
       "topics": [
         [
           "General discussion",
-          65
+          68
         ],
         [
           "Music / songs",
-          12
+          11
         ],
         [
           "Acting / cast performance",
-          10
+          9
         ],
         [
           "Story",
-          8
+          7
         ],
         [
           "Climax",
@@ -419,14 +415,14 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 83,
+        "posts": 81,
         "score": 69,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 66,
-        "score": 81,
+        "posts": 72,
+        "score": 78,
         "mood": "positive"
       },
       {
@@ -437,8 +433,8 @@
       },
       {
         "label": "Climax",
-        "posts": 20,
-        "score": 88,
+        "posts": 21,
+        "score": 86,
         "mood": "positive"
       },
       {
@@ -449,8 +445,20 @@
       },
       {
         "label": "Screenplay",
-        "posts": 3,
+        "posts": 7,
         "score": 28,
+        "mood": "negative"
+      },
+      {
+        "label": "Runtime",
+        "posts": 2,
+        "score": 20,
+        "mood": "negative"
+      },
+      {
+        "label": "First half",
+        "posts": 1,
+        "score": 30,
         "mood": "negative"
       },
       {

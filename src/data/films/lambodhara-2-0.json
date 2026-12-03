@@ -25,7 +25,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
     "collected": 269,
     "trackFrom": "2026-11-06",
@@ -63,7 +63,7 @@
     },
     "netSentiment": 10.8,
     "awareness": {
-      "level": "Low",
+      "level": "Medium",
       "views": 900355
     },
     "reach": 10,

@@ -24,7 +24,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
     "collected": 1427,
     "trackFrom": "2026-11-25",
@@ -40,34 +40,34 @@
     "sentiment": {
       "positive": 75,
       "neutral": 1,
-      "negative": 48
+      "negative": 43
     },
     "phases": {
       "pre": {
         "positive": 73,
         "neutral": 1,
-        "negative": 45
+        "negative": 41
       },
       "post": {
         "positive": 2,
         "neutral": 0,
-        "negative": 3
+        "negative": 2
       }
     },
     "screened": {
-      "all": 449,
-      "promotional": 325,
+      "all": 417,
+      "promotional": 298,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 1.44,
+    "netSentiment": 1.82,
     "awareness": {
       "level": "High",
-      "views": 76874484
+      "views": 76819681
     },
     "reach": 267,
     "mentions": {
-      "total": 441,
+      "total": 409,
       "daily": [
         1,
         0,
@@ -299,14 +299,14 @@
         8,
         9,
         17,
+        11,
+        10,
+        4,
+        4,
+        53,
         12,
-        13,
-        12,
-        6,
-        61,
-        17,
-        30,
-        14
+        28,
+        11
       ]
     },
     "regions": [
@@ -321,25 +321,25 @@
       [
         "Andhra Telangana",
         1
-      ],
-      [
-        "International",
-        1
       ]
     ],
     "audience": {
       "where": [
         [
           "Unknown",
-          41
+          42
         ],
         [
           "Tamil Nadu",
-          39
+          38
         ],
         [
           "Hindi Belt North India",
           19
+        ],
+        [
+          "Andhra Telangana",
+          1
         ]
       ],
       "who": [
@@ -349,11 +349,11 @@
         ],
         [
           "Media press",
-          20
+          19
         ],
         [
           "Official studio",
-          10
+          11
         ],
         [
           "Fan page",
@@ -367,7 +367,7 @@
       "postType": [
         [
           "Organic opinion",
-          45
+          46
         ],
         [
           "Fan amplified promo",
@@ -375,25 +375,25 @@
         ],
         [
           "Official promo",
-          19
+          21
         ],
         [
           "News press coverage",
-          12
+          10
         ]
       ],
       "topics": [
         [
           "General discussion",
-          64
+          65
         ],
         [
           "Music / songs",
-          14
+          12
         ],
         [
           "Acting / cast performance",
-          12
+          11
         ],
         [
           "Story",
@@ -418,15 +418,15 @@
       },
       {
         "label": "Acting / cast performance",
-        "posts": 46,
-        "score": 79,
+        "posts": 47,
+        "score": 78,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 29,
-        "score": 64,
-        "mood": "positive"
+        "posts": 34,
+        "score": 59,
+        "mood": "negative"
       },
       {
         "label": "Screenplay",
@@ -450,6 +450,12 @@
         "label": "Lead pair",
         "posts": 2,
         "score": 54,
+        "mood": "negative"
+      },
+      {
+        "label": "Runtime",
+        "posts": 1,
+        "score": 35,
         "mood": "negative"
       },
       {

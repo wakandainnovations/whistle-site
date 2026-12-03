@@ -24,7 +24,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
     "collected": 174,
     "trackFrom": "2026-11-25",
@@ -40,13 +40,13 @@
     "sentiment": {
       "positive": 7,
       "neutral": 1,
-      "negative": 11
+      "negative": 4
     },
     "phases": {
       "pre": {
         "positive": 6,
         "neutral": 1,
-        "negative": 11
+        "negative": 4
       },
       "post": {
         "positive": 1,
@@ -55,19 +55,19 @@
       }
     },
     "screened": {
-      "all": 44,
-      "promotional": 25,
+      "all": 30,
+      "promotional": 18,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 0.61,
+    "netSentiment": 2.75,
     "awareness": {
-      "level": "Low",
-      "views": 69185
+      "level": "Medium",
+      "views": 68899
     },
     "reach": 126,
     "mentions": {
-      "total": 32,
+      "total": 29,
       "daily": [
         1,
         0,
@@ -413,7 +413,7 @@
         1,
         0,
         1,
-        4,
+        1,
         1
       ]
     },
@@ -427,58 +427,54 @@
       "where": [
         [
           "Karnataka",
-          98
-        ],
-        [
-          "Unknown",
-          2
+          100
         ]
       ],
       "who": [
         [
           "General public",
-          68
+          53
         ],
         [
           "Media press",
-          32
+          47
         ]
       ],
       "postType": [
         [
-          "Organic opinion",
-          52
+          "News press coverage",
+          47
         ],
         [
-          "News press coverage",
-          34
+          "Organic opinion",
+          40
         ],
         [
           "Fan amplified promo",
-          14
+          13
         ]
       ],
       "topics": [
         [
           "General discussion",
-          71
+          73
         ],
         [
           "Music / songs",
-          21
+          17
         ],
         [
           "Story",
-          7
+          10
         ]
       ]
     },
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 9,
-        "score": 67,
-        "mood": "negative"
+        "posts": 5,
+        "score": 85,
+        "mood": "positive"
       },
       {
         "label": "Story",

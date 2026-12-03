@@ -23,7 +23,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-02",
+  "syncedOn": "2026-12-03",
   "buzz": {
     "collected": 383,
     "trackFrom": "2026-11-25",
@@ -39,34 +39,34 @@
     "sentiment": {
       "positive": 10,
       "neutral": 2,
-      "negative": 22
+      "negative": 20
     },
     "phases": {
       "pre": {
         "positive": 7,
         "neutral": 0,
-        "negative": 11
+        "negative": 10
       },
       "post": {
         "positive": 3,
         "neutral": 2,
-        "negative": 11
+        "negative": 10
       }
     },
     "screened": {
-      "all": 166,
-      "promotional": 132,
+      "all": 141,
+      "promotional": 109,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 0.73,
+    "netSentiment": 1.02,
     "awareness": {
       "level": "Medium",
-      "views": 1282669
+      "views": 1266336
     },
     "reach": 222,
     "mentions": {
-      "total": 165,
+      "total": 141,
       "daily": [
         1,
         0,
@@ -195,31 +195,31 @@
         6,
         0,
         0,
-        1,
-        7,
+        0,
+        6,
         0,
         0,
         0,
         2,
         0,
-        1,
+        0,
         0,
         0,
         2,
         0,
         5,
-        5,
-        2,
-        0,
-        8,
-        3,
-        3,
         4,
+        2,
+        0,
+        6,
+        3,
+        1,
+        2,
         4,
         12,
-        45,
-        36,
-        7
+        34,
+        34,
+        6
       ]
     },
     "regions": [
@@ -242,11 +242,11 @@
       "who": [
         [
           "General public",
-          47
+          48
         ],
         [
           "Media press",
-          35
+          33
         ],
         [
           "Official studio",
@@ -254,67 +254,67 @@
         ],
         [
           "Verified celebrity influencer",
-          7
+          6
         ],
         [
           "Fan page",
-          5
+          6
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          30
+          31
         ],
         [
           "News press coverage",
-          27
+          23
         ],
         [
           "Fan amplified promo",
-          22
+          23
         ],
         [
           "Official promo",
-          20
+          23
         ]
       ],
       "topics": [
         [
           "General discussion",
-          72
+          75
         ],
         [
           "Acting / cast performance",
           10
         ],
         [
-          "Music / songs",
-          9
+          "Story",
+          8
         ],
         [
-          "Story",
-          9
+          "Music / songs",
+          7
         ]
       ]
     },
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 12,
-        "score": 70,
+        "posts": 14,
+        "score": 64,
+        "mood": "positive"
+      },
+      {
+        "label": "Story",
+        "posts": 11,
+        "score": 81,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
         "posts": 10,
         "score": 79,
-        "mood": "positive"
-      },
-      {
-        "label": "Story",
-        "posts": 10,
-        "score": 85,
         "mood": "positive"
       }
     ]
