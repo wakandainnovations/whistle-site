@@ -24,7 +24,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-03",
+  "syncedOn": "2026-12-04",
   "buzz": {
     "collected": 925,
     "trackFrom": "2026-12-02",
@@ -55,19 +55,19 @@
       }
     },
     "screened": {
-      "all": 165,
-      "promotional": 134,
+      "all": 164,
+      "promotional": 133,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 3.93,
+    "netSentiment": 3.9,
     "awareness": {
       "level": "Medium",
       "views": 5260235
     },
     "reach": 8,
     "mentions": {
-      "total": 165,
+      "total": 164,
       "daily": [
         1,
         0,
@@ -75,7 +75,7 @@
         0,
         0,
         0,
-        2,
+        1,
         0,
         0,
         0,
@@ -164,11 +164,11 @@
       "where": [
         [
           "Karnataka",
-          79
+          80
         ],
         [
           "Unknown",
-          19
+          18
         ],
         [
           "Andhra Telangana",
@@ -186,7 +186,7 @@
       "who": [
         [
           "General public",
-          53
+          52
         ],
         [
           "Official studio",
@@ -207,11 +207,11 @@
       ],
       "postType": [
         [
-          "Fan amplified promo",
+          "Organic opinion",
           32
         ],
         [
-          "Organic opinion",
+          "Fan amplified promo",
           32
         ],
         [

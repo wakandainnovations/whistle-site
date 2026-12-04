@@ -29,7 +29,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-03",
+  "syncedOn": "2026-12-04",
   "buzz": {
     "collected": 1845,
     "trackFrom": "2026-12-02",
@@ -43,15 +43,15 @@
       "end": "2026-12-03"
     },
     "sentiment": {
-      "positive": 20,
-      "neutral": 26,
-      "negative": 39
+      "positive": 16,
+      "neutral": 17,
+      "negative": 55
     },
     "phases": {
       "pre": {
-        "positive": 20,
-        "neutral": 26,
-        "negative": 39
+        "positive": 16,
+        "neutral": 17,
+        "negative": 55
       },
       "post": {
         "positive": 0,
@@ -60,23 +60,81 @@
       }
     },
     "screened": {
-      "all": 254,
-      "promotional": 169,
+      "all": 241,
+      "promotional": 153,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 1.24,
+    "netSentiment": 0.71,
     "awareness": {
       "level": "High",
-      "views": 75088846
+      "views": 75161069
     },
     "reach": 81,
     "mentions": {
-      "total": 254,
+      "total": 241,
       "daily": [
         1,
         1,
+        0,
         1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         2,
         0,
         0,
@@ -88,78 +146,20 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        1,
-        0,
-        1,
-        0,
-        1,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         1,
         1,
         0,
         0,
         0,
         0,
-        2,
+        1,
         1,
         0,
         0,
         2,
         0,
         0,
-        1,
+        0,
         1,
         1,
         0,
@@ -173,7 +173,7 @@
         2,
         2,
         2,
-        1,
+        0,
         0,
         1,
         0,
@@ -189,23 +189,23 @@
         0,
         5,
         4,
+        4,
         5,
-        5,
-        10,
-        28,
-        52,
-        73,
+        7,
+        26,
+        51,
+        77,
         10
       ]
     },
     "regions": [
       [
         "Tamil Nadu",
-        84
+        88
       ],
       [
         "Hindi Belt North India",
-        13
+        9
       ],
       [
         "Karnataka",
@@ -220,15 +220,15 @@
       "where": [
         [
           "Tamil Nadu",
-          70
+          73
         ],
         [
           "Unknown",
-          17
+          16
         ],
         [
           "Hindi Belt North India",
-          11
+          7
         ],
         [
           "Karnataka",
@@ -242,15 +242,15 @@
       "who": [
         [
           "General public",
-          72
+          70
         ],
         [
           "Media press",
-          20
+          22
         ],
         [
           "Official studio",
-          4
+          5
         ],
         [
           "Fan page",
@@ -260,15 +260,15 @@
       "postType": [
         [
           "Organic opinion",
-          48
+          49
         ],
         [
           "Fan amplified promo",
-          26
+          24
         ],
         [
           "News press coverage",
-          21
+          23
         ],
         [
           "Official promo",
@@ -278,11 +278,11 @@
       "topics": [
         [
           "General discussion",
-          57
+          55
         ],
         [
           "Acting / cast performance",
-          21
+          23
         ],
         [
           "Story",
@@ -290,7 +290,7 @@
         ],
         [
           "Direction",
-          8
+          7
         ],
         [
           "Music / songs",
@@ -305,20 +305,20 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 32,
+        "posts": 31,
         "score": 67,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 14,
-        "score": 47,
+        "posts": 13,
+        "score": 45,
         "mood": "negative"
       },
       {
         "label": "Direction",
-        "posts": 12,
-        "score": 82,
+        "posts": 9,
+        "score": 75,
         "mood": "positive"
       },
       {
@@ -330,13 +330,13 @@
       {
         "label": "Screenplay",
         "posts": 2,
-        "score": 33,
+        "score": 19,
         "mood": "negative"
       },
       {
         "label": "VFX",
         "posts": 2,
-        "score": 27,
+        "score": 28,
         "mood": "negative"
       },
       {

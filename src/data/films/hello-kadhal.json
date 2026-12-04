@@ -25,7 +25,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-03",
+  "syncedOn": "2026-12-04",
   "buzz": {
     "collected": 1667,
     "trackFrom": "2026-12-02",
@@ -39,13 +39,13 @@
       "end": "2026-12-03"
     },
     "sentiment": {
-      "positive": 79,
+      "positive": 80,
       "neutral": 16,
       "negative": 60
     },
     "phases": {
       "pre": {
-        "positive": 79,
+        "positive": 80,
         "neutral": 16,
         "negative": 60
       },
@@ -56,19 +56,19 @@
       }
     },
     "screened": {
-      "all": 614,
-      "promotional": 459,
+      "all": 619,
+      "promotional": 463,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 3.55,
+    "netSentiment": 3.37,
     "awareness": {
       "level": "High",
-      "views": 35505772
+      "views": 35529545
     },
     "reach": 580,
     "mentions": {
-      "total": 614,
+      "total": 619,
       "daily": [
         1,
         0,
@@ -190,9 +190,9 @@
         37,
         55,
         58,
-        174,
-        54,
-        2
+        175,
+        57,
+        3
       ]
     },
     "regions": [
@@ -257,11 +257,11 @@
         ],
         [
           "Organic opinion",
-          33
+          32
         ],
         [
           "News press coverage",
-          14
+          15
         ],
         [
           "Official promo",

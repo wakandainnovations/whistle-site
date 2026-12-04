@@ -37,7 +37,7 @@
   ],
   "watchCheckedOn": "2026-11-16",
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-03",
+  "syncedOn": "2026-12-04",
   "buzz": null,
   "trackingStopped": false,
   "report": {
@@ -282,16 +282,16 @@
         "mood": "positive"
       },
       {
-        "label": "Direction",
-        "posts": 2,
-        "score": 86,
-        "mood": "positive"
-      },
-      {
         "label": "Runtime",
         "posts": 2,
         "score": 62,
         "mood": "neutral"
+      },
+      {
+        "label": "Direction",
+        "posts": 2,
+        "score": 86,
+        "mood": "positive"
       },
       {
         "label": "Lead pair",

@@ -24,7 +24,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-03",
+  "syncedOn": "2026-12-04",
   "buzz": {
     "collected": 1250,
     "trackFrom": "2026-12-02",
@@ -38,15 +38,15 @@
       "end": "2026-12-02"
     },
     "sentiment": {
-      "positive": 25,
-      "neutral": 3,
-      "negative": 22
+      "positive": 24,
+      "neutral": 2,
+      "negative": 26
     },
     "phases": {
       "pre": {
-        "positive": 25,
-        "neutral": 3,
-        "negative": 22
+        "positive": 24,
+        "neutral": 2,
+        "negative": 26
       },
       "post": {
         "positive": 0,
@@ -55,19 +55,19 @@
       }
     },
     "screened": {
-      "all": 157,
-      "promotional": 107,
+      "all": 152,
+      "promotional": 100,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 2.88,
+    "netSentiment": 2.6,
     "awareness": {
       "level": "High",
       "views": 22774862
     },
     "reach": 5,
     "mentions": {
-      "total": 157,
+      "total": 152,
       "daily": [
         2,
         1,
@@ -76,7 +76,7 @@
         0,
         0,
         0,
-        2,
+        1,
         0,
         0,
         0,
@@ -91,7 +91,7 @@
         0,
         0,
         1,
-        2,
+        1,
         0,
         0,
         0,
@@ -146,7 +146,7 @@
         1,
         0,
         3,
-        3,
+        2,
         6,
         4,
         5,
@@ -155,8 +155,8 @@
         2,
         5,
         34,
-        32,
-        7
+        31,
+        6
       ]
     },
     "regions": [
@@ -166,7 +166,7 @@
       ],
       [
         "Tamil Nadu",
-        1
+        2
       ],
       [
         "Andhra Telangana",
@@ -181,7 +181,7 @@
       "where": [
         [
           "Kerala",
-          85
+          84
         ],
         [
           "Unknown",
@@ -203,15 +203,15 @@
       "who": [
         [
           "General public",
-          64
+          63
         ],
         [
           "Media press",
-          22
+          23
         ],
         [
           "Fan page",
-          10
+          11
         ],
         [
           "Official studio",
@@ -225,7 +225,7 @@
       "postType": [
         [
           "Organic opinion",
-          49
+          48
         ],
         [
           "Fan amplified promo",
@@ -237,7 +237,7 @@
         ],
         [
           "Official promo",
-          6
+          7
         ]
       ],
       "topics": [
@@ -267,13 +267,13 @@
       {
         "label": "Acting / cast performance",
         "posts": 15,
-        "score": 62,
-        "mood": "positive"
+        "score": 60,
+        "mood": "negative"
       },
       {
         "label": "Music / songs",
-        "posts": 11,
-        "score": 84,
+        "posts": 10,
+        "score": 83,
         "mood": "positive"
       },
       {

@@ -24,9 +24,9 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-03",
+  "syncedOn": "2026-12-04",
   "buzz": {
-    "collected": 2325,
+    "collected": 2424,
     "trackFrom": "2026-12-01",
     "trackUntil": "2026-12-05",
     "popularity": 1.3294
@@ -38,36 +38,36 @@
       "end": "2026-12-03"
     },
     "sentiment": {
-      "positive": 234,
-      "neutral": 87,
-      "negative": 131
+      "positive": 268,
+      "neutral": 104,
+      "negative": 152
     },
     "phases": {
       "pre": {
-        "positive": 80,
+        "positive": 81,
         "neutral": 16,
-        "negative": 89
+        "negative": 93
       },
       "post": {
-        "positive": 154,
-        "neutral": 71,
-        "negative": 42
+        "positive": 187,
+        "neutral": 88,
+        "negative": 59
       }
     },
     "screened": {
-      "all": 705,
-      "promotional": 246,
+      "all": 784,
+      "promotional": 253,
       "copies": 7,
       "irrelevant": 0
     },
-    "netSentiment": 2.6,
+    "netSentiment": 2.36,
     "awareness": {
       "level": "Medium",
-      "views": 10855643
+      "views": 10907480
     },
-    "reach": 1660,
+    "reach": 1406,
     "mentions": {
-      "total": 705,
+      "total": 784,
       "daily": [
         1,
         0,
@@ -227,8 +227,8 @@
         43,
         31,
         29,
-        355,
-        129
+        377,
+        186
       ]
     },
     "regions": [
@@ -237,41 +237,41 @@
         96
       ],
       [
-        "Tamil Nadu",
+        "International",
         2
       ],
       [
-        "International",
-        1
+        "Tamil Nadu",
+        2
       ]
     ],
     "audience": {
       "where": [
         [
           "Kerala",
-          80
+          77
         ],
         [
           "Unknown",
-          17
-        ],
-        [
-          "Tamil Nadu",
-          2
+          20
         ],
         [
           "International",
+          1
+        ],
+        [
+          "Tamil Nadu",
           1
         ]
       ],
       "who": [
         [
           "General public",
-          84
+          85
         ],
         [
           "Media press",
-          10
+          9
         ],
         [
           "Fan page",
@@ -279,13 +279,17 @@
         ],
         [
           "Official studio",
-          2
+          1
+        ],
+        [
+          "Verified celebrity influencer",
+          1
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          78
+          79
         ],
         [
           "Fan amplified promo",
@@ -293,7 +297,7 @@
         ],
         [
           "News press coverage",
-          6
+          5
         ],
         [
           "Official promo",

@@ -24,7 +24,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-03",
+  "syncedOn": "2026-12-04",
   "buzz": {
     "collected": 606,
     "trackFrom": "2026-12-02",
@@ -38,15 +38,15 @@
       "end": "2026-12-03"
     },
     "sentiment": {
-      "positive": 44,
-      "neutral": 13,
-      "negative": 18
+      "positive": 45,
+      "neutral": 14,
+      "negative": 17
     },
     "phases": {
       "pre": {
-        "positive": 44,
-        "neutral": 13,
-        "negative": 18
+        "positive": 45,
+        "neutral": 14,
+        "negative": 17
       },
       "post": {
         "positive": 0,
@@ -55,19 +55,19 @@
       }
     },
     "screened": {
-      "all": 246,
+      "all": 247,
       "promotional": 170,
       "copies": 1,
       "irrelevant": 0
     },
-    "netSentiment": 5.11,
+    "netSentiment": 4.45,
     "awareness": {
       "level": "Medium",
-      "views": 1640733
+      "views": 1642094
     },
     "reach": 399,
     "mentions": {
-      "total": 232,
+      "total": 233,
       "daily": [
         1,
         0,
@@ -404,9 +404,9 @@
         5,
         7,
         16,
-        43,
+        42,
         85,
-        10
+        12
       ]
     },
     "regions": [
@@ -423,17 +423,17 @@
         ],
         [
           "Unknown",
-          5
+          6
         ]
       ],
       "who": [
         [
           "General public",
-          75
+          74
         ],
         [
           "Fan page",
-          14
+          15
         ],
         [
           "Official studio",
@@ -446,11 +446,11 @@
       ],
       "postType": [
         [
-          "Fan amplified promo",
+          "Organic opinion",
           43
         ],
         [
-          "Organic opinion",
+          "Fan amplified promo",
           43
         ],
         [
@@ -511,7 +511,7 @@
       {
         "label": "Direction",
         "posts": 3,
-        "score": 43,
+        "score": 46,
         "mood": "neutral"
       },
       {

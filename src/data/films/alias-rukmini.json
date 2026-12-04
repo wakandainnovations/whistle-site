@@ -24,7 +24,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-03",
+  "syncedOn": "2026-12-04",
   "buzz": {
     "collected": 2268,
     "trackFrom": "2026-12-02",
@@ -38,15 +38,15 @@
       "end": "2026-12-03"
     },
     "sentiment": {
-      "positive": 306,
-      "neutral": 144,
-      "negative": 267
+      "positive": 309,
+      "neutral": 142,
+      "negative": 287
     },
     "phases": {
       "pre": {
-        "positive": 306,
-        "neutral": 144,
-        "negative": 267
+        "positive": 309,
+        "neutral": 142,
+        "negative": 287
       },
       "post": {
         "positive": 0,
@@ -55,19 +55,19 @@
       }
     },
     "screened": {
-      "all": 1302,
-      "promotional": 571,
+      "all": 1339,
+      "promotional": 587,
       "copies": 14,
       "irrelevant": 0
     },
-    "netSentiment": 2.15,
+    "netSentiment": 1.91,
     "awareness": {
       "level": "High",
-      "views": 35314326
+      "views": 35333052
     },
-    "reach": 1368,
+    "reach": 1364,
     "mentions": {
-      "total": 1301,
+      "total": 1338,
       "daily": [
         1,
         0,
@@ -190,14 +190,14 @@
         18,
         472,
         86,
-        180,
-        457
+        179,
+        495
       ]
     },
     "regions": [
       [
         "Andhra Telangana",
-        95
+        94
       ],
       [
         "Tamil Nadu",
@@ -205,6 +205,10 @@
       ],
       [
         "International",
+        1
+      ],
+      [
+        "Hindi Belt North India",
         1
       ],
       [
@@ -216,11 +220,11 @@
       "where": [
         [
           "Andhra Telangana",
-          63
+          62
         ],
         [
           "Unknown",
-          33
+          34
         ],
         [
           "Tamil Nadu",
@@ -228,6 +232,10 @@
         ],
         [
           "International",
+          1
+        ],
+        [
+          "Hindi Belt North India",
           1
         ]
       ],
@@ -272,7 +280,7 @@
         ],
         [
           "Trade box office update",
-          1
+          2
         ],
         [
           "Ticket merch marketplace",

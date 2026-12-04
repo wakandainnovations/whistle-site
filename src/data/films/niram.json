@@ -24,7 +24,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-03",
+  "syncedOn": "2026-12-04",
   "buzz": {
     "collected": 1801,
     "trackFrom": "2026-11-25",
@@ -34,7 +34,7 @@
   "trackingStopped": false,
   "report": {
     "tracking": {
-      "start": "2025-12-04",
+      "start": "2025-12-06",
       "end": "2026-11-28"
     },
     "sentiment": {
@@ -67,10 +67,8 @@
     },
     "reach": 1079,
     "mentions": {
-      "total": 772,
+      "total": 771,
       "daily": [
-        1,
-        0,
         1,
         0,
         0,

@@ -25,7 +25,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-03",
+  "syncedOn": "2026-12-04",
   "buzz": {
     "collected": 1657,
     "trackFrom": "2026-12-02",
@@ -56,19 +56,19 @@
       }
     },
     "screened": {
-      "all": 77,
-      "promotional": 45,
+      "all": 78,
+      "promotional": 46,
       "copies": 0,
       "irrelevant": 0
     },
     "netSentiment": 0.9,
     "awareness": {
       "level": "Medium",
-      "views": 6192485
+      "views": 6194424
     },
     "reach": 12,
     "mentions": {
-      "total": 76,
+      "total": 77,
       "daily": [
         1,
         0,
@@ -163,7 +163,7 @@
         4,
         8,
         13,
-        2
+        3
       ]
     },
     "regions": [
@@ -180,7 +180,7 @@
       "where": [
         [
           "Karnataka",
-          68
+          69
         ],
         [
           "Unknown",
@@ -194,7 +194,7 @@
       "who": [
         [
           "General public",
-          68
+          67
         ],
         [
           "Media press",
@@ -210,13 +210,13 @@
         ],
         [
           "Verified celebrity influencer",
-          3
+          4
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          56
+          55
         ],
         [
           "Fan amplified promo",
@@ -228,7 +228,7 @@
         ],
         [
           "Official promo",
-          5
+          6
         ],
         [
           "Trade box office update",

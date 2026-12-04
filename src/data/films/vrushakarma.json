@@ -31,7 +31,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-03",
+  "syncedOn": "2026-12-04",
   "buzz": {
     "collected": 2344,
     "trackFrom": "2026-12-02",
@@ -45,15 +45,15 @@
       "end": "2026-12-03"
     },
     "sentiment": {
-      "positive": 241,
-      "neutral": 111,
-      "negative": 103
+      "positive": 246,
+      "neutral": 113,
+      "negative": 107
     },
     "phases": {
       "pre": {
-        "positive": 241,
-        "neutral": 111,
-        "negative": 103
+        "positive": 246,
+        "neutral": 113,
+        "negative": 107
       },
       "post": {
         "positive": 0,
@@ -62,19 +62,19 @@
       }
     },
     "screened": {
-      "all": 1474,
-      "promotional": 1013,
+      "all": 1499,
+      "promotional": 1027,
       "copies": 6,
       "irrelevant": 0
     },
-    "netSentiment": 6.07,
+    "netSentiment": 4.51,
     "awareness": {
       "level": "High",
-      "views": 30804822
+      "views": 30828328
     },
-    "reach": 1338,
+    "reach": 1336,
     "mentions": {
-      "total": 1472,
+      "total": 1497,
       "daily": [
         1,
         0,
@@ -426,15 +426,15 @@
         9,
         15,
         399,
-        144,
-        594,
-        251
+        140,
+        579,
+        295
       ]
     },
     "regions": [
       [
         "Andhra Telangana",
-        90
+        91
       ],
       [
         "Tamil Nadu",
@@ -457,15 +457,15 @@
       "where": [
         [
           "Andhra Telangana",
-          67
+          65
         ],
         [
           "Unknown",
-          26
+          28
         ],
         [
           "Tamil Nadu",
-          4
+          3
         ],
         [
           "International",
@@ -483,11 +483,11 @@
       "who": [
         [
           "General public",
-          66
+          67
         ],
         [
           "Media press",
-          21
+          20
         ],
         [
           "Fan page",
@@ -495,7 +495,7 @@
         ],
         [
           "Official studio",
-          5
+          4
         ],
         [
           "Verified celebrity influencer",
@@ -513,7 +513,7 @@
         ],
         [
           "News press coverage",
-          18
+          17
         ],
         [
           "Official promo",
@@ -521,7 +521,7 @@
         ],
         [
           "Trade box office update",
-          1
+          2
         ],
         [
           "Ticket merch marketplace",
@@ -535,7 +535,7 @@
         ],
         [
           "Acting / cast performance",
-          9
+          10
         ],
         [
           "Story",
@@ -547,11 +547,11 @@
         ],
         [
           "First half",
-          2
+          3
         ],
         [
           "VFX",
-          2
+          3
         ]
       ]
     },
@@ -571,7 +571,7 @@
       {
         "label": "Direction",
         "posts": 25,
-        "score": 78,
+        "score": 75,
         "mood": "positive"
       },
       {
@@ -588,8 +588,8 @@
       },
       {
         "label": "Music / songs",
-        "posts": 8,
-        "score": 89,
+        "posts": 7,
+        "score": 88,
         "mood": "positive"
       },
       {
@@ -613,8 +613,8 @@
       {
         "label": "Lead pair",
         "posts": 1,
-        "score": 65,
-        "mood": "neutral"
+        "score": 50,
+        "mood": "negative"
       }
     ]
   }

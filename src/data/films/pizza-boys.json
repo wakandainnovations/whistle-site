@@ -23,7 +23,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-03",
+  "syncedOn": "2026-12-04",
   "buzz": {
     "collected": 1745,
     "trackFrom": "2026-12-02",
@@ -37,13 +37,13 @@
       "end": "2026-12-02"
     },
     "sentiment": {
-      "positive": 42,
+      "positive": 28,
       "neutral": 0,
       "negative": 10
     },
     "phases": {
       "pre": {
-        "positive": 42,
+        "positive": 28,
         "neutral": 0,
         "negative": 10
       },
@@ -54,32 +54,32 @@
       }
     },
     "screened": {
-      "all": 227,
-      "promotional": 175,
+      "all": 149,
+      "promotional": 111,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 11.44,
+    "netSentiment": 7.47,
     "awareness": {
       "level": "Medium",
       "views": 4106345
     },
     "reach": 1,
     "mentions": {
-      "total": 226,
+      "total": 148,
       "daily": [
-        20,
-        20,
+        6,
+        5,
         1,
         0,
-        1,
-        7,
+        0,
+        2,
         0,
         0,
         0,
         0,
         0,
-        1,
+        0,
         0,
         0,
         0,
@@ -213,7 +213,7 @@
         3,
         7,
         59,
-        53,
+        11,
         2
       ]
     },
@@ -225,39 +225,39 @@
       [
         "Andhra Telangana",
         1
-      ],
-      [
-        "Hindi Belt North India",
-        1
       ]
     ],
     "audience": {
       "where": [
         [
           "Tamil Nadu",
-          69
+          54
         ],
         [
           "Unknown",
-          30
+          45
+        ],
+        [
+          "Andhra Telangana",
+          1
         ]
       ],
       "who": [
         [
           "General public",
-          82
+          73
         ],
         [
           "Official studio",
-          8
+          12
         ],
         [
           "Media press",
-          6
+          9
         ],
         [
           "Verified celebrity influencer",
-          3
+          5
         ],
         [
           "Fan page",
@@ -266,46 +266,50 @@
       ],
       "postType": [
         [
-          "Fan amplified promo",
-          42
+          "Organic opinion",
+          46
         ],
         [
-          "Organic opinion",
-          42
+          "Fan amplified promo",
+          30
         ],
         [
           "Official promo",
-          12
+          19
         ],
         [
           "News press coverage",
-          4
+          6
         ]
       ],
       "topics": [
         [
-          "General discussion",
-          51
-        ],
-        [
           "Music / songs",
-          36
+          34
         ],
         [
           "Acting / cast performance",
-          9
+          14
         ],
         [
           "Story",
-          3
+          4
+        ],
+        [
+          "Direction",
+          1
+        ],
+        [
+          "Lead pair",
+          1
         ]
       ]
     },
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 76,
-        "score": 85,
+        "posts": 50,
+        "score": 84,
         "mood": "positive"
       },
       {

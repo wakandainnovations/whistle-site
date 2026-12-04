@@ -24,7 +24,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-03",
+  "syncedOn": "2026-12-04",
   "buzz": {
     "collected": 825,
     "trackFrom": "2026-12-02",
@@ -55,19 +55,19 @@
       }
     },
     "screened": {
-      "all": 347,
-      "promotional": 255,
+      "all": 349,
+      "promotional": 257,
       "copies": 3,
       "irrelevant": 0
     },
-    "netSentiment": 8.33,
+    "netSentiment": 7.86,
     "awareness": {
       "level": "Medium",
-      "views": 2139694
+      "views": 2140140
     },
     "reach": 548,
     "mentions": {
-      "total": 337,
+      "total": 339,
       "daily": [
         1,
         0,
@@ -348,8 +348,8 @@
         6,
         8,
         103,
-        24,
-        3
+        25,
+        4
       ]
     },
     "regions": [
@@ -370,7 +370,7 @@
         ],
         [
           "Unknown",
-          21
+          22
         ],
         [
           "Tamil Nadu",
@@ -406,7 +406,7 @@
         ],
         [
           "Fan amplified promo",
-          41
+          40
         ],
         [
           "News press coverage",
