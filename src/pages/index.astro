@@ -9,7 +9,7 @@ import TierChip from '../components/TierChip.astro';
 import WatchChips from '../components/WatchChips.astro';
 import Sparkline from '../components/Sparkline.astro';
 import { SITE, LANGUAGES } from '../site.config';
-import { TIERS, headWhistle, whistlePhases, FEW_POSTS_SHORT, tierFor, scoreLabel, sentimentShares, releaseTimeline } from '../lib/score';
+import { TIERS, headWhistle, fewWhistle, whistlePhases, FEW_POSTS_SHORT, FEW_POSTS_TAG, tierFor, scoreLabel, sentimentShares, releaseTimeline } from '../lib/score';
 import { plain } from '../lib/plain';
 import { recentByScore, RECENT_DAYS, runLabel, mostTalked, inRace, scoreSolid, daysToRelease } from '../lib/now';
 
@@ -235,6 +235,7 @@ const whyLine = (f: Film) => {
             {talked.map((film, i) => {
               const d = film.data;
               const s = scoreOf(film);
+              const few = s < 0 ? fewWhistle(d.report, d.releaseDate) : null; // too few genuine posts for a listed Whistle
               const when = runLabel(film);
               return (
                 <li data-lang={d.language} hidden={i >= TALKED_SHOWN}>
@@ -248,6 +249,8 @@ const whyLine = (f: Film) => {
                     <span class="board-spark">{d.report && (() => { const t = releaseTimeline(d.report.mentions.daily, d.report.tracking.start, d.report.tracking.end, d.releaseDate); return <Sparkline values={t.values.slice(t.winStart, t.winEnd + 1)} mark={t.release === null ? null : t.release - t.winStart} />; })()}</span>
                     {s >= 0
                       ? <span class="board-score num" data-waves={tierFor(s).waves}>{s}%<small>Whistle</small></span>
+                      : few !== null
+                        ? <span class="board-score num few-score" data-waves={tierFor(few).waves} title={`${scoreLabel(few)} (${FEW_POSTS_TAG.toLowerCase()})`}>{few}%<small>Few posts</small></span>
                       : d.report
                         ? <span class="board-score few">{FEW_POSTS_SHORT}<small>for a Whistle</small></span>
                         : <span class="board-score num">Soon<small>Whistle</small></span>}
@@ -267,11 +270,12 @@ const whyLine = (f: Film) => {
             {showcase.map((film, i) => {
               const d = film.data;
               const s = scoreOf(film);
+              const few = s < 0 ? fewWhistle(d.report, d.releaseDate) : null;
               return (
                 <a class="still" href={`/films/${film.id}#trailer`} data-lang={d.language} hidden={i >= SHOWCASE_SHOWN}>
                   <img src={d.backdrop!} alt="" loading="lazy" />
                   <span class="still-shade"></span>
-                  <span class="still-chip">{s >= 0 ? <><b class="num">{s}%</b> Whistle</> : d.report ? 'Too few genuine posts yet' : 'Score coming soon'}</span>
+                  <span class:list={['still-chip', { 'few-score': few !== null }]}>{s >= 0 ? <><b class="num">{s}%</b> Whistle</> : few !== null ? <><b class="num">{few}%</b> Whistle · few posts</> : d.report ? 'Too few genuine posts yet' : 'Score coming soon'}</span>
                   <span class="still-body">
                     <span class="still-title">{d.title}</span>
                     <span class="still-play"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="var(--gold)" /><path d="M9.5 7.5v9l7-4.5z" fill="var(--gold-ink)" /></svg>Watch {d.trailer!.kind}</span>
@@ -455,6 +459,9 @@ const whyLine = (f: Film) => {
   .board-meta { font-size: 12.5px; color: var(--muted); }
   .board-score { font-family: var(--font-display); font-weight: 900; font-size: 26px; text-align: right; }
   .board-score[data-waves="3"], .board-score[data-waves="2"] { color: var(--gold-text); }
+  .board-score.few-score > small { color: var(--muted); }
+  .board-score.few-score { border: 1px dashed var(--muted); border-radius: 7px; padding: 2px 6px; }
+  .still-chip.few-score { outline: 1px dashed currentColor; outline-offset: 2px; }
   .board-score.few { font-size: 15px; line-height: 1.1; color: var(--muted); }
   .board-score small { display: block; font-family: var(--font-mono); font-weight: 500; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--faint); margin-top: 2px; }
   .reel { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }

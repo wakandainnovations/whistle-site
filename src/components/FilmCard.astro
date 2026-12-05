@@ -2,7 +2,7 @@
 import type { CollectionEntry } from 'astro:content';
 import Poster from './Poster.astro';
 import WatchChips from './WatchChips.astro';
-import { headWhistle, whistlePhases, whistleScore, totalPosts, tierFor, FEW_POSTS_SHORT, FEW_POSTS_TAG } from '../lib/score';
+import { headWhistle, fewWhistle, tierFor, FEW_POSTS_SHORT, FEW_POSTS_TAG } from '../lib/score';
 import { talkOf, scoreSolid } from '../lib/now';
 
 // showFew: a film below MIN_GENUINE_POSTS genuine posts shows the Whistle from the posts it has, marked
@@ -12,8 +12,7 @@ const { film, showFew = false } = Astro.props;
 const f = film.data;
 const r = f.report;
 const score = headWhistle(r, f.releaseDate); // the film page's headline score; null below MIN_GENUINE_POSTS genuine posts
-const head = r && score === null && showFew ? whistlePhases(r, f.releaseDate).head : null;
-const fewScore = head && head.kind === 'none' && totalPosts(head.sentiment) > 0 ? whistleScore(head.sentiment) : null;
+const fewScore = score === null && showFew ? fewWhistle(r, f.releaseDate) : null;
 const shown = score ?? fewScore;
 const searchText = `${f.title} ${f.aka.join(' ')} ${f.language} ${f.director ?? ''} ${f.cast.join(' ')} ${f.genres.join(' ')}`.toLowerCase();
 ---

@@ -213,3 +213,17 @@ export function releaseTimeline(daily: number[], start: string, end: string, rel
     release: releaseDate ? winStart + RELEASE_WINDOW_DAYS : null,
   };
 }
+
+/**
+ * The Whistle from the genuine posts a film has when they are fewer than MIN_GENUINE_POSTS (headWhistle is
+ * null then): the score its own page shows tagged FEW_POSTS_TAG. null when the film has a listed Whistle, or
+ * no genuine posts at all. Shown with a dashed outline wherever it appears.
+ */
+export function fewWhistle(
+  report: { sentiment: Sentiment; phases?: { pre: Sentiment; post: Sentiment } | null } | null | undefined,
+  releaseDate: string | null,
+): number | null {
+  if (!report) return null;
+  const head = whistlePhases(report, releaseDate).head;
+  return head.kind === 'none' && totalPosts(head.sentiment) > 0 ? whistleScore(head.sentiment) : null;
+}
