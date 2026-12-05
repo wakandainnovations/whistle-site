@@ -25,7 +25,10 @@
 //                                mention_daily_archive / mention_caption_archive / collected_post_archive (its
 //                                PostRetention). Every count above that comes from posts (Whistle %, daily
 //                                totals, sentiment totals, posts collected) adds those archived counts back, so a
-//                                film keeps its score and trend after its posts are gone.
+//                                film keeps its score and trend after its posts are gone. The panels below
+//                                (topics, regions, accounts, post types, aspects), reach and views add back
+//                                mention_breakdown_archive / mention_views_archive / mention_author_archive the
+//                                same way; if those can't be read, keepPanels() keeps the last values instead.
 //   Loudest day                  the busiest day in that same year of daily totals
 //   Pre-release / Current      the same screened counts, split at the release day (screenedCounts)
 //   Out of every 100 posts       the same screened counts
@@ -60,6 +63,8 @@ const AURA_DB = process.env.AURA_DB || 'aura'; // local Postgres holding `mentio
 const SIGNALS_SQL = path.join(ROOT, 'scripts/sql/mention-signals.sql');
 let signalsReady = false; // set once mention_signals is (re)created this run
 let archiveReady = false; // AuraDataCopierService's archive tables exist (it creates them on its first run)
+let breakdownReady = false; // ...and its breakdown / views / author archives (PostRetention since 2026-12-05)
+let awarenessById = null; // awarenessWithArchive(): id -> { views, level }, once per run
 const execFileP = promisify(execFile);
 
 const args = process.argv.slice(2);
@@ -318,6 +323,152 @@ async function archivedCounts(id, warnings) {
   }
 }
 
+// ---------- the breakdown panels, reach and views, with archived posts added back ----------
+// AuraService builds these from posts that are not deleted yet. AuraDataCopierService's PostRetention folds
+// every post it deletes into mention_breakdown_archive / mention_views_archive / mention_author_archive, and
+// these add them back, with the same rules as AuraService's MentionRepository queries.
+
+async function psqlRows(sql) {
+  const { stdout } = await execFileP('psql', ['-d', AURA_DB, '-v', 'ON_ERROR_STOP=1', '-AtF', '|', '-c', sql], { maxBuffer: 64 << 20 });
+  return stdout.split('\n').filter(Boolean).map((l) => l.split('|'));
+}
+
+/** The film's archived breakdown rows, { dimension: [{ category, sentiment, posts, scoreSum }] }; null if psql fails. */
+async function archivedBreakdowns(id, warnings) {
+  if (!breakdownReady || !Number.isInteger(id)) return {};
+  try {
+    const out = {};
+    for (const [dimension, category, sentiment, posts, scoreSum] of await psqlRows(
+      `SELECT dimension, category, sentiment, posts, score_sum FROM mention_breakdown_archive WHERE entity_id = ${id}`)) {
+      (out[dimension] ??= []).push({ category, sentiment, posts: Number(posts), scoreSum: Number(scoreSum) });
+    }
+    return out;
+  } catch (e) {
+    warnings.push(`archived breakdowns: ${e.message.split('\n')[0]}`);
+    return null;
+  }
+}
+
+/**
+ * Adds archived counts to one of AuraService's count lists (audience-pulse regions, author types, content
+ * intents) and works the shares out again. `items` are AuraService's rows, `key` their category field and
+ * `countKey` their count field. Left alone (null) when AuraService didn't answer: archive-only counts would
+ * look complete while missing every live post.
+ */
+function addArchived(items, key, countKey, archivedRows) {
+  if (!Array.isArray(items)) return items;
+  if (!archivedRows?.length) return items;
+  const counts = new Map(items.map((i) => [i[key], Number(i[countKey]) || 0]));
+  for (const r of archivedRows) counts.set(r.category, (counts.get(r.category) ?? 0) + r.posts);
+  const total = [...counts.values()].reduce((s, n) => s + n, 0);
+  return [...counts.entries()].sort((a, b) => b[1] - a[1])
+    .map(([k, n]) => ({ [key]: k, [countKey]: n, sharePct: total > 0 ? (n / total) * 100 : 0 }));
+}
+
+/** The film's live posts per review aspect and sentiment (for the majority sentiment), "ASPECT" -> { SENTIMENT: n }. */
+async function liveAspectSentiments(id) {
+  const out = new Map();
+  for (const [category, sentiment, n] of await psqlRows(
+    `SELECT m.review_aspect_category, coalesce(m.sentiment, ''), count(*) FROM mentions m
+     JOIN mention_entities me ON me.mention_id = m.id
+     WHERE me.managed_entity_id = ${id} AND m.review_aspect_category IS NOT NULL GROUP BY 1, 2`)) {
+    out.set(category, { ...(out.get(category) ?? {}), [sentiment]: Number(n) });
+  }
+  return out;
+}
+
+/**
+ * review-aspect-breakdown with archived posts added: posts, average sentiment score, share, and the majority
+ * sentiment (MODE() over every post, ties going to the first sentiment alphabetically, as Postgres does).
+ */
+async function aspectsWithArchive(id, breakdown, archivedRows, warnings) {
+  if (!breakdown || !archivedRows?.length) return breakdown;
+  try {
+    const live = await liveAspectSentiments(id);
+    const byCat = new Map();
+    for (const a of breakdown.aspects ?? []) {
+      byCat.set(a.category.toUpperCase(), { posts: a.totalPosts, scoreSum: (a.averageSentimentScore ?? 0) * a.totalPosts, moods: { ...(live.get(a.category.toUpperCase()) ?? {}) } });
+    }
+    for (const r of archivedRows) {
+      const c = byCat.get(r.category) ?? { posts: 0, scoreSum: 0, moods: {} };
+      c.posts += r.posts;
+      c.scoreSum += r.scoreSum;
+      if (r.sentiment) c.moods[r.sentiment] = (c.moods[r.sentiment] ?? 0) + r.posts;
+      byCat.set(r.category, c);
+    }
+    const total = [...byCat.values()].reduce((s, c) => s + c.posts, 0);
+    const aspects = [...byCat.entries()].map(([cat, c]) => {
+      const moods = Object.entries(c.moods).filter(([, n]) => n > 0).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+      return {
+        category: cat.toLowerCase(),
+        totalPosts: c.posts,
+        averageSentimentScore: c.posts > 0 ? c.scoreSum / c.posts : null,
+        sharePct: total > 0 ? (c.posts / total) * 100 : 0,
+        majoritySentiment: moods[0]?.[0]?.toLowerCase() ?? null,
+      };
+    }).sort((a, b) => b.totalPosts - a.totalPosts);
+    return { ...breakdown, aspects, totalClassifiedPosts: total };
+  } catch (e) {
+    warnings.push(`aspects with archive: ${e.message.split('\n')[0]}`);
+    return breakdown;
+  }
+}
+
+const RAW = [['X', 'x_posts'], ['YOUTUBE', 'youtube_comments'], ['REDDIT', 'reddit_posts'], ['INSTAGRAM', 'instagram_posts']];
+
+/** reach-direct (different people who posted, matched by entity_keywords) over live and archived posts; null if psql fails. */
+async function reachWithArchive(id, warnings) {
+  if (!breakdownReady || !Number.isInteger(id)) return null;
+  const live = RAW.map(([, t]) => `SELECT r.author FROM ${t} r JOIN entity_keywords ek ON lower(r.keyword) = lower(ek.keyword)
+    WHERE ek.entity_id = ${id} AND r.author_type IS DISTINCT FROM 'irrelevant'`).join(' UNION ALL ');
+  try {
+    const [[n]] = await psqlRows(`SELECT count(DISTINCT author) FROM (${live}
+      UNION ALL SELECT author FROM mention_author_archive WHERE entity_id = ${id}) a`);
+    return Number(n);
+  } catch (e) {
+    warnings.push(`reach with archive: ${e.message.split('\n')[0]}`);
+    return null;
+  }
+}
+
+/**
+ * AuraService's awareness for every movie at once, over live and archived posts: total views
+ * (findTotalViewsForEntities: X views, Instagram views or likes + comments, the biggest size of each subreddit,
+ * the views of each YouTube video commented on) and the level, ranked among the same owner's movies (every
+ * movie when it has no owner) by min-max rank: High from 2/3, Medium from 1/3. Map id -> { views, level };
+ * null if psql fails.
+ */
+async function awarenessWithArchive() {
+  if (!breakdownReady) return null;
+  const joined = (platform, table) => `FROM ${table} r JOIN mentions m ON m.post_id = r.id AND m.platform = '${platform}'
+    JOIN mention_entities me ON me.mention_id = m.id WHERE r.author_type IS DISTINCT FROM 'irrelevant'`;
+  const sql = `WITH v AS (
+      SELECT me.managed_entity_id AS e, coalesce(r.views_count, 0)::bigint AS views ${joined('X', 'x_posts')}
+      UNION ALL SELECT me.managed_entity_id, COALESCE(NULLIF(r.views, 0), COALESCE(r.like_count, 0) + COALESCE(r.comments_count, 0)) ${joined('INSTAGRAM', 'instagram_posts')}
+      UNION ALL SELECT entity_id, views FROM mention_views_archive WHERE platform IN ('X', 'INSTAGRAM')
+      UNION ALL SELECT e, max(subs) FROM (
+        SELECT me.managed_entity_id AS e, coalesce(r.community_name, '') AS k, r.subreddit_subscribers AS subs ${joined('REDDIT', 'reddit_posts')}
+        UNION ALL SELECT entity_id, source_key, views FROM mention_views_archive WHERE platform = 'REDDIT') s GROUP BY e, k
+      UNION ALL SELECT ev.e, yv.view_count FROM (
+        SELECT me.managed_entity_id AS e, r.video_id ${joined('YOUTUBE', 'youtube_comments')}
+        UNION SELECT entity_id, source_key FROM mention_views_archive WHERE platform = 'YOUTUBE') ev
+        JOIN (SELECT video_id, max(view_count) AS view_count FROM youtube_videos GROUP BY video_id) yv ON yv.video_id = ev.video_id)
+    SELECT me.id, coalesce(me.owner_id::text, ''), coalesce((SELECT sum(views) FROM v WHERE v.e = me.id), 0)
+    FROM managed_entities me WHERE me.type = 'MOVIE'`;
+  const rows = (await psqlRows(sql)).map(([id, owner, views]) => ({ id: Number(id), owner, views: Number(views) }));
+  const out = new Map();
+  for (const r of rows) {
+    const set = r.owner ? rows.filter((x) => x.owner === r.owner) : rows;
+    let level = 'Medium';
+    if (set.length >= 2) {
+      const position = set.filter((x) => x.views < r.views).length / (set.length - 1);
+      level = position >= 2 / 3 ? 'High' : position >= 1 / 3 ? 'Medium' : 'Low';
+    }
+    out.set(r.id, { views: r.views, level });
+  }
+  return out;
+}
+
 /** One total per day, trimmed to the days that had any talk. */
 function dailyMentions(items) {
   const byDay = new Map();
@@ -394,6 +545,36 @@ const authorTypes = (b) =>
     .map((a) => [sentenceCase(a.authorType), pct(a.sharePct)])
     .filter(([, v]) => v > 0);
 
+/**
+ * Safety net for the panels that are built from posts: once AuraDataCopierService deletes a film's old posts,
+ * AuraService (and, if it can't be read, the archive) can answer with less than the film file already shows.
+ * A list that comes back empty keeps the last one, and reach or views that come back smaller keep the
+ * last number, so a page never goes blank because its posts were deleted. `complete` names the panels that
+ * were built from AuraService plus the archive, which are whole and used as they are. Changes `report` in place.
+ */
+function keepPanels(report, old, warnings, complete = {}) {
+  if (!old) return;
+  const kept = [];
+  const list = (fresh, prev, name) => {
+    if (complete[name.replace('audience.', '')]) return fresh;
+    if (Array.isArray(fresh) && fresh.length === 0 && Array.isArray(prev) && prev.length > 0) { kept.push(name); return prev; }
+    return fresh;
+  };
+  report.regions = list(report.regions, old.regions, 'regions');
+  for (const k of ['where', 'who', 'postType', 'topics']) {
+    report.audience[k] = list(report.audience[k], old.audience?.[k], `audience.${k}`);
+  }
+  report.aspects = list(report.aspects, old.aspects, 'aspects');
+  if ((old.reach ?? 0) > report.reach && !report.reachFromArchive) { report.reach = old.reach; kept.push('reach'); }
+  if ((old.awareness?.views ?? 0) > report.awareness.views && !report.awareness.fromArchive) {
+    report.awareness = { ...old.awareness };
+    kept.push('awareness');
+  }
+  delete report.reachFromArchive;
+  delete report.awareness.fromArchive;
+  if (kept.length) warnings.push(`kept last ${kept.join(', ')} (fewer posts left than before)`);
+}
+
 async function savePoster(id, slug, warnings) {
   try {
     const res = await request(`/entities/movie/${id}/image`, { raw: true });
@@ -428,7 +609,7 @@ async function syncFilm({ movie, slug, stats, release }) {
   const releaseEnd = knownRelease ? addDays(knownRelease, AFTER_RELEASE_DAYS) : null;
   const end = releaseEnd && releaseEnd < today ? releaseEnd : today, start = addDays(end, -(LOOKBACK_DAYS - 1));
 
-  const [detail, platform, awareness, reach, overTime, aspects, pulse, intentB, authorB, poster, archived] = await Promise.all([
+  const [detail, platform, awarenessAura, reachAura, overTime, aspectsAura, pulseAura, intentAura, authorAura, poster, archived, brk, reachArch] = await Promise.all([
     optional('details', `/entities/movie/${id}`, warnings),
     optional('sentiment', `/dashboard/${id}/platform-mentions`, warnings),
     optional('awareness', `/dashboard/${id}/awareness`, warnings),
@@ -440,7 +621,19 @@ async function syncFilm({ movie, slug, stats, release }) {
     optional('author types', `/dashboard/${id}/author-type-breakdown`, warnings),
     savePoster(id, slug, warnings),
     archivedCounts(id, warnings),
+    archivedBreakdowns(id, warnings),
+    reachWithArchive(id, warnings),
   ]);
+
+  // AuraService's panels only see posts not deleted yet: the archived ones are added back. If the archive
+  // can't be read (brk null), AuraService's answers are used as they are and keepPanels() keeps what it lost.
+  const pulse = pulseAura && { ...pulseAura, regions: addArchived(pulseAura.regions, 'region', 'mentionCount', brk?.region) };
+  const authorB = authorAura && { ...authorAura, authorTypes: addArchived(authorAura.authorTypes, 'authorType', 'count', brk?.author_type) };
+  const intentB = intentAura && { ...intentAura, intents: addArchived(intentAura.intents, 'contentIntent', 'count', brk?.content_intent) };
+  const aspects = await aspectsWithArchive(id, aspectsAura, brk?.review_aspect, warnings);
+  const reach = reachArch !== null ? { uniqueUsers: reachArch, fromArchive: true } : reachAura;
+  const archAwareness = awarenessById?.get(id);
+  const awareness = archAwareness ? { totalViews: archAwareness.views, awarenessLevel: archAwareness.level, fromArchive: true } : awarenessAura;
 
   const m = { ...movie, ...(detail ?? {}) };
   const releaseDate = m.releaseDate ?? existing?.releaseDate ?? null;
@@ -484,13 +677,20 @@ async function syncFilm({ movie, slug, stats, release }) {
       // { all, promotional, copies, irrelevant }: posts read and how many were left out; null without screened counts
       screened: counted?.screened ?? null,
       netSentiment: net,
-      awareness: { level: awareness?.awarenessLevel ?? 'Unknown', views: awareness?.totalViews ?? 0 },
+      awareness: { level: awareness?.awarenessLevel ?? 'Unknown', views: awareness?.totalViews ?? 0, fromArchive: !!awareness?.fromArchive },
       reach: reach?.uniqueUsers ?? 0,
+      reachFromArchive: !!reach?.fromArchive,
       mentions: { total: tracking.daily.reduce((s, v) => s + v, 0), daily: tracking.daily },
       regions: top,
       audience: { where, who: authorTypes(authorB), postType: intents(intentB), topics: topics(aspects) },
       aspects: aspectMoods(aspects),
     };
+    // with the archive read, an empty panel is really empty (e.g. only "unknown" regions): nothing is kept then
+    const fresh = breakdownReady && brk !== null;
+    keepPanels(report, existing?.report, warnings, {
+      regions: fresh && !!pulseAura, where: fresh && !!pulseAura, who: fresh && !!authorAura,
+      postType: fresh && !!intentAura, topics: fresh && !!aspectsAura, aspects: fresh && !!aspectsAura,
+    });
   }
 
   // Real platforms someone checked by hand win over the placeholder
@@ -567,8 +767,18 @@ async function main() {
     const { stdout } = await execFileP('psql', ['-d', AURA_DB, '-Atc',
       "SELECT to_regclass('mention_daily_archive') IS NOT NULL AND to_regclass('mention_caption_archive') IS NOT NULL AND to_regclass('collected_post_archive') IS NOT NULL"]);
     archiveReady = stdout.trim() === 't';
+    breakdownReady = archiveReady && (await psqlRows(
+      "SELECT to_regclass('mention_breakdown_archive') IS NOT NULL AND to_regclass('mention_views_archive') IS NOT NULL AND to_regclass('mention_author_archive') IS NOT NULL"))[0]?.[0] === 't';
+    // only once the posts purged before PostRetention archived breakdowns are filled in (BreakdownBackfill):
+    // until then reach and views worked out here would be missing them
+    breakdownReady = breakdownReady && (await psqlRows("SELECT count(*) FROM archive_meta WHERE key = 'breakdowns_backfilled'"))[0]?.[0] === '1';
   } catch (e) {
     console.log(`  ! archive tables: ${e.message.split('\n')[0]}`);
+  }
+  try {
+    awarenessById = await awarenessWithArchive();
+  } catch (e) {
+    console.log(`  ! views with archive: ${e.message.split('\n')[0]} (AuraService's awareness this run)`);
   }
   await mkdir(POSTERS_DIR, { recursive: true });
 
