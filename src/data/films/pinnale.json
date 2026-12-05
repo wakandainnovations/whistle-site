@@ -26,7 +26,7 @@
   "watchPlaceholder": false,
   "syncedOn": "2026-12-05",
   "buzz": {
-    "collected": 918,
+    "collected": 935,
     "trackFrom": "2026-12-01",
     "trackUntil": "2026-12-05",
     "popularity": 0.6673
@@ -63,9 +63,9 @@
     "netSentiment": 0.33,
     "awareness": {
       "level": "Medium",
-      "views": 4202082
+      "views": 9040578
     },
-    "reach": 12,
+    "reach": 13,
     "mentions": {
       "total": 157,
       "daily": [
@@ -436,107 +436,105 @@
     "regions": [
       [
         "Kerala",
-        94
+        61
       ],
       [
         "Tamil Nadu",
-        6
+        39
       ]
     ],
     "audience": {
       "where": [
         [
           "Kerala",
-          84
+          55
+        ],
+        [
+          "Tamil Nadu",
+          35
         ],
         [
           "Unknown",
           10
-        ],
-        [
-          "Tamil Nadu",
-          6
         ]
       ],
       "who": [
         [
-          "Media press",
-          44
+          "General public",
+          80
         ],
         [
-          "General public",
-          36
+          "Media press",
+          12
         ],
         [
           "Fan page",
-          14
+          5
+        ],
+        [
+          "Official studio",
+          1
         ],
         [
           "Verified celebrity influencer",
-          4
-        ],
-        [
-          "Official celebrity influencer",
           1
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          28
-        ],
-        [
-          "Official promo",
-          26
+          76
         ],
         [
           "Fan amplified promo",
-          24
+          9
+        ],
+        [
+          "Official promo",
+          8
         ],
         [
           "News press coverage",
-          22
+          7
         ]
       ],
       "topics": [
         [
           "General discussion",
-          70
+          80
         ],
         [
           "Music / songs",
-          16
+          12
         ],
         [
           "Acting / cast performance",
-          10
-        ],
-        [
-          "Lead pair",
-          1
+          5
         ],
         [
           "Story",
-          1
-        ],
-        [
-          "VFX",
-          1
+          2
         ]
       ]
     },
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 11,
-        "score": 84,
+        "posts": 35,
+        "score": 74,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 7,
-        "score": 66,
+        "posts": 14,
+        "score": 67,
         "mood": "neutral"
+      },
+      {
+        "label": "Story",
+        "posts": 5,
+        "score": 35,
+        "mood": "negative"
       },
       {
         "label": "Lead pair",
@@ -545,16 +543,22 @@
         "mood": "positive"
       },
       {
-        "label": "Story",
-        "posts": 1,
-        "score": 50,
-        "mood": "negative"
-      },
-      {
         "label": "VFX",
         "posts": 1,
         "score": 60,
         "mood": "neutral"
+      },
+      {
+        "label": "Screenplay",
+        "posts": 1,
+        "score": 96,
+        "mood": "positive"
+      },
+      {
+        "label": "Direction",
+        "posts": 1,
+        "score": 24,
+        "mood": "negative"
       }
     ]
   }

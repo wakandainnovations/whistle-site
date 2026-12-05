@@ -63,9 +63,9 @@
     "netSentiment": 0.86,
     "awareness": {
       "level": "High",
-      "views": 174258394
+      "views": 362628174
     },
-    "reach": 223,
+    "reach": 304,
     "mentions": {
       "total": 86,
       "daily": [
@@ -150,7 +150,7 @@
         ],
         [
           "Unknown",
-          23
+          22
         ],
         [
           "Karnataka",
@@ -164,11 +164,11 @@
       "who": [
         [
           "General public",
-          59
+          60
         ],
         [
           "Official studio",
-          25
+          23
         ],
         [
           "Media press",
@@ -176,7 +176,7 @@
         ],
         [
           "Fan page",
-          4
+          3
         ],
         [
           "Verified celebrity influencer",
@@ -186,19 +186,19 @@
       "postType": [
         [
           "Fan amplified promo",
-          36
+          35
         ],
         [
           "Official promo",
-          36
+          34
         ],
         [
           "Organic opinion",
-          25
+          28
         ],
         [
           "News press coverage",
-          4
+          3
         ]
       ],
       "topics": [
@@ -208,7 +208,7 @@
         ],
         [
           "Story",
-          7
+          8
         ],
         [
           "Acting / cast performance",
@@ -227,8 +227,8 @@
     "aspects": [
       {
         "label": "Story",
-        "posts": 6,
-        "score": 78,
+        "posts": 7,
+        "score": 80,
         "mood": "positive"
       },
       {

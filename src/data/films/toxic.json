@@ -64,10 +64,10 @@
     },
     "netSentiment": 0.5,
     "awareness": {
-      "level": "Low",
-      "views": 0
+      "level": "High",
+      "views": 40008
     },
-    "reach": 0,
+    "reach": 1265,
     "mentions": {
       "total": 4,
       "daily": [
@@ -89,12 +89,45 @@
         1
       ]
     },
-    "regions": [],
+    "regions": [
+      [
+        "Hindi Belt North India",
+        100
+      ]
+    ],
     "audience": {
-      "where": [],
-      "who": [],
-      "postType": [],
-      "topics": []
+      "where": [
+        [
+          "Unknown",
+          75
+        ],
+        [
+          "Hindi Belt North India",
+          25
+        ]
+      ],
+      "who": [
+        [
+          "General public",
+          100
+        ]
+      ],
+      "postType": [
+        [
+          "Organic opinion",
+          75
+        ],
+        [
+          "News press coverage",
+          25
+        ]
+      ],
+      "topics": [
+        [
+          "General discussion",
+          100
+        ]
+      ]
     },
     "aspects": []
   }

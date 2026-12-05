@@ -62,10 +62,10 @@
     },
     "netSentiment": null,
     "awareness": {
-      "level": "Low",
-      "views": 0
+      "level": "High",
+      "views": 6098
     },
-    "reach": 0,
+    "reach": 156,
     "mentions": {
       "total": 16,
       "daily": [
@@ -79,13 +79,73 @@
         3
       ]
     },
-    "regions": [],
+    "regions": [
+      [
+        "Tamil Nadu",
+        100
+      ]
+    ],
     "audience": {
-      "where": [],
-      "who": [],
-      "postType": [],
-      "topics": []
+      "where": [
+        [
+          "Tamil Nadu",
+          92
+        ],
+        [
+          "Unknown",
+          8
+        ]
+      ],
+      "who": [
+        [
+          "Media press",
+          44
+        ],
+        [
+          "Fan page",
+          38
+        ],
+        [
+          "Official studio",
+          13
+        ],
+        [
+          "General public",
+          6
+        ]
+      ],
+      "postType": [
+        [
+          "Fan amplified promo",
+          44
+        ],
+        [
+          "Official promo",
+          31
+        ],
+        [
+          "News press coverage",
+          25
+        ]
+      ],
+      "topics": [
+        [
+          "General discussion",
+          94
+        ],
+        [
+          "Story",
+          6
+        ]
+      ]
     },
-    "aspects": []
+    "aspects": [
+      {
+        "label": "Story",
+        "posts": 1,
+        "score": 88,
+        "mood": "positive"
+      }
+    ]
   }
 }

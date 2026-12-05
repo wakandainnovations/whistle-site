@@ -65,10 +65,10 @@
     },
     "netSentiment": null,
     "awareness": {
-      "level": "Low",
-      "views": 0
+      "level": "Medium",
+      "views": 895499
     },
-    "reach": 0,
+    "reach": 2071,
     "mentions": {
       "total": 1968,
       "daily": [
@@ -80,13 +80,167 @@
         152
       ]
     },
-    "regions": [],
+    "regions": [
+      [
+        "Tamil Nadu",
+        92
+      ],
+      [
+        "International",
+        6
+      ],
+      [
+        "Hindi Belt North India",
+        1
+      ],
+      [
+        "Kerala",
+        1
+      ]
+    ],
     "audience": {
-      "where": [],
-      "who": [],
-      "postType": [],
-      "topics": []
+      "where": [
+        [
+          "Unknown",
+          74
+        ],
+        [
+          "Tamil Nadu",
+          24
+        ],
+        [
+          "International",
+          2
+        ]
+      ],
+      "who": [
+        [
+          "General public",
+          72
+        ],
+        [
+          "Media press",
+          12
+        ],
+        [
+          "Official studio",
+          11
+        ],
+        [
+          "Fan page",
+          4
+        ],
+        [
+          "Verified celebrity influencer",
+          1
+        ]
+      ],
+      "postType": [
+        [
+          "Fan amplified promo",
+          64
+        ],
+        [
+          "Official promo",
+          19
+        ],
+        [
+          "Organic opinion",
+          14
+        ],
+        [
+          "News press coverage",
+          3
+        ]
+      ],
+      "topics": [
+        [
+          "General discussion",
+          79
+        ],
+        [
+          "Acting / cast performance",
+          7
+        ],
+        [
+          "Story",
+          6
+        ],
+        [
+          "Direction",
+          5
+        ],
+        [
+          "Screenplay",
+          1
+        ],
+        [
+          "Lead pair",
+          1
+        ]
+      ]
     },
-    "aspects": []
+    "aspects": [
+      {
+        "label": "Acting / cast performance",
+        "posts": 144,
+        "score": 83,
+        "mood": "positive"
+      },
+      {
+        "label": "Story",
+        "posts": 126,
+        "score": 86,
+        "mood": "positive"
+      },
+      {
+        "label": "Direction",
+        "posts": 95,
+        "score": 88,
+        "mood": "positive"
+      },
+      {
+        "label": "Screenplay",
+        "posts": 17,
+        "score": 83,
+        "mood": "positive"
+      },
+      {
+        "label": "Lead pair",
+        "posts": 10,
+        "score": 89,
+        "mood": "positive"
+      },
+      {
+        "label": "First half",
+        "posts": 8,
+        "score": 90,
+        "mood": "positive"
+      },
+      {
+        "label": "Music / songs",
+        "posts": 7,
+        "score": 83,
+        "mood": "positive"
+      },
+      {
+        "label": "Climax",
+        "posts": 4,
+        "score": 87,
+        "mood": "positive"
+      },
+      {
+        "label": "Runtime",
+        "posts": 2,
+        "score": 68,
+        "mood": "neutral"
+      },
+      {
+        "label": "Second half",
+        "posts": 2,
+        "score": 65,
+        "mood": "neutral"
+      }
+    ]
   }
 }

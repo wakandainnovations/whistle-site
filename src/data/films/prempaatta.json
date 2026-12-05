@@ -63,9 +63,9 @@
     "netSentiment": 2.1,
     "awareness": {
       "level": "Medium",
-      "views": 9784991
+      "views": 12358589
     },
-    "reach": 804,
+    "reach": 836,
     "mentions": {
       "total": 745,
       "daily": [
@@ -334,11 +334,11 @@
       "where": [
         [
           "Kerala",
-          84
+          80
         ],
         [
           "Unknown",
-          15
+          19
         ],
         [
           "Tamil Nadu",
@@ -348,19 +348,19 @@
       "who": [
         [
           "General public",
-          61
+          59
         ],
         [
           "Fan page",
-          22
+          21
         ],
         [
           "Media press",
-          11
+          12
         ],
         [
           "Official studio",
-          6
+          7
         ],
         [
           "Verified celebrity influencer",
@@ -370,29 +370,29 @@
       "postType": [
         [
           "Organic opinion",
-          51
+          47
         ],
         [
           "Fan amplified promo",
-          31
-        ],
-        [
-          "News press coverage",
-          10
+          32
         ],
         [
           "Official promo",
-          8
+          11
+        ],
+        [
+          "News press coverage",
+          9
         ]
       ],
       "topics": [
         [
           "General discussion",
-          66
+          68
         ],
         [
           "Music / songs",
-          12
+          11
         ],
         [
           "Acting / cast performance",
@@ -400,7 +400,7 @@
         ],
         [
           "Story",
-          8
+          7
         ],
         [
           "Climax",
@@ -421,13 +421,13 @@
       },
       {
         "label": "Acting / cast performance",
-        "posts": 60,
-        "score": 77,
+        "posts": 72,
+        "score": 78,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 52,
+        "posts": 54,
         "score": 76,
         "mood": "positive"
       },

@@ -63,10 +63,10 @@
     },
     "netSentiment": null,
     "awareness": {
-      "level": "Low",
-      "views": 0
+      "level": "High",
+      "views": 83535
     },
-    "reach": 0,
+    "reach": 375,
     "mentions": {
       "total": 82,
       "daily": [
@@ -81,13 +81,113 @@
         2
       ]
     },
-    "regions": [],
+    "regions": [
+      [
+        "Tamil Nadu",
+        100
+      ]
+    ],
     "audience": {
-      "where": [],
-      "who": [],
-      "postType": [],
-      "topics": []
+      "where": [
+        [
+          "Unknown",
+          75
+        ],
+        [
+          "Tamil Nadu",
+          25
+        ]
+      ],
+      "who": [
+        [
+          "General public",
+          56
+        ],
+        [
+          "Media press",
+          32
+        ],
+        [
+          "Fan page",
+          6
+        ],
+        [
+          "Official studio",
+          5
+        ],
+        [
+          "Verified celebrity influencer",
+          1
+        ]
+      ],
+      "postType": [
+        [
+          "Fan amplified promo",
+          63
+        ],
+        [
+          "News press coverage",
+          21
+        ],
+        [
+          "Official promo",
+          16
+        ]
+      ],
+      "topics": [
+        [
+          "Music / songs",
+          57
+        ],
+        [
+          "Acting / cast performance",
+          5
+        ],
+        [
+          "Direction",
+          1
+        ],
+        [
+          "Story",
+          1
+        ],
+        [
+          "Screenplay",
+          1
+        ]
+      ]
     },
-    "aspects": []
+    "aspects": [
+      {
+        "label": "Music / songs",
+        "posts": 47,
+        "score": 70,
+        "mood": "neutral"
+      },
+      {
+        "label": "Acting / cast performance",
+        "posts": 4,
+        "score": 74,
+        "mood": "neutral"
+      },
+      {
+        "label": "Direction",
+        "posts": 1,
+        "score": 82,
+        "mood": "positive"
+      },
+      {
+        "label": "Story",
+        "posts": 1,
+        "score": 70,
+        "mood": "neutral"
+      },
+      {
+        "label": "Screenplay",
+        "posts": 1,
+        "score": 88,
+        "mood": "positive"
+      }
+    ]
   }
 }

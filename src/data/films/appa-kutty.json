@@ -64,9 +64,9 @@
     "netSentiment": 2.88,
     "awareness": {
       "level": "High",
-      "views": 28767924
+      "views": 28862391
     },
-    "reach": 629,
+    "reach": 636,
     "mentions": {
       "total": 1654,
       "daily": [
@@ -238,7 +238,7 @@
       "who": [
         [
           "General public",
-          47
+          48
         ],
         [
           "Media press",
@@ -315,7 +315,7 @@
       },
       {
         "label": "Acting / cast performance",
-        "posts": 87,
+        "posts": 88,
         "score": 80,
         "mood": "positive"
       },

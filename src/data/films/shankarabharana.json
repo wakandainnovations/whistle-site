@@ -62,10 +62,10 @@
     },
     "netSentiment": 2.37,
     "awareness": {
-      "level": "Medium",
-      "views": 8996669
+      "level": "High",
+      "views": 19782260
     },
-    "reach": 597,
+    "reach": 1253,
     "mentions": {
       "total": 640,
       "daily": [
@@ -355,11 +355,11 @@
     "regions": [
       [
         "Karnataka",
-        96
+        94
       ],
       [
         "Andhra Telangana",
-        2
+        4
       ],
       [
         "Hindi Belt North India",
@@ -370,7 +370,7 @@
       "where": [
         [
           "Karnataka",
-          77
+          76
         ],
         [
           "Unknown",
@@ -378,7 +378,7 @@
         ],
         [
           "Andhra Telangana",
-          2
+          3
         ],
         [
           "Hindi Belt North India",
@@ -396,7 +396,7 @@
         ],
         [
           "Fan page",
-          4
+          5
         ],
         [
           "Official studio",
@@ -410,11 +410,11 @@
       "postType": [
         [
           "Organic opinion",
-          58
+          57
         ],
         [
           "Fan amplified promo",
-          16
+          18
         ],
         [
           "News press coverage",
@@ -422,13 +422,13 @@
         ],
         [
           "Official promo",
-          9
+          10
         ]
       ],
       "topics": [
         [
           "General discussion",
-          81
+          80
         ],
         [
           "Acting / cast performance",
@@ -444,7 +444,7 @@
         ],
         [
           "Music / songs",
-          1
+          2
         ],
         [
           "VFX",
@@ -455,26 +455,26 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 37,
-        "score": 76,
+        "posts": 40,
+        "score": 75,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 22,
-        "score": 73,
+        "posts": 25,
+        "score": 74,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 14,
-        "score": 76,
+        "posts": 15,
+        "score": 77,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 9,
-        "score": 72,
+        "posts": 14,
+        "score": 69,
         "mood": "positive"
       },
       {
@@ -484,16 +484,22 @@
         "mood": "neutral"
       },
       {
+        "label": "Screenplay",
+        "posts": 8,
+        "score": 62,
+        "mood": "positive"
+      },
+      {
         "label": "First half",
         "posts": 7,
         "score": 68,
         "mood": "positive"
       },
       {
-        "label": "Screenplay",
-        "posts": 7,
-        "score": 70,
-        "mood": "positive"
+        "label": "Lead pair",
+        "posts": 5,
+        "score": 61,
+        "mood": "negative"
       },
       {
         "label": "Second half",
@@ -503,12 +509,6 @@
       },
       {
         "label": "Climax",
-        "posts": 3,
-        "score": 84,
-        "mood": "positive"
-      },
-      {
-        "label": "Lead pair",
         "posts": 3,
         "score": 84,
         "mood": "positive"

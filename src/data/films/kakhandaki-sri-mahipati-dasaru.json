@@ -63,9 +63,9 @@
     "netSentiment": 2.75,
     "awareness": {
       "level": "Medium",
-      "views": 15009
+      "views": 68899
     },
-    "reach": 28,
+    "reach": 126,
     "mentions": {
       "total": 29,
       "daily": [
@@ -433,42 +433,54 @@
       "who": [
         [
           "General public",
-          100
+          53
+        ],
+        [
+          "Media press",
+          47
         ]
       ],
       "postType": [
         [
+          "News press coverage",
+          47
+        ],
+        [
           "Organic opinion",
-          70
+          40
         ],
         [
           "Fan amplified promo",
-          30
+          13
         ]
       ],
       "topics": [
         [
+          "General discussion",
+          73
+        ],
+        [
           "Music / songs",
-          40
+          17
         ],
         [
           "Story",
-          20
+          10
         ]
       ]
     },
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 4,
-        "score": 91,
+        "posts": 5,
+        "score": 85,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 2,
-        "score": 62,
-        "mood": "negative"
+        "posts": 3,
+        "score": 73,
+        "mood": "positive"
       }
     ]
   }

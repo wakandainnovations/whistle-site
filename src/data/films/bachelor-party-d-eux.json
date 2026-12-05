@@ -64,9 +64,9 @@
     "netSentiment": 0.48,
     "awareness": {
       "level": "High",
-      "views": 30186112
+      "views": 31346424
     },
-    "reach": 2461,
+    "reach": 2537,
     "mentions": {
       "total": 2485,
       "daily": [
@@ -118,8 +118,8 @@
         0,
         2,
         20,
-        3,
-        4,
+        2,
+        5,
         0,
         2,
         3,
@@ -202,7 +202,7 @@
         ],
         [
           "Fan amplified promo",
-          10
+          11
         ],
         [
           "Official promo",
@@ -247,31 +247,31 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 329,
+        "posts": 339,
         "score": 53,
         "mood": "negative"
       },
       {
         "label": "Direction",
-        "posts": 170,
+        "posts": 171,
         "score": 55,
         "mood": "negative"
       },
       {
         "label": "Music / songs",
-        "posts": 127,
+        "posts": 128,
         "score": 48,
         "mood": "negative"
       },
       {
         "label": "Story",
-        "posts": 90,
+        "posts": 93,
         "score": 51,
         "mood": "negative"
       },
       {
         "label": "Screenplay",
-        "posts": 38,
+        "posts": 39,
         "score": 47,
         "mood": "negative"
       },

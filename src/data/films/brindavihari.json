@@ -63,9 +63,9 @@
     "netSentiment": 0.69,
     "awareness": {
       "level": "High",
-      "views": 33860170
+      "views": 39934207
     },
-    "reach": 774,
+    "reach": 969,
     "mentions": {
       "total": 825,
       "daily": [
@@ -309,7 +309,7 @@
       "who": [
         [
           "General public",
-          69
+          66
         ],
         [
           "Media press",
@@ -317,7 +317,7 @@
         ],
         [
           "Fan page",
-          7
+          9
         ],
         [
           "Verified celebrity influencer",
@@ -325,13 +325,13 @@
         ],
         [
           "Official studio",
-          2
+          3
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          67
+          65
         ],
         [
           "News press coverage",
@@ -343,7 +343,7 @@
         ],
         [
           "Official promo",
-          6
+          8
         ],
         [
           "Trade box office update",
@@ -357,7 +357,7 @@
         ],
         [
           "Story",
-          9
+          8
         ],
         [
           "Acting / cast performance",
@@ -365,7 +365,7 @@
         ],
         [
           "Music / songs",
-          4
+          6
         ],
         [
           "Direction",
@@ -386,14 +386,14 @@
       },
       {
         "label": "Acting / cast performance",
-        "posts": 62,
+        "posts": 66,
         "score": 68,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 32,
-        "score": 71,
+        "posts": 49,
+        "score": 66,
         "mood": "positive"
       },
       {
@@ -410,20 +410,20 @@
       },
       {
         "label": "Screenplay",
-        "posts": 18,
-        "score": 40,
+        "posts": 19,
+        "score": 43,
         "mood": "negative"
       },
       {
         "label": "First half",
-        "posts": 9,
+        "posts": 10,
         "score": 53,
         "mood": "negative"
       },
       {
         "label": "Lead pair",
-        "posts": 9,
-        "score": 83,
+        "posts": 10,
+        "score": 80,
         "mood": "positive"
       },
       {

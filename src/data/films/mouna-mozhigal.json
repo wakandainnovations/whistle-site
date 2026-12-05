@@ -63,9 +63,9 @@
     "netSentiment": 2.79,
     "awareness": {
       "level": "High",
-      "views": 47015090
+      "views": 47015856
     },
-    "reach": 233,
+    "reach": 241,
     "mentions": {
       "total": 65,
       "daily": [
@@ -111,17 +111,17 @@
       "where": [
         [
           "Unknown",
-          56
+          57
         ],
         [
           "Tamil Nadu",
-          44
+          43
         ]
       ],
       "who": [
         [
           "General public",
-          50
+          49
         ],
         [
           "Media press",
@@ -129,21 +129,21 @@
         ],
         [
           "Fan page",
-          5
+          6
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          44
+          43
         ],
         [
           "News press coverage",
-          30
+          29
         ],
         [
           "Fan amplified promo",
-          16
+          17
         ],
         [
           "Official promo",
@@ -157,11 +157,11 @@
         ],
         [
           "Music / songs",
-          19
+          18
         ],
         [
           "Climax",
-          16
+          15
         ],
         [
           "Story",

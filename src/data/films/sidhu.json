@@ -64,9 +64,9 @@
     "netSentiment": 1.06,
     "awareness": {
       "level": "High",
-      "views": 887215248
+      "views": 888778538
     },
-    "reach": 608,
+    "reach": 684,
     "mentions": {
       "total": 69,
       "daily": [
@@ -247,44 +247,44 @@
     "regions": [
       [
         "Hindi Belt North India",
-        73
+        75
       ],
       [
         "Andhra Telangana",
-        14
+        13
       ],
       [
         "Tamil Nadu",
-        14
+        13
       ]
     ],
     "audience": {
       "where": [
         [
           "Unknown",
-          66
+          65
         ],
         [
           "Hindi Belt North India",
-          25
+          26
         ],
         [
           "Andhra Telangana",
-          5
+          4
         ],
         [
           "Tamil Nadu",
-          5
+          4
         ]
       ],
       "who": [
         [
           "General public",
-          98
+          97
         ],
         [
           "Fan page",
-          2
+          3
         ]
       ],
       "postType": [
@@ -294,29 +294,29 @@
         ],
         [
           "Fan amplified promo",
-          8
+          7
         ],
         [
           "News press coverage",
-          5
+          4
         ]
       ],
       "topics": [
         [
           "General discussion",
-          61
+          62
         ],
         [
           "Music / songs",
-          39
+          38
         ]
       ]
     },
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 22,
-        "score": 71,
+        "posts": 23,
+        "score": 70,
         "mood": "positive"
       }
     ]

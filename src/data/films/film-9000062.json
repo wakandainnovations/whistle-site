@@ -60,9 +60,9 @@
     "netSentiment": 2.78,
     "awareness": {
       "level": "High",
-      "views": 23840118
+      "views": 23854001
     },
-    "reach": 53,
+    "reach": 91,
     "mentions": {
       "total": 116,
       "daily": [
@@ -427,33 +427,33 @@
       "where": [
         [
           "Kerala",
-          78
+          70
         ],
         [
           "Unknown",
-          20
+          28
         ],
         [
           "Tamil Nadu",
-          3
+          2
         ]
       ],
       "who": [
         [
           "General public",
-          62
+          61
         ],
         [
           "Media press",
-          25
+          23
         ],
         [
           "Fan page",
-          11
+          9
         ],
         [
           "Official studio",
-          2
+          6
         ],
         [
           "Verified celebrity influencer",
@@ -463,53 +463,53 @@
       "postType": [
         [
           "Organic opinion",
-          46
+          41
         ],
         [
           "Fan amplified promo",
-          23
+          27
         ],
         [
           "News press coverage",
-          20
+          18
         ],
         [
           "Official promo",
-          11
+          15
         ]
       ],
       "topics": [
         [
           "General discussion",
-          72
+          74
         ],
         [
           "Acting / cast performance",
-          13
+          12
         ],
         [
           "Music / songs",
-          7
+          6
         ],
         [
           "Story",
-          4
+          5
         ],
         [
           "Runtime",
-          2
+          1
         ],
         [
           "Screenplay",
-          2
+          1
         ]
       ]
     },
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 14,
-        "score": 72,
+        "posts": 16,
+        "score": 74,
         "mood": "positive"
       },
       {
@@ -520,9 +520,9 @@
       },
       {
         "label": "Story",
-        "posts": 4,
-        "score": 61,
-        "mood": "negative"
+        "posts": 7,
+        "score": 70,
+        "mood": "positive"
       },
       {
         "label": "Runtime",

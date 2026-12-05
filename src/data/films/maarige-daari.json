@@ -64,9 +64,9 @@
     "netSentiment": 1.36,
     "awareness": {
       "level": "Medium",
-      "views": 2953705
+      "views": 6409993
     },
-    "reach": 232,
+    "reach": 415,
     "mentions": {
       "total": 210,
       "daily": [
@@ -335,7 +335,7 @@
       ],
       [
         "Kannataka",
-        3
+        2
       ],
       [
         "Kannada",
@@ -344,21 +344,25 @@
       [
         "Kannada South India",
         1
+      ],
+      [
+        "Kannada Film Industry",
+        1
       ]
     ],
     "audience": {
       "where": [
         [
           "Karnataka",
-          92
+          90
         ],
         [
           "Unknown",
-          4
+          6
         ],
         [
           "Kannataka",
-          3
+          2
         ],
         [
           "Kannada",
@@ -366,6 +370,10 @@
         ],
         [
           "Kannada South India",
+          1
+        ],
+        [
+          "Kannada Film Industry",
           1
         ]
       ],
@@ -376,7 +384,7 @@
         ],
         [
           "Media press",
-          18
+          19
         ],
         [
           "Official studio",
@@ -384,7 +392,7 @@
         ],
         [
           "Fan page",
-          10
+          9
         ],
         [
           "Verified celebrity influencer",
@@ -394,41 +402,41 @@
       "postType": [
         [
           "Organic opinion",
-          35
-        ],
-        [
-          "Fan amplified promo",
-          31
+          37
         ],
         [
           "Official promo",
-          30
+          29
+        ],
+        [
+          "Fan amplified promo",
+          28
         ],
         [
           "News press coverage",
-          4
+          6
         ]
       ],
       "topics": [
         [
           "General discussion",
-          78
+          75
         ],
         [
           "Acting / cast performance",
-          6
+          7
         ],
         [
           "Direction",
           6
         ],
         [
-          "Story",
+          "Music / songs",
           5
         ],
         [
-          "Music / songs",
-          3
+          "Story",
+          4
         ],
         [
           "VFX",
@@ -439,14 +447,20 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 11,
-        "score": 64,
+        "posts": 16,
+        "score": 65,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 11,
-        "score": 74,
+        "posts": 15,
+        "score": 70,
+        "mood": "positive"
+      },
+      {
+        "label": "Music / songs",
+        "posts": 12,
+        "score": 75,
         "mood": "positive"
       },
       {
@@ -456,21 +470,21 @@
         "mood": "negative"
       },
       {
-        "label": "Music / songs",
-        "posts": 6,
-        "score": 89,
-        "mood": "positive"
-      },
-      {
         "label": "VFX",
-        "posts": 2,
-        "score": 93,
+        "posts": 3,
+        "score": 69,
         "mood": "positive"
       },
       {
         "label": "Screenplay",
         "posts": 1,
         "score": 25,
+        "mood": "negative"
+      },
+      {
+        "label": "First half",
+        "posts": 1,
+        "score": 20,
         "mood": "negative"
       }
     ]

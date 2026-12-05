@@ -26,10 +26,10 @@
   "watchPlaceholder": false,
   "syncedOn": "2026-12-05",
   "buzz": {
-    "collected": 874,
+    "collected": 876,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 0.3726
+    "popularity": 0.513
   },
   "trackingStopped": false,
   "report": {
@@ -38,8 +38,8 @@
       "end": "2026-12-04"
     },
     "sentiment": {
-      "positive": 83,
-      "neutral": 16,
+      "positive": 80,
+      "neutral": 17,
       "negative": 20
     },
     "phases": {
@@ -49,25 +49,25 @@
         "negative": 18
       },
       "post": {
-        "positive": 34,
-        "neutral": 0,
+        "positive": 31,
+        "neutral": 1,
         "negative": 2
       }
     },
     "screened": {
-      "all": 404,
-      "promotional": 282,
+      "all": 411,
+      "promotional": 291,
       "copies": 3,
       "irrelevant": 0
     },
-    "netSentiment": 9.39,
+    "netSentiment": 9.22,
     "awareness": {
       "level": "Medium",
-      "views": 2003552
+      "views": 2071082
     },
-    "reach": 459,
+    "reach": 534,
     "mentions": {
-      "total": 390,
+      "total": 397,
       "daily": [
         1,
         0,
@@ -406,42 +406,42 @@
         42,
         84,
         141,
-        29
+        36
       ]
     },
     "regions": [
       [
         "Karnataka",
-        100
+        99
       ]
     ],
     "audience": {
       "where": [
         [
           "Karnataka",
-          95
+          94
         ],
         [
           "Unknown",
-          4
+          5
         ]
       ],
       "who": [
         [
           "General public",
-          60
+          62
         ],
         [
           "Fan page",
-          15
+          14
         ],
         [
           "Verified celebrity influencer",
-          12
+          11
         ],
         [
           "Media press",
-          8
+          7
         ],
         [
           "Official studio",
@@ -451,19 +451,19 @@
       "postType": [
         [
           "Organic opinion",
-          39
+          43
         ],
         [
           "Fan amplified promo",
-          34
+          31
         ],
         [
           "Official promo",
-          20
+          19
         ],
         [
           "News press coverage",
-          7
+          6
         ],
         [
           "Ticket merch marketplace",
@@ -473,35 +473,35 @@
       "topics": [
         [
           "General discussion",
-          75
+          73
         ],
         [
           "Acting / cast performance",
-          11
+          12
         ],
         [
           "VFX",
-          5
-        ],
-        [
-          "Lead pair",
           4
         ],
         [
-          "Direction",
-          1
+          "Lead pair",
+          3
         ],
         [
           "Music / songs",
-          1
+          2
+        ],
+        [
+          "Screenplay",
+          2
         ]
       ]
     },
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 24,
-        "score": 91,
+        "posts": 33,
+        "score": 89,
         "mood": "positive"
       },
       {
@@ -517,15 +517,21 @@
         "mood": "positive"
       },
       {
-        "label": "Direction",
-        "posts": 3,
-        "score": 46,
+        "label": "Music / songs",
+        "posts": 5,
+        "score": 71,
         "mood": "neutral"
       },
       {
-        "label": "Music / songs",
+        "label": "Screenplay",
+        "posts": 5,
+        "score": 73,
+        "mood": "positive"
+      },
+      {
+        "label": "Direction",
         "posts": 3,
-        "score": 61,
+        "score": 46,
         "mood": "neutral"
       },
       {
@@ -535,21 +541,15 @@
         "mood": "neutral"
       },
       {
-        "label": "Screenplay",
+        "label": "Story",
         "posts": 2,
-        "score": 92,
+        "score": 88,
         "mood": "positive"
       },
       {
         "label": "Climax",
         "posts": 1,
         "score": 97,
-        "mood": "positive"
-      },
-      {
-        "label": "Story",
-        "posts": 1,
-        "score": 88,
         "mood": "positive"
       }
     ]

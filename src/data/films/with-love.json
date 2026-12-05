@@ -65,7 +65,7 @@
       "level": "Low",
       "views": 0
     },
-    "reach": 0,
+    "reach": 1312,
     "mentions": {
       "total": 2,
       "daily": [
@@ -78,7 +78,12 @@
       "where": [],
       "who": [],
       "postType": [],
-      "topics": []
+      "topics": [
+        [
+          "General discussion",
+          100
+        ]
+      ]
     },
     "aspects": []
   }

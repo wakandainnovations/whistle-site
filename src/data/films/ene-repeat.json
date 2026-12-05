@@ -63,9 +63,9 @@
     "netSentiment": 3.44,
     "awareness": {
       "level": "High",
-      "views": 33819790
+      "views": 35168804
     },
-    "reach": 3270,
+    "reach": 3273,
     "mentions": {
       "total": 5966,
       "daily": [
@@ -324,8 +324,8 @@
       },
       {
         "label": "VFX",
-        "posts": 11,
-        "score": 70,
+        "posts": 12,
+        "score": 72,
         "mood": "positive"
       }
     ]

@@ -61,10 +61,10 @@
     },
     "netSentiment": null,
     "awareness": {
-      "level": "Low",
-      "views": 0
+      "level": "Medium",
+      "views": 817900
     },
-    "reach": 0,
+    "reach": 1735,
     "mentions": {
       "total": 923,
       "daily": [
@@ -122,13 +122,139 @@
         4
       ]
     },
-    "regions": [],
+    "regions": [
+      [
+        "Tamil Nadu",
+        98
+      ],
+      [
+        "Andhra Telangana",
+        1
+      ]
+    ],
     "audience": {
-      "where": [],
-      "who": [],
-      "postType": [],
-      "topics": []
+      "where": [
+        [
+          "Unknown",
+          62
+        ],
+        [
+          "Tamil Nadu",
+          37
+        ]
+      ],
+      "who": [
+        [
+          "General public",
+          70
+        ],
+        [
+          "Media press",
+          22
+        ],
+        [
+          "Fan page",
+          3
+        ],
+        [
+          "Verified celebrity influencer",
+          3
+        ],
+        [
+          "Official studio",
+          2
+        ]
+      ],
+      "postType": [
+        [
+          "Fan amplified promo",
+          68
+        ],
+        [
+          "News press coverage",
+          16
+        ],
+        [
+          "Organic opinion",
+          8
+        ],
+        [
+          "Official promo",
+          7
+        ]
+      ],
+      "topics": [
+        [
+          "General discussion",
+          53
+        ],
+        [
+          "Story",
+          20
+        ],
+        [
+          "Acting / cast performance",
+          16
+        ],
+        [
+          "Direction",
+          10
+        ],
+        [
+          "Screenplay",
+          1
+        ]
+      ]
     },
-    "aspects": []
+    "aspects": [
+      {
+        "label": "Story",
+        "posts": 184,
+        "score": 84,
+        "mood": "positive"
+      },
+      {
+        "label": "Acting / cast performance",
+        "posts": 149,
+        "score": 79,
+        "mood": "positive"
+      },
+      {
+        "label": "Direction",
+        "posts": 88,
+        "score": 82,
+        "mood": "positive"
+      },
+      {
+        "label": "Screenplay",
+        "posts": 8,
+        "score": 89,
+        "mood": "positive"
+      },
+      {
+        "label": "Lead pair",
+        "posts": 4,
+        "score": 81,
+        "mood": "positive"
+      },
+      {
+        "label": "Music / songs",
+        "posts": 2,
+        "score": 83,
+        "mood": "positive"
+      },
+      {
+        "label": "Climax",
+        "posts": 2,
+        "score": 85,
+        "mood": "positive"
+      },
+      {
+        "label": "Second half",
+        "posts": 1,
+        "score": 88,
+        "mood": "positive"
+      }
+    ]
   }
 }

@@ -27,7 +27,7 @@
   "watchPlaceholder": false,
   "syncedOn": "2026-12-05",
   "buzz": {
-    "collected": 1918,
+    "collected": 1937,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
     "popularity": 1.9742
@@ -39,8 +39,8 @@
       "end": "2026-12-04"
     },
     "sentiment": {
-      "positive": 111,
-      "neutral": 23,
+      "positive": 110,
+      "neutral": 22,
       "negative": 67
     },
     "phases": {
@@ -50,23 +50,23 @@
         "negative": 62
       },
       "post": {
-        "positive": 22,
-        "neutral": 7,
+        "positive": 21,
+        "neutral": 6,
         "negative": 5
       }
     },
     "screened": {
       "all": 764,
-      "promotional": 563,
+      "promotional": 565,
       "copies": 0,
       "irrelevant": 0
     },
     "netSentiment": 4.74,
     "awareness": {
       "level": "High",
-      "views": 25871970
+      "views": 36157073
     },
-    "reach": 641,
+    "reach": 711,
     "mentions": {
       "total": 764,
       "daily": [
@@ -198,7 +198,7 @@
     "regions": [
       [
         "Tamil Nadu",
-        91
+        92
       ],
       [
         "Kerala",
@@ -217,11 +217,11 @@
       "where": [
         [
           "Tamil Nadu",
-          62
+          60
         ],
         [
           "Unknown",
-          33
+          34
         ],
         [
           "Kerala",
@@ -235,11 +235,11 @@
       "who": [
         [
           "General public",
-          51
+          52
         ],
         [
           "Media press",
-          24
+          23
         ],
         [
           "Fan page",
@@ -251,7 +251,7 @@
         ],
         [
           "Verified celebrity influencer",
-          5
+          4
         ]
       ],
       "postType": [
@@ -261,11 +261,11 @@
         ],
         [
           "Organic opinion",
-          33
+          34
         ],
         [
           "Official promo",
-          17
+          16
         ],
         [
           "News press coverage",
@@ -279,19 +279,19 @@
       "topics": [
         [
           "General discussion",
-          58
+          57
         ],
         [
           "Music / songs",
-          20
+          21
         ],
         [
           "Story",
-          10
+          9
         ],
         [
           "Acting / cast performance",
-          6
+          7
         ],
         [
           "Runtime",
@@ -299,15 +299,15 @@
         ],
         [
           "Lead pair",
-          2
+          3
         ]
       ]
     },
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 114,
-        "score": 75,
+        "posts": 130,
+        "score": 76,
         "mood": "positive"
       },
       {
@@ -318,7 +318,7 @@
       },
       {
         "label": "Acting / cast performance",
-        "posts": 37,
+        "posts": 45,
         "score": 68,
         "mood": "positive"
       },
@@ -330,8 +330,8 @@
       },
       {
         "label": "Lead pair",
-        "posts": 13,
-        "score": 77,
+        "posts": 16,
+        "score": 76,
         "mood": "positive"
       },
       {
@@ -342,9 +342,9 @@
       },
       {
         "label": "Direction",
-        "posts": 1,
-        "score": 63,
-        "mood": "neutral"
+        "posts": 2,
+        "score": 54,
+        "mood": "negative"
       },
       {
         "label": "VFX",

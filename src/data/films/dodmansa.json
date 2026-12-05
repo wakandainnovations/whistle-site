@@ -63,10 +63,10 @@
     },
     "netSentiment": null,
     "awareness": {
-      "level": "Low",
-      "views": 0
+      "level": "Medium",
+      "views": 72
     },
-    "reach": 0,
+    "reach": 504,
     "mentions": {
       "total": 5,
       "daily": [
@@ -77,12 +77,37 @@
         1
       ]
     },
-    "regions": [],
+    "regions": [
+      [
+        "Karnataka",
+        100
+      ]
+    ],
     "audience": {
-      "where": [],
-      "who": [],
-      "postType": [],
-      "topics": []
+      "where": [
+        [
+          "Karnataka",
+          100
+        ]
+      ],
+      "who": [
+        [
+          "Media press",
+          100
+        ]
+      ],
+      "postType": [
+        [
+          "News press coverage",
+          100
+        ]
+      ],
+      "topics": [
+        [
+          "General discussion",
+          100
+        ]
+      ]
     },
     "aspects": []
   }

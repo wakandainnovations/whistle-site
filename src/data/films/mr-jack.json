@@ -27,7 +27,7 @@
   "watchPlaceholder": false,
   "syncedOn": "2026-12-05",
   "buzz": {
-    "collected": 1839,
+    "collected": 1939,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
     "popularity": 0.3235
@@ -36,11 +36,11 @@
   "report": {
     "tracking": {
       "start": "2026-09-01",
-      "end": "2026-12-03"
+      "end": "2026-12-04"
     },
     "sentiment": {
-      "positive": 11,
-      "neutral": 2,
+      "positive": 12,
+      "neutral": 1,
       "negative": 27
     },
     "phases": {
@@ -50,25 +50,25 @@
         "negative": 27
       },
       "post": {
-        "positive": 2,
-        "neutral": 1,
+        "positive": 3,
+        "neutral": 0,
         "negative": 0
       }
     },
     "screened": {
-      "all": 145,
-      "promotional": 104,
-      "copies": 1,
+      "all": 147,
+      "promotional": 107,
+      "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 2.71,
+    "netSentiment": 2.77,
     "awareness": {
       "level": "Medium",
-      "views": 5526470
+      "views": 6489751
     },
-    "reach": 53,
+    "reach": 54,
     "mentions": {
-      "total": 144,
+      "total": 146,
       "daily": [
         1,
         0,
@@ -163,16 +163,21 @@
         4,
         8,
         18,
-        65
+        65,
+        2
       ]
     },
     "regions": [
       [
         "Karnataka",
-        99
+        98
       ],
       [
         "International",
+        1
+      ],
+      [
+        "Kannada",
         1
       ]
     ],
@@ -189,16 +194,20 @@
         [
           "International",
           1
+        ],
+        [
+          "Kannada",
+          1
         ]
       ],
       "who": [
         [
           "General public",
-          51
+          52
         ],
         [
           "Media press",
-          23
+          21
         ],
         [
           "Fan page",
@@ -206,7 +215,7 @@
         ],
         [
           "Verified celebrity influencer",
-          9
+          10
         ],
         [
           "Official studio",
@@ -216,11 +225,11 @@
       "postType": [
         [
           "Organic opinion",
-          41
+          43
         ],
         [
           "Fan amplified promo",
-          23
+          22
         ],
         [
           "Official promo",
@@ -228,7 +237,7 @@
         ],
         [
           "News press coverage",
-          16
+          15
         ],
         [
           "Trade box office update",
@@ -241,12 +250,16 @@
           70
         ],
         [
-          "Story",
-          13
+          "Acting / cast performance",
+          11
         ],
         [
-          "Acting / cast performance",
-          10
+          "Story",
+          11
+        ],
+        [
+          "Direction",
+          4
         ],
         [
           "Lead pair",
@@ -255,14 +268,16 @@
         [
           "Music / songs",
           2
-        ],
-        [
-          "Climax",
-          1
         ]
       ]
     },
     "aspects": [
+      {
+        "label": "Acting / cast performance",
+        "posts": 11,
+        "score": 57,
+        "mood": "negative"
+      },
       {
         "label": "Story",
         "posts": 11,
@@ -270,9 +285,9 @@
         "mood": "negative"
       },
       {
-        "label": "Acting / cast performance",
-        "posts": 9,
-        "score": 57,
+        "label": "Direction",
+        "posts": 4,
+        "score": 49,
         "mood": "negative"
       },
       {
@@ -292,12 +307,6 @@
         "posts": 1,
         "score": 88,
         "mood": "positive"
-      },
-      {
-        "label": "Direction",
-        "posts": 1,
-        "score": 60,
-        "mood": "neutral"
       }
     ]
   }

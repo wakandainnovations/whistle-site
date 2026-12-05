@@ -33,7 +33,7 @@
   "watchPlaceholder": false,
   "syncedOn": "2026-12-05",
   "buzz": {
-    "collected": 5212,
+    "collected": 5294,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
     "popularity": 3.0904
@@ -45,9 +45,9 @@
       "end": "2026-12-04"
     },
     "sentiment": {
-      "positive": 841,
-      "neutral": 239,
-      "negative": 256
+      "positive": 885,
+      "neutral": 247,
+      "negative": 267
     },
     "phases": {
       "pre": {
@@ -56,25 +56,25 @@
         "negative": 205
       },
       "post": {
-        "positive": 266,
-        "neutral": 43,
-        "negative": 51
+        "positive": 310,
+        "neutral": 51,
+        "negative": 62
       }
     },
     "screened": {
-      "all": 3140,
-      "promotional": 1792,
+      "all": 3250,
+      "promotional": 1839,
       "copies": 12,
       "irrelevant": 0
     },
-    "netSentiment": 5.97,
+    "netSentiment": 5.89,
     "awareness": {
       "level": "High",
-      "views": 37858063
+      "views": 40903926
     },
-    "reach": 2947,
+    "reach": 3017,
     "mentions": {
-      "total": 3138,
+      "total": 3248,
       "daily": [
         1,
         0,
@@ -429,7 +429,7 @@
         140,
         578,
         1451,
-        486
+        596
       ]
     },
     "regions": [
@@ -484,11 +484,11 @@
       "who": [
         [
           "General public",
-          68
+          67
         ],
         [
           "Media press",
-          17
+          18
         ],
         [
           "Verified celebrity influencer",
@@ -506,7 +506,7 @@
       "postType": [
         [
           "Organic opinion",
-          60
+          59
         ],
         [
           "Fan amplified promo",
@@ -514,7 +514,7 @@
         ],
         [
           "News press coverage",
-          11
+          12
         ],
         [
           "Official promo",
@@ -522,7 +522,7 @@
         ],
         [
           "Trade box office update",
-          4
+          3
         ],
         [
           "Ticket merch marketplace",
@@ -532,11 +532,11 @@
       "topics": [
         [
           "General discussion",
-          83
+          85
         ],
         [
           "Acting / cast performance",
-          6
+          5
         ],
         [
           "Story",
@@ -544,11 +544,11 @@
         ],
         [
           "Direction",
-          3
+          2
         ],
         [
           "VFX",
-          2
+          1
         ],
         [
           "Music / songs",
@@ -559,14 +559,14 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 125,
+        "posts": 128,
         "score": 81,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 69,
-        "score": 76,
+        "posts": 70,
+        "score": 75,
         "mood": "positive"
       },
       {
@@ -606,6 +606,12 @@
         "mood": "positive"
       },
       {
+        "label": "Lead pair",
+        "posts": 5,
+        "score": 80,
+        "mood": "positive"
+      },
+      {
         "label": "Second half",
         "posts": 4,
         "score": 84,
@@ -615,12 +621,6 @@
         "label": "Runtime",
         "posts": 4,
         "score": 67,
-        "mood": "neutral"
-      },
-      {
-        "label": "Lead pair",
-        "posts": 2,
-        "score": 64,
         "mood": "neutral"
       }
     ]

@@ -62,9 +62,9 @@
     "netSentiment": 1.1,
     "awareness": {
       "level": "Medium",
-      "views": 1250226
+      "views": 1266336
     },
-    "reach": 178,
+    "reach": 222,
     "mentions": {
       "total": 141,
       "daily": [
@@ -232,78 +232,78 @@
       "where": [
         [
           "Tamil Nadu",
-          63
+          60
         ],
         [
           "Unknown",
-          37
+          40
         ]
       ],
       "who": [
         [
           "General public",
-          49
+          48
         ],
         [
           "Media press",
-          36
-        ],
-        [
-          "Fan page",
-          7
+          33
         ],
         [
           "Official studio",
-          4
+          7
         ],
         [
           "Verified celebrity influencer",
-          4
+          6
+        ],
+        [
+          "Fan page",
+          6
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          35
+          31
         ],
         [
           "News press coverage",
-          27
+          23
         ],
         [
           "Fan amplified promo",
-          20
+          23
         ],
         [
           "Official promo",
-          18
+          23
         ]
       ],
       "topics": [
         [
           "General discussion",
-          79
+          75
         ],
         [
           "Acting / cast performance",
-          9
+          10
         ],
         [
           "Story",
-          9
+          8
         ],
         [
           "Music / songs",
-          3
+          7
         ]
       ]
     },
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 11,
-        "score": 60,
-        "mood": "negative"
+        "posts": 14,
+        "score": 66,
+        "mood": "positive"
       },
       {
         "label": "Story",
@@ -313,8 +313,8 @@
       },
       {
         "label": "Music / songs",
-        "posts": 3,
-        "score": 71,
+        "posts": 10,
+        "score": 79,
         "mood": "positive"
       }
     ]

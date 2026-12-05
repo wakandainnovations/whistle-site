@@ -63,9 +63,9 @@
     "netSentiment": 2.19,
     "awareness": {
       "level": "High",
-      "views": 32881350
+      "views": 76819681
     },
-    "reach": 236,
+    "reach": 267,
     "mentions": {
       "total": 409,
       "daily": [
@@ -311,18 +311,14 @@
     "regions": [
       [
         "Tamil Nadu",
-        70
+        66
       ],
       [
         "Hindi Belt North India",
-        28
+        32
       ],
       [
         "Andhra Telangana",
-        1
-      ],
-      [
-        "International",
         1
       ]
     ],
@@ -330,7 +326,7 @@
       "where": [
         [
           "Unknown",
-          47
+          42
         ],
         [
           "Tamil Nadu",
@@ -338,7 +334,7 @@
         ],
         [
           "Hindi Belt North India",
-          15
+          19
         ],
         [
           "Andhra Telangana",
@@ -348,19 +344,19 @@
       "who": [
         [
           "General public",
-          52
+          61
         ],
         [
           "Media press",
-          24
+          19
         ],
         [
           "Official studio",
-          14
+          11
         ],
         [
           "Fan page",
-          7
+          6
         ],
         [
           "Verified celebrity influencer",
@@ -370,40 +366,44 @@
       "postType": [
         [
           "Organic opinion",
-          35
+          46
         ],
         [
           "Fan amplified promo",
-          26
+          24
         ],
         [
           "Official promo",
-          25
+          21
         ],
         [
           "News press coverage",
-          13
+          10
         ]
       ],
       "topics": [
         [
           "General discussion",
-          59
+          65
         ],
         [
           "Music / songs",
-          17
+          12
         ],
         [
           "Acting / cast performance",
-          14
+          11
         ],
         [
           "Story",
-          7
+          8
         ],
         [
           "Screenplay",
+          1
+        ],
+        [
+          "VFX",
           1
         ]
       ]
@@ -411,38 +411,44 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 49,
-        "score": 70,
+        "posts": 52,
+        "score": 69,
         "mood": "neutral"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 41,
-        "score": 80,
+        "posts": 47,
+        "score": 78,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 19,
-        "score": 63,
+        "posts": 34,
+        "score": 59,
         "mood": "negative"
       },
       {
         "label": "Screenplay",
-        "posts": 3,
+        "posts": 4,
         "score": 79,
         "mood": "positive"
       },
       {
+        "label": "VFX",
+        "posts": 3,
+        "score": 36,
+        "mood": "negative"
+      },
+      {
         "label": "Direction",
-        "posts": 1,
-        "score": 88,
-        "mood": "positive"
+        "posts": 2,
+        "score": 58,
+        "mood": "negative"
       },
       {
         "label": "Lead pair",
-        "posts": 1,
-        "score": 28,
+        "posts": 2,
+        "score": 54,
         "mood": "negative"
       },
       {
@@ -456,12 +462,6 @@
         "posts": 1,
         "score": 92,
         "mood": "positive"
-      },
-      {
-        "label": "VFX",
-        "posts": 1,
-        "score": 35,
-        "mood": "negative"
       }
     ]
   }

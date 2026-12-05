@@ -64,10 +64,10 @@
     },
     "netSentiment": 18,
     "awareness": {
-      "level": "Low",
-      "views": 0
+      "level": "High",
+      "views": 31331
     },
-    "reach": 0,
+    "reach": 773,
     "mentions": {
       "total": 45,
       "daily": [
@@ -108,13 +108,93 @@
         1
       ]
     },
-    "regions": [],
+    "regions": [
+      [
+        "Karnataka",
+        100
+      ]
+    ],
     "audience": {
-      "where": [],
-      "who": [],
-      "postType": [],
-      "topics": []
+      "where": [
+        [
+          "Karnataka",
+          93
+        ],
+        [
+          "Unknown",
+          7
+        ]
+      ],
+      "who": [
+        [
+          "Media press",
+          67
+        ],
+        [
+          "General public",
+          16
+        ],
+        [
+          "Official studio",
+          9
+        ],
+        [
+          "Fan page",
+          9
+        ]
+      ],
+      "postType": [
+        [
+          "News press coverage",
+          58
+        ],
+        [
+          "Official promo",
+          22
+        ],
+        [
+          "Fan amplified promo",
+          16
+        ],
+        [
+          "Organic opinion",
+          4
+        ]
+      ],
+      "topics": [
+        [
+          "Music / songs",
+          56
+        ],
+        [
+          "Acting / cast performance",
+          11
+        ],
+        [
+          "Direction",
+          2
+        ]
+      ]
     },
-    "aspects": []
+    "aspects": [
+      {
+        "label": "Music / songs",
+        "posts": 25,
+        "score": 70,
+        "mood": "neutral"
+      },
+      {
+        "label": "Acting / cast performance",
+        "posts": 5,
+        "score": 65,
+        "mood": "neutral"
+      },
+      {
+        "label": "Direction",
+        "posts": 1,
+        "score": 60,
+        "mood": "neutral"
+      }
+    ]
   }
 }

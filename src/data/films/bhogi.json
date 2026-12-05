@@ -63,9 +63,9 @@
     "netSentiment": 1.78,
     "awareness": {
       "level": "High",
-      "views": 59675264
+      "views": 299077181
     },
-    "reach": 2506,
+    "reach": 2619,
     "mentions": {
       "total": 2945,
       "daily": [
@@ -367,8 +367,8 @@
         1,
         1,
         0,
-        12,
-        22,
+        9,
+        25,
         23,
         19,
         16,
@@ -395,14 +395,14 @@
     "regions": [
       [
         "Andhra Telangana",
-        98
-      ],
-      [
-        "Tamil Nadu",
-        1
+        97
       ],
       [
         "Hindi Belt North India",
+        1
+      ],
+      [
+        "Tamil Nadu",
         1
       ]
     ],
@@ -410,18 +410,18 @@
       "where": [
         [
           "Andhra Telangana",
-          70
+          69
         ],
         [
           "Unknown",
-          28
-        ],
-        [
-          "Tamil Nadu",
-          1
+          29
         ],
         [
           "Hindi Belt North India",
+          1
+        ],
+        [
+          "Tamil Nadu",
           1
         ]
       ],
@@ -432,7 +432,7 @@
         ],
         [
           "Media press",
-          19
+          18
         ],
         [
           "Fan page",
@@ -458,21 +458,21 @@
         ],
         [
           "News press coverage",
-          13
+          12
         ],
         [
           "Official promo",
-          4
+          5
         ],
         [
           "Trade box office update",
-          2
+          1
         ]
       ],
       "topics": [
         [
           "General discussion",
-          54
+          55
         ],
         [
           "Acting / cast performance",
@@ -499,25 +499,25 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 433,
+        "posts": 435,
         "score": 86,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 362,
-        "score": 80,
+        "posts": 385,
+        "score": 81,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 230,
-        "score": 79,
+        "posts": 232,
+        "score": 78,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 164,
+        "posts": 169,
         "score": 65,
         "mood": "positive"
       },

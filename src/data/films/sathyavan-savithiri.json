@@ -135,11 +135,11 @@
       "where": [
         [
           "Tamil Nadu",
-          61
+          62
         ],
         [
           "Unknown",
-          35
+          34
         ],
         [
           "Andhra Telangana",
@@ -157,11 +157,11 @@
       "who": [
         [
           "General public",
-          57
+          58
         ],
         [
           "Media press",
-          31
+          30
         ],
         [
           "Fan page",
@@ -187,7 +187,7 @@
         ],
         [
           "Fan amplified promo",
-          18
+          19
         ],
         [
           "Official promo",
@@ -197,7 +197,7 @@
       "topics": [
         [
           "General discussion",
-          64
+          63
         ],
         [
           "Acting / cast performance",
@@ -209,7 +209,7 @@
         ],
         [
           "Story",
-          5
+          6
         ],
         [
           "Climax",
@@ -224,7 +224,7 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 104,
+        "posts": 109,
         "score": 77,
         "mood": "positive"
       },
@@ -236,7 +236,7 @@
       },
       {
         "label": "Story",
-        "posts": 38,
+        "posts": 40,
         "score": 82,
         "mood": "positive"
       },
@@ -254,14 +254,14 @@
       },
       {
         "label": "Screenplay",
-        "posts": 9,
-        "score": 83,
+        "posts": 10,
+        "score": 77,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 8,
-        "score": 81,
+        "posts": 10,
+        "score": 77,
         "mood": "positive"
       },
       {

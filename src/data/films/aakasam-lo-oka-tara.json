@@ -63,9 +63,9 @@
     "netSentiment": 6.46,
     "awareness": {
       "level": "High",
-      "views": 54970115
+      "views": 59590675
     },
-    "reach": 2013,
+    "reach": 2024,
     "mentions": {
       "total": 6575,
       "daily": [
@@ -412,7 +412,7 @@
         ],
         [
           "Unknown",
-          43
+          44
         ],
         [
           "Kerala",
@@ -509,19 +509,19 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 726,
+        "posts": 728,
         "score": 88,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 355,
+        "posts": 357,
         "score": 81,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 281,
+        "posts": 295,
         "score": 88,
         "mood": "positive"
       },
@@ -533,7 +533,7 @@
       },
       {
         "label": "Screenplay",
-        "posts": 119,
+        "posts": 120,
         "score": 84,
         "mood": "positive"
       },

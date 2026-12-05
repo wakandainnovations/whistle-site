@@ -63,9 +63,9 @@
     "netSentiment": 1.49,
     "awareness": {
       "level": "High",
-      "views": 48114124
+      "views": 61077438
     },
-    "reach": 474,
+    "reach": 1079,
     "mentions": {
       "total": 771,
       "daily": [
@@ -404,8 +404,8 @@
         5,
         2,
         3,
-        2,
-        5,
+        0,
+        7,
         6,
         3,
         1,
@@ -431,93 +431,101 @@
     },
     "regions": [
       [
-        "Tamil Nadu",
-        70
+        "Kerala",
+        61
       ],
       [
-        "Kerala",
-        28
+        "Tamil Nadu",
+        37
       ],
       [
         "International",
-        2
+        1
+      ],
+      [
+        "Andhra Telangana",
+        1
       ]
     ],
     "audience": {
       "where": [
         [
+          "Kerala",
+          49
+        ],
+        [
           "Tamil Nadu",
-          47
+          29
         ],
         [
           "Unknown",
-          33
-        ],
-        [
-          "Kerala",
-          19
+          20
         ],
         [
           "International",
+          1
+        ],
+        [
+          "Andhra Telangana",
           1
         ]
       ],
       "who": [
         [
           "General public",
-          48
+          69
         ],
         [
           "Media press",
-          20
+          12
         ],
         [
           "Official studio",
-          20
+          11
         ],
         [
           "Fan page",
-          10
+          7
         ],
         [
           "Verified celebrity influencer",
-          3
+          2
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          39
-        ],
-        [
-          "Official promo",
-          27
+          58
         ],
         [
           "Fan amplified promo",
-          21
+          19
+        ],
+        [
+          "Official promo",
+          15
         ],
         [
           "News press coverage",
-          13
+          8
         ]
       ],
       "topics": [
         [
           "General discussion",
-          56
+          60
         ],
         [
           "Story",
-          25
+          15
         ],
         [
           "Music / songs",
-          7
+          10
         ],
         [
           "Acting / cast performance",
-          6
+          9
         ],
         [
           "Lead pair",
@@ -525,46 +533,52 @@
         ],
         [
           "Screenplay",
-          2
+          1
         ]
       ]
     },
     "aspects": [
       {
         "label": "Story",
-        "posts": 96,
-        "score": 82,
+        "posts": 120,
+        "score": 77,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 26,
-        "score": 75,
+        "posts": 86,
+        "score": 78,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
+        "posts": 75,
+        "score": 58,
+        "mood": "negative"
+      },
+      {
+        "label": "Lead pair",
         "posts": 22,
         "score": 76,
         "mood": "positive"
       },
       {
-        "label": "Lead pair",
-        "posts": 12,
-        "score": 71,
-        "mood": "neutral"
-      },
-      {
         "label": "Screenplay",
-        "posts": 8,
-        "score": 69,
-        "mood": "positive"
+        "posts": 12,
+        "score": 63,
+        "mood": "negative"
       },
       {
         "label": "Direction",
         "posts": 5,
         "score": 93,
         "mood": "positive"
+      },
+      {
+        "label": "VFX",
+        "posts": 2,
+        "score": 28,
+        "mood": "negative"
       },
       {
         "label": "Runtime",
@@ -576,6 +590,12 @@
         "label": "Second half",
         "posts": 1,
         "score": 88,
+        "mood": "positive"
+      },
+      {
+        "label": "Climax",
+        "posts": 1,
+        "score": 98,
         "mood": "positive"
       }
     ]

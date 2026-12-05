@@ -67,9 +67,9 @@
     "netSentiment": 0,
     "awareness": {
       "level": "Low",
-      "views": 0
+      "views": 14
     },
-    "reach": 3,
+    "reach": 3071,
     "mentions": {
       "total": 6,
       "daily": [
@@ -85,11 +85,42 @@
     },
     "regions": [],
     "audience": {
-      "where": [],
-      "who": [],
-      "postType": [],
-      "topics": []
+      "where": [
+        [
+          "Unknown",
+          100
+        ]
+      ],
+      "who": [
+        [
+          "Media press",
+          83
+        ],
+        [
+          "Bot spam",
+          17
+        ]
+      ],
+      "postType": [
+        [
+          "News press coverage",
+          100
+        ]
+      ],
+      "topics": [
+        [
+          "Story",
+          83
+        ]
+      ]
     },
-    "aspects": []
+    "aspects": [
+      {
+        "label": "Story",
+        "posts": 5,
+        "score": 25,
+        "mood": "negative"
+      }
+    ]
   }
 }

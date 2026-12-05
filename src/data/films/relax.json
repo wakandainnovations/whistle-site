@@ -63,7 +63,7 @@
     "netSentiment": 0.25,
     "awareness": {
       "level": "Medium",
-      "views": 4657742
+      "views": 4739296
     },
     "reach": 0,
     "mentions": {
@@ -148,7 +148,7 @@
         ],
         [
           "Karnataka",
-          39
+          38
         ],
         [
           "Hindi Belt North India",
@@ -162,31 +162,31 @@
       "who": [
         [
           "General public",
-          98
+          99
         ],
         [
           "Fan page",
-          2
+          1
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          88
+          85
         ],
         [
           "Fan amplified promo",
-          13
+          15
         ]
       ],
       "topics": [
         [
           "General discussion",
-          86
+          87
         ],
         [
           "Story",
-          5
+          4
         ],
         [
           "Direction",
@@ -198,11 +198,11 @@
         ],
         [
           "Music / songs",
-          2
+          1
         ],
         [
           "Screenplay",
-          2
+          1
         ]
       ]
     },

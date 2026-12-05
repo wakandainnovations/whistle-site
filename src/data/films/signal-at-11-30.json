@@ -63,9 +63,9 @@
     "netSentiment": 3.29,
     "awareness": {
       "level": "Medium",
-      "views": 2163137
+      "views": 2946197
     },
-    "reach": 145,
+    "reach": 158,
     "mentions": {
       "total": 326,
       "daily": [
@@ -195,7 +195,7 @@
     "regions": [
       [
         "Tamil Nadu",
-        99
+        98
       ],
       [
         "Hindi Belt North India",
@@ -206,11 +206,11 @@
       "where": [
         [
           "Tamil Nadu",
-          83
+          80
         ],
         [
           "Unknown",
-          16
+          19
         ],
         [
           "Hindi Belt North India",
@@ -219,52 +219,60 @@
       ],
       "who": [
         [
-          "Fan page",
+          "General public",
           42
         ],
         [
-          "General public",
-          32
+          "Fan page",
+          37
         ],
         [
           "Media press",
-          21
+          17
         ],
         [
           "Official studio",
           4
+        ],
+        [
+          "Verified celebrity influencer",
+          1
         ]
       ],
       "postType": [
         [
           "Fan amplified promo",
-          48
+          49
         ],
         [
           "Organic opinion",
-          30
+          32
         ],
         [
           "News press coverage",
-          13
+          11
         ],
         [
           "Official promo",
-          9
+          8
         ]
       ],
       "topics": [
         [
+          "General discussion",
+          54
+        ],
+        [
           "Music / songs",
-          28
+          23
         ],
         [
           "Story",
-          17
+          13
         ],
         [
           "Acting / cast performance",
-          8
+          7
         ],
         [
           "Lead pair",
@@ -279,8 +287,8 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 71,
-        "score": 75,
+        "posts": 76,
+        "score": 76,
         "mood": "neutral"
       },
       {
@@ -291,8 +299,8 @@
       },
       {
         "label": "Acting / cast performance",
-        "posts": 20,
-        "score": 71,
+        "posts": 24,
+        "score": 67,
         "mood": "positive"
       },
       {
@@ -309,8 +317,8 @@
       },
       {
         "label": "Direction",
-        "posts": 1,
-        "score": 67,
+        "posts": 2,
+        "score": 82,
         "mood": "neutral"
       }
     ]

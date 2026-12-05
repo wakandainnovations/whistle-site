@@ -60,9 +60,9 @@
     "netSentiment": 7.4,
     "awareness": {
       "level": "Medium",
-      "views": 3272267
+      "views": 4359691
     },
-    "reach": 448,
+    "reach": 539,
     "mentions": {
       "total": 89,
       "daily": [
@@ -113,11 +113,11 @@
       "where": [
         [
           "Andhra Telangana",
-          51
+          49
         ],
         [
           "Unknown",
-          48
+          49
         ],
         [
           "Karnataka",
@@ -127,11 +127,11 @@
       "who": [
         [
           "General public",
-          72
+          73
         ],
         [
           "Media press",
-          14
+          13
         ],
         [
           "Official studio",
@@ -157,33 +157,33 @@
         ],
         [
           "Official promo",
-          10
+          9
         ],
         [
           "Fan amplified promo",
-          7
+          9
         ]
       ],
       "topics": [
         [
-          "General discussion",
-          51
+          "Story",
+          21
         ],
         [
-          "Story",
-          23
+          "Music / songs",
+          9
         ],
         [
           "Acting / cast performance",
-          7
+          8
         ],
         [
           "Second half",
           7
         ],
         [
-          "Music / songs",
-          6
+          "Direction",
+          2
         ],
         [
           "Climax",
@@ -199,9 +199,15 @@
         "mood": "positive"
       },
       {
+        "label": "Music / songs",
+        "posts": 8,
+        "score": 75,
+        "mood": "positive"
+      },
+      {
         "label": "Acting / cast performance",
-        "posts": 6,
-        "score": 89,
+        "posts": 7,
+        "score": 83,
         "mood": "positive"
       },
       {
@@ -211,22 +217,16 @@
         "mood": "positive"
       },
       {
-        "label": "Music / songs",
-        "posts": 5,
-        "score": 89,
-        "mood": "positive"
+        "label": "Direction",
+        "posts": 2,
+        "score": 69,
+        "mood": "negative"
       },
       {
         "label": "Climax",
         "posts": 1,
         "score": 88,
         "mood": "positive"
-      },
-      {
-        "label": "Direction",
-        "posts": 1,
-        "score": 50,
-        "mood": "negative"
       },
       {
         "label": "Lead pair",

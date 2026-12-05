@@ -63,10 +63,10 @@
     },
     "netSentiment": null,
     "awareness": {
-      "level": "Low",
-      "views": 0
+      "level": "Medium",
+      "views": 3015
     },
-    "reach": 0,
+    "reach": 72,
     "mentions": {
       "total": 6,
       "daily": [
@@ -76,13 +76,65 @@
         3
       ]
     },
-    "regions": [],
+    "regions": [
+      [
+        "Karnataka",
+        100
+      ]
+    ],
     "audience": {
-      "where": [],
-      "who": [],
-      "postType": [],
-      "topics": []
+      "where": [
+        [
+          "Unknown",
+          67
+        ],
+        [
+          "Karnataka",
+          33
+        ]
+      ],
+      "who": [
+        [
+          "Official studio",
+          50
+        ],
+        [
+          "General public",
+          50
+        ]
+      ],
+      "postType": [
+        [
+          "Official promo",
+          50
+        ],
+        [
+          "Fan amplified promo",
+          33
+        ],
+        [
+          "Organic opinion",
+          17
+        ]
+      ],
+      "topics": [
+        [
+          "General discussion",
+          83
+        ],
+        [
+          "Story",
+          17
+        ]
+      ]
     },
-    "aspects": []
+    "aspects": [
+      {
+        "label": "Story",
+        "posts": 1,
+        "score": 64,
+        "mood": "neutral"
+      }
+    ]
   }
 }

@@ -27,7 +27,7 @@
   "watchPlaceholder": false,
   "syncedOn": "2026-12-05",
   "buzz": {
-    "collected": 2979,
+    "collected": 3003,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
     "popularity": 1.8015
@@ -56,19 +56,19 @@
       }
     },
     "screened": {
-      "all": 1491,
-      "promotional": 1013,
+      "all": 1493,
+      "promotional": 1015,
       "copies": 8,
       "irrelevant": 0
     },
     "netSentiment": 3.97,
     "awareness": {
       "level": "High",
-      "views": 20835583
+      "views": 21575252
     },
-    "reach": 1398,
+    "reach": 1440,
     "mentions": {
-      "total": 1488,
+      "total": 1490,
       "daily": [
         1,
         0,
@@ -365,8 +365,8 @@
         1,
         0,
         0,
-        1,
-        1,
+        0,
+        2,
         0,
         2,
         6,
@@ -393,7 +393,7 @@
         347,
         135,
         507,
-        91
+        93
       ]
     },
     "regions": [
@@ -418,11 +418,11 @@
       "where": [
         [
           "Tamil Nadu",
-          68
+          67
         ],
         [
           "Unknown",
-          30
+          31
         ],
         [
           "International",
@@ -475,16 +475,12 @@
         [
           "Official promo",
           14
-        ],
-        [
-          "Trade box office update",
-          1
         ]
       ],
       "topics": [
         [
           "General discussion",
-          71
+          70
         ],
         [
           "Acting / cast performance",
@@ -496,7 +492,7 @@
         ],
         [
           "Music / songs",
-          6
+          5
         ],
         [
           "Direction",
@@ -511,26 +507,26 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 101,
+        "posts": 112,
         "score": 80,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 66,
-        "score": 68,
+        "posts": 71,
+        "score": 69,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 48,
+        "posts": 49,
         "score": 61,
         "mood": "negative"
       },
       {
         "label": "Direction",
-        "posts": 21,
-        "score": 71,
+        "posts": 22,
+        "score": 72,
         "mood": "positive"
       },
       {
@@ -541,8 +537,8 @@
       },
       {
         "label": "Lead pair",
-        "posts": 3,
-        "score": 62,
+        "posts": 5,
+        "score": 61,
         "mood": "neutral"
       },
       {

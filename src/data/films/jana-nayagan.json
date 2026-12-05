@@ -65,10 +65,10 @@
     },
     "netSentiment": null,
     "awareness": {
-      "level": "Low",
-      "views": 0
+      "level": "Medium",
+      "views": 653
     },
-    "reach": 0,
+    "reach": 5748,
     "mentions": {
       "total": 183,
       "daily": [
@@ -77,13 +77,147 @@
         24
       ]
     },
-    "regions": [],
+    "regions": [
+      [
+        "Tamil Nadu",
+        90
+      ],
+      [
+        "International",
+        7
+      ],
+      [
+        "Kerala",
+        2
+      ],
+      [
+        "Karnataka",
+        1
+      ]
+    ],
     "audience": {
-      "where": [],
-      "who": [],
-      "postType": [],
-      "topics": []
+      "where": [
+        [
+          "Tamil Nadu",
+          51
+        ],
+        [
+          "Unknown",
+          44
+        ],
+        [
+          "International",
+          4
+        ],
+        [
+          "Kerala",
+          1
+        ],
+        [
+          "Karnataka",
+          1
+        ]
+      ],
+      "who": [
+        [
+          "General public",
+          86
+        ],
+        [
+          "Fan page",
+          11
+        ],
+        [
+          "Verified celebrity influencer",
+          2
+        ],
+        [
+          "Media press",
+          1
+        ]
+      ],
+      "postType": [
+        [
+          "Fan amplified promo",
+          88
+        ],
+        [
+          "Organic opinion",
+          8
+        ],
+        [
+          "Trade box office update",
+          3
+        ],
+        [
+          "News press coverage",
+          2
+        ]
+      ],
+      "topics": [
+        [
+          "General discussion",
+          83
+        ],
+        [
+          "Acting / cast performance",
+          5
+        ],
+        [
+          "Music / songs",
+          3
+        ],
+        [
+          "Direction",
+          3
+        ],
+        [
+          "VFX",
+          3
+        ],
+        [
+          "Story",
+          2
+        ]
+      ]
     },
-    "aspects": []
+    "aspects": [
+      {
+        "label": "Acting / cast performance",
+        "posts": 10,
+        "score": 89,
+        "mood": "positive"
+      },
+      {
+        "label": "Music / songs",
+        "posts": 6,
+        "score": 87,
+        "mood": "positive"
+      },
+      {
+        "label": "Direction",
+        "posts": 5,
+        "score": 84,
+        "mood": "positive"
+      },
+      {
+        "label": "VFX",
+        "posts": 5,
+        "score": 86,
+        "mood": "positive"
+      },
+      {
+        "label": "Story",
+        "posts": 3,
+        "score": 78,
+        "mood": "positive"
+      },
+      {
+        "label": "Screenplay",
+        "posts": 2,
+        "score": 88,
+        "mood": "positive"
+      }
+    ]
   }
 }

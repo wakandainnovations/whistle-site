@@ -63,10 +63,10 @@
     },
     "netSentiment": 391,
     "awareness": {
-      "level": "Low",
-      "views": 0
+      "level": "High",
+      "views": 285352
     },
-    "reach": 0,
+    "reach": 790,
     "mentions": {
       "total": 912,
       "daily": [
@@ -101,13 +101,133 @@
         1
       ]
     },
-    "regions": [],
+    "regions": [
+      [
+        "Karnataka",
+        99
+      ],
+      [
+        "Tamil Nadu",
+        1
+      ]
+    ],
     "audience": {
-      "where": [],
-      "who": [],
-      "postType": [],
-      "topics": []
+      "where": [
+        [
+          "Unknown",
+          71
+        ],
+        [
+          "Karnataka",
+          28
+        ]
+      ],
+      "who": [
+        [
+          "General public",
+          80
+        ],
+        [
+          "Official studio",
+          11
+        ],
+        [
+          "Fan page",
+          5
+        ],
+        [
+          "Media press",
+          3
+        ]
+      ],
+      "postType": [
+        [
+          "Fan amplified promo",
+          82
+        ],
+        [
+          "Official promo",
+          13
+        ],
+        [
+          "Organic opinion",
+          4
+        ],
+        [
+          "News press coverage",
+          2
+        ]
+      ],
+      "topics": [
+        [
+          "General discussion",
+          69
+        ],
+        [
+          "Acting / cast performance",
+          17
+        ],
+        [
+          "Story",
+          4
+        ],
+        [
+          "Music / songs",
+          4
+        ],
+        [
+          "VFX",
+          2
+        ],
+        [
+          "Runtime",
+          2
+        ]
+      ]
     },
-    "aspects": []
+    "aspects": [
+      {
+        "label": "Acting / cast performance",
+        "posts": 152,
+        "score": 83,
+        "mood": "positive"
+      },
+      {
+        "label": "Story",
+        "posts": 39,
+        "score": 88,
+        "mood": "positive"
+      },
+      {
+        "label": "Music / songs",
+        "posts": 37,
+        "score": 87,
+        "mood": "positive"
+      },
+      {
+        "label": "VFX",
+        "posts": 19,
+        "score": 88,
+        "mood": "positive"
+      },
+      {
+        "label": "Runtime",
+        "posts": 17,
+        "score": 71,
+        "mood": "positive"
+      },
+      {
+        "label": "Lead pair",
+        "posts": 10,
+        "score": 84,
+        "mood": "positive"
+      },
+      {
+        "label": "Direction",
+        "posts": 8,
+        "score": 76,
+        "mood": "positive"
+      }
+    ]
   }
 }

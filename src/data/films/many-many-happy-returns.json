@@ -26,7 +26,7 @@
   "watchPlaceholder": false,
   "syncedOn": "2026-12-05",
   "buzz": {
-    "collected": 1907,
+    "collected": 2011,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
     "popularity": 1.1563
@@ -55,19 +55,19 @@
       }
     },
     "screened": {
-      "all": 163,
-      "promotional": 103,
+      "all": 166,
+      "promotional": 106,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 2.83,
+    "netSentiment": 2.89,
     "awareness": {
       "level": "High",
-      "views": 22608880
+      "views": 22998004
     },
     "reach": 14,
     "mentions": {
-      "total": 163,
+      "total": 166,
       "daily": [
         2,
         1,
@@ -158,7 +158,7 @@
         31,
         6,
         10,
-        1
+        4
       ]
     },
     "regions": [
@@ -168,7 +168,7 @@
       ],
       [
         "Tamil Nadu",
-        2
+        1
       ],
       [
         "Andhra Telangana",
@@ -187,11 +187,11 @@
       "where": [
         [
           "Kerala",
-          82
+          84
         ],
         [
           "Unknown",
-          14
+          13
         ],
         [
           "Tamil Nadu",
@@ -213,33 +213,33 @@
       "who": [
         [
           "General public",
-          59
+          61
         ],
         [
           "Media press",
-          24
+          22
         ],
         [
           "Fan page",
-          12
-        ],
-        [
-          "Official studio",
-          2
+          11
         ],
         [
           "Verified celebrity influencer",
+          4
+        ],
+        [
+          "Official studio",
           2
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          48
+          49
         ],
         [
           "News press coverage",
-          24
+          21
         ],
         [
           "Fan amplified promo",
@@ -247,17 +247,17 @@
         ],
         [
           "Official promo",
-          7
+          9
         ]
       ],
       "topics": [
         [
           "General discussion",
-          79
+          75
         ],
         [
           "Acting / cast performance",
-          9
+          12
         ],
         [
           "Music / songs",
@@ -269,21 +269,21 @@
         ],
         [
           "Direction",
-          1
+          2
         ]
       ]
     },
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 12,
-        "score": 64,
-        "mood": "positive"
+        "posts": 19,
+        "score": 59,
+        "mood": "negative"
       },
       {
         "label": "Music / songs",
-        "posts": 9,
-        "score": 83,
+        "posts": 11,
+        "score": 84,
         "mood": "positive"
       },
       {
@@ -294,8 +294,8 @@
       },
       {
         "label": "Direction",
-        "posts": 1,
-        "score": 88,
+        "posts": 3,
+        "score": 69,
         "mood": "positive"
       }
     ]

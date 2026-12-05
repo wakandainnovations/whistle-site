@@ -64,9 +64,9 @@
     "netSentiment": 4.18,
     "awareness": {
       "level": "High",
-      "views": 16541259
+      "views": 22459461
     },
-    "reach": 510,
+    "reach": 651,
     "mentions": {
       "total": 507,
       "daily": [
@@ -415,29 +415,29 @@
       "where": [
         [
           "Karnataka",
-          67
+          69
         ],
         [
           "Unknown",
-          32
+          30
         ]
       ],
       "who": [
         [
           "General public",
-          63
+          61
+        ],
+        [
+          "Official studio",
+          14
         ],
         [
           "Fan page",
-          15
+          13
         ],
         [
           "Media press",
           11
-        ],
-        [
-          "Official studio",
-          9
         ],
         [
           "Verified celebrity influencer",
@@ -447,15 +447,15 @@
       "postType": [
         [
           "Organic opinion",
-          47
+          43
         ],
         [
           "Fan amplified promo",
-          32
+          33
         ],
         [
           "Official promo",
-          13
+          17
         ],
         [
           "News press coverage",
@@ -469,43 +469,47 @@
       "topics": [
         [
           "General discussion",
-          56
+          52
         ],
         [
           "Music / songs",
-          18
+          24
         ],
         [
           "Acting / cast performance",
-          13
+          12
         ],
         [
           "Story",
-          11
+          9
         ],
         [
           "Climax",
-          2
+          1
+        ],
+        [
+          "Lead pair",
+          1
         ]
       ]
     },
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 76,
-        "score": 64,
+        "posts": 123,
+        "score": 73,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 54,
-        "score": 82,
+        "posts": 61,
+        "score": 81,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 47,
-        "score": 78,
+        "posts": 48,
+        "score": 77,
         "mood": "positive"
       },
       {
@@ -516,14 +520,14 @@
       },
       {
         "label": "Lead pair",
-        "posts": 2,
-        "score": 60,
-        "mood": "negative"
+        "posts": 4,
+        "score": 69,
+        "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 1,
-        "score": 45,
+        "posts": 2,
+        "score": 35,
         "mood": "negative"
       }
     ]

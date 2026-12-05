@@ -25,10 +25,10 @@
   "watchPlaceholder": false,
   "syncedOn": "2026-12-05",
   "buzz": {
-    "collected": 1909,
+    "collected": 1918,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 0.3942
+    "popularity": 0.7085
   },
   "trackingStopped": false,
   "report": {
@@ -62,7 +62,7 @@
     "netSentiment": 8.53,
     "awareness": {
       "level": "Medium",
-      "views": 4022255
+      "views": 5895207
     },
     "reach": 6,
     "mentions": {
@@ -374,32 +374,48 @@
     "regions": [
       [
         "Tamil Nadu",
-        100
+        96
+      ],
+      [
+        "Hindi Belt North India",
+        2
+      ],
+      [
+        "Andhra Telangana",
+        1
       ]
     ],
     "audience": {
       "where": [
         [
           "Tamil Nadu",
-          52
+          54
         ],
         [
           "Unknown",
-          48
+          44
+        ],
+        [
+          "Hindi Belt North India",
+          1
+        ],
+        [
+          "Andhra Telangana",
+          1
         ]
       ],
       "who": [
         [
           "General public",
-          70
+          73
         ],
         [
           "Official studio",
-          14
+          12
         ],
         [
           "Media press",
-          10
+          9
         ],
         [
           "Verified celebrity influencer",
@@ -407,13 +423,13 @@
         ],
         [
           "Fan page",
-          2
+          1
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          43
+          46
         ],
         [
           "Fan amplified promo",
@@ -421,17 +437,17 @@
         ],
         [
           "Official promo",
-          21
+          19
         ],
         [
           "News press coverage",
-          7
+          6
         ]
       ],
       "topics": [
         [
           "Music / songs",
-          40
+          34
         ],
         [
           "Acting / cast performance",
@@ -439,7 +455,7 @@
         ],
         [
           "Story",
-          5
+          4
         ],
         [
           "Direction",
@@ -454,14 +470,14 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 50,
-        "score": 84,
+        "posts": 52,
+        "score": 85,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 18,
-        "score": 87,
+        "posts": 21,
+        "score": 88,
         "mood": "positive"
       },
       {

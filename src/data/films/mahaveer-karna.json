@@ -64,9 +64,9 @@
     "netSentiment": 0.73,
     "awareness": {
       "level": "Medium",
-      "views": 224885
+      "views": 2215642
     },
-    "reach": 11,
+    "reach": 438,
     "mentions": {
       "total": 221,
       "daily": [
@@ -304,76 +304,142 @@
     },
     "regions": [
       [
-        "Andhra Telangana",
-        33
+        "Tamil Nadu",
+        41
       ],
       [
         "Hindi Belt North India",
-        33
+        32
       ],
       [
-        "Tamil Nadu",
-        33
+        "Andhra Telangana",
+        24
+      ],
+      [
+        "Kerala",
+        3
+      ],
+      [
+        "Karnataka",
+        1
       ]
     ],
     "audience": {
       "where": [
         [
-          "Andhra Telangana",
-          33
-        ],
-        [
-          "Hindi Belt North India",
-          33
+          "Unknown",
+          42
         ],
         [
           "Tamil Nadu",
-          33
+          24
+        ],
+        [
+          "Hindi Belt North India",
+          18
+        ],
+        [
+          "Andhra Telangana",
+          14
+        ],
+        [
+          "Kerala",
+          1
+        ],
+        [
+          "Karnataka",
+          1
         ]
       ],
       "who": [
         [
           "General public",
-          67
+          70
         ],
         [
-          "Bot spam",
-          33
+          "Official studio",
+          12
+        ],
+        [
+          "Media press",
+          11
+        ],
+        [
+          "Fan page",
+          7
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          67
+          58
+        ],
+        [
+          "Fan amplified promo",
+          18
+        ],
+        [
+          "Official promo",
+          14
         ],
         [
           "News press coverage",
-          33
+          9
         ]
       ],
       "topics": [
         [
-          "Acting / cast performance",
-          33
+          "General discussion",
+          55
+        ],
+        [
+          "VFX",
+          17
         ],
         [
           "Story",
-          33
+          14
+        ],
+        [
+          "Acting / cast performance",
+          11
+        ],
+        [
+          "Direction",
+          1
         ]
       ]
     },
     "aspects": [
       {
-        "label": "Acting / cast performance",
-        "posts": 1,
-        "score": 30,
+        "label": "VFX",
+        "posts": 47,
+        "score": 35,
         "mood": "negative"
       },
       {
         "label": "Story",
-        "posts": 1,
-        "score": 15,
+        "posts": 39,
+        "score": 44,
         "mood": "negative"
+      },
+      {
+        "label": "Acting / cast performance",
+        "posts": 30,
+        "score": 64,
+        "mood": "positive"
+      },
+      {
+        "label": "Direction",
+        "posts": 4,
+        "score": 81,
+        "mood": "neutral"
+      },
+      {
+        "label": "Screenplay",
+        "posts": 1,
+        "score": 92,
+        "mood": "positive"
       }
     ]
   }

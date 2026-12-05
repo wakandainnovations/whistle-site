@@ -62,9 +62,9 @@
     "netSentiment": 3.25,
     "awareness": {
       "level": "High",
-      "views": 86948807
+      "views": 493559031
     },
-    "reach": 84,
+    "reach": 101,
     "mentions": {
       "total": 40,
       "daily": [
@@ -198,80 +198,84 @@
     "regions": [
       [
         "Tamil Nadu",
-        95
+        96
       ],
       [
         "International",
-        5
+        4
       ]
     ],
     "audience": {
       "where": [
         [
           "Tamil Nadu",
-          69
+          73
         ],
         [
           "Unknown",
-          27
+          24
         ],
         [
           "International",
-          4
+          3
         ]
       ],
       "who": [
         [
           "General public",
-          64
-        ],
-        [
-          "Fan page",
-          18
+          70
         ],
         [
           "Media press",
-          14
+          15
+        ],
+        [
+          "Fan page",
+          13
         ],
         [
           "Verified celebrity influencer",
-          4
+          3
         ]
       ],
       "postType": [
         [
-          "Fan amplified promo",
-          50
+          "Organic opinion",
+          45
         ],
         [
-          "Organic opinion",
-          36
+          "Fan amplified promo",
+          40
         ],
         [
           "News press coverage",
-          14
+          13
+        ],
+        [
+          "Official promo",
+          3
         ]
       ],
       "topics": [
         [
           "General discussion",
-          79
+          85
         ],
         [
           "Acting / cast performance",
-          11
+          8
         ],
         [
           "Lead pair",
-          4
+          3
         ],
         [
           "Music / songs",
-          4
+          3
         ],
         [
           "Story",
-          4
+          3
         ]
       ]
     },
