@@ -2,14 +2,14 @@
 import type { CollectionEntry } from 'astro:content';
 import Poster from './Poster.astro';
 import WatchChips from './WatchChips.astro';
-import { filmWhistle, tierFor, FEW_POSTS_SHORT } from '../lib/score';
+import { headWhistle, tierFor, FEW_POSTS_SHORT } from '../lib/score';
 import { talkOf, scoreSolid } from '../lib/now';
 
 interface Props { film: CollectionEntry<'films'> }
 const { film } = Astro.props;
 const f = film.data;
 const r = f.report;
-const score = r ? filmWhistle(r.sentiment) : null; // null below MIN_GENUINE_POSTS genuine posts
+const score = headWhistle(r, f.releaseDate); // the film page's headline score; null below MIN_GENUINE_POSTS genuine posts
 const searchText = `${f.title} ${f.aka.join(' ')} ${f.language} ${f.director ?? ''} ${f.cast.join(' ')} ${f.genres.join(' ')}`.toLowerCase();
 ---
 <article class="card" data-search={searchText} data-lang={f.language} data-score={score ?? -1} data-posts={talkOf(film)}

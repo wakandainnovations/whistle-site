@@ -15,7 +15,7 @@ import Waves from '../../components/Waves.astro';
 import CrowdMood from '../../components/CrowdMood.astro';
 import Locked from '../../components/Locked.astro';
 import { plain, plainDriver, inTen, buzzWord, cheersPerBoo } from '../../lib/plain';
-import { TIERS, filmWhistle, whistlePhases, MIN_GENUINE_POSTS, FEW_POSTS_TAG, totalPosts, whistleScore, tierFor, scoreLabel, compact, formatDate, daysBetween, sentimentShares } from '../../lib/score';
+import { TIERS, headWhistle, whistlePhases, MIN_GENUINE_POSTS, FEW_POSTS_TAG, totalPosts, whistleScore, tierFor, scoreLabel, compact, formatDate, daysBetween, sentimentShares } from '../../lib/score';
 import { dailyBuzz } from '../../lib/buzz';
 import { filmSummary } from '../../lib/summary';
 
@@ -133,8 +133,8 @@ const breadcrumbLd = {
 // "If you liked the buzz on this": well-scored films sharing a genre, same language first
 const shared = (x: CollectionEntry<'films'>) => x.data.genres.filter((g) => f.genres.includes(g)).length;
 const similar = films
-  .filter((x) => x.id !== film.id && x.data.report && (filmWhistle(x.data.report.sentiment) ?? 0) >= 70)
-  .map((x) => ({ x, rank: (x.data.language === f.language ? 2 : 0) + shared(x) + filmWhistle(x.data.report!.sentiment)! / 100 }))
+  .filter((x) => x.id !== film.id && (headWhistle(x.data.report, x.data.releaseDate) ?? 0) >= 70)
+  .map((x) => ({ x, rank: (x.data.language === f.language ? 2 : 0) + shared(x) + headWhistle(x.data.report, x.data.releaseDate)! / 100 }))
   .filter(({ x }) => shared(x) > 0 || x.data.language === f.language)
   .sort((a, b) => b.rank - a.rank)
   .slice(0, 4)

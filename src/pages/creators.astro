@@ -3,11 +3,11 @@
 // /creators?film=gd-naidu#badge opens with that film picked.
 import Layout from '../layouts/Layout.astro';
 import { getFilms } from '../lib/films';
-import { filmWhistle, tierFor, scoreLabel } from '../lib/score';
+import { headWhistle, tierFor, scoreLabel } from '../lib/score';
 
 const scored = (await getFilms())
-  .map((f) => ({ id: f.id, title: f.data.title, language: f.data.language, score: f.data.report ? filmWhistle(f.data.report.sentiment) : null, featured: f.data.featured }))
-  .filter((f): f is typeof f & { score: number } => f.score !== null) // films with a Whistle (500+ genuine posts)
+  .map((f) => ({ id: f.id, title: f.data.title, language: f.data.language, score: headWhistle(f.data.report, f.data.releaseDate), featured: f.data.featured }))
+  .filter((f): f is typeof f & { score: number } => f.score !== null) // films with a Whistle (MIN_GENUINE_POSTS+ genuine posts)
   .sort((a, b) => a.title.localeCompare(b.title));
 const first = scored.find((f) => f.featured) ?? scored[0];
 const site = Astro.site!.href.replace(/\/$/, '');

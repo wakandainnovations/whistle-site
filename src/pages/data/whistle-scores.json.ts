@@ -3,18 +3,18 @@
 // Whistle (as a rating out of 10) and its buzz around release into the aura database.
 //
 // It goes through the same code as the pages, so the numbers can never drift from what a visitor sees:
-// getFilms() decides which films are on the site, filmWhistle() is the % on the film page, and
+// getFilms() decides which films are on the site, headWhistle() is the % on the film page, and
 // dailyBuzz() is the timeline (rounded the way the chart's hover label shows it). Sample films are left out.
 //
 // Shape:
 //   { generatedAt, films: [{ slug, auraId, auraName, title, aka, language, releaseDate, whistle,
 //                            buzz: { "YYYY-MM-DD": 0-100, ... } }] }
-// `whistle` is 0-100, or null for a film listed without a score (or with fewer than 500 genuine posts). `buzz` has one entry per tracked day
+// `whistle` is 0-100, or null for a film listed without a score (or with fewer than MIN_GENUINE_POSTS genuine posts). `buzz` has one entry per tracked day
 // (tracking.start to tracking.end); a day the collector never tracked has no entry, the way the chart
 // draws it as no data.
 import type { APIRoute } from 'astro';
 import { getFilms } from '../../lib/films';
-import { filmWhistle, daysBetween } from '../../lib/score';
+import { headWhistle, daysBetween } from '../../lib/score';
 import { dailyBuzz } from '../../lib/buzz';
 
 const addDays = (iso: string, n: number) => {
@@ -45,7 +45,7 @@ export const GET: APIRoute = async () => {
         aka: f.aka,
         language: f.language,
         releaseDate: f.releaseDate,
-        whistle: r ? filmWhistle(r.sentiment) : null,
+        whistle: headWhistle(r, f.releaseDate),
         buzz,
       };
     });

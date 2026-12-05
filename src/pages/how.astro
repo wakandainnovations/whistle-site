@@ -8,15 +8,17 @@
 import Layout from '../layouts/Layout.astro';
 import { getFilms } from '../lib/films';
 import Waves from '../components/Waves.astro';
-import { TIERS, whistleScore, hasWhistle, scoreLabel, sentimentShares, PRIOR_MEAN, PRIOR_WEIGHT, NEUTRAL_LOW, NEUTRAL_HIGH, MIN_GENUINE_POSTS } from '../lib/score';
+import { TIERS, whistlePhases, headWhistle, scoreLabel, sentimentShares, PRIOR_MEAN, PRIOR_WEIGHT, NEUTRAL_LOW, NEUTRAL_HIGH, MIN_GENUINE_POSTS } from '../lib/score';
 
 const all = await getFilms();
-const scored = all.filter((f) => f.data.report && hasWhistle(f.data.report.sentiment)); // films with a Whistle
+const scored = all.filter((f) => headWhistle(f.data.report, f.data.releaseDate) !== null); // films with a Whistle
 const featured = scored.find((f) => f.data.featured) ?? scored[0];
-const fr = featured.data.report!;
-const fScore = whistleScore(fr.sentiment);
+// the featured film's headline posts and score, as on its own page
+const fHead = whistlePhases(featured.data.report!, featured.data.releaseDate).head;
+const fr = { sentiment: fHead.sentiment };
+const fScore = fHead.score!;
 const fShares = sentimentShares(fr.sentiment);
-const scoreOf = (f: (typeof all)[number]) => whistleScore(f.data.report!.sentiment);
+const scoreOf = (f: (typeof all)[number]) => headWhistle(f.data.report, f.data.releaseDate)!;
 const bandFilms = (t: (typeof TIERS)[number]) => scored.filter((f) => scoreOf(f) >= t.min && scoreOf(f) <= t.max && f.data.poster);
 
 // Made-up example posts for the animation; nothing here is about a real film.

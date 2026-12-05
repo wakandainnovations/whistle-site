@@ -29,3 +29,7 @@ export const SITE = {
 
 // Language filters on the homepage, in launch order.
 export const LANGUAGES = ['Tamil', 'Telugu', 'Malayalam', 'Kannada', 'Hindi', 'English'] as const;
+
+// Films kept off the Whistle Race page entirely (timeline, leaderboard and movers), e.g. pulled from
+// theatres early. They stay everywhere else on the site. Film ids (file names).
+export const RACE_HIDDEN: string[] = ['mysaa']; // Mysaa: not running in theatres (2026-12-04)

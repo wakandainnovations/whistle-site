@@ -9,7 +9,7 @@ import TierChip from '../components/TierChip.astro';
 import WatchChips from '../components/WatchChips.astro';
 import Sparkline from '../components/Sparkline.astro';
 import { SITE, LANGUAGES } from '../site.config';
-import { TIERS, filmWhistle, FEW_POSTS_SHORT, tierFor, scoreLabel, sentimentShares, releaseTimeline } from '../lib/score';
+import { TIERS, headWhistle, whistlePhases, FEW_POSTS_SHORT, tierFor, scoreLabel, sentimentShares, releaseTimeline } from '../lib/score';
 import { plain } from '../lib/plain';
 import { recentByScore, RECENT_DAYS, runLabel, mostTalked, inRace, scoreSolid, daysToRelease } from '../lib/now';
 
@@ -19,9 +19,9 @@ const all = await getFilms();
 // e.g. "Relax", "High") are left out of every row here; the counts that link to /films still include
 // them, since /films (and its search) still lists them.
 const listed = all.filter(isListed);
-const scoreOf = (f: Film) => (f.data.report ? filmWhistle(f.data.report.sentiment) ?? -1 : -1); // -1: no Whistle yet
+const scoreOf = (f: Film) => headWhistle(f.data.report, f.data.releaseDate) ?? -1; // the film page's headline; -1: no Whistle yet
 const byScore = [...all].filter((f) => scoreOf(f) >= 0).sort((a, b) => scoreOf(b) - scoreOf(a));
-// Scores worth promoting: 500+ genuine posts behind the % (scoreSolid, src/lib/now.ts)
+// Scores worth promoting: MIN_GENUINE_POSTS+ genuine posts behind the % (scoreSolid, src/lib/now.ts)
 const topScores = byScore.filter((f) => isListed(f) && scoreSolid(f));
 const byNewest = [...listed].sort((a, b) => (b.data.releaseDate ?? '').localeCompare(a.data.releaseDate ?? ''));
 
@@ -83,7 +83,7 @@ const bandCount = (t: (typeof TIERS)[number]) => byScore.filter((f) => scoreOf(f
 const whyLine = (f: Film) => {
   const r = f.data.report!;
   const topic = r.audience.topics.find(([n]) => !['General', 'General discussion', 'Official promo'].includes(n))?.[0];
-  return `${sentimentShares(r.sentiment).positive}% positive${topic ? ` · buzz led by ${plain(topic).replace(/^The /, '').toLowerCase()}` : ''}`;
+  return `${sentimentShares(whistlePhases(r, f.data.releaseDate).head.sentiment).positive}% positive${topic ? ` · buzz led by ${plain(topic).replace(/^The /, '').toLowerCase()}` : ''}`;
 };
 
 ---

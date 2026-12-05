@@ -2,19 +2,19 @@
 import type { APIRoute, GetStaticPaths } from 'astro';
 import { getFilms } from '../../lib/films';
 import type { CollectionEntry } from 'astro:content';
-import { whistleScore, hasWhistle, tierFor, scoreLabel } from '../../lib/score';
+import { headWhistle, tierFor, scoreLabel } from '../../lib/score';
 
 export const getStaticPaths: GetStaticPaths = async () => {
   const films = await getFilms();
   // Only films with a Whistle (500+ genuine posts) get a badge
-  return films.filter((film) => film.data.report && hasWhistle(film.data.report.sentiment)).map((film) => ({ params: { slug: film.id }, props: { film } }));
+  return films.filter((film) => headWhistle(film.data.report, film.data.releaseDate) !== null).map((film) => ({ params: { slug: film.id }, props: { film } }));
 };
 
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
 
 export const GET: APIRoute = ({ props }) => {
   const { film } = props as { film: CollectionEntry<'films'> };
-  const score = whistleScore(film.data.report!.sentiment);
+  const score = headWhistle(film.data.report, film.data.releaseDate)!; // as on the film page
   const t = tierFor(score);
   // Whistle mark with the band's sound waves, drawn on the gold square
   const arcs = [

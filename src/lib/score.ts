@@ -55,7 +55,7 @@ export function neutralWeight(posts: number): number {
 export const PRIOR_WEIGHT = 50;
 
 /** A Whistle is listed, ranked and promoted only with at least this many genuine viewer posts behind it. */
-export const MIN_GENUINE_POSTS = 250;
+export const MIN_GENUINE_POSTS = 200;
 /** Shown with a Whistle worked out from fewer than MIN_GENUINE_POSTS genuine posts (film page only). */
 export const FEW_POSTS_TAG = 'Very few genuine posts';
 /** Where a film has posts but too few genuine ones for a listed Whistle (cards, boards, Race). */
@@ -136,6 +136,19 @@ export function whistlePhases(
   if (current !== null) return { pre, current, head: head('current', ph.post) };
   if (released) return { pre, current, head: head(overall !== null ? 'overall' : 'none', report.sentiment) };
   return { pre, current, head: head(pre !== null ? 'pre' : 'none', ph.pre) };
+}
+
+/**
+ * The Whistle a film is shown with everywhere (cards, /films, Home, menus, badge, data feed): the same
+ * headline as its own page (whistlePhases): the Current Whistle Score once released, else the pre-release
+ * Whistle, else the all-posts Whistle. null when that headline has too few genuine posts.
+ */
+export function headWhistle(
+  report: { sentiment: Sentiment; phases?: { pre: Sentiment; post: Sentiment } | null } | null | undefined,
+  releaseDate: string | null,
+  now = Date.now(),
+): number | null {
+  return report ? whistlePhases(report, releaseDate, now).head.score : null;
 }
 
 export function tierFor(score: number): Tier {

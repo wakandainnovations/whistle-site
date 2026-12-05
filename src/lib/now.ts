@@ -1,7 +1,7 @@
 // What the homepage leads with: films in theatres now or releasing soon, ranked by traction and by how
 // positive the talk is. Used by the homepage carousel and the "Featured" spot in the Films menu.
 import type { CollectionEntry } from 'astro:content';
-import { filmWhistle, hasWhistle, totalPosts } from './score';
+import { headWhistle, totalPosts } from './score';
 
 type Film = CollectionEntry<'films'>;
 
@@ -23,7 +23,7 @@ const posts = (f: Film) => {
   const r = f.data.report;
   return r ? r.screened?.all ?? totalPosts(r.sentiment) : 0;
 };
-const whistleOf = (f: Film) => (f.data.report ? filmWhistle(f.data.report.sentiment) : null);
+const whistleOf = (f: Film) => headWhistle(f.data.report, f.data.releaseDate); // the film page's headline
 
 /** Days from today to release: negative = already out. null without a release date. */
 export function daysToRelease(f: Film, today = Date.now()): number | null {
@@ -144,9 +144,9 @@ export function inRace(f: Film) {
 
 /**
  * A film's Whistle % can be shown, promoted (carousel, "Top scores" ticker, Picks, the Race teaser's
- * leaders) or banded only when it has one: MIN_GENUINE_POSTS genuine viewer posts behind it (hasWhistle).
+ * leaders) or banded only when it has one: MIN_GENUINE_POSTS genuine viewer posts behind its headline (headWhistle, as on the film page).
  * A film with plenty of posts that are mostly promotion stays on the site, just without a score.
  */
 export function scoreSolid(f: Film) {
-  return !!f.data.report && hasWhistle(f.data.report.sentiment);
+  return whistleOf(f) !== null;
 }

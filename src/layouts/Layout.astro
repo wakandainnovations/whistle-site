@@ -5,7 +5,7 @@ import Logo from '../components/Logo.astro';
 import FramehouseLockup from '../components/FramehouseLockup.astro';
 import Waves from '../components/Waves.astro';
 import { SITE, LANGUAGES } from '../site.config';
-import { TIERS, filmWhistle, tierFor, scoreLabel } from '../lib/score';
+import { TIERS, headWhistle, tierFor, scoreLabel } from '../lib/score';
 import { recentByScore } from '../lib/now';
 import { PLATFORMS } from '../lib/watch';
 
@@ -37,7 +37,7 @@ const home = import.meta.env.BASE_URL;
 
 // Data for the header menus
 const films = await getFilms();
-const scoreOf = (f: (typeof films)[number]) => (f.data.report ? filmWhistle(f.data.report.sentiment) ?? -1 : -1);
+const scoreOf = (f: (typeof films)[number]) => headWhistle(f.data.report, f.data.releaseDate) ?? -1;
 const scored = films.filter((f) => scoreOf(f) >= 0).sort((a, b) => scoreOf(b) - scoreOf(a));
 // the same film the homepage leads with: in theatres or coming soon, most traction and most positive
 const spot = recentByScore(films.filter(isListed), 1, { fill: true })[0] ?? scored.find(isListed) ?? scored[0];
