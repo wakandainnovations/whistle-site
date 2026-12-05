@@ -27,16 +27,16 @@
   "watchPlaceholder": false,
   "syncedOn": "2026-12-05",
   "buzz": {
-    "collected": 626,
+    "collected": 742,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 0.6957
+    "popularity": 0.7781
   },
   "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-04-17",
-      "end": "2026-12-02"
+      "end": "2026-12-05"
     },
     "sentiment": {
       "positive": 20,
@@ -56,19 +56,19 @@
       }
     },
     "screened": {
-      "all": 271,
-      "promotional": 124,
+      "all": 272,
+      "promotional": 125,
       "copies": 2,
       "irrelevant": 0
     },
-    "netSentiment": 0.73,
+    "netSentiment": 0.74,
     "awareness": {
       "level": "Medium",
-      "views": 2215642
+      "views": 2217928
     },
-    "reach": 438,
+    "reach": 549,
     "mentions": {
-      "total": 221,
+      "total": 222,
       "daily": [
         2,
         1,
@@ -299,6 +299,9 @@
         0,
         0,
         0,
+        1,
+        0,
+        0,
         1
       ]
     },
@@ -367,6 +370,10 @@
         [
           "Fan page",
           7
+        ],
+        [
+          "Verified celebrity influencer",
+          1
         ]
       ],
       "postType": [

@@ -25,7 +25,7 @@
   "watchPlaceholder": false,
   "syncedOn": "2026-12-05",
   "buzz": {
-    "collected": 1918,
+    "collected": 2242,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
     "popularity": 0.7085
@@ -34,7 +34,7 @@
   "report": {
     "tracking": {
       "start": "2026-02-06",
-      "end": "2026-12-03"
+      "end": "2026-12-05"
     },
     "sentiment": {
       "positive": 28,
@@ -54,19 +54,19 @@
       }
     },
     "screened": {
-      "all": 152,
-      "promotional": 113,
+      "all": 173,
+      "promotional": 134,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 8.53,
+    "netSentiment": 9.53,
     "awareness": {
       "level": "Medium",
-      "views": 5895207
+      "views": 6018787
     },
-    "reach": 6,
+    "reach": 62,
     "mentions": {
-      "total": 151,
+      "total": 172,
       "daily": [
         1,
         0,
@@ -368,17 +368,23 @@
         59,
         11,
         2,
-        1
+        1,
+        9,
+        12
       ]
     },
     "regions": [
       [
         "Tamil Nadu",
-        96
+        95
       ],
       [
         "Hindi Belt North India",
         2
+      ],
+      [
+        "International",
+        1
       ],
       [
         "Andhra Telangana",
@@ -393,10 +399,14 @@
         ],
         [
           "Unknown",
-          44
+          43
         ],
         [
           "Hindi Belt North India",
+          1
+        ],
+        [
+          "International",
           1
         ],
         [
@@ -407,37 +417,37 @@
       "who": [
         [
           "General public",
-          73
+          72
         ],
         [
           "Official studio",
-          12
+          11
         ],
         [
           "Media press",
-          9
+          10
         ],
         [
           "Verified celebrity influencer",
-          5
+          6
         ],
         [
           "Fan page",
-          1
+          2
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          46
+          48
         ],
         [
           "Fan amplified promo",
-          29
+          25
         ],
         [
           "Official promo",
-          19
+          21
         ],
         [
           "News press coverage",
@@ -446,12 +456,16 @@
       ],
       "topics": [
         [
+          "General discussion",
+          53
+        ],
+        [
           "Music / songs",
-          34
+          30
         ],
         [
           "Acting / cast performance",
-          14
+          12
         ],
         [
           "Story",
@@ -482,8 +496,8 @@
       },
       {
         "label": "Story",
-        "posts": 6,
-        "score": 87,
+        "posts": 7,
+        "score": 86,
         "mood": "positive"
       },
       {

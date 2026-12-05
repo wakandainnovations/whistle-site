@@ -26,48 +26,48 @@
   "watchPlaceholder": false,
   "syncedOn": "2026-12-05",
   "buzz": {
-    "collected": 3175,
+    "collected": 3632,
     "trackFrom": "2026-12-01",
     "trackUntil": "2026-12-05",
-    "popularity": 2.4124
+    "popularity": 3.5101
   },
   "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-06-27",
-      "end": "2026-12-04"
+      "end": "2026-12-05"
     },
     "sentiment": {
-      "positive": 329,
-      "neutral": 137,
-      "negative": 168
+      "positive": 338,
+      "neutral": 118,
+      "negative": 154
     },
     "phases": {
       "pre": {
-        "positive": 81,
-        "neutral": 19,
-        "negative": 91
+        "positive": 80,
+        "neutral": 18,
+        "negative": 88
       },
       "post": {
-        "positive": 248,
-        "neutral": 118,
-        "negative": 77
+        "positive": 258,
+        "neutral": 100,
+        "negative": 66
       }
     },
     "screened": {
-      "all": 1070,
-      "promotional": 424,
-      "copies": 12,
+      "all": 1065,
+      "promotional": 448,
+      "copies": 7,
       "irrelevant": 0
     },
-    "netSentiment": 2.9,
+    "netSentiment": 3.12,
     "awareness": {
       "level": "Medium",
-      "views": 12143025
+      "views": 12606858
     },
-    "reach": 1914,
+    "reach": 14,
     "mentions": {
-      "total": 1070,
+      "total": 1065,
       "daily": [
         1,
         0,
@@ -224,12 +224,13 @@
         3,
         15,
         23,
-        43,
+        42,
         31,
         29,
-        374,
-        385,
-        90
+        368,
+        368,
+        46,
+        63
       ]
     },
     "regions": [
@@ -243,7 +244,7 @@
       ],
       [
         "Tamil Nadu",
-        2
+        1
       ]
     ],
     "audience": {
@@ -258,7 +259,7 @@
         ],
         [
           "International",
-          2
+          1
         ],
         [
           "Tamil Nadu",
@@ -268,19 +269,19 @@
       "who": [
         [
           "General public",
-          73
+          71
+        ],
+        [
+          "Verified celebrity influencer",
+          11
         ],
         [
           "Media press",
           11
         ],
         [
-          "Verified celebrity influencer",
-          10
-        ],
-        [
           "Official studio",
-          4
+          5
         ],
         [
           "Fan page",
@@ -294,11 +295,11 @@
         ],
         [
           "Official promo",
-          11
+          12
         ],
         [
           "Fan amplified promo",
-          9
+          8
         ],
         [
           "News press coverage",
@@ -307,56 +308,52 @@
         [
           "Trade box office update",
           2
-        ],
-        [
-          "Ticket merch marketplace",
-          1
         ]
       ],
       "topics": [
         [
           "General discussion",
-          71
+          76
         ],
         [
           "Acting / cast performance",
-          7
-        ],
-        [
-          "Story",
           6
         ],
         [
-          "Music / songs",
+          "Story",
           5
         ],
         [
+          "Music / songs",
+          4
+        ],
+        [
           "Second half",
-          3
+          2
         ],
         [
           "First half",
-          3
+          2
         ]
       ]
     },
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 62,
-        "score": 63,
+        "posts": 64,
+        "score": 64,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 50,
+        "posts": 51,
         "score": 71,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 42,
-        "score": 69,
+        "posts": 41,
+        "score": 70,
         "mood": "positive"
       },
       {
@@ -373,8 +370,8 @@
       },
       {
         "label": "Direction",
-        "posts": 12,
-        "score": 73,
+        "posts": 13,
+        "score": 71,
         "mood": "positive"
       },
       {
@@ -403,9 +400,9 @@
       },
       {
         "label": "Lead pair",
-        "posts": 1,
-        "score": 82,
-        "mood": "positive"
+        "posts": 2,
+        "score": 71,
+        "mood": "neutral"
       }
     ]
   }

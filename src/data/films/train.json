@@ -31,48 +31,48 @@
   "watchPlaceholder": false,
   "syncedOn": "2026-12-05",
   "buzz": {
-    "collected": 2348,
+    "collected": 2632,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 3.0275
+    "popularity": 6.4419
   },
   "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-08-04",
-      "end": "2026-12-04"
+      "end": "2026-12-05"
     },
     "sentiment": {
-      "positive": 57,
-      "neutral": 29,
+      "positive": 41,
+      "neutral": 26,
       "negative": 66
     },
     "phases": {
       "pre": {
-        "positive": 25,
-        "neutral": 22,
-        "negative": 61
+        "positive": 23,
+        "neutral": 21,
+        "negative": 60
       },
       "post": {
-        "positive": 32,
-        "neutral": 7,
-        "negative": 5
+        "positive": 18,
+        "neutral": 5,
+        "negative": 6
       }
     },
     "screened": {
-      "all": 461,
-      "promotional": 309,
-      "copies": 0,
+      "all": 490,
+      "promotional": 356,
+      "copies": 1,
       "irrelevant": 0
     },
-    "netSentiment": 1.96,
+    "netSentiment": 1.87,
     "awareness": {
       "level": "High",
-      "views": 82869677
+      "views": 83549208
     },
-    "reach": 197,
+    "reach": 254,
     "mentions": {
-      "total": 461,
+      "total": 490,
       "daily": [
         1,
         1,
@@ -195,8 +195,9 @@
         26,
         51,
         96,
-        172,
-        39
+        178,
+        40,
+        22
       ]
     },
     "regions": [
@@ -214,7 +215,7 @@
       ],
       [
         "Kerala",
-        1
+        2
       ],
       [
         "Andhra Telangana",
@@ -233,7 +234,7 @@
         ],
         [
           "Hindi Belt North India",
-          6
+          5
         ],
         [
           "Karnataka",
@@ -251,11 +252,11 @@
       "who": [
         [
           "General public",
-          54
+          55
         ],
         [
           "Verified celebrity influencer",
-          20
+          19
         ],
         [
           "Media press",
@@ -263,21 +264,21 @@
         ],
         [
           "Fan page",
-          6
+          5
         ],
         [
           "Official studio",
-          4
+          5
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          46
+          47
         ],
         [
           "Fan amplified promo",
-          25
+          24
         ],
         [
           "News press coverage",
@@ -291,26 +292,26 @@
       "topics": [
         [
           "General discussion",
-          75
+          82
         ],
         [
           "Acting / cast performance",
-          11
+          7
         ],
         [
           "Story",
-          6
-        ],
-        [
-          "Direction",
           4
         ],
         [
-          "Music / songs",
+          "Direction",
           2
         ],
         [
           "First half",
+          1
+        ],
+        [
+          "Music / songs",
           1
         ]
       ]
@@ -318,20 +319,26 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 34,
-        "score": 68,
+        "posts": 35,
+        "score": 69,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 18,
-        "score": 54,
+        "posts": 20,
+        "score": 56,
         "mood": "negative"
       },
       {
         "label": "Direction",
-        "posts": 11,
+        "posts": 12,
         "score": 78,
+        "mood": "positive"
+      },
+      {
+        "label": "First half",
+        "posts": 5,
+        "score": 82,
         "mood": "positive"
       },
       {
@@ -341,15 +348,9 @@
         "mood": "negative"
       },
       {
-        "label": "First half",
-        "posts": 3,
-        "score": 80,
-        "mood": "positive"
-      },
-      {
         "label": "Lead pair",
-        "posts": 2,
-        "score": 63,
+        "posts": 3,
+        "score": 75,
         "mood": "neutral"
       },
       {

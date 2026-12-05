@@ -27,19 +27,19 @@
   "watchPlaceholder": false,
   "syncedOn": "2026-12-05",
   "buzz": {
-    "collected": 1939,
+    "collected": 2195,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 0.3235
+    "popularity": 0.8019
   },
   "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-09-01",
-      "end": "2026-12-04"
+      "end": "2026-12-05"
     },
     "sentiment": {
-      "positive": 12,
+      "positive": 9,
       "neutral": 1,
       "negative": 27
     },
@@ -50,25 +50,25 @@
         "negative": 27
       },
       "post": {
-        "positive": 3,
+        "positive": 0,
         "neutral": 0,
         "negative": 0
       }
     },
     "screened": {
-      "all": 147,
-      "promotional": 107,
+      "all": 154,
+      "promotional": 117,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 2.77,
+    "netSentiment": 2.9,
     "awareness": {
       "level": "Medium",
-      "views": 6489751
+      "views": 6578281
     },
     "reach": 54,
     "mentions": {
-      "total": 146,
+      "total": 153,
       "daily": [
         1,
         0,
@@ -163,8 +163,9 @@
         4,
         8,
         18,
-        65,
-        2
+        67,
+        4,
+        3
       ]
     },
     "regions": [
@@ -189,7 +190,7 @@
         ],
         [
           "Unknown",
-          18
+          17
         ],
         [
           "International",
@@ -203,7 +204,7 @@
       "who": [
         [
           "General public",
-          52
+          51
         ],
         [
           "Media press",
@@ -219,13 +220,13 @@
         ],
         [
           "Official studio",
-          5
+          6
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          43
+          42
         ],
         [
           "Fan amplified promo",
@@ -233,7 +234,7 @@
         ],
         [
           "Official promo",
-          19
+          20
         ],
         [
           "News press coverage",
@@ -247,41 +248,41 @@
       "topics": [
         [
           "General discussion",
-          70
+          78
         ],
         [
           "Acting / cast performance",
-          11
+          8
         ],
         [
           "Story",
-          11
+          8
         ],
         [
           "Direction",
-          4
-        ],
-        [
-          "Lead pair",
-          2
+          3
         ],
         [
           "Music / songs",
           2
+        ],
+        [
+          "Lead pair",
+          1
         ]
       ]
     },
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 11,
-        "score": 57,
+        "posts": 12,
+        "score": 60,
         "mood": "negative"
       },
       {
         "label": "Story",
-        "posts": 11,
-        "score": 37,
+        "posts": 12,
+        "score": 39,
         "mood": "negative"
       },
       {
@@ -291,16 +292,16 @@
         "mood": "negative"
       },
       {
+        "label": "Music / songs",
+        "posts": 3,
+        "score": 90,
+        "mood": "positive"
+      },
+      {
         "label": "Lead pair",
         "posts": 2,
         "score": 76,
         "mood": "neutral"
-      },
-      {
-        "label": "Music / songs",
-        "posts": 2,
-        "score": 92,
-        "mood": "positive"
       },
       {
         "label": "Climax",

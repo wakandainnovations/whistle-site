@@ -26,21 +26,21 @@
   "watchPlaceholder": false,
   "syncedOn": "2026-12-05",
   "buzz": {
-    "collected": 951,
+    "collected": 1157,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 0.6865
+    "popularity": 0.6394
   },
   "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-02-26",
-      "end": "2026-12-04"
+      "end": "2026-12-05"
     },
     "sentiment": {
-      "positive": 67,
-      "neutral": 4,
-      "negative": 24
+      "positive": 97,
+      "neutral": 5,
+      "negative": 29
     },
     "phases": {
       "pre": {
@@ -49,25 +49,25 @@
         "negative": 24
       },
       "post": {
-        "positive": 1,
-        "neutral": 0,
-        "negative": 0
+        "positive": 31,
+        "neutral": 1,
+        "negative": 5
       }
     },
     "screened": {
-      "all": 387,
-      "promotional": 289,
+      "all": 432,
+      "promotional": 298,
       "copies": 3,
       "irrelevant": 0
     },
-    "netSentiment": 9.38,
+    "netSentiment": 8.51,
     "awareness": {
       "level": "Medium",
-      "views": 2230171
+      "views": 2281398
     },
-    "reach": 596,
+    "reach": 774,
     "mentions": {
-      "total": 377,
+      "total": 422,
       "daily": [
         1,
         0,
@@ -350,7 +350,8 @@
         103,
         25,
         41,
-        1
+        39,
+        7
       ]
     },
     "regions": [
@@ -367,7 +368,7 @@
       "where": [
         [
           "Karnataka",
-          79
+          80
         ],
         [
           "Unknown",
@@ -381,11 +382,11 @@
       "who": [
         [
           "General public",
-          69
+          67
         ],
         [
           "Media press",
-          17
+          18
         ],
         [
           "Official studio",
@@ -397,7 +398,7 @@
         ],
         [
           "Verified celebrity influencer",
-          3
+          4
         ]
       ],
       "postType": [
@@ -407,29 +408,29 @@
         ],
         [
           "Fan amplified promo",
-          37
+          36
         ],
         [
           "Official promo",
-          11
+          12
         ],
         [
           "News press coverage",
-          8
+          9
         ]
       ],
       "topics": [
         [
           "General discussion",
-          62
+          68
         ],
         [
           "Acting / cast performance",
-          27
+          22
         ],
         [
           "Music / songs",
-          6
+          5
         ],
         [
           "Story",
@@ -444,7 +445,7 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 95,
+        "posts": 96,
         "score": 88,
         "mood": "positive"
       },
@@ -456,8 +457,8 @@
       },
       {
         "label": "Story",
-        "posts": 12,
-        "score": 78,
+        "posts": 14,
+        "score": 79,
         "mood": "positive"
       },
       {

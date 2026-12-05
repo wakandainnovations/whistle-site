@@ -25,10 +25,10 @@
   "watchPlaceholder": false,
   "syncedOn": "2026-12-05",
   "buzz": {
-    "collected": 1339,
+    "collected": 1572,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 0.4238
+    "popularity": 0.5417
   },
   "trackingStopped": false,
   "report": {
@@ -62,7 +62,7 @@
     "netSentiment": 0.47,
     "awareness": {
       "level": "Medium",
-      "views": 12112658
+      "views": 12118861
     },
     "reach": 4,
     "mentions": {
@@ -505,7 +505,7 @@
         ],
         [
           "Story",
-          12
+          11
         ],
         [
           "Music / songs",

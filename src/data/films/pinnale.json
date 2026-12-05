@@ -26,16 +26,16 @@
   "watchPlaceholder": false,
   "syncedOn": "2026-12-05",
   "buzz": {
-    "collected": 935,
+    "collected": 1124,
     "trackFrom": "2026-12-01",
     "trackUntil": "2026-12-05",
-    "popularity": 0.6673
+    "popularity": 1.0988
   },
   "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2025-12-07",
-      "end": "2026-12-03"
+      "end": "2026-12-05"
     },
     "sentiment": {
       "positive": 30,
@@ -55,19 +55,19 @@
       }
     },
     "screened": {
-      "all": 297,
-      "promotional": 88,
+      "all": 301,
+      "promotional": 92,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 0.33,
+    "netSentiment": 0.35,
     "awareness": {
       "level": "Medium",
-      "views": 9040578
+      "views": 9049818
     },
     "reach": 13,
     "mentions": {
-      "total": 157,
+      "total": 161,
       "daily": [
         2,
         1,
@@ -430,7 +430,9 @@
         1,
         10,
         30,
-        7
+        7,
+        1,
+        3
       ]
     },
     "regions": [
@@ -455,17 +457,17 @@
         ],
         [
           "Unknown",
-          10
+          9
         ]
       ],
       "who": [
         [
           "General public",
-          80
+          79
         ],
         [
           "Media press",
-          12
+          13
         ],
         [
           "Fan page",
@@ -483,7 +485,7 @@
       "postType": [
         [
           "Organic opinion",
-          76
+          75
         ],
         [
           "Fan amplified promo",
@@ -491,7 +493,7 @@
         ],
         [
           "Official promo",
-          8
+          9
         ],
         [
           "News press coverage",
@@ -514,13 +516,17 @@
         [
           "Story",
           2
+        ],
+        [
+          "Lead pair",
+          1
         ]
       ]
     },
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 35,
+        "posts": 37,
         "score": 74,
         "mood": "positive"
       },
@@ -538,7 +544,7 @@
       },
       {
         "label": "Lead pair",
-        "posts": 1,
+        "posts": 2,
         "score": 85,
         "mood": "positive"
       },

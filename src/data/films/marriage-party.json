@@ -26,19 +26,19 @@
   "watchPlaceholder": false,
   "syncedOn": "2026-12-05",
   "buzz": {
-    "collected": 1271,
+    "collected": 1586,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 0.3563
+    "popularity": 0.8293
   },
   "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-09-24",
-      "end": "2026-12-04"
+      "end": "2026-12-05"
     },
     "sentiment": {
-      "positive": 17,
+      "positive": 16,
       "neutral": 2,
       "negative": 16
     },
@@ -49,25 +49,25 @@
         "negative": 14
       },
       "post": {
-        "positive": 2,
+        "positive": 1,
         "neutral": 0,
         "negative": 2
       }
     },
     "screened": {
-      "all": 181,
-      "promotional": 145,
-      "copies": 1,
+      "all": 185,
+      "promotional": 151,
+      "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 3.97,
+    "netSentiment": 3.85,
     "awareness": {
       "level": "Medium",
-      "views": 5395135
+      "views": 5459730
     },
-    "reach": 14,
+    "reach": 15,
     "mentions": {
-      "total": 181,
+      "total": 185,
       "daily": [
         1,
         0,
@@ -139,8 +139,9 @@
         58,
         14,
         6,
-        11,
-        7
+        12,
+        7,
+        3
       ]
     },
     "regions": [
@@ -165,7 +166,7 @@
       "where": [
         [
           "Karnataka",
-          80
+          81
         ],
         [
           "Unknown",
@@ -191,7 +192,7 @@
         ],
         [
           "Official studio",
-          20
+          21
         ],
         [
           "Media press",
@@ -217,7 +218,7 @@
         ],
         [
           "Fan amplified promo",
-          29
+          28
         ],
         [
           "News press coverage",
@@ -227,18 +228,18 @@
       "topics": [
         [
           "General discussion",
-          80
+          81
         ],
         [
           "Music / songs",
-          13
-        ],
-        [
-          "Story",
-          2
+          12
         ],
         [
           "Acting / cast performance",
+          3
+        ],
+        [
+          "Story",
           2
         ],
         [
@@ -246,7 +247,7 @@
           1
         ],
         [
-          "Screenplay",
+          "Direction",
           1
         ]
       ]
@@ -259,22 +260,28 @@
         "mood": "positive"
       },
       {
+        "label": "Acting / cast performance",
+        "posts": 5,
+        "score": 71,
+        "mood": "positive"
+      },
+      {
         "label": "Story",
         "posts": 4,
         "score": 65,
         "mood": "negative"
       },
       {
-        "label": "Acting / cast performance",
-        "posts": 3,
-        "score": 67,
-        "mood": "positive"
-      },
-      {
         "label": "VFX",
         "posts": 2,
         "score": 88,
         "mood": "positive"
+      },
+      {
+        "label": "Direction",
+        "posts": 1,
+        "score": 55,
+        "mood": "neutral"
       },
       {
         "label": "Screenplay",

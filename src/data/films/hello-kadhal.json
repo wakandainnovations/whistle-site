@@ -27,48 +27,48 @@
   "watchPlaceholder": false,
   "syncedOn": "2026-12-05",
   "buzz": {
-    "collected": 1937,
+    "collected": 2168,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 1.9742
+    "popularity": 2.6004
   },
   "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-08-04",
-      "end": "2026-12-04"
+      "end": "2026-12-05"
     },
     "sentiment": {
-      "positive": 110,
-      "neutral": 22,
-      "negative": 67
+      "positive": 103,
+      "neutral": 24,
+      "negative": 68
     },
     "phases": {
       "pre": {
-        "positive": 89,
+        "positive": 88,
         "neutral": 16,
-        "negative": 62
+        "negative": 63
       },
       "post": {
-        "positive": 21,
-        "neutral": 6,
+        "positive": 15,
+        "neutral": 8,
         "negative": 5
       }
     },
     "screened": {
-      "all": 764,
-      "promotional": 565,
-      "copies": 0,
+      "all": 778,
+      "promotional": 581,
+      "copies": 2,
       "irrelevant": 0
     },
-    "netSentiment": 4.74,
+    "netSentiment": 4.57,
     "awareness": {
       "level": "High",
-      "views": 36157073
+      "views": 37091041
     },
-    "reach": 711,
+    "reach": 835,
     "mentions": {
-      "total": 764,
+      "total": 778,
       "daily": [
         1,
         0,
@@ -191,8 +191,9 @@
         58,
         175,
         56,
-        137,
-        12
+        143,
+        17,
+        3
       ]
     },
     "regions": [
@@ -217,7 +218,7 @@
       "where": [
         [
           "Tamil Nadu",
-          60
+          61
         ],
         [
           "Unknown",
@@ -239,7 +240,7 @@
         ],
         [
           "Media press",
-          23
+          22
         ],
         [
           "Fan page",
@@ -247,17 +248,17 @@
         ],
         [
           "Official studio",
-          8
+          9
         ],
         [
           "Verified celebrity influencer",
-          4
+          5
         ]
       ],
       "postType": [
         [
           "Fan amplified promo",
-          37
+          36
         ],
         [
           "Organic opinion",
@@ -265,7 +266,7 @@
         ],
         [
           "Official promo",
-          16
+          17
         ],
         [
           "News press coverage",
@@ -279,47 +280,53 @@
       "topics": [
         [
           "General discussion",
-          57
+          63
         ],
         [
           "Music / songs",
-          21
+          17
         ],
         [
           "Story",
-          9
+          8
         ],
         [
           "Acting / cast performance",
-          7
-        ],
-        [
-          "Runtime",
-          3
+          6
         ],
         [
           "Lead pair",
-          3
+          2
+        ],
+        [
+          "Runtime",
+          2
         ]
       ]
     },
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 130,
+        "posts": 131,
         "score": 76,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 59,
+        "posts": 62,
         "score": 74,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 45,
-        "score": 68,
+        "posts": 46,
+        "score": 69,
+        "mood": "positive"
+      },
+      {
+        "label": "Lead pair",
+        "posts": 18,
+        "score": 75,
         "mood": "positive"
       },
       {
@@ -329,15 +336,9 @@
         "mood": "positive"
       },
       {
-        "label": "Lead pair",
-        "posts": 16,
-        "score": 76,
-        "mood": "positive"
-      },
-      {
         "label": "Screenplay",
-        "posts": 4,
-        "score": 80,
+        "posts": 6,
+        "score": 57,
         "mood": "positive"
       },
       {
@@ -345,6 +346,12 @@
         "posts": 2,
         "score": 54,
         "mood": "negative"
+      },
+      {
+        "label": "Second half",
+        "posts": 1,
+        "score": 76,
+        "mood": "positive"
       },
       {
         "label": "VFX",

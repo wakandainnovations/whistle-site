@@ -26,7 +26,7 @@
   "watchPlaceholder": false,
   "syncedOn": "2026-12-05",
   "buzz": {
-    "collected": 876,
+    "collected": 1046,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
     "popularity": 0.513
@@ -35,12 +35,12 @@
   "report": {
     "tracking": {
       "start": "2026-01-01",
-      "end": "2026-12-04"
+      "end": "2026-12-05"
     },
     "sentiment": {
-      "positive": 80,
-      "neutral": 17,
-      "negative": 20
+      "positive": 76,
+      "neutral": 16,
+      "negative": 18
     },
     "phases": {
       "pre": {
@@ -49,25 +49,25 @@
         "negative": 18
       },
       "post": {
-        "positive": 31,
-        "neutral": 1,
-        "negative": 2
+        "positive": 27,
+        "neutral": 0,
+        "negative": 0
       }
     },
     "screened": {
-      "all": 411,
-      "promotional": 291,
-      "copies": 3,
+      "all": 424,
+      "promotional": 313,
+      "copies": 1,
       "irrelevant": 0
     },
-    "netSentiment": 9.22,
+    "netSentiment": 9.66,
     "awareness": {
       "level": "Medium",
-      "views": 2071082
+      "views": 2236405
     },
-    "reach": 534,
+    "reach": 662,
     "mentions": {
-      "total": 397,
+      "total": 410,
       "daily": [
         1,
         0,
@@ -379,8 +379,8 @@
         3,
         0,
         2,
-        3,
-        1,
+        2,
+        2,
         0,
         1,
         3,
@@ -405,8 +405,9 @@
         16,
         42,
         84,
-        141,
-        36
+        146,
+        39,
+        5
       ]
     },
     "regions": [
@@ -429,7 +430,7 @@
       "who": [
         [
           "General public",
-          62
+          60
         ],
         [
           "Fan page",
@@ -445,7 +446,7 @@
         ],
         [
           "Official studio",
-          6
+          7
         ]
       ],
       "postType": [
@@ -455,7 +456,7 @@
         ],
         [
           "Fan amplified promo",
-          31
+          30
         ],
         [
           "Official promo",
@@ -463,45 +464,47 @@
         ],
         [
           "News press coverage",
-          6
-        ],
-        [
-          "Ticket merch marketplace",
-          1
+          7
         ]
       ],
       "topics": [
         [
           "General discussion",
-          73
+          81
         ],
         [
           "Acting / cast performance",
-          12
-        ],
-        [
-          "VFX",
-          4
+          9
         ],
         [
           "Lead pair",
           3
         ],
         [
-          "Music / songs",
-          2
+          "VFX",
+          3
         ],
         [
           "Screenplay",
-          2
+          1
+        ],
+        [
+          "Music / songs",
+          1
         ]
       ]
     },
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 33,
+        "posts": 38,
         "score": 89,
+        "mood": "positive"
+      },
+      {
+        "label": "Lead pair",
+        "posts": 14,
+        "score": 84,
         "mood": "positive"
       },
       {
@@ -511,9 +514,9 @@
         "mood": "positive"
       },
       {
-        "label": "Lead pair",
-        "posts": 9,
-        "score": 81,
+        "label": "Screenplay",
+        "posts": 6,
+        "score": 77,
         "mood": "positive"
       },
       {
@@ -521,12 +524,6 @@
         "posts": 5,
         "score": 71,
         "mood": "neutral"
-      },
-      {
-        "label": "Screenplay",
-        "posts": 5,
-        "score": 73,
-        "mood": "positive"
       },
       {
         "label": "Direction",

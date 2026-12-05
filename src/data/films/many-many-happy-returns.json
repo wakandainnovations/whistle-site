@@ -26,21 +26,21 @@
   "watchPlaceholder": false,
   "syncedOn": "2026-12-05",
   "buzz": {
-    "collected": 2011,
+    "collected": 2567,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 1.1563
+    "popularity": 1.7804
   },
   "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-09-06",
-      "end": "2026-12-04"
+      "end": "2026-12-05"
     },
     "sentiment": {
-      "positive": 29,
-      "neutral": 5,
-      "negative": 26
+      "positive": 34,
+      "neutral": 8,
+      "negative": 32
     },
     "phases": {
       "pre": {
@@ -49,25 +49,25 @@
         "negative": 26
       },
       "post": {
-        "positive": 4,
-        "neutral": 1,
-        "negative": 0
+        "positive": 9,
+        "neutral": 4,
+        "negative": 6
       }
     },
     "screened": {
-      "all": 166,
-      "promotional": 106,
+      "all": 306,
+      "promotional": 232,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 2.89,
+    "netSentiment": 2.83,
     "awareness": {
       "level": "High",
-      "views": 22998004
+      "views": 26119529
     },
-    "reach": 14,
+    "reach": 25,
     "mentions": {
-      "total": 166,
+      "total": 306,
       "daily": [
         2,
         1,
@@ -131,8 +131,8 @@
         0,
         0,
         0,
-        3,
-        2,
+        1,
+        4,
         1,
         5,
         2,
@@ -158,13 +158,14 @@
         31,
         6,
         10,
-        4
+        5,
+        139
       ]
     },
     "regions": [
       [
         "Kerala",
-        96
+        97
       ],
       [
         "Tamil Nadu",
@@ -191,81 +192,69 @@
         ],
         [
           "Unknown",
-          13
+          14
         ],
         [
           "Tamil Nadu",
-          1
-        ],
-        [
-          "Andhra Telangana",
-          1
-        ],
-        [
-          "International",
-          1
-        ],
-        [
-          "Karnataka",
           1
         ]
       ],
       "who": [
         [
           "General public",
-          61
-        ],
-        [
-          "Media press",
-          22
-        ],
-        [
-          "Fan page",
-          11
+          37
         ],
         [
           "Verified celebrity influencer",
-          4
+          26
+        ],
+        [
+          "Media press",
+          25
+        ],
+        [
+          "Fan page",
+          7
         ],
         [
           "Official studio",
-          2
+          5
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          49
-        ],
-        [
-          "News press coverage",
-          21
-        ],
-        [
-          "Fan amplified promo",
-          21
+          40
         ],
         [
           "Official promo",
-          9
+          32
+        ],
+        [
+          "News press coverage",
+          17
+        ],
+        [
+          "Fan amplified promo",
+          12
         ]
       ],
       "topics": [
         [
           "General discussion",
-          75
+          81
         ],
         [
           "Acting / cast performance",
-          12
+          11
         ],
         [
           "Music / songs",
-          7
+          4
         ],
         [
           "Story",
-          4
+          2
         ],
         [
           "Direction",
@@ -276,9 +265,9 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 19,
-        "score": 59,
-        "mood": "negative"
+        "posts": 33,
+        "score": 60,
+        "mood": "positive"
       },
       {
         "label": "Music / songs",
@@ -288,14 +277,26 @@
       },
       {
         "label": "Story",
-        "posts": 6,
+        "posts": 7,
         "score": 72,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 3,
-        "score": 69,
+        "posts": 6,
+        "score": 73,
+        "mood": "positive"
+      },
+      {
+        "label": "Second half",
+        "posts": 1,
+        "score": 55,
+        "mood": "neutral"
+      },
+      {
+        "label": "VFX",
+        "posts": 1,
+        "score": 81,
         "mood": "positive"
       }
     ]
