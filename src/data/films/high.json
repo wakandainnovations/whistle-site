@@ -21,7 +21,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": {
     "collected": 2533,
     "trackFrom": "2026-11-25",
@@ -31,7 +31,7 @@
   "trackingStopped": true,
   "report": {
     "tracking": {
-      "start": "2026-09-30",
+      "start": "2026-10-01",
       "end": "2026-11-26"
     },
     "sentiment": {
@@ -60,7 +60,7 @@
     "netSentiment": 1.21,
     "awareness": {
       "level": "Medium",
-      "views": 11808807
+      "views": 7743782
     },
     "reach": 0,
     "mentions": {
@@ -100,8 +100,7 @@
         0,
         10,
         1,
-        1,
-        1,
+        2,
         0,
         0,
         0,
@@ -129,44 +128,36 @@
     "regions": [
       [
         "Andhra Telangana",
-        76
-      ],
-      [
-        "Hindi Belt North India",
-        14
+        86
       ],
       [
         "Tamil Nadu",
-        10
+        14
       ]
     ],
     "audience": {
       "where": [
         [
           "Unknown",
-          66
+          67
         ],
         [
           "Andhra Telangana",
-          26
-        ],
-        [
-          "Hindi Belt North India",
-          5
+          29
         ],
         [
           "Tamil Nadu",
-          3
+          5
         ]
       ],
       "who": [
         [
           "General public",
-          92
+          88
         ],
         [
           "Media press",
-          6
+          10
         ],
         [
           "Official studio",
@@ -176,37 +167,37 @@
       "postType": [
         [
           "Organic opinion",
-          73
+          71
         ],
         [
           "Fan amplified promo",
-          18
+          14
         ],
         [
           "News press coverage",
-          3
+          5
         ],
         [
           "Official promo",
-          3
+          5
         ],
         [
           "Trade box office update",
-          3
+          5
         ]
       ],
       "topics": [
         [
           "General discussion",
-          53
+          67
         ],
         [
           "Music / songs",
-          35
+          17
         ],
         [
           "Acting / cast performance",
-          6
+          10
         ],
         [
           "Direction",
@@ -225,8 +216,8 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 22,
-        "score": 74,
+        "posts": 7,
+        "score": 82,
         "mood": "positive"
       },
       {

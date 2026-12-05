@@ -24,7 +24,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": {
     "collected": 174,
     "trackFrom": "2026-11-25",
@@ -63,9 +63,9 @@
     "netSentiment": 2.75,
     "awareness": {
       "level": "Medium",
-      "views": 68899
+      "views": 15009
     },
-    "reach": 126,
+    "reach": 28,
     "mentions": {
       "total": 29,
       "daily": [
@@ -85,57 +85,8 @@
         0,
         0,
         0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         0,
         1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         0,
         0,
         0,
@@ -210,6 +161,56 @@
         0,
         0,
         0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -251,7 +252,6 @@
         0,
         0,
         1,
-        0,
         0,
         0,
         0,
@@ -433,54 +433,42 @@
       "who": [
         [
           "General public",
-          53
-        ],
-        [
-          "Media press",
-          47
+          100
         ]
       ],
       "postType": [
         [
-          "News press coverage",
-          47
-        ],
-        [
           "Organic opinion",
-          40
+          70
         ],
         [
           "Fan amplified promo",
-          13
+          30
         ]
       ],
       "topics": [
         [
-          "General discussion",
-          73
-        ],
-        [
           "Music / songs",
-          17
+          40
         ],
         [
           "Story",
-          10
+          20
         ]
       ]
     },
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 5,
-        "score": 85,
+        "posts": 4,
+        "score": 91,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 3,
-        "score": 73,
-        "mood": "positive"
+        "posts": 2,
+        "score": 62,
+        "mood": "negative"
       }
     ]
   }

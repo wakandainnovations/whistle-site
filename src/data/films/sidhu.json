@@ -25,7 +25,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": {
     "collected": 1093,
     "trackFrom": "2026-11-25",
@@ -35,19 +35,19 @@
   "trackingStopped": true,
   "report": {
     "tracking": {
-      "start": "2026-06-07",
+      "start": "2026-06-08",
       "end": "2026-11-26"
     },
     "sentiment": {
       "positive": 18,
-      "neutral": 1,
-      "negative": 31
+      "neutral": 3,
+      "negative": 29
     },
     "phases": {
       "pre": {
         "positive": 18,
-        "neutral": 1,
-        "negative": 31
+        "neutral": 3,
+        "negative": 29
       },
       "post": {
         "positive": 0,
@@ -61,12 +61,12 @@
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 1,
+    "netSentiment": 1.06,
     "awareness": {
       "level": "High",
-      "views": 888778538
+      "views": 887215248
     },
-    "reach": 684,
+    "reach": 608,
     "mentions": {
       "total": 69,
       "daily": [
@@ -161,7 +161,6 @@
         0,
         0,
         0,
-        0,
         1,
         0,
         0,
@@ -173,8 +172,8 @@
         0,
         0,
         0,
-        1,
         0,
+        1,
         0,
         0,
         0,
@@ -248,44 +247,44 @@
     "regions": [
       [
         "Hindi Belt North India",
-        75
+        73
       ],
       [
         "Andhra Telangana",
-        13
+        14
       ],
       [
         "Tamil Nadu",
-        13
+        14
       ]
     ],
     "audience": {
       "where": [
         [
           "Unknown",
-          65
+          66
         ],
         [
           "Hindi Belt North India",
-          26
+          25
         ],
         [
           "Andhra Telangana",
-          4
+          5
         ],
         [
           "Tamil Nadu",
-          4
+          5
         ]
       ],
       "who": [
         [
           "General public",
-          97
+          98
         ],
         [
           "Fan page",
-          3
+          2
         ]
       ],
       "postType": [
@@ -295,29 +294,29 @@
         ],
         [
           "Fan amplified promo",
-          7
+          8
         ],
         [
           "News press coverage",
-          4
+          5
         ]
       ],
       "topics": [
         [
           "General discussion",
-          62
+          61
         ],
         [
           "Music / songs",
-          38
+          39
         ]
       ]
     },
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 23,
-        "score": 69,
+        "posts": 22,
+        "score": 71,
         "mood": "positive"
       }
     ]

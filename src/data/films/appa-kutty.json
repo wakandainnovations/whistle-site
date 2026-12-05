@@ -25,7 +25,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": {
     "collected": 2417,
     "trackFrom": "2026-11-18",
@@ -35,24 +35,24 @@
   "trackingStopped": false,
   "report": {
     "tracking": {
-      "start": "2026-07-23",
+      "start": "2026-07-24",
       "end": "2026-11-22"
     },
     "sentiment": {
       "positive": 187,
-      "neutral": 32,
-      "negative": 102
+      "neutral": 36,
+      "negative": 98
     },
     "phases": {
       "pre": {
         "positive": 68,
-        "neutral": 16,
-        "negative": 30
+        "neutral": 18,
+        "negative": 28
       },
       "post": {
         "positive": 119,
-        "neutral": 16,
-        "negative": 72
+        "neutral": 18,
+        "negative": 70
       }
     },
     "screened": {
@@ -61,12 +61,12 @@
       "copies": 3,
       "irrelevant": 0
     },
-    "netSentiment": 2.55,
+    "netSentiment": 2.88,
     "awareness": {
       "level": "High",
-      "views": 28862391
+      "views": 28767924
     },
-    "reach": 636,
+    "reach": 629,
     "mentions": {
       "total": 1654,
       "daily": [
@@ -130,8 +130,7 @@
         0,
         0,
         0,
-        1,
-        1,
+        2,
         0,
         0,
         0,
@@ -159,11 +158,6 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        1,
         0,
         0,
         0,
@@ -174,9 +168,14 @@
         0,
         0,
         0,
-        0,
         1,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
         0,
         1,
         1,
@@ -239,7 +238,7 @@
       "who": [
         [
           "General public",
-          48
+          47
         ],
         [
           "Media press",
@@ -316,7 +315,7 @@
       },
       {
         "label": "Acting / cast performance",
-        "posts": 88,
+        "posts": 87,
         "score": 80,
         "mood": "positive"
       },

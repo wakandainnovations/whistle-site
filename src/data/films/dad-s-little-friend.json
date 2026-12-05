@@ -21,7 +21,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": {
     "collected": 1300,
     "trackFrom": "2026-11-25",
@@ -31,7 +31,7 @@
   "trackingStopped": false,
   "report": {
     "tracking": {
-      "start": "2026-10-28",
+      "start": "2026-10-29",
       "end": "2026-11-28"
     },
     "sentiment": {
@@ -57,24 +57,23 @@
       "copies": 4,
       "irrelevant": 0
     },
-    "netSentiment": 6.73,
+    "netSentiment": 7.4,
     "awareness": {
       "level": "Medium",
-      "views": 4359691
+      "views": 3272267
     },
-    "reach": 539,
+    "reach": 448,
     "mentions": {
       "total": 89,
       "daily": [
-        2,
-        3,
+        5,
         1,
-        1,
-        0,
-        0,
         0,
         1,
         0,
+        0,
+        0,
+        1,
         1,
         0,
         0,
@@ -114,11 +113,11 @@
       "where": [
         [
           "Andhra Telangana",
-          49
+          51
         ],
         [
           "Unknown",
-          49
+          48
         ],
         [
           "Karnataka",
@@ -128,11 +127,11 @@
       "who": [
         [
           "General public",
-          73
+          72
         ],
         [
           "Media press",
-          13
+          14
         ],
         [
           "Official studio",
@@ -157,34 +156,34 @@
           12
         ],
         [
-          "Fan amplified promo",
-          9
+          "Official promo",
+          10
         ],
         [
-          "Official promo",
-          9
+          "Fan amplified promo",
+          7
         ]
       ],
       "topics": [
         [
-          "Story",
-          21
+          "General discussion",
+          51
         ],
         [
-          "Music / songs",
-          9
+          "Story",
+          23
         ],
         [
           "Acting / cast performance",
-          8
+          7
         ],
         [
           "Second half",
           7
         ],
         [
-          "Direction",
-          2
+          "Music / songs",
+          6
         ],
         [
           "Climax",
@@ -200,15 +199,9 @@
         "mood": "positive"
       },
       {
-        "label": "Music / songs",
-        "posts": 8,
-        "score": 75,
-        "mood": "positive"
-      },
-      {
         "label": "Acting / cast performance",
-        "posts": 7,
-        "score": 83,
+        "posts": 6,
+        "score": 89,
         "mood": "positive"
       },
       {
@@ -218,16 +211,22 @@
         "mood": "positive"
       },
       {
-        "label": "Direction",
-        "posts": 2,
-        "score": 69,
-        "mood": "negative"
+        "label": "Music / songs",
+        "posts": 5,
+        "score": 89,
+        "mood": "positive"
       },
       {
         "label": "Climax",
         "posts": 1,
         "score": 88,
         "mood": "positive"
+      },
+      {
+        "label": "Direction",
+        "posts": 1,
+        "score": 50,
+        "mood": "negative"
       },
       {
         "label": "Lead pair",

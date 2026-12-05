@@ -21,7 +21,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": {
     "collected": 530,
     "trackFrom": "2026-12-02",
@@ -31,7 +31,7 @@
   "trackingStopped": false,
   "report": {
     "tracking": {
-      "start": "2025-12-21",
+      "start": "2025-12-22",
       "end": "2026-12-01"
     },
     "sentiment": {
@@ -57,12 +57,12 @@
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 2.54,
+    "netSentiment": 2.78,
     "awareness": {
       "level": "High",
-      "views": 23854001
+      "views": 23840118
     },
-    "reach": 91,
+    "reach": 53,
     "mentions": {
       "total": 116,
       "daily": [
@@ -280,9 +280,8 @@
         0,
         0,
         0,
-        1,
         2,
-        0,
+        1,
         0,
         0,
         0,
@@ -428,33 +427,33 @@
       "where": [
         [
           "Kerala",
-          70
+          78
         ],
         [
           "Unknown",
-          28
+          20
         ],
         [
           "Tamil Nadu",
-          2
+          3
         ]
       ],
       "who": [
         [
           "General public",
-          61
+          62
         ],
         [
           "Media press",
-          23
+          25
         ],
         [
           "Fan page",
-          9
+          11
         ],
         [
           "Official studio",
-          6
+          2
         ],
         [
           "Verified celebrity influencer",
@@ -464,53 +463,53 @@
       "postType": [
         [
           "Organic opinion",
-          41
+          46
         ],
         [
           "Fan amplified promo",
-          27
+          23
         ],
         [
           "News press coverage",
-          18
+          20
         ],
         [
           "Official promo",
-          15
+          11
         ]
       ],
       "topics": [
         [
           "General discussion",
-          74
+          72
         ],
         [
           "Acting / cast performance",
-          12
+          13
         ],
         [
           "Music / songs",
-          6
+          7
         ],
         [
           "Story",
-          5
+          4
         ],
         [
           "Runtime",
-          1
+          2
         ],
         [
           "Screenplay",
-          1
+          2
         ]
       ]
     },
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 16,
-        "score": 73,
+        "posts": 14,
+        "score": 72,
         "mood": "positive"
       },
       {
@@ -521,9 +520,9 @@
       },
       {
         "label": "Story",
-        "posts": 7,
-        "score": 70,
-        "mood": "positive"
+        "posts": 4,
+        "score": 61,
+        "mood": "negative"
       },
       {
         "label": "Runtime",

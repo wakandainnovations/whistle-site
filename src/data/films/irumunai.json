@@ -29,12 +29,12 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": null,
   "trackingStopped": false,
   "report": {
     "tracking": {
-      "start": "2026-06-27",
+      "start": "2026-06-28",
       "end": "2026-07-05"
     },
     "sentiment": {
@@ -62,91 +62,30 @@
     },
     "netSentiment": null,
     "awareness": {
-      "level": "High",
-      "views": 6098
+      "level": "Low",
+      "views": 0
     },
-    "reach": 156,
+    "reach": 0,
     "mentions": {
       "total": 16,
       "daily": [
-        1,
-        1,
+        2,
         1,
         1,
         1,
         0,
         5,
-        4,
-        2
+        3,
+        3
       ]
     },
-    "regions": [
-      [
-        "Tamil Nadu",
-        100
-      ]
-    ],
+    "regions": [],
     "audience": {
-      "where": [
-        [
-          "Tamil Nadu",
-          92
-        ],
-        [
-          "Unknown",
-          8
-        ]
-      ],
-      "who": [
-        [
-          "Media press",
-          44
-        ],
-        [
-          "Fan page",
-          38
-        ],
-        [
-          "Official studio",
-          13
-        ],
-        [
-          "General public",
-          6
-        ]
-      ],
-      "postType": [
-        [
-          "Fan amplified promo",
-          44
-        ],
-        [
-          "Official promo",
-          31
-        ],
-        [
-          "News press coverage",
-          25
-        ]
-      ],
-      "topics": [
-        [
-          "General discussion",
-          94
-        ],
-        [
-          "Story",
-          6
-        ]
-      ]
+      "where": [],
+      "who": [],
+      "postType": [],
+      "topics": []
     },
-    "aspects": [
-      {
-        "label": "Story",
-        "posts": 1,
-        "score": 88,
-        "mood": "positive"
-      }
-    ]
+    "aspects": []
   }
 }

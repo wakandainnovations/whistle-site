@@ -24,7 +24,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": {
     "collected": 382,
     "trackFrom": "2026-11-12",
@@ -34,7 +34,7 @@
   "trackingStopped": false,
   "report": {
     "tracking": {
-      "start": "2026-09-24",
+      "start": "2026-09-25",
       "end": "2026-11-20"
     },
     "sentiment": {
@@ -60,12 +60,12 @@
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 0.84,
+    "netSentiment": 0.86,
     "awareness": {
       "level": "High",
-      "views": 362628174
+      "views": 174258394
     },
-    "reach": 304,
+    "reach": 223,
     "mentions": {
       "total": 86,
       "daily": [
@@ -98,7 +98,6 @@
         0,
         0,
         0,
-        0,
         1,
         0,
         0,
@@ -108,8 +107,8 @@
         1,
         1,
         0,
-        1,
         0,
+        1,
         0,
         0,
         0,
@@ -151,7 +150,7 @@
         ],
         [
           "Unknown",
-          22
+          23
         ],
         [
           "Karnataka",
@@ -165,11 +164,11 @@
       "who": [
         [
           "General public",
-          60
+          59
         ],
         [
           "Official studio",
-          23
+          25
         ],
         [
           "Media press",
@@ -177,7 +176,7 @@
         ],
         [
           "Fan page",
-          3
+          4
         ],
         [
           "Verified celebrity influencer",
@@ -187,19 +186,19 @@
       "postType": [
         [
           "Fan amplified promo",
-          35
+          36
         ],
         [
           "Official promo",
-          34
+          36
         ],
         [
           "Organic opinion",
-          28
+          25
         ],
         [
           "News press coverage",
-          3
+          4
         ]
       ],
       "topics": [
@@ -209,7 +208,7 @@
         ],
         [
           "Story",
-          8
+          7
         ],
         [
           "Acting / cast performance",
@@ -228,8 +227,8 @@
     "aspects": [
       {
         "label": "Story",
-        "posts": 7,
-        "score": 80,
+        "posts": 6,
+        "score": 78,
         "mood": "positive"
       },
       {

@@ -24,55 +24,56 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": {
-    "collected": 1250,
+    "collected": 1907,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 1.1999
+    "popularity": 1.1563
   },
   "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-09-06",
-      "end": "2026-12-02"
+      "end": "2026-12-04"
     },
     "sentiment": {
-      "positive": 24,
-      "neutral": 2,
+      "positive": 29,
+      "neutral": 5,
       "negative": 26
     },
     "phases": {
       "pre": {
-        "positive": 24,
-        "neutral": 2,
+        "positive": 25,
+        "neutral": 4,
         "negative": 26
       },
       "post": {
-        "positive": 0,
-        "neutral": 0,
+        "positive": 4,
+        "neutral": 1,
         "negative": 0
       }
     },
     "screened": {
-      "all": 152,
-      "promotional": 100,
+      "all": 163,
+      "promotional": 103,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 2.6,
+    "netSentiment": 2.83,
     "awareness": {
       "level": "High",
-      "views": 22774862
+      "views": 22608880
     },
-    "reach": 5,
+    "reach": 14,
     "mentions": {
-      "total": 152,
+      "total": 163,
       "daily": [
         2,
         1,
-        2,
+        1,
         3,
+        1,
         0,
         0,
         0,
@@ -90,8 +91,7 @@
         0,
         0,
         0,
-        1,
-        1,
+        2,
         0,
         0,
         0,
@@ -115,16 +115,16 @@
         0,
         2,
         0,
+        0,
         1,
         0,
         2,
-        0,
         2,
-        1,
-        0,
         0,
         1,
         0,
+        0,
+        1,
         0,
         0,
         0,
@@ -156,13 +156,15 @@
         5,
         34,
         31,
-        6
+        6,
+        10,
+        1
       ]
     },
     "regions": [
       [
         "Kerala",
-        97
+        96
       ],
       [
         "Tamil Nadu",
@@ -170,6 +172,10 @@
       ],
       [
         "Andhra Telangana",
+        1
+      ],
+      [
+        "International",
         1
       ],
       [
@@ -181,11 +187,11 @@
       "where": [
         [
           "Kerala",
-          84
+          82
         ],
         [
           "Unknown",
-          13
+          14
         ],
         [
           "Tamil Nadu",
@@ -196,6 +202,10 @@
           1
         ],
         [
+          "International",
+          1
+        ],
+        [
           "Karnataka",
           1
         ]
@@ -203,15 +213,15 @@
       "who": [
         [
           "General public",
-          63
+          59
         ],
         [
           "Media press",
-          23
+          24
         ],
         [
           "Fan page",
-          11
+          12
         ],
         [
           "Official studio",
@@ -219,7 +229,7 @@
         ],
         [
           "Verified celebrity influencer",
-          1
+          2
         ]
       ],
       "postType": [
@@ -228,12 +238,12 @@
           48
         ],
         [
-          "Fan amplified promo",
-          23
+          "News press coverage",
+          24
         ],
         [
-          "News press coverage",
-          22
+          "Fan amplified promo",
+          21
         ],
         [
           "Official promo",
@@ -243,11 +253,11 @@
       "topics": [
         [
           "General discussion",
-          77
+          79
         ],
         [
           "Acting / cast performance",
-          10
+          9
         ],
         [
           "Music / songs",
@@ -255,37 +265,37 @@
         ],
         [
           "Story",
-          3
+          4
         ],
         [
           "Direction",
-          2
+          1
         ]
       ]
     },
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 15,
-        "score": 60,
-        "mood": "negative"
+        "posts": 12,
+        "score": 64,
+        "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 10,
+        "posts": 9,
         "score": 83,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 5,
-        "score": 68,
+        "posts": 6,
+        "score": 72,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 3,
-        "score": 69,
+        "posts": 1,
+        "score": 88,
         "mood": "positive"
       }
     ]

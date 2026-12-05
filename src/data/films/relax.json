@@ -24,7 +24,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": {
     "collected": 1724,
     "trackFrom": "2026-11-25",
@@ -63,7 +63,7 @@
     "netSentiment": 0.25,
     "awareness": {
       "level": "Medium",
-      "views": 4739296
+      "views": 4657742
     },
     "reach": 0,
     "mentions": {
@@ -93,8 +93,8 @@
         0,
         0,
         0,
-        1,
         0,
+        1,
         0,
         0,
         0,
@@ -148,7 +148,7 @@
         ],
         [
           "Karnataka",
-          38
+          39
         ],
         [
           "Hindi Belt North India",
@@ -162,31 +162,31 @@
       "who": [
         [
           "General public",
-          99
+          98
         ],
         [
           "Fan page",
-          1
+          2
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          85
+          88
         ],
         [
           "Fan amplified promo",
-          15
+          13
         ]
       ],
       "topics": [
         [
           "General discussion",
-          87
+          86
         ],
         [
           "Story",
-          4
+          5
         ],
         [
           "Direction",
@@ -198,11 +198,11 @@
         ],
         [
           "Music / songs",
-          1
+          2
         ],
         [
           "Screenplay",
-          1
+          2
         ]
       ]
     },

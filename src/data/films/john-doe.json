@@ -25,7 +25,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": {
     "collected": 2176,
     "trackFrom": "2026-11-06",
@@ -40,8 +40,8 @@
     },
     "sentiment": {
       "positive": 71,
-      "neutral": 29,
-      "negative": 93
+      "neutral": 35,
+      "negative": 87
     },
     "phases": {
       "pre": {
@@ -51,8 +51,8 @@
       },
       "post": {
         "positive": 69,
-        "neutral": 29,
-        "negative": 91
+        "neutral": 35,
+        "negative": 85
       }
     },
     "screened": {
@@ -61,12 +61,12 @@
       "copies": 1,
       "irrelevant": 0
     },
-    "netSentiment": 0.93,
+    "netSentiment": 1,
     "awareness": {
       "level": "Medium",
       "views": 6120645
     },
-    "reach": 429,
+    "reach": 393,
     "mentions": {
       "total": 328,
       "daily": [
@@ -197,7 +197,7 @@
       {
         "label": "Acting / cast performance",
         "posts": 35,
-        "score": 59,
+        "score": 60,
         "mood": "negative"
       },
       {
@@ -227,8 +227,8 @@
       {
         "label": "Climax",
         "posts": 3,
-        "score": 67,
-        "mood": "negative"
+        "score": 71,
+        "mood": "neutral"
       },
       {
         "label": "Lead pair",

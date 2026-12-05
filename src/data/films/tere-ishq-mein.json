@@ -29,12 +29,12 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": null,
   "trackingStopped": false,
   "report": {
     "tracking": {
-      "start": "2026-01-24",
+      "start": "2026-01-25",
       "end": "2026-01-26"
     },
     "sentiment": {
@@ -65,86 +65,21 @@
       "level": "Low",
       "views": 0
     },
-    "reach": 1200,
+    "reach": 0,
     "mentions": {
       "total": 6,
       "daily": [
-        0,
-        6,
-        0
+        3,
+        3
       ]
     },
-    "regions": [
-      [
-        "Hindi Belt North India",
-        100
-      ]
-    ],
+    "regions": [],
     "audience": {
-      "where": [
-        [
-          "Unknown",
-          83
-        ],
-        [
-          "Hindi Belt North India",
-          17
-        ]
-      ],
-      "who": [
-        [
-          "General public",
-          83
-        ],
-        [
-          "Fan page",
-          17
-        ]
-      ],
-      "postType": [
-        [
-          "Organic opinion",
-          67
-        ],
-        [
-          "Fan amplified promo",
-          33
-        ]
-      ],
-      "topics": [
-        [
-          "Acting / cast performance",
-          33
-        ],
-        [
-          "Lead pair",
-          17
-        ],
-        [
-          "Music / songs",
-          17
-        ]
-      ]
+      "where": [],
+      "who": [],
+      "postType": [],
+      "topics": []
     },
-    "aspects": [
-      {
-        "label": "Acting / cast performance",
-        "posts": 2,
-        "score": 76,
-        "mood": "neutral"
-      },
-      {
-        "label": "Lead pair",
-        "posts": 1,
-        "score": 90,
-        "mood": "positive"
-      },
-      {
-        "label": "Music / songs",
-        "posts": 1,
-        "score": 90,
-        "mood": "positive"
-      }
-    ]
+    "aspects": []
   }
 }

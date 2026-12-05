@@ -25,7 +25,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": {
     "collected": 918,
     "trackFrom": "2026-11-25",
@@ -35,7 +35,7 @@
   "trackingStopped": false,
   "report": {
     "tracking": {
-      "start": "2026-05-02",
+      "start": "2026-05-03",
       "end": "2026-11-28"
     },
     "sentiment": {
@@ -61,12 +61,12 @@
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 8.12,
+    "netSentiment": 13.19,
     "awareness": {
       "level": "Medium",
-      "views": 1595195
+      "views": 1539298
     },
-    "reach": 310,
+    "reach": 304,
     "mentions": {
       "total": 504,
       "daily": [
@@ -247,9 +247,8 @@
         0,
         0,
         0,
-        0,
-        20,
-        4,
+        2,
+        22,
         0,
         0,
         0,
@@ -293,11 +292,11 @@
       "where": [
         [
           "Unknown",
-          63
+          62
         ],
         [
           "Tamil Nadu",
-          37
+          38
         ]
       ],
       "who": [
@@ -321,7 +320,7 @@
       "postType": [
         [
           "Fan amplified promo",
-          38
+          37
         ],
         [
           "Official promo",
@@ -329,7 +328,7 @@
         ],
         [
           "Organic opinion",
-          22
+          23
         ],
         [
           "News press coverage",
@@ -343,11 +342,11 @@
         ],
         [
           "Music / songs",
-          7
+          8
         ],
         [
           "Story",
-          3
+          4
         ],
         [
           "Acting / cast performance",
@@ -381,8 +380,8 @@
       {
         "label": "Direction",
         "posts": 6,
-        "score": 66,
-        "mood": "negative"
+        "score": 68,
+        "mood": "neutral"
       },
       {
         "label": "Screenplay",

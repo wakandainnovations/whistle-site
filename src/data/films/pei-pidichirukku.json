@@ -23,7 +23,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": {
     "collected": 155,
     "trackFrom": "2026-11-25",
@@ -59,12 +59,12 @@
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 2.17,
+    "netSentiment": 3.25,
     "awareness": {
       "level": "High",
-      "views": 493559031
+      "views": 86948807
     },
-    "reach": 101,
+    "reach": 84,
     "mentions": {
       "total": 40,
       "daily": [
@@ -92,8 +92,8 @@
         0,
         0,
         0,
-        1,
         0,
+        1,
         0,
         0,
         3,
@@ -142,16 +142,17 @@
         0,
         0,
         0,
-        1,
-        0,
-        0,
-        0,
         0,
         1,
         0,
         0,
         0,
         0,
+        1,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -159,7 +160,6 @@
         0,
         0,
         1,
-        0,
         0,
         0,
         1,
@@ -198,84 +198,80 @@
     "regions": [
       [
         "Tamil Nadu",
-        96
+        95
       ],
       [
         "International",
-        4
+        5
       ]
     ],
     "audience": {
       "where": [
         [
           "Tamil Nadu",
-          73
+          69
         ],
         [
           "Unknown",
-          24
+          27
         ],
         [
           "International",
-          3
+          4
         ]
       ],
       "who": [
         [
           "General public",
-          70
-        ],
-        [
-          "Media press",
-          15
+          64
         ],
         [
           "Fan page",
-          13
+          18
+        ],
+        [
+          "Media press",
+          14
         ],
         [
           "Verified celebrity influencer",
-          3
+          4
         ]
       ],
       "postType": [
         [
-          "Organic opinion",
-          45
+          "Fan amplified promo",
+          50
         ],
         [
-          "Fan amplified promo",
-          40
+          "Organic opinion",
+          36
         ],
         [
           "News press coverage",
-          13
-        ],
-        [
-          "Official promo",
-          3
+          14
         ]
       ],
       "topics": [
         [
           "General discussion",
-          85
+          79
         ],
         [
           "Acting / cast performance",
-          8
+          11
         ],
         [
           "Lead pair",
-          3
+          4
         ],
         [
           "Music / songs",
-          3
+          4
         ],
         [
           "Story",
-          3
+          4
         ]
       ]
     },

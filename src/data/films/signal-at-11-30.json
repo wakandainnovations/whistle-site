@@ -24,7 +24,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": {
     "collected": 3363,
     "trackFrom": "2026-11-25",
@@ -39,14 +39,14 @@
     },
     "sentiment": {
       "positive": 29,
-      "neutral": 3,
-      "negative": 24
+      "neutral": 6,
+      "negative": 21
     },
     "phases": {
       "pre": {
         "positive": 27,
-        "neutral": 2,
-        "negative": 21
+        "neutral": 5,
+        "negative": 18
       },
       "post": {
         "positive": 2,
@@ -60,18 +60,19 @@
       "copies": 1,
       "irrelevant": 0
     },
-    "netSentiment": 3,
+    "netSentiment": 3.29,
     "awareness": {
       "level": "Medium",
-      "views": 2946197
+      "views": 2163137
     },
-    "reach": 158,
+    "reach": 145,
     "mentions": {
       "total": 326,
       "daily": [
         1,
         0,
         0,
+        0,
         1,
         0,
         0,
@@ -141,33 +142,32 @@
         0,
         0,
         0,
-        6,
-        6,
-        0,
-        0,
-        6,
-        14,
-        2,
-        1,
-        1,
-        2,
-        1,
+        12,
         0,
         0,
         1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        7,
-        19,
+        17,
         4,
+        1,
+        1,
+        2,
+        1,
         0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        21,
+        7,
+        2,
         0,
         0,
         0,
@@ -195,7 +195,7 @@
     "regions": [
       [
         "Tamil Nadu",
-        98
+        99
       ],
       [
         "Hindi Belt North India",
@@ -206,11 +206,11 @@
       "where": [
         [
           "Tamil Nadu",
-          80
+          83
         ],
         [
           "Unknown",
-          19
+          16
         ],
         [
           "Hindi Belt North India",
@@ -219,60 +219,52 @@
       ],
       "who": [
         [
-          "General public",
+          "Fan page",
           42
         ],
         [
-          "Fan page",
-          37
+          "General public",
+          32
         ],
         [
           "Media press",
-          17
+          21
         ],
         [
           "Official studio",
           4
-        ],
-        [
-          "Verified celebrity influencer",
-          1
         ]
       ],
       "postType": [
         [
           "Fan amplified promo",
-          49
+          48
         ],
         [
           "Organic opinion",
-          32
+          30
         ],
         [
           "News press coverage",
-          11
+          13
         ],
         [
           "Official promo",
-          8
+          9
         ]
       ],
       "topics": [
         [
-          "General discussion",
-          54
-        ],
-        [
           "Music / songs",
-          23
+          28
         ],
         [
           "Story",
-          13
+          17
         ],
         [
           "Acting / cast performance",
-          7
+          8
         ],
         [
           "Lead pair",
@@ -287,8 +279,8 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 76,
-        "score": 76,
+        "posts": 71,
+        "score": 75,
         "mood": "neutral"
       },
       {
@@ -299,8 +291,8 @@
       },
       {
         "label": "Acting / cast performance",
-        "posts": 24,
-        "score": 67,
+        "posts": 20,
+        "score": 71,
         "mood": "positive"
       },
       {
@@ -317,9 +309,9 @@
       },
       {
         "label": "Direction",
-        "posts": 2,
-        "score": 73,
-        "mood": "negative"
+        "posts": 1,
+        "score": 67,
+        "mood": "neutral"
       }
     ]
   }

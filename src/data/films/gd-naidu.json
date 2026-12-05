@@ -37,7 +37,7 @@
   ],
   "watchCheckedOn": "2026-11-16",
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": null,
   "trackingStopped": false,
   "report": {
@@ -70,10 +70,10 @@
     },
     "netSentiment": 69.71,
     "awareness": {
-      "level": "Medium",
-      "views": 2859262
+      "level": "Low",
+      "views": 0
     },
-    "reach": 10791,
+    "reach": 2,
     "mentions": {
       "total": 1354,
       "daily": [
@@ -89,18 +89,18 @@
         2,
         0,
         44,
-        31,
-        3,
-        2,
-        0,
-        2,
-        0,
-        1,
-        1,
-        0,
-        3,
-        10,
+        30,
         4,
+        2,
+        0,
+        2,
+        0,
+        1,
+        0,
+        1,
+        3,
+        6,
+        8,
         3,
         2,
         4,
@@ -111,34 +111,34 @@
         0,
         1,
         1,
+        1,
+        2,
+        1,
+        2,
+        2,
+        2,
         2,
         2,
         1,
         1,
-        2,
-        2,
-        2,
-        2,
-        1,
-        2,
-        123,
-        534,
-        133,
-        67,
-        35,
-        20,
+        44,
+        558,
+        170,
+        86,
+        29,
+        26,
         0,
         0,
         0,
         0,
         25,
-        55,
-        63,
+        54,
+        64,
         5,
         0,
         7,
-        27,
-        16,
+        26,
+        17,
         7,
         3,
         3,
@@ -158,153 +158,13 @@
         1
       ]
     },
-    "regions": [
-      [
-        "Tamil Nadu",
-        89
-      ],
-      [
-        "Hindi Belt North India",
-        5
-      ],
-      [
-        "International",
-        4
-      ],
-      [
-        "Andhra Telangana",
-        2
-      ],
-      [
-        "Karnataka",
-        1
-      ]
-    ],
+    "regions": [],
     "audience": {
-      "where": [
-        [
-          "Unknown",
-          53
-        ],
-        [
-          "Tamil Nadu",
-          42
-        ],
-        [
-          "Hindi Belt North India",
-          2
-        ],
-        [
-          "International",
-          2
-        ],
-        [
-          "Andhra Telangana",
-          1
-        ]
-      ],
-      "who": [
-        [
-          "General public",
-          63
-        ],
-        [
-          "Media press",
-          24
-        ],
-        [
-          "Official studio",
-          6
-        ],
-        [
-          "Verified celebrity influencer",
-          4
-        ],
-        [
-          "Fan page",
-          4
-        ]
-      ],
-      "postType": [
-        [
-          "Fan amplified promo",
-          65
-        ],
-        [
-          "Official promo",
-          16
-        ],
-        [
-          "News press coverage",
-          13
-        ],
-        [
-          "Organic opinion",
-          6
-        ]
-      ],
-      "topics": [
-        [
-          "General discussion",
-          83
-        ],
-        [
-          "Music / songs",
-          7
-        ],
-        [
-          "Acting / cast performance",
-          7
-        ],
-        [
-          "Story",
-          3
-        ]
-      ]
+      "where": [],
+      "who": [],
+      "postType": [],
+      "topics": []
     },
-    "aspects": [
-      {
-        "label": "Music / songs",
-        "posts": 99,
-        "score": 81,
-        "mood": "positive"
-      },
-      {
-        "label": "Acting / cast performance",
-        "posts": 92,
-        "score": 87,
-        "mood": "positive"
-      },
-      {
-        "label": "Story",
-        "posts": 39,
-        "score": 80,
-        "mood": "positive"
-      },
-      {
-        "label": "Runtime",
-        "posts": 2,
-        "score": 62,
-        "mood": "neutral"
-      },
-      {
-        "label": "Direction",
-        "posts": 2,
-        "score": 86,
-        "mood": "positive"
-      },
-      {
-        "label": "Lead pair",
-        "posts": 1,
-        "score": 92,
-        "mood": "positive"
-      },
-      {
-        "label": "Screenplay",
-        "posts": 1,
-        "score": 82,
-        "mood": "positive"
-      }
-    ]
+    "aspects": []
   }
 }

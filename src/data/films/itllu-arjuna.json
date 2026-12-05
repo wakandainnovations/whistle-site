@@ -30,7 +30,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": {
     "collected": 2054,
     "trackFrom": "2026-11-06",
@@ -45,8 +45,8 @@
     },
     "sentiment": {
       "positive": 179,
-      "neutral": 54,
-      "negative": 103
+      "neutral": 57,
+      "negative": 100
     },
     "phases": {
       "pre": {
@@ -56,8 +56,8 @@
       },
       "post": {
         "positive": 174,
-        "neutral": 53,
-        "negative": 99
+        "neutral": 56,
+        "negative": 96
       }
     },
     "screened": {
@@ -66,12 +66,12 @@
       "copies": 39,
       "irrelevant": 0
     },
-    "netSentiment": 3.63,
+    "netSentiment": 3.81,
     "awareness": {
       "level": "High",
       "views": 57678852
     },
-    "reach": 769,
+    "reach": 753,
     "mentions": {
       "total": 1408,
       "daily": [
@@ -195,7 +195,7 @@
       {
         "label": "Story",
         "posts": 24,
-        "score": 82,
+        "score": 83,
         "mood": "positive"
       },
       {

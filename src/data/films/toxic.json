@@ -31,13 +31,13 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": null,
   "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-08-23",
-      "end": "2026-09-06"
+      "end": "2026-09-07"
     },
     "sentiment": {
       "positive": 0,
@@ -64,10 +64,10 @@
     },
     "netSentiment": 0.5,
     "awareness": {
-      "level": "High",
-      "views": 40008
+      "level": "Low",
+      "views": 0
     },
-    "reach": 1265,
+    "reach": 0,
     "mentions": {
       "total": 4,
       "daily": [
@@ -85,48 +85,16 @@
         0,
         0,
         1,
-        2
+        1,
+        1
       ]
     },
-    "regions": [
-      [
-        "Hindi Belt North India",
-        100
-      ]
-    ],
+    "regions": [],
     "audience": {
-      "where": [
-        [
-          "Unknown",
-          75
-        ],
-        [
-          "Hindi Belt North India",
-          25
-        ]
-      ],
-      "who": [
-        [
-          "General public",
-          100
-        ]
-      ],
-      "postType": [
-        [
-          "Organic opinion",
-          75
-        ],
-        [
-          "News press coverage",
-          25
-        ]
-      ],
-      "topics": [
-        [
-          "General discussion",
-          100
-        ]
-      ]
+      "where": [],
+      "who": [],
+      "postType": [],
+      "topics": []
     },
     "aspects": []
   }

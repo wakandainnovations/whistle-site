@@ -24,7 +24,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": {
     "collected": 2157,
     "trackFrom": "2026-11-18",
@@ -34,24 +34,24 @@
   "trackingStopped": false,
   "report": {
     "tracking": {
-      "start": "2026-10-15",
+      "start": "2026-10-16",
       "end": "2026-11-22"
     },
     "sentiment": {
       "positive": 153,
-      "neutral": 19,
-      "negative": 71
+      "neutral": 26,
+      "negative": 64
     },
     "phases": {
       "pre": {
         "positive": 81,
-        "neutral": 4,
-        "negative": 29
+        "neutral": 8,
+        "negative": 25
       },
       "post": {
         "positive": 72,
-        "neutral": 15,
-        "negative": 42
+        "neutral": 18,
+        "negative": 39
       }
     },
     "screened": {
@@ -60,7 +60,7 @@
       "copies": 1,
       "irrelevant": 0
     },
-    "netSentiment": 1.68,
+    "netSentiment": 2.04,
     "awareness": {
       "level": "Medium",
       "views": 10868292
@@ -69,27 +69,26 @@
     "mentions": {
       "total": 714,
       "daily": [
-        1,
-        5,
-        1,
-        1,
-        0,
-        0,
+        3,
+        4,
         1,
         0,
         0,
         1,
         0,
-        1,
-        0,
-        0,
         0,
         1,
         0,
         0,
+        1,
+        0,
         0,
         1,
-        2,
+        0,
+        0,
+        0,
+        0,
+        3,
         0,
         0,
         1,
@@ -136,11 +135,11 @@
       "where": [
         [
           "Tamil Nadu",
-          62
+          61
         ],
         [
           "Unknown",
-          34
+          35
         ],
         [
           "Andhra Telangana",
@@ -158,11 +157,11 @@
       "who": [
         [
           "General public",
-          58
+          57
         ],
         [
           "Media press",
-          30
+          31
         ],
         [
           "Fan page",
@@ -188,7 +187,7 @@
         ],
         [
           "Fan amplified promo",
-          19
+          18
         ],
         [
           "Official promo",
@@ -198,7 +197,7 @@
       "topics": [
         [
           "General discussion",
-          63
+          64
         ],
         [
           "Acting / cast performance",
@@ -210,14 +209,14 @@
         ],
         [
           "Story",
-          6
+          5
         ],
         [
           "Climax",
           4
         ],
         [
-          "Direction",
+          "First half",
           1
         ]
       ]
@@ -225,19 +224,19 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 109,
+        "posts": 104,
         "score": 77,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
         "posts": 43,
-        "score": 80,
+        "score": 81,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 40,
+        "posts": 38,
         "score": 82,
         "mood": "positive"
       },
@@ -248,12 +247,6 @@
         "mood": "positive"
       },
       {
-        "label": "Direction",
-        "posts": 10,
-        "score": 77,
-        "mood": "positive"
-      },
-      {
         "label": "First half",
         "posts": 10,
         "score": 81,
@@ -261,8 +254,14 @@
       },
       {
         "label": "Screenplay",
-        "posts": 10,
-        "score": 77,
+        "posts": 9,
+        "score": 83,
+        "mood": "positive"
+      },
+      {
+        "label": "Direction",
+        "posts": 8,
+        "score": 81,
         "mood": "positive"
       },
       {
@@ -274,7 +273,7 @@
       {
         "label": "Lead pair",
         "posts": 7,
-        "score": 66,
+        "score": 68,
         "mood": "positive"
       }
     ]

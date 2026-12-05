@@ -25,7 +25,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": {
     "collected": 3610,
     "trackFrom": "2026-11-17",
@@ -40,19 +40,19 @@
     },
     "sentiment": {
       "positive": 464,
-      "neutral": 122,
-      "negative": 1132
+      "neutral": 153,
+      "negative": 1101
     },
     "phases": {
       "pre": {
         "positive": 100,
-        "neutral": 53,
-        "negative": 373
+        "neutral": 61,
+        "negative": 365
       },
       "post": {
         "positive": 364,
-        "neutral": 69,
-        "negative": 759
+        "neutral": 92,
+        "negative": 736
       }
     },
     "screened": {
@@ -61,12 +61,12 @@
       "copies": 17,
       "irrelevant": 0
     },
-    "netSentiment": 0.44,
+    "netSentiment": 0.48,
     "awareness": {
       "level": "High",
-      "views": 31346424
+      "views": 30186112
     },
-    "reach": 2537,
+    "reach": 2461,
     "mentions": {
       "total": 2485,
       "daily": [
@@ -108,17 +108,17 @@
         0,
         0,
         0,
-        2,
         1,
+        2,
         3,
         3,
         0,
         1,
         0,
-        1,
-        14,
-        8,
+        0,
         2,
+        20,
+        3,
         4,
         0,
         2,
@@ -202,7 +202,7 @@
         ],
         [
           "Fan amplified promo",
-          11
+          10
         ],
         [
           "Official promo",
@@ -247,38 +247,38 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 339,
+        "posts": 329,
         "score": 53,
         "mood": "negative"
       },
       {
         "label": "Direction",
-        "posts": 171,
+        "posts": 170,
         "score": 55,
         "mood": "negative"
       },
       {
         "label": "Music / songs",
-        "posts": 128,
-        "score": 47,
+        "posts": 127,
+        "score": 48,
         "mood": "negative"
       },
       {
         "label": "Story",
-        "posts": 93,
+        "posts": 90,
         "score": 51,
         "mood": "negative"
       },
       {
         "label": "Screenplay",
-        "posts": 39,
-        "score": 46,
+        "posts": 38,
+        "score": 47,
         "mood": "negative"
       },
       {
         "label": "First half",
         "posts": 25,
-        "score": 53,
+        "score": 54,
         "mood": "negative"
       },
       {

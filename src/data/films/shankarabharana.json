@@ -24,7 +24,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": {
     "collected": 1592,
     "trackFrom": "2026-11-18",
@@ -34,24 +34,24 @@
   "trackingStopped": false,
   "report": {
     "tracking": {
-      "start": "2026-02-14",
+      "start": "2026-02-15",
       "end": "2026-11-22"
     },
     "sentiment": {
       "positive": 135,
-      "neutral": 40,
-      "negative": 72
+      "neutral": 47,
+      "negative": 65
     },
     "phases": {
       "pre": {
         "positive": 62,
-        "neutral": 23,
-        "negative": 35
+        "neutral": 26,
+        "negative": 32
       },
       "post": {
         "positive": 73,
-        "neutral": 17,
-        "negative": 37
+        "neutral": 21,
+        "negative": 33
       }
     },
     "screened": {
@@ -60,12 +60,12 @@
       "copies": 3,
       "irrelevant": 0
     },
-    "netSentiment": 2.12,
+    "netSentiment": 2.37,
     "awareness": {
-      "level": "High",
-      "views": 19782260
+      "level": "Medium",
+      "views": 8996669
     },
-    "reach": 1253,
+    "reach": 597,
     "mentions": {
       "total": 640,
       "daily": [
@@ -159,45 +159,7 @@
         0,
         0,
         0,
-        1,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        3,
         0,
         0,
         0,
@@ -213,35 +175,7 @@
         0,
         0,
         1,
-        0,
         1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         0,
         0,
         0,
@@ -278,29 +212,9 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
         1,
         0,
-        0,
         1,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         0,
         0,
         0,
@@ -315,16 +229,102 @@
         0,
         1,
         0,
+        1,
         0,
         0,
         0,
-        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
         1,
         0,
         1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
         0,
         2,
+        1,
+        1,
+        0,
+        1,
         2,
+        1,
         1,
         1,
         0,
@@ -333,8 +333,7 @@
         5,
         1,
         1,
-        1,
-        1,
+        2,
         1,
         0,
         40,
@@ -356,11 +355,11 @@
     "regions": [
       [
         "Karnataka",
-        94
+        96
       ],
       [
         "Andhra Telangana",
-        4
+        2
       ],
       [
         "Hindi Belt North India",
@@ -371,7 +370,7 @@
       "where": [
         [
           "Karnataka",
-          76
+          77
         ],
         [
           "Unknown",
@@ -379,7 +378,7 @@
         ],
         [
           "Andhra Telangana",
-          3
+          2
         ],
         [
           "Hindi Belt North India",
@@ -397,7 +396,7 @@
         ],
         [
           "Fan page",
-          5
+          4
         ],
         [
           "Official studio",
@@ -411,11 +410,11 @@
       "postType": [
         [
           "Organic opinion",
-          57
+          58
         ],
         [
           "Fan amplified promo",
-          18
+          16
         ],
         [
           "News press coverage",
@@ -423,13 +422,13 @@
         ],
         [
           "Official promo",
-          10
+          9
         ]
       ],
       "topics": [
         [
           "General discussion",
-          80
+          81
         ],
         [
           "Acting / cast performance",
@@ -445,10 +444,10 @@
         ],
         [
           "Music / songs",
-          2
+          1
         ],
         [
-          "Screenplay",
+          "VFX",
           1
         ]
       ]
@@ -456,32 +455,26 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 40,
-        "score": 75,
+        "posts": 37,
+        "score": 76,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 25,
-        "score": 74,
+        "posts": 22,
+        "score": 73,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 15,
-        "score": 77,
+        "posts": 14,
+        "score": 76,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 14,
-        "score": 68,
-        "mood": "positive"
-      },
-      {
-        "label": "Screenplay",
-        "posts": 8,
-        "score": 63,
+        "posts": 9,
+        "score": 72,
         "mood": "positive"
       },
       {
@@ -497,10 +490,10 @@
         "mood": "positive"
       },
       {
-        "label": "Lead pair",
-        "posts": 5,
-        "score": 61,
-        "mood": "negative"
+        "label": "Screenplay",
+        "posts": 7,
+        "score": 70,
+        "mood": "positive"
       },
       {
         "label": "Second half",
@@ -510,6 +503,12 @@
       },
       {
         "label": "Climax",
+        "posts": 3,
+        "score": 84,
+        "mood": "positive"
+      },
+      {
+        "label": "Lead pair",
         "posts": 3,
         "score": 84,
         "mood": "positive"

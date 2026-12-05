@@ -23,12 +23,12 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": {
-    "collected": 1001,
+    "collected": 1213,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 0.5943
+    "popularity": 0.4238
   },
   "trackingStopped": false,
   "report": {
@@ -54,19 +54,19 @@
       }
     },
     "screened": {
-      "all": 69,
-      "promotional": 22,
+      "all": 70,
+      "promotional": 23,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 0.44,
+    "netSentiment": 0.47,
     "awareness": {
       "level": "Medium",
-      "views": 12103191
+      "views": 1200295
     },
-    "reach": 3,
+    "reach": 4,
     "mentions": {
-      "total": 68,
+      "total": 69,
       "daily": [
         2,
         0,
@@ -79,44 +79,36 @@
         0,
         0,
         0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         0,
         1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        2,
+        2,
+        0,
         4,
         1,
-        1,
-        3,
-        1,
-        1,
-        4,
+        2,
+        2,
         0,
         1,
-        0,
         0,
         0,
         2,
-        1,
-        0,
-        0,
         0,
         1,
         0,
         0,
-        0,
-        0,
         1,
-        0,
-        0,
-        0,
         0,
         0,
         0,
@@ -125,8 +117,17 @@
         0,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
         1,
         1,
+        0,
         0,
         0,
         0,
@@ -163,22 +164,6 @@
         0,
         0,
         0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         1,
         0,
         0,
@@ -195,26 +180,11 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         1,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -274,6 +244,37 @@
         0,
         0,
         0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -313,9 +314,8 @@
         0,
         0,
         0,
-        0,
-        5,
-        7,
+        1,
+        11,
         1,
         2,
         1,
@@ -335,7 +335,19 @@
         0,
         0,
         0,
-        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -350,17 +362,6 @@
         0,
         0,
         0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         0,
         0,
         0,
@@ -372,7 +373,6 @@
         0,
         0,
         1,
-        0,
         0,
         0,
         0,
@@ -414,135 +414,85 @@
         0,
         1,
         3,
-        1
+        2
       ]
     },
     "regions": [
       [
-        "International",
-        46
-      ],
-      [
         "Karnataka",
-        43
-      ],
-      [
-        "Hindi Belt North India",
-        7
-      ],
-      [
-        "Tamil Nadu",
-        4
+        100
       ]
     ],
     "audience": {
       "where": [
         [
-          "International",
-          38
-        ],
-        [
           "Karnataka",
-          35
+          71
         ],
         [
           "Unknown",
-          18
-        ],
-        [
-          "Hindi Belt North India",
-          6
-        ],
-        [
-          "Tamil Nadu",
-          3
+          29
         ]
       ],
       "who": [
         [
           "General public",
-          94
-        ],
-        [
-          "Fan page",
-          3
+          57
         ],
         [
           "Media press",
-          3
+          29
+        ],
+        [
+          "Official studio",
+          14
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          70
-        ],
-        [
-          "Fan amplified promo",
-          28
+          43
         ],
         [
           "News press coverage",
-          3
+          29
+        ],
+        [
+          "Fan amplified promo",
+          14
+        ],
+        [
+          "Official promo",
+          14
         ]
       ],
       "topics": [
         [
           "General discussion",
-          63
-        ],
-        [
-          "Acting / cast performance",
-          14
-        ],
-        [
-          "Story",
-          11
+          67
         ],
         [
           "Music / songs",
-          8
+          17
         ],
         [
-          "Direction",
-          3
-        ],
-        [
-          "Lead pair",
-          2
+          "Story",
+          17
         ]
       ]
     },
     "aspects": [
       {
-        "label": "Acting / cast performance",
-        "posts": 9,
-        "score": 64,
+        "label": "Music / songs",
+        "posts": 1,
+        "score": 98,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 7,
-        "score": 57,
-        "mood": "negative"
-      },
-      {
-        "label": "Music / songs",
-        "posts": 5,
-        "score": 56,
-        "mood": "negative"
-      },
-      {
-        "label": "Direction",
-        "posts": 2,
-        "score": 64,
-        "mood": "negative"
-      },
-      {
-        "label": "Lead pair",
         "posts": 1,
-        "score": 42,
-        "mood": "negative"
+        "score": 66,
+        "mood": "neutral"
       }
     ]
   }

@@ -31,7 +31,7 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": null,
   "trackingStopped": false,
   "report": {
@@ -64,10 +64,10 @@
     },
     "netSentiment": 18,
     "awareness": {
-      "level": "High",
-      "views": 31331
+      "level": "Low",
+      "views": 0
     },
-    "reach": 773,
+    "reach": 0,
     "mentions": {
       "total": 45,
       "daily": [
@@ -108,93 +108,13 @@
         1
       ]
     },
-    "regions": [
-      [
-        "Karnataka",
-        100
-      ]
-    ],
+    "regions": [],
     "audience": {
-      "where": [
-        [
-          "Karnataka",
-          93
-        ],
-        [
-          "Unknown",
-          7
-        ]
-      ],
-      "who": [
-        [
-          "Media press",
-          67
-        ],
-        [
-          "General public",
-          16
-        ],
-        [
-          "Fan page",
-          9
-        ],
-        [
-          "Official studio",
-          9
-        ]
-      ],
-      "postType": [
-        [
-          "News press coverage",
-          58
-        ],
-        [
-          "Official promo",
-          22
-        ],
-        [
-          "Fan amplified promo",
-          16
-        ],
-        [
-          "Organic opinion",
-          4
-        ]
-      ],
-      "topics": [
-        [
-          "Music / songs",
-          56
-        ],
-        [
-          "Acting / cast performance",
-          11
-        ],
-        [
-          "Direction",
-          2
-        ]
-      ]
+      "where": [],
+      "who": [],
+      "postType": [],
+      "topics": []
     },
-    "aspects": [
-      {
-        "label": "Music / songs",
-        "posts": 25,
-        "score": 70,
-        "mood": "neutral"
-      },
-      {
-        "label": "Acting / cast performance",
-        "posts": 5,
-        "score": 65,
-        "mood": "neutral"
-      },
-      {
-        "label": "Direction",
-        "posts": 1,
-        "score": 60,
-        "mood": "neutral"
-      }
-    ]
+    "aspects": []
   }
 }

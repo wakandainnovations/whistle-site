@@ -25,7 +25,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": {
     "collected": 4336,
     "trackFrom": "2026-11-18",
@@ -40,14 +40,14 @@
     },
     "sentiment": {
       "positive": 914,
-      "neutral": 208,
-      "negative": 597
+      "neutral": 212,
+      "negative": 593
     },
     "phases": {
       "pre": {
         "positive": 446,
-        "neutral": 111,
-        "negative": 299
+        "neutral": 115,
+        "negative": 295
       },
       "post": {
         "positive": 468,
@@ -61,7 +61,7 @@
       "copies": 14,
       "irrelevant": 0
     },
-    "netSentiment": 2.11,
+    "netSentiment": 2.2,
     "awareness": {
       "level": "High",
       "views": 111613144
@@ -256,8 +256,8 @@
       {
         "label": "Runtime",
         "posts": 35,
-        "score": 59,
-        "mood": "negative"
+        "score": 60,
+        "mood": "neutral"
       },
       {
         "label": "Climax",
@@ -268,7 +268,7 @@
       {
         "label": "Lead pair",
         "posts": 10,
-        "score": 76,
+        "score": 79,
         "mood": "positive"
       },
       {

@@ -24,7 +24,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": {
     "collected": 7991,
     "trackFrom": "2026-11-17",
@@ -39,19 +39,19 @@
     },
     "sentiment": {
       "positive": 2190,
-      "neutral": 325,
-      "negative": 865
+      "neutral": 348,
+      "negative": 842
     },
     "phases": {
       "pre": {
         "positive": 748,
-        "neutral": 195,
-        "negative": 315
+        "neutral": 201,
+        "negative": 309
       },
       "post": {
         "positive": 1442,
-        "neutral": 130,
-        "negative": 550
+        "neutral": 147,
+        "negative": 533
       }
     },
     "screened": {
@@ -60,12 +60,12 @@
       "copies": 32,
       "irrelevant": 0
     },
-    "netSentiment": 2.79,
+    "netSentiment": 3.44,
     "awareness": {
       "level": "High",
-      "views": 35168804
+      "views": 33819790
     },
-    "reach": 3273,
+    "reach": 3270,
     "mentions": {
       "total": 5966,
       "daily": [
@@ -126,9 +126,9 @@
         0,
         0,
         0,
-        1,
-        1,
         0,
+        1,
+        1,
         0,
         0,
         0,
@@ -277,13 +277,13 @@
       {
         "label": "Story",
         "posts": 157,
-        "score": 70,
+        "score": 71,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
         "posts": 150,
-        "score": 80,
+        "score": 81,
         "mood": "positive"
       },
       {
@@ -324,7 +324,7 @@
       },
       {
         "label": "VFX",
-        "posts": 12,
+        "posts": 11,
         "score": 70,
         "mood": "positive"
       }

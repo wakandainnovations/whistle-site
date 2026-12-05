@@ -33,7 +33,7 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": null,
   "trackingStopped": false,
   "report": {
@@ -67,60 +67,29 @@
     "netSentiment": 0,
     "awareness": {
       "level": "Low",
-      "views": 14
+      "views": 0
     },
-    "reach": 3071,
+    "reach": 3,
     "mentions": {
       "total": 6,
       "daily": [
         1,
         1,
-        1,
         0,
         1,
         0,
+        1,
         1,
         1
       ]
     },
     "regions": [],
     "audience": {
-      "where": [
-        [
-          "Unknown",
-          100
-        ]
-      ],
-      "who": [
-        [
-          "Media press",
-          83
-        ],
-        [
-          "Bot spam",
-          17
-        ]
-      ],
-      "postType": [
-        [
-          "News press coverage",
-          100
-        ]
-      ],
-      "topics": [
-        [
-          "Story",
-          83
-        ]
-      ]
+      "where": [],
+      "who": [],
+      "postType": [],
+      "topics": []
     },
-    "aspects": [
-      {
-        "label": "Story",
-        "posts": 5,
-        "score": 25,
-        "mood": "negative"
-      }
-    ]
+    "aspects": []
   }
 }

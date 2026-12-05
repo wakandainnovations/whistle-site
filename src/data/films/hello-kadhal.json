@@ -25,50 +25,50 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": {
-    "collected": 1667,
+    "collected": 1918,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 2.1121
+    "popularity": 1.9742
   },
   "trackingStopped": false,
   "report": {
     "tracking": {
-      "start": "2026-08-03",
-      "end": "2026-12-03"
+      "start": "2026-08-04",
+      "end": "2026-12-04"
     },
     "sentiment": {
-      "positive": 80,
-      "neutral": 16,
-      "negative": 60
+      "positive": 111,
+      "neutral": 23,
+      "negative": 67
     },
     "phases": {
       "pre": {
-        "positive": 80,
+        "positive": 89,
         "neutral": 16,
-        "negative": 60
+        "negative": 62
       },
       "post": {
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0
+        "positive": 22,
+        "neutral": 7,
+        "negative": 5
       }
     },
     "screened": {
-      "all": 619,
-      "promotional": 463,
+      "all": 764,
+      "promotional": 563,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 3.37,
+    "netSentiment": 4.74,
     "awareness": {
       "level": "High",
-      "views": 35529545
+      "views": 25871970
     },
-    "reach": 580,
+    "reach": 641,
     "mentions": {
-      "total": 619,
+      "total": 764,
       "daily": [
         1,
         0,
@@ -141,31 +141,30 @@
         0,
         1,
         0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
         0,
         1,
-        2,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0,
-        5,
-        2,
+        6,
         4,
-        5,
-        5,
+        3,
+        6,
         1,
+        1,
+        1,
+        2,
         0,
         1,
         2,
-        1,
-        1,
-        1,
         0,
         0,
-        2,
-        0,
+        1,
+        1,
         1,
         0,
         0,
@@ -191,14 +190,15 @@
         55,
         58,
         175,
-        57,
-        3
+        56,
+        137,
+        12
       ]
     },
     "regions": [
       [
         "Tamil Nadu",
-        92
+        91
       ],
       [
         "Kerala",
@@ -207,17 +207,21 @@
       [
         "International",
         1
+      ],
+      [
+        "Andhra Telangana",
+        1
       ]
     ],
     "audience": {
       "where": [
         [
           "Tamil Nadu",
-          60
+          62
         ],
         [
           "Unknown",
-          35
+          33
         ],
         [
           "Kerala",
@@ -231,59 +235,63 @@
       "who": [
         [
           "General public",
-          56
+          51
         ],
         [
           "Media press",
-          22
+          24
         ],
         [
           "Fan page",
-          14
+          12
         ],
         [
           "Official studio",
-          6
+          8
         ],
         [
           "Verified celebrity influencer",
-          1
+          5
         ]
       ],
       "postType": [
         [
           "Fan amplified promo",
-          43
+          37
         ],
         [
           "Organic opinion",
-          32
-        ],
-        [
-          "News press coverage",
-          15
+          33
         ],
         [
           "Official promo",
-          10
+          17
+        ],
+        [
+          "News press coverage",
+          13
+        ],
+        [
+          "Trade box office update",
+          1
         ]
       ],
       "topics": [
         [
           "General discussion",
-          60
+          58
         ],
         [
           "Music / songs",
-          17
-        ],
-        [
-          "Acting / cast performance",
-          8
+          20
         ],
         [
           "Story",
-          7
+          10
+        ],
+        [
+          "Acting / cast performance",
+          6
         ],
         [
           "Runtime",
@@ -291,15 +299,21 @@
         ],
         [
           "Lead pair",
-          3
+          2
         ]
       ]
     },
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 78,
-        "score": 77,
+        "posts": 114,
+        "score": 75,
+        "mood": "positive"
+      },
+      {
+        "label": "Story",
+        "posts": 59,
+        "score": 74,
         "mood": "positive"
       },
       {
@@ -309,15 +323,9 @@
         "mood": "positive"
       },
       {
-        "label": "Story",
-        "posts": 34,
-        "score": 73,
-        "mood": "positive"
-      },
-      {
         "label": "Runtime",
-        "posts": 16,
-        "score": 81,
+        "posts": 17,
+        "score": 79,
         "mood": "positive"
       },
       {
@@ -328,15 +336,15 @@
       },
       {
         "label": "Screenplay",
-        "posts": 3,
-        "score": 76,
+        "posts": 4,
+        "score": 80,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 2,
-        "score": 54,
-        "mood": "negative"
+        "posts": 1,
+        "score": 63,
+        "mood": "neutral"
       },
       {
         "label": "VFX",

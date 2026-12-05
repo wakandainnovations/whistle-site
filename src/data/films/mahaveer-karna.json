@@ -25,12 +25,12 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": {
     "collected": 626,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 0.5439
+    "popularity": 0.6957
   },
   "trackingStopped": false,
   "report": {
@@ -61,17 +61,17 @@
       "copies": 2,
       "irrelevant": 0
     },
-    "netSentiment": 0.69,
+    "netSentiment": 0.73,
     "awareness": {
       "level": "Medium",
-      "views": 2210972
+      "views": 224885
     },
-    "reach": 438,
+    "reach": 11,
     "mentions": {
       "total": 221,
       "daily": [
-        3,
-        0,
+        2,
+        1,
         0,
         0,
         0,
@@ -136,113 +136,113 @@
         0,
         0,
         0,
-        1,
-        1,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        61,
-        18,
-        7,
-        3,
-        1,
-        1,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        1,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        42,
-        10,
-        1,
-        0,
-        0,
-        0,
-        0,
-        16,
-        10,
-        3,
         2,
         0,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        23,
+        52,
+        9,
+        4,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        29,
+        19,
+        5,
+        0,
+        0,
+        0,
+        0,
+        2,
+        21,
+        4,
         3,
+        1,
         0,
+        0,
+        2,
+        1,
         0,
         1,
         0,
@@ -264,12 +264,12 @@
         0,
         0,
         1,
-        18,
-        6,
+        15,
+        7,
+        2,
         0,
         0,
         1,
-        0,
         0,
         0,
         0,
@@ -304,142 +304,76 @@
     },
     "regions": [
       [
-        "Tamil Nadu",
-        41
+        "Andhra Telangana",
+        33
       ],
       [
         "Hindi Belt North India",
-        32
+        33
       ],
       [
-        "Andhra Telangana",
-        24
-      ],
-      [
-        "Kerala",
-        3
-      ],
-      [
-        "Karnataka",
-        1
+        "Tamil Nadu",
+        33
       ]
     ],
     "audience": {
       "where": [
         [
-          "Unknown",
-          42
-        ],
-        [
-          "Tamil Nadu",
-          24
+          "Andhra Telangana",
+          33
         ],
         [
           "Hindi Belt North India",
-          18
+          33
         ],
         [
-          "Andhra Telangana",
-          14
-        ],
-        [
-          "Kerala",
-          1
-        ],
-        [
-          "Karnataka",
-          1
+          "Tamil Nadu",
+          33
         ]
       ],
       "who": [
         [
           "General public",
-          70
+          67
         ],
         [
-          "Official studio",
-          12
-        ],
-        [
-          "Media press",
-          11
-        ],
-        [
-          "Fan page",
-          7
+          "Bot spam",
+          33
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          58
-        ],
-        [
-          "Fan amplified promo",
-          18
-        ],
-        [
-          "Official promo",
-          14
+          67
         ],
         [
           "News press coverage",
-          9
+          33
         ]
       ],
       "topics": [
         [
-          "General discussion",
-          55
-        ],
-        [
-          "VFX",
-          17
+          "Acting / cast performance",
+          33
         ],
         [
           "Story",
-          14
-        ],
-        [
-          "Acting / cast performance",
-          11
-        ],
-        [
-          "Direction",
-          1
+          33
         ]
       ]
     },
     "aspects": [
       {
-        "label": "VFX",
-        "posts": 47,
-        "score": 35,
+        "label": "Acting / cast performance",
+        "posts": 1,
+        "score": 30,
         "mood": "negative"
       },
       {
         "label": "Story",
-        "posts": 39,
-        "score": 44,
-        "mood": "negative"
-      },
-      {
-        "label": "Acting / cast performance",
-        "posts": 30,
-        "score": 64,
-        "mood": "positive"
-      },
-      {
-        "label": "Direction",
-        "posts": 4,
-        "score": 81,
-        "mood": "neutral"
-      },
-      {
-        "label": "Screenplay",
         "posts": 1,
-        "score": 92,
-        "mood": "positive"
+        "score": 15,
+        "mood": "negative"
       }
     ]
   }

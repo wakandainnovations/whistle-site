@@ -30,13 +30,13 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": null,
   "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-06-28",
-      "end": "2026-06-29"
+      "end": "2026-06-30"
     },
     "sentiment": {
       "positive": 0,
@@ -63,51 +63,24 @@
     },
     "netSentiment": null,
     "awareness": {
-      "level": "Medium",
-      "views": 1477
+      "level": "Low",
+      "views": 0
     },
-    "reach": 20,
+    "reach": 0,
     "mentions": {
       "total": 4,
       "daily": [
         2,
-        2
+        1,
+        1
       ]
     },
     "regions": [],
     "audience": {
-      "where": [
-        [
-          "Unknown",
-          100
-        ]
-      ],
-      "who": [
-        [
-          "General public",
-          75
-        ],
-        [
-          "Official studio",
-          25
-        ]
-      ],
-      "postType": [
-        [
-          "Fan amplified promo",
-          75
-        ],
-        [
-          "Official promo",
-          25
-        ]
-      ],
-      "topics": [
-        [
-          "General discussion",
-          100
-        ]
-      ]
+      "where": [],
+      "who": [],
+      "postType": [],
+      "topics": []
     },
     "aspects": []
   }

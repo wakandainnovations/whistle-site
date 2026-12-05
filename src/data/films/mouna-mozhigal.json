@@ -24,7 +24,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": {
     "collected": 383,
     "trackFrom": "2026-11-25",
@@ -34,7 +34,7 @@
   "trackingStopped": false,
   "report": {
     "tracking": {
-      "start": "2026-10-29",
+      "start": "2026-10-30",
       "end": "2026-11-28"
     },
     "sentiment": {
@@ -60,17 +60,16 @@
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 1.95,
+    "netSentiment": 2.79,
     "awareness": {
       "level": "High",
-      "views": 47015856
+      "views": 47015090
     },
-    "reach": 241,
+    "reach": 233,
     "mentions": {
       "total": 65,
       "daily": [
         1,
-        0,
         0,
         0,
         0,
@@ -112,17 +111,17 @@
       "where": [
         [
           "Unknown",
-          57
+          56
         ],
         [
           "Tamil Nadu",
-          43
+          44
         ]
       ],
       "who": [
         [
           "General public",
-          49
+          50
         ],
         [
           "Media press",
@@ -130,21 +129,21 @@
         ],
         [
           "Fan page",
-          6
+          5
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          43
+          44
         ],
         [
           "News press coverage",
-          29
+          30
         ],
         [
           "Fan amplified promo",
-          17
+          16
         ],
         [
           "Official promo",
@@ -158,11 +157,11 @@
         ],
         [
           "Music / songs",
-          18
+          19
         ],
         [
           "Climax",
-          15
+          16
         ],
         [
           "Story",
@@ -182,7 +181,7 @@
       {
         "label": "Music / songs",
         "posts": 12,
-        "score": 70,
+        "score": 71,
         "mood": "positive"
       },
       {

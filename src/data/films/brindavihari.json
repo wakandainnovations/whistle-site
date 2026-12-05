@@ -24,7 +24,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": {
     "collected": 1349,
     "trackFrom": "2026-11-18",
@@ -34,24 +34,24 @@
   "trackingStopped": false,
   "report": {
     "tracking": {
-      "start": "2026-05-03",
+      "start": "2026-05-04",
       "end": "2026-11-21"
     },
     "sentiment": {
       "positive": 123,
-      "neutral": 44,
-      "negative": 258
+      "neutral": 51,
+      "negative": 251
     },
     "phases": {
       "pre": {
         "positive": 28,
-        "neutral": 15,
-        "negative": 42
+        "neutral": 17,
+        "negative": 40
       },
       "post": {
         "positive": 95,
-        "neutral": 29,
-        "negative": 216
+        "neutral": 34,
+        "negative": 211
       }
     },
     "screened": {
@@ -60,12 +60,12 @@
       "copies": 3,
       "irrelevant": 0
     },
-    "netSentiment": 0.66,
+    "netSentiment": 0.69,
     "awareness": {
       "level": "High",
-      "views": 39934207
+      "views": 33860170
     },
-    "reach": 969,
+    "reach": 774,
     "mentions": {
       "total": 825,
       "daily": [
@@ -112,7 +112,6 @@
         0,
         0,
         0,
-        0,
         1,
         0,
         0,
@@ -189,10 +188,27 @@
         0,
         0,
         0,
-        5,
+        3,
+        2,
+        0,
+        1,
+        0,
         0,
         0,
         1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -207,33 +223,16 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         1,
-        15,
+        14,
         1,
         4,
         1,
         6,
         6,
+        4,
+        0,
         3,
-        1,
-        2,
         3,
         5,
         1,
@@ -243,16 +242,16 @@
         0,
         0,
         0,
+        0,
+        1,
         1,
         1,
         0,
-        1,
         0,
         1,
         0,
         0,
         1,
-        0,
         0,
         0,
         0,
@@ -310,7 +309,7 @@
       "who": [
         [
           "General public",
-          66
+          69
         ],
         [
           "Media press",
@@ -318,7 +317,7 @@
         ],
         [
           "Fan page",
-          9
+          7
         ],
         [
           "Verified celebrity influencer",
@@ -326,25 +325,25 @@
         ],
         [
           "Official studio",
-          3
+          2
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          65
-        ],
-        [
-          "Fan amplified promo",
-          13
+          67
         ],
         [
           "News press coverage",
           13
         ],
         [
+          "Fan amplified promo",
+          13
+        ],
+        [
           "Official promo",
-          8
+          6
         ],
         [
           "Trade box office update",
@@ -357,16 +356,16 @@
           67
         ],
         [
+          "Story",
+          9
+        ],
+        [
           "Acting / cast performance",
           8
         ],
         [
-          "Story",
-          8
-        ],
-        [
           "Music / songs",
-          6
+          4
         ],
         [
           "Direction",
@@ -380,21 +379,21 @@
     },
     "aspects": [
       {
-        "label": "Acting / cast performance",
+        "label": "Story",
         "posts": 66,
+        "score": 51,
+        "mood": "negative"
+      },
+      {
+        "label": "Acting / cast performance",
+        "posts": 62,
         "score": 68,
         "mood": "positive"
       },
       {
-        "label": "Story",
-        "posts": 66,
-        "score": 50,
-        "mood": "negative"
-      },
-      {
         "label": "Music / songs",
-        "posts": 49,
-        "score": 66,
+        "posts": 32,
+        "score": 71,
         "mood": "positive"
       },
       {
@@ -411,20 +410,20 @@
       },
       {
         "label": "Screenplay",
-        "posts": 19,
-        "score": 43,
+        "posts": 18,
+        "score": 40,
         "mood": "negative"
       },
       {
         "label": "First half",
-        "posts": 10,
+        "posts": 9,
         "score": 53,
         "mood": "negative"
       },
       {
         "label": "Lead pair",
-        "posts": 10,
-        "score": 80,
+        "posts": 9,
+        "score": 83,
         "mood": "positive"
       },
       {

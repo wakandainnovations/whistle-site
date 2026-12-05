@@ -30,7 +30,7 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": null,
   "trackingStopped": false,
   "report": {
@@ -63,131 +63,31 @@
     },
     "netSentiment": null,
     "awareness": {
-      "level": "High",
-      "views": 83535
+      "level": "Low",
+      "views": 0
     },
-    "reach": 375,
+    "reach": 0,
     "mentions": {
       "total": 82,
       "daily": [
-        7,
-        42,
-        18,
-        5,
+        6,
+        37,
+        23,
+        6,
         0,
         1,
-        3,
+        2,
         5,
-        1
+        2
       ]
     },
-    "regions": [
-      [
-        "Tamil Nadu",
-        100
-      ]
-    ],
+    "regions": [],
     "audience": {
-      "where": [
-        [
-          "Unknown",
-          75
-        ],
-        [
-          "Tamil Nadu",
-          25
-        ]
-      ],
-      "who": [
-        [
-          "General public",
-          56
-        ],
-        [
-          "Media press",
-          32
-        ],
-        [
-          "Fan page",
-          6
-        ],
-        [
-          "Official studio",
-          5
-        ],
-        [
-          "Verified celebrity influencer",
-          1
-        ]
-      ],
-      "postType": [
-        [
-          "Fan amplified promo",
-          63
-        ],
-        [
-          "News press coverage",
-          21
-        ],
-        [
-          "Official promo",
-          16
-        ]
-      ],
-      "topics": [
-        [
-          "Music / songs",
-          57
-        ],
-        [
-          "Acting / cast performance",
-          5
-        ],
-        [
-          "Direction",
-          1
-        ],
-        [
-          "Screenplay",
-          1
-        ],
-        [
-          "Story",
-          1
-        ]
-      ]
+      "where": [],
+      "who": [],
+      "postType": [],
+      "topics": []
     },
-    "aspects": [
-      {
-        "label": "Music / songs",
-        "posts": 47,
-        "score": 70,
-        "mood": "neutral"
-      },
-      {
-        "label": "Acting / cast performance",
-        "posts": 4,
-        "score": 74,
-        "mood": "neutral"
-      },
-      {
-        "label": "Direction",
-        "posts": 1,
-        "score": 82,
-        "mood": "positive"
-      },
-      {
-        "label": "Screenplay",
-        "posts": 1,
-        "score": 88,
-        "mood": "positive"
-      },
-      {
-        "label": "Story",
-        "posts": 1,
-        "score": 70,
-        "mood": "neutral"
-      }
-    ]
+    "aspects": []
   }
 }

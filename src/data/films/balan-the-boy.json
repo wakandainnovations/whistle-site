@@ -31,13 +31,13 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": null,
   "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-06-12",
-      "end": "2026-06-24"
+      "end": "2026-06-25"
     },
     "sentiment": {
       "positive": 22,
@@ -64,17 +64,17 @@
     },
     "netSentiment": null,
     "awareness": {
-      "level": "High",
-      "views": 771625
+      "level": "Low",
+      "views": 0
     },
-    "reach": 2634,
+    "reach": 0,
     "mentions": {
       "total": 1129,
       "daily": [
-        80,
-        314,
-        137,
-        170,
+        74,
+        308,
+        146,
+        173,
         212,
         0,
         0,
@@ -82,161 +82,18 @@
         0,
         0,
         0,
-        69,
-        147
+        55,
+        131,
+        30
       ]
     },
-    "regions": [
-      [
-        "Tamil Nadu",
-        61
-      ],
-      [
-        "Kerala",
-        23
-      ],
-      [
-        "Andhra Telangana",
-        12
-      ],
-      [
-        "International",
-        2
-      ],
-      [
-        "Hindi Belt North India",
-        2
-      ]
-    ],
+    "regions": [],
     "audience": {
-      "where": [
-        [
-          "Unknown",
-          84
-        ],
-        [
-          "Tamil Nadu",
-          10
-        ],
-        [
-          "Kerala",
-          4
-        ],
-        [
-          "Andhra Telangana",
-          2
-        ]
-      ],
-      "who": [
-        [
-          "General public",
-          61
-        ],
-        [
-          "Official studio",
-          20
-        ],
-        [
-          "Media press",
-          14
-        ],
-        [
-          "Fan page",
-          4
-        ],
-        [
-          "Verified celebrity influencer",
-          1
-        ]
-      ],
-      "postType": [
-        [
-          "Fan amplified promo",
-          60
-        ],
-        [
-          "Official promo",
-          29
-        ],
-        [
-          "News press coverage",
-          6
-        ],
-        [
-          "Organic opinion",
-          5
-        ]
-      ],
-      "topics": [
-        [
-          "General discussion",
-          61
-        ],
-        [
-          "Story",
-          17
-        ],
-        [
-          "Music / songs",
-          9
-        ],
-        [
-          "Acting / cast performance",
-          6
-        ],
-        [
-          "Screenplay",
-          5
-        ],
-        [
-          "Direction",
-          2
-        ]
-      ]
+      "where": [],
+      "who": [],
+      "postType": [],
+      "topics": []
     },
-    "aspects": [
-      {
-        "label": "Story",
-        "posts": 188,
-        "score": 78,
-        "mood": "positive"
-      },
-      {
-        "label": "Music / songs",
-        "posts": 98,
-        "score": 78,
-        "mood": "positive"
-      },
-      {
-        "label": "Acting / cast performance",
-        "posts": 68,
-        "score": 87,
-        "mood": "positive"
-      },
-      {
-        "label": "Screenplay",
-        "posts": 56,
-        "score": 79,
-        "mood": "positive"
-      },
-      {
-        "label": "Direction",
-        "posts": 26,
-        "score": 80,
-        "mood": "positive"
-      },
-      {
-        "label": "First half",
-        "posts": 1,
-        "score": 90,
-        "mood": "positive"
-      },
-      {
-        "label": "Second half",
-        "posts": 1,
-        "score": 63,
-        "mood": "neutral"
-      }
-    ]
+    "aspects": []
   }
 }

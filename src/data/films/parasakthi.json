@@ -37,7 +37,7 @@
   ],
   "watchCheckedOn": "2026-11-16",
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": null,
   "trackingStopped": false,
   "report": {
@@ -73,110 +73,32 @@
       "level": "Low",
       "views": 0
     },
-    "reach": 1729,
+    "reach": 0,
     "mentions": {
       "total": 16,
       "daily": [
         1,
         5,
+        0,
         1,
         0,
         0,
         0,
         0,
-        0,
-        7,
-        1,
+        6,
+        2,
         0,
         0,
         1
       ]
     },
-    "regions": [
-      [
-        "Tamil Nadu",
-        83
-      ],
-      [
-        "International",
-        17
-      ]
-    ],
+    "regions": [],
     "audience": {
-      "where": [
-        [
-          "Tamil Nadu",
-          67
-        ],
-        [
-          "Unknown",
-          20
-        ],
-        [
-          "International",
-          13
-        ]
-      ],
-      "who": [
-        [
-          "General public",
-          100
-        ]
-      ],
-      "postType": [
-        [
-          "Organic opinion",
-          88
-        ],
-        [
-          "Fan amplified promo",
-          13
-        ]
-      ],
-      "topics": [
-        [
-          "Lead pair",
-          14
-        ],
-        [
-          "Music / songs",
-          14
-        ],
-        [
-          "Story",
-          14
-        ],
-        [
-          "Acting / cast performance",
-          7
-        ]
-      ]
+      "where": [],
+      "who": [],
+      "postType": [],
+      "topics": []
     },
-    "aspects": [
-      {
-        "label": "Lead pair",
-        "posts": 2,
-        "score": 57,
-        "mood": "negative"
-      },
-      {
-        "label": "Music / songs",
-        "posts": 2,
-        "score": 83,
-        "mood": "positive"
-      },
-      {
-        "label": "Story",
-        "posts": 2,
-        "score": 52,
-        "mood": "negative"
-      },
-      {
-        "label": "Acting / cast performance",
-        "posts": 1,
-        "score": 92,
-        "mood": "positive"
-      }
-    ]
+    "aspects": []
   }
 }

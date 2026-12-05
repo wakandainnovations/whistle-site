@@ -30,7 +30,7 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": null,
   "trackingStopped": false,
   "report": {
@@ -63,10 +63,10 @@
     },
     "netSentiment": null,
     "awareness": {
-      "level": "Medium",
-      "views": 3015
+      "level": "Low",
+      "views": 0
     },
-    "reach": 72,
+    "reach": 0,
     "mentions": {
       "total": 6,
       "daily": [
@@ -76,65 +76,13 @@
         3
       ]
     },
-    "regions": [
-      [
-        "Karnataka",
-        100
-      ]
-    ],
+    "regions": [],
     "audience": {
-      "where": [
-        [
-          "Unknown",
-          67
-        ],
-        [
-          "Karnataka",
-          33
-        ]
-      ],
-      "who": [
-        [
-          "General public",
-          50
-        ],
-        [
-          "Official studio",
-          50
-        ]
-      ],
-      "postType": [
-        [
-          "Official promo",
-          50
-        ],
-        [
-          "Fan amplified promo",
-          33
-        ],
-        [
-          "Organic opinion",
-          17
-        ]
-      ],
-      "topics": [
-        [
-          "General discussion",
-          83
-        ],
-        [
-          "Story",
-          17
-        ]
-      ]
+      "where": [],
+      "who": [],
+      "postType": [],
+      "topics": []
     },
-    "aspects": [
-      {
-        "label": "Story",
-        "posts": 1,
-        "score": 64,
-        "mood": "neutral"
-      }
-    ]
+    "aspects": []
   }
 }

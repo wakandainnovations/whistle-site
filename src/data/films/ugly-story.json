@@ -31,7 +31,7 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": null,
   "trackingStopped": false,
   "report": {
@@ -64,73 +64,25 @@
     },
     "netSentiment": null,
     "awareness": {
-      "level": "Medium",
-      "views": 814
+      "level": "Low",
+      "views": 0
     },
-    "reach": 756,
+    "reach": 0,
     "mentions": {
       "total": 14,
       "daily": [
         3,
-        9,
-        2
+        7,
+        4
       ]
     },
-    "regions": [
-      [
-        "Andhra Telangana",
-        100
-      ]
-    ],
+    "regions": [],
     "audience": {
-      "where": [
-        [
-          "Andhra Telangana",
-          71
-        ],
-        [
-          "Unknown",
-          29
-        ]
-      ],
-      "who": [
-        [
-          "General public",
-          79
-        ],
-        [
-          "Media press",
-          21
-        ]
-      ],
-      "postType": [
-        [
-          "Organic opinion",
-          43
-        ],
-        [
-          "Fan amplified promo",
-          36
-        ],
-        [
-          "News press coverage",
-          21
-        ]
-      ],
-      "topics": [
-        [
-          "Acting / cast performance",
-          50
-        ]
-      ]
+      "where": [],
+      "who": [],
+      "postType": [],
+      "topics": []
     },
-    "aspects": [
-      {
-        "label": "Acting / cast performance",
-        "posts": 7,
-        "score": 93,
-        "mood": "positive"
-      }
-    ]
+    "aspects": []
   }
 }

@@ -24,50 +24,50 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": {
-    "collected": 2268,
+    "collected": 4074,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 2.4524
+    "popularity": 2.7621
   },
   "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-08-03",
-      "end": "2026-12-03"
+      "end": "2026-12-04"
     },
     "sentiment": {
-      "positive": 309,
-      "neutral": 142,
-      "negative": 287
+      "positive": 528,
+      "neutral": 207,
+      "negative": 354
     },
     "phases": {
       "pre": {
-        "positive": 309,
-        "neutral": 142,
-        "negative": 287
+        "positive": 396,
+        "neutral": 192,
+        "negative": 340
       },
       "post": {
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0
+        "positive": 132,
+        "neutral": 15,
+        "negative": 14
       }
     },
     "screened": {
-      "all": 1339,
-      "promotional": 587,
-      "copies": 14,
+      "all": 1966,
+      "promotional": 861,
+      "copies": 16,
       "irrelevant": 0
     },
-    "netSentiment": 1.91,
+    "netSentiment": 2.52,
     "awareness": {
       "level": "High",
-      "views": 35333052
+      "views": 38242998
     },
-    "reach": 1364,
+    "reach": 2239,
     "mentions": {
-      "total": 1338,
+      "total": 1965,
       "daily": [
         1,
         0,
@@ -135,10 +135,10 @@
         0,
         1,
         0,
-        2,
+        1,
+        1,
         3,
         0,
-        0,
         1,
         1,
         0,
@@ -150,14 +150,14 @@
         0,
         0,
         0,
-        1,
-        0,
-        0,
         0,
         1,
         0,
+        0,
         1,
         0,
+        0,
+        1,
         0,
         0,
         0,
@@ -191,7 +191,8 @@
         472,
         86,
         179,
-        495
+        881,
+        241
       ]
     },
     "regions": [
@@ -200,12 +201,12 @@
         94
       ],
       [
-        "Tamil Nadu",
+        "International",
         2
       ],
       [
-        "International",
-        1
+        "Tamil Nadu",
+        2
       ],
       [
         "Hindi Belt North India",
@@ -220,18 +221,18 @@
       "where": [
         [
           "Andhra Telangana",
-          62
+          61
         ],
         [
           "Unknown",
-          34
-        ],
-        [
-          "Tamil Nadu",
-          2
+          35
         ],
         [
           "International",
+          1
+        ],
+        [
+          "Tamil Nadu",
           1
         ],
         [
@@ -242,33 +243,33 @@
       "who": [
         [
           "General public",
-          83
+          77
         ],
         [
           "Media press",
-          10
-        ],
-        [
-          "Fan page",
-          4
-        ],
-        [
-          "Official studio",
-          2
+          13
         ],
         [
           "Verified celebrity influencer",
-          2
+          4
+        ],
+        [
+          "Fan page",
+          3
+        ],
+        [
+          "Official studio",
+          3
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          72
+          69
         ],
         [
           "Fan amplified promo",
-          15
+          14
         ],
         [
           "News press coverage",
@@ -276,7 +277,7 @@
         ],
         [
           "Official promo",
-          4
+          7
         ],
         [
           "Trade box office update",
@@ -290,53 +291,59 @@
       "topics": [
         [
           "General discussion",
-          77
+          87
         ],
         [
           "Acting / cast performance",
-          7
-        ],
-        [
-          "Music / songs",
-          6
-        ],
-        [
-          "Story",
           4
         ],
         [
-          "Screenplay",
+          "Music / songs",
+          3
+        ],
+        [
+          "Story",
           2
         ],
         [
-          "Climax",
-          2
+          "Lead pair",
+          1
+        ],
+        [
+          "Screenplay",
+          1
         ]
       ]
     },
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 48,
-        "score": 76,
+        "posts": 67,
+        "score": 74,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 38,
-        "score": 82,
+        "posts": 49,
+        "score": 81,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 25,
+        "posts": 34,
         "score": 62,
+        "mood": "neutral"
+      },
+      {
+        "label": "Lead pair",
+        "posts": 13,
+        "score": 76,
         "mood": "positive"
       },
       {
         "label": "Screenplay",
-        "posts": 12,
-        "score": 92,
+        "posts": 13,
+        "score": 91,
         "mood": "positive"
       },
       {
@@ -347,21 +354,21 @@
       },
       {
         "label": "Direction",
-        "posts": 6,
-        "score": 81,
-        "mood": "positive"
-      },
-      {
-        "label": "Lead pair",
-        "posts": 5,
-        "score": 89,
+        "posts": 8,
+        "score": 82,
         "mood": "positive"
       },
       {
         "label": "First half",
-        "posts": 3,
-        "score": 80,
+        "posts": 4,
+        "score": 83,
         "mood": "positive"
+      },
+      {
+        "label": "Second half",
+        "posts": 2,
+        "score": 69,
+        "mood": "neutral"
       },
       {
         "label": "Runtime",

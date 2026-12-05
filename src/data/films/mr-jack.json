@@ -25,12 +25,12 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": {
-    "collected": 1657,
+    "collected": 1839,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 0.29
+    "popularity": 0.3235
   },
   "trackingStopped": false,
   "report": {
@@ -39,36 +39,36 @@
       "end": "2026-12-03"
     },
     "sentiment": {
-      "positive": 6,
-      "neutral": 0,
-      "negative": 26
+      "positive": 11,
+      "neutral": 2,
+      "negative": 27
     },
     "phases": {
       "pre": {
-        "positive": 6,
-        "neutral": 0,
-        "negative": 26
+        "positive": 9,
+        "neutral": 1,
+        "negative": 27
       },
       "post": {
-        "positive": 0,
-        "neutral": 0,
+        "positive": 2,
+        "neutral": 1,
         "negative": 0
       }
     },
     "screened": {
-      "all": 78,
-      "promotional": 46,
-      "copies": 0,
+      "all": 145,
+      "promotional": 104,
+      "copies": 1,
       "irrelevant": 0
     },
-    "netSentiment": 0.9,
+    "netSentiment": 2.71,
     "awareness": {
       "level": "Medium",
-      "views": 6194424
+      "views": 5526470
     },
-    "reach": 12,
+    "reach": 53,
     "mentions": {
-      "total": 77,
+      "total": 144,
       "daily": [
         1,
         0,
@@ -126,7 +126,8 @@
         0,
         0,
         0,
-        3,
+        1,
+        2,
         0,
         0,
         0,
@@ -134,7 +135,6 @@
         0,
         0,
         1,
-        0,
         0,
         0,
         0,
@@ -162,29 +162,29 @@
         9,
         4,
         8,
-        13,
-        3
+        18,
+        65
       ]
     },
     "regions": [
       [
         "Karnataka",
-        98
+        99
       ],
       [
         "International",
-        2
+        1
       ]
     ],
     "audience": {
       "where": [
         [
           "Karnataka",
-          69
+          81
         ],
         [
           "Unknown",
-          30
+          18
         ],
         [
           "International",
@@ -194,41 +194,41 @@
       "who": [
         [
           "General public",
-          67
+          51
         ],
         [
           "Media press",
-          14
+          23
         ],
         [
           "Fan page",
-          10
+          12
+        ],
+        [
+          "Verified celebrity influencer",
+          9
         ],
         [
           "Official studio",
           5
-        ],
-        [
-          "Verified celebrity influencer",
-          4
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          55
+          41
         ],
         [
           "Fan amplified promo",
-          27
-        ],
-        [
-          "News press coverage",
-          10
+          23
         ],
         [
           "Official promo",
-          6
+          19
+        ],
+        [
+          "News press coverage",
+          16
         ],
         [
           "Trade box office update",
@@ -238,27 +238,27 @@
       "topics": [
         [
           "General discussion",
-          59
+          70
         ],
         [
           "Story",
-          18
+          13
         ],
         [
           "Acting / cast performance",
-          11
-        ],
-        [
-          "Direction",
-          7
-        ],
-        [
-          "Music / songs",
-          3
+          10
         ],
         [
           "Lead pair",
           2
+        ],
+        [
+          "Music / songs",
+          2
+        ],
+        [
+          "Climax",
+          1
         ]
       ]
     },
@@ -271,15 +271,15 @@
       },
       {
         "label": "Acting / cast performance",
-        "posts": 7,
-        "score": 51,
+        "posts": 9,
+        "score": 57,
         "mood": "negative"
       },
       {
-        "label": "Direction",
-        "posts": 4,
-        "score": 49,
-        "mood": "negative"
+        "label": "Lead pair",
+        "posts": 2,
+        "score": 76,
+        "mood": "neutral"
       },
       {
         "label": "Music / songs",
@@ -288,10 +288,16 @@
         "mood": "positive"
       },
       {
-        "label": "Lead pair",
+        "label": "Climax",
         "posts": 1,
         "score": 88,
         "mood": "positive"
+      },
+      {
+        "label": "Direction",
+        "posts": 1,
+        "score": 60,
+        "mood": "neutral"
       }
     ]
   }

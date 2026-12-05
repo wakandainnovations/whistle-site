@@ -31,7 +31,7 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": null,
   "trackingStopped": false,
   "report": {
@@ -64,10 +64,10 @@
     },
     "netSentiment": 28.61,
     "awareness": {
-      "level": "High",
-      "views": 436136
+      "level": "Low",
+      "views": 0
     },
-    "reach": 1188,
+    "reach": 0,
     "mentions": {
       "total": 734,
       "daily": [
@@ -243,139 +243,27 @@
         2,
         0,
         0,
-        22,
-        61,
-        79,
-        11,
+        21,
+        60,
+        77,
+        15,
         0,
-        20,
-        58,
-        198,
-        119,
-        144,
-        0,
+        19,
+        54,
+        194,
+        125,
+        137,
+        10,
         1
       ]
     },
-    "regions": [
-      [
-        "Karnataka",
-        100
-      ]
-    ],
+    "regions": [],
     "audience": {
-      "where": [
-        [
-          "Karnataka",
-          66
-        ],
-        [
-          "Unknown",
-          34
-        ]
-      ],
-      "who": [
-        [
-          "General public",
-          77
-        ],
-        [
-          "Media press",
-          10
-        ],
-        [
-          "Official studio",
-          8
-        ],
-        [
-          "Fan page",
-          4
-        ]
-      ],
-      "postType": [
-        [
-          "Fan amplified promo",
-          64
-        ],
-        [
-          "Organic opinion",
-          17
-        ],
-        [
-          "Official promo",
-          12
-        ],
-        [
-          "News press coverage",
-          6
-        ]
-      ],
-      "topics": [
-        [
-          "General discussion",
-          70
-        ],
-        [
-          "Music / songs",
-          13
-        ],
-        [
-          "Acting / cast performance",
-          10
-        ],
-        [
-          "Story",
-          6
-        ],
-        [
-          "First half",
-          1
-        ]
-      ]
+      "where": [],
+      "who": [],
+      "postType": [],
+      "topics": []
     },
-    "aspects": [
-      {
-        "label": "Music / songs",
-        "posts": 94,
-        "score": 79,
-        "mood": "positive"
-      },
-      {
-        "label": "Acting / cast performance",
-        "posts": 71,
-        "score": 88,
-        "mood": "positive"
-      },
-      {
-        "label": "Story",
-        "posts": 41,
-        "score": 83,
-        "mood": "positive"
-      },
-      {
-        "label": "First half",
-        "posts": 8,
-        "score": 89,
-        "mood": "positive"
-      },
-      {
-        "label": "Direction",
-        "posts": 3,
-        "score": 76,
-        "mood": "positive"
-      },
-      {
-        "label": "Runtime",
-        "posts": 2,
-        "score": 62,
-        "mood": "neutral"
-      },
-      {
-        "label": "VFX",
-        "posts": 1,
-        "score": 84,
-        "mood": "positive"
-      }
-    ]
+    "aspects": []
   }
 }

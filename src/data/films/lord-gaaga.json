@@ -27,7 +27,7 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-12-04",
+  "syncedOn": "2026-12-05",
   "buzz": null,
   "trackingStopped": false,
   "report": {
@@ -63,7 +63,7 @@
       "level": "High",
       "views": 403946
     },
-    "reach": 61,
+    "reach": 21,
     "mentions": {
       "total": 3,
       "daily": [
