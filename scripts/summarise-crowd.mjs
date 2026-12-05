@@ -78,20 +78,40 @@ Do not end with a recommendation or verdict of your own (no "it is recommended",
 Do not quote posts, give numbers, percentages or ratios, mention social media, promotions, fans or hashtags, or invent anything the posts don't say. Silently ignore posts unrelated to this film. Never comment on the posts themselves (how many there were, that some were unrelated, or that one side had none); if one side has nothing relevant, just leave it out. Reply with only the summary.`;
 }
 
-async function summarise(text) {
+// aura-llm answers HTTP 200 even when the model fails, with "Error from Ollama: <status>" or
+// "Internal Server Error: <exception message>" (e.g. "request timed out") as the body
+const LLM_ERROR = /^(error|internal server error)\b/i;
+const isLlmError = (text) => !text || LLM_ERROR.test(text.trim()) || text.trim().length < 40;
+const ATTEMPTS = 3;
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function summariseOnce(text) {
   const res = await fetch(LLM_URL, {
     method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ prompt: text }),
     signal: AbortSignal.timeout(180_000),
   });
   const body = (await res.text()).trim();
-  // aura-llm answers HTTP 200 with "Error from Ollama: ..." when the model fails
-  if (!res.ok || /^error/i.test(body) || body.length < 40) throw new Error(`aura-llm: ${body.slice(0, 120) || res.status}`);
+  if (!res.ok || isLlmError(body)) throw new Error(`aura-llm: ${body.slice(0, 120) || res.status}`);
   return body.replace(/^["“]|["”]$/g, '').replace(/\s+/g, ' ').trim();
+}
+
+/** Asks aura-llm, retrying failures (timeouts, 429s) with a growing pause: 10s, then 30s. */
+async function summarise(text) {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      return await summariseOnce(text);
+    } catch (e) {
+      if (attempt >= ATTEMPTS) throw e;
+      await sleep(attempt === 1 ? 10_000 : 30_000);
+    }
+  }
 }
 
 async function main() {
   let store = {};
   try { store = JSON.parse(await readFile(OUT, 'utf8')); } catch {}
+  // drop any LLM error text an older version of this script saved as a summary, so it is redone now
+  for (const [slug, s] of Object.entries(store)) if (isLlmError(s?.text)) delete store[slug];
 
   const films = [];
   for (const f of (await readdir(FILMS_DIR)).filter((f) => f.endsWith('.json'))) {
@@ -127,7 +147,7 @@ async function main() {
         console.log(`  ${slug.padEnd(34)} ${text}`);
       } catch (e) {
         failed++;
-        console.warn(`  ${slug.padEnd(34)} kept the old summary (${e.message})`);
+        console.warn(`  ${slug.padEnd(34)} ${store[slug] ? 'kept the old summary' : 'no summary yet'} after ${ATTEMPTS} tries (${e.message})`);
       }
     }
   }));

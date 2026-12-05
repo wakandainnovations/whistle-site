@@ -38,7 +38,12 @@ function fromAspects(r: FilmReport, negative: boolean, upcoming: boolean): strin
 // No opening "The crowd leaned positive, and most of the talk came from <region>." sentence: the score box
 // already shows the leaning, and the summary should only say what people said.
 
+// aura-llm reports failures as text ("Internal Server Error: request timed out", "Error from Ollama: 429");
+// never show one as a summary
+const LLM_ERROR = /^(error|internal server error)\b/i;
+
 export function filmSummary(slug: string, r: FilmReport, score: number, upcoming: boolean): string {
-  const said = crowd[slug]?.text;
+  const text = crowd[slug]?.text?.trim();
+  const said = text && !LLM_ERROR.test(text) ? text : '';
   return (said ? [said] : fromAspects(r, score < 40, upcoming)).join(' ');
 }
