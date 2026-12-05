@@ -113,6 +113,9 @@ async function main() {
         const prev = store[slug];
         const ageDays = prev ? (Date.parse(today) - Date.parse(prev.on)) / 864e5 : Infinity;
         if (!FORCE && prev && posts < prev.posts * (1 + REFRESH) && ageDays < MAX_AGE_DAYS) { skipped++; continue; }
+        // fewer posts than last time: AuraDataCopierService deleted the old ones (older than 28 days), so the
+        // summary written from the fuller set is kept rather than redone from what is left
+        if (!FORCE && prev && posts < prev.posts) { skipped++; continue; }
         if (posts < 10) { skipped++; continue; }
         // sample in proportion to each side, so a mostly negative film shows the model mostly complaints
         const share = counts.POSITIVE / posts;
