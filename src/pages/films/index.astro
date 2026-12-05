@@ -65,7 +65,7 @@ const bandCount = (t: (typeof TIERS)[number]) =>
         </div>
       </div>
       <div class="grid" id="grid">
-        {ordered.map((film) => <FilmCard film={film} />)}
+        {ordered.map((film) => <FilmCard film={film} showFew />)}
       </div>
       <p class="empty-note" id="empty-note" hidden>No film matches those filters.</p>
     </section>
