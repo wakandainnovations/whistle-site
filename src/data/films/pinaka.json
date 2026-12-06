@@ -31,7 +31,7 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": null,
   "trackingStopped": false,
   "report": {
@@ -69,10 +69,10 @@
     },
     "reach": 275,
     "mentions": {
-      "total": 2,
+      "total": 4,
       "daily": [
         1,
-        1
+        3
       ]
     },
     "regions": [],
@@ -105,7 +105,7 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 1,
+        "posts": 2,
         "score": 86,
         "mood": "positive"
       }

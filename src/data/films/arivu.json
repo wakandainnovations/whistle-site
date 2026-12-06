@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-12-11",
   "featured": false,
-  "poster": null,
+  "poster": "/posters/arivu.jpg",
   "backdrop": null,
   "trailer": null,
   "director": "Sathyasiva",
@@ -23,7 +23,7 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": {
     "collected": 0,
     "trackFrom": "2026-12-09",

@@ -45,7 +45,7 @@ export const GET: APIRoute = async () => {
         aka: f.aka,
         language: f.language,
         releaseDate: f.releaseDate,
-        whistle: headWhistle(r, f.releaseDate),
+        whistle: headWhistle(r, f.releaseDate, f.language),
         buzz,
       };
     });

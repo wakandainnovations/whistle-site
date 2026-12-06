@@ -24,9 +24,9 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": {
-    "collected": 1586,
+    "collected": 1663,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
     "popularity": 0.8293
@@ -60,21 +60,22 @@
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 3.85,
+    "netSentiment": 3.32,
     "awareness": {
       "level": "Medium",
       "views": 5459730
     },
     "reach": 15,
     "mentions": {
-      "total": 185,
+      "total": 203,
       "daily": [
         1,
+        1,
         0,
         0,
         0,
         0,
-        0,
+        1,
         1,
         0,
         0,
@@ -100,47 +101,46 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        2,
-        0,
-        0,
-        1,
-        0,
-        12,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        5,
         0,
         0,
         0,
         0,
         0,
         2,
+        3,
+        1,
         0,
-        12,
+        2,
         0,
-        9,
+        24,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         5,
-        5,
-        4,
-        25,
-        58,
-        14,
-        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
         12,
         7,
+        4,
+        3,
+        5,
+        6,
+        31,
+        56,
+        9,
+        6,
+        18,
         3
       ]
     },
@@ -170,7 +170,7 @@
         ],
         [
           "Unknown",
-          18
+          17
         ],
         [
           "Andhra Telangana",
@@ -188,33 +188,33 @@
       "who": [
         [
           "General public",
-          49
+          50
         ],
         [
           "Official studio",
-          21
+          20
         ],
         [
           "Media press",
-          17
+          16
         ],
         [
           "Fan page",
-          11
+          12
         ],
         [
           "Verified celebrity influencer",
-          3
+          2
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          32
+          34
         ],
         [
           "Official promo",
-          31
+          30
         ],
         [
           "Fan amplified promo",
@@ -228,11 +228,11 @@
       "topics": [
         [
           "General discussion",
-          81
+          76
         ],
         [
           "Music / songs",
-          12
+          16
         ],
         [
           "Acting / cast performance",
@@ -245,24 +245,20 @@
         [
           "VFX",
           1
-        ],
-        [
-          "Direction",
-          1
         ]
       ]
     },
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 22,
+        "posts": 33,
         "score": 62,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 5,
-        "score": 71,
+        "posts": 7,
+        "score": 67,
         "mood": "positive"
       },
       {
@@ -273,8 +269,14 @@
       },
       {
         "label": "VFX",
-        "posts": 2,
+        "posts": 3,
         "score": 88,
+        "mood": "positive"
+      },
+      {
+        "label": "Screenplay",
+        "posts": 1,
+        "score": 92,
         "mood": "positive"
       },
       {
@@ -282,12 +284,6 @@
         "posts": 1,
         "score": 55,
         "mood": "neutral"
-      },
-      {
-        "label": "Screenplay",
-        "posts": 1,
-        "score": 92,
-        "mood": "positive"
       }
     ]
   }

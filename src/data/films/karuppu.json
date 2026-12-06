@@ -36,13 +36,13 @@
   ],
   "watchCheckedOn": "2026-11-16",
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": null,
   "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-05-16",
-      "end": "2026-05-20"
+      "end": "2026-05-21"
     },
     "sentiment": {
       "positive": 22,
@@ -74,12 +74,13 @@
     },
     "reach": 6826,
     "mentions": {
-      "total": 60,
+      "total": 120,
       "daily": [
+        1,
         1,
         0,
         0,
-        0,
+        59,
         59
       ]
     },
@@ -158,25 +159,25 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 8,
+        "posts": 16,
         "score": 89,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 5,
+        "posts": 10,
         "score": 83,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 2,
+        "posts": 4,
         "score": 90,
         "mood": "positive"
       },
       {
         "label": "First half",
-        "posts": 1,
+        "posts": 2,
         "score": 92,
         "mood": "positive"
       }

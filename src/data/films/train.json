@@ -29,9 +29,9 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": {
-    "collected": 2632,
+    "collected": 2882,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
     "popularity": 6.4419
@@ -40,12 +40,12 @@
   "report": {
     "tracking": {
       "start": "2026-08-04",
-      "end": "2026-12-05"
+      "end": "2026-12-06"
     },
     "sentiment": {
-      "positive": 41,
-      "neutral": 26,
-      "negative": 66
+      "positive": 55,
+      "neutral": 30,
+      "negative": 68
     },
     "phases": {
       "pre": {
@@ -54,160 +54,161 @@
         "negative": 60
       },
       "post": {
-        "positive": 18,
-        "neutral": 5,
-        "negative": 6
+        "positive": 32,
+        "neutral": 9,
+        "negative": 8
       }
     },
     "screened": {
-      "all": 490,
-      "promotional": 356,
+      "all": 534,
+      "promotional": 380,
       "copies": 1,
       "irrelevant": 0
     },
-    "netSentiment": 1.87,
+    "netSentiment": 1.82,
     "awareness": {
       "level": "High",
-      "views": 83549208
+      "views": 84102595
     },
     "reach": 254,
     "mentions": {
-      "total": 490,
+      "total": 568,
       "daily": [
-        1,
-        1,
+        2,
+        2,
         0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        1,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        1,
-        0,
-        0,
-        0,
-        1,
-        0,
-        1,
         0,
         2,
         0,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         1,
         1,
+        2,
         0,
         2,
-        11,
-        1,
-        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         2,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         2,
         2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
         2,
         0,
         0,
-        1,
         0,
-        1,
-        1,
+        2,
         0,
-        0,
-        1,
+        2,
         0,
         4,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        2,
+        23,
         3,
+        2,
+        4,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        1,
         1,
         0,
+        1,
+        0,
+        1,
+        0,
+        0,
         5,
-        4,
-        4,
-        5,
+        2,
+        1,
+        0,
+        6,
+        3,
         7,
+        4,
+        11,
         26,
-        51,
-        96,
-        178,
-        40,
-        22
+        57,
+        124,
+        170,
+        42,
+        32
       ]
     },
     "regions": [
       [
         "Tamil Nadu",
-        87
+        85
       ],
       [
         "Hindi Belt North India",
-        7
+        10
       ],
       [
         "Karnataka",
@@ -226,7 +227,7 @@
       "where": [
         [
           "Tamil Nadu",
-          68
+          67
         ],
         [
           "Unknown",
@@ -234,7 +235,7 @@
         ],
         [
           "Hindi Belt North India",
-          5
+          8
         ],
         [
           "Karnataka",
@@ -260,51 +261,51 @@
         ],
         [
           "Media press",
-          17
-        ],
-        [
-          "Fan page",
-          5
+          16
         ],
         [
           "Official studio",
+          5
+        ],
+        [
+          "Fan page",
           5
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          47
+          48
         ],
         [
           "Fan amplified promo",
-          24
-        ],
-        [
-          "News press coverage",
-          15
+          23
         ],
         [
           "Official promo",
+          15
+        ],
+        [
+          "News press coverage",
           14
         ]
       ],
       "topics": [
         [
           "General discussion",
-          82
+          80
         ],
         [
           "Acting / cast performance",
-          7
+          8
         ],
         [
           "Story",
-          4
+          5
         ],
         [
           "Direction",
-          2
+          3
         ],
         [
           "First half",
@@ -319,20 +320,20 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 35,
-        "score": 69,
+        "posts": 40,
+        "score": 67,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 20,
-        "score": 56,
+        "posts": 28,
+        "score": 52,
         "mood": "negative"
       },
       {
         "label": "Direction",
-        "posts": 12,
-        "score": 78,
+        "posts": 15,
+        "score": 80,
         "mood": "positive"
       },
       {
@@ -348,6 +349,12 @@
         "mood": "negative"
       },
       {
+        "label": "VFX",
+        "posts": 4,
+        "score": 28,
+        "mood": "negative"
+      },
+      {
         "label": "Lead pair",
         "posts": 3,
         "score": 75,
@@ -355,20 +362,8 @@
       },
       {
         "label": "Screenplay",
-        "posts": 2,
-        "score": 19,
-        "mood": "negative"
-      },
-      {
-        "label": "VFX",
-        "posts": 2,
-        "score": 28,
-        "mood": "negative"
-      },
-      {
-        "label": "Climax",
-        "posts": 1,
-        "score": 32,
+        "posts": 3,
+        "score": 16,
         "mood": "negative"
       },
       {
@@ -376,6 +371,12 @@
         "posts": 1,
         "score": 63,
         "mood": "neutral"
+      },
+      {
+        "label": "Climax",
+        "posts": 1,
+        "score": 32,
+        "mood": "negative"
       }
     ]
   }

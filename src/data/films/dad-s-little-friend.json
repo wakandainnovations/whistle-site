@@ -21,9 +21,9 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": {
-    "collected": 1300,
+    "collected": 1479,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 0.318
@@ -32,7 +32,7 @@
   "report": {
     "tracking": {
       "start": "2026-10-29",
-      "end": "2026-11-28"
+      "end": "2026-11-29"
     },
     "sentiment": {
       "positive": 34,
@@ -57,28 +57,29 @@
       "copies": 4,
       "irrelevant": 0
     },
-    "netSentiment": 7.4,
+    "netSentiment": 6.15,
     "awareness": {
       "level": "Medium",
       "views": 4359691
     },
     "reach": 539,
     "mentions": {
-      "total": 89,
+      "total": 98,
       "daily": [
-        5,
-        1,
+        10,
+        2,
         0,
-        1,
+        2,
         0,
-        0,
-        0,
-        1,
-        1,
         0,
         0,
         2,
+        1,
+        1,
+        0,
+        0,
         3,
+        2,
         0,
         0,
         0,
@@ -87,15 +88,15 @@
         0,
         0,
         0,
-        0,
+        1,
         7,
-        4,
-        1,
-        1,
-        8,
         3,
-        46,
-        4,
+        1,
+        1,
+        9,
+        7,
+        44,
+        1,
         1
       ]
     },
@@ -112,12 +113,12 @@
     "audience": {
       "where": [
         [
-          "Andhra Telangana",
-          49
+          "Unknown",
+          51
         ],
         [
-          "Unknown",
-          49
+          "Andhra Telangana",
+          48
         ],
         [
           "Karnataka",
@@ -139,7 +140,7 @@
         ],
         [
           "Fan page",
-          6
+          5
         ],
         [
           "Verified celebrity influencer",
@@ -149,29 +150,29 @@
       "postType": [
         [
           "Organic opinion",
-          70
+          68
         ],
         [
           "News press coverage",
           12
         ],
         [
-          "Official promo",
-          9
+          "Fan amplified promo",
+          10
         ],
         [
-          "Fan amplified promo",
+          "Official promo",
           9
         ]
       ],
       "topics": [
         [
           "Story",
-          21
+          19
         ],
         [
           "Music / songs",
-          9
+          12
         ],
         [
           "Acting / cast performance",
@@ -179,14 +180,14 @@
         ],
         [
           "Second half",
-          7
+          6
         ],
         [
           "Direction",
-          2
+          3
         ],
         [
-          "Climax",
+          "Screenplay",
           1
         ]
       ]
@@ -200,14 +201,14 @@
       },
       {
         "label": "Music / songs",
-        "posts": 8,
-        "score": 75,
+        "posts": 12,
+        "score": 71,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 7,
-        "score": 83,
+        "posts": 8,
+        "score": 78,
         "mood": "positive"
       },
       {
@@ -218,9 +219,15 @@
       },
       {
         "label": "Direction",
-        "posts": 2,
-        "score": 69,
+        "posts": 3,
+        "score": 75,
         "mood": "negative"
+      },
+      {
+        "label": "Screenplay",
+        "posts": 1,
+        "score": 81,
+        "mood": "positive"
       },
       {
         "label": "Climax",
@@ -232,12 +239,6 @@
         "label": "Lead pair",
         "posts": 1,
         "score": 88,
-        "mood": "positive"
-      },
-      {
-        "label": "Screenplay",
-        "posts": 1,
-        "score": 81,
         "mood": "positive"
       }
     ]

@@ -30,13 +30,13 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": null,
   "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-07-14",
-      "end": "2026-07-17"
+      "end": "2026-07-18"
     },
     "sentiment": {
       "positive": 0,
@@ -68,12 +68,13 @@
     },
     "reach": 72,
     "mentions": {
-      "total": 6,
+      "total": 12,
       "daily": [
-        1,
-        1,
-        1,
-        3
+        2,
+        2,
+        2,
+        5,
+        1
       ]
     },
     "regions": [
@@ -131,7 +132,7 @@
     "aspects": [
       {
         "label": "Story",
-        "posts": 1,
+        "posts": 2,
         "score": 64,
         "mood": "neutral"
       }

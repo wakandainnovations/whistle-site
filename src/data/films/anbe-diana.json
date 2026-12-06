@@ -31,7 +31,7 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": null,
   "trackingStopped": false,
   "report": {
@@ -69,11 +69,11 @@
     },
     "reach": 1558,
     "mentions": {
-      "total": 1035,
+      "total": 2070,
       "daily": [
         47,
-        692,
-        296
+        1079,
+        944
       ]
     },
     "regions": [
@@ -163,50 +163,50 @@
     "aspects": [
       {
         "label": "Story",
-        "posts": 58,
+        "posts": 116,
         "score": 84,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 48,
+        "posts": 96,
         "score": 82,
         "mood": "positive"
       },
       {
         "label": "First half",
-        "posts": 44,
+        "posts": 88,
         "score": 86,
         "mood": "positive"
       },
       {
         "label": "Runtime",
-        "posts": 28,
+        "posts": 56,
         "score": 81,
         "mood": "positive"
       },
       {
         "label": "Second half",
-        "posts": 20,
+        "posts": 40,
         "score": 87,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 17,
+        "posts": 34,
         "score": 75,
         "mood": "positive"
       },
       {
-        "label": "Climax",
-        "posts": 3,
-        "score": 82,
+        "label": "Screenplay",
+        "posts": 6,
+        "score": 92,
         "mood": "positive"
       },
       {
-        "label": "Screenplay",
-        "posts": 3,
-        "score": 92,
+        "label": "Climax",
+        "posts": 6,
+        "score": 82,
         "mood": "positive"
       }
     ]

@@ -30,7 +30,7 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": null,
   "trackingStopped": false,
   "report": {
@@ -68,37 +68,37 @@
     },
     "reach": 790,
     "mentions": {
-      "total": 912,
+      "total": 1824,
       "daily": [
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        20,
-        16,
         2,
-        18,
-        6,
-        15,
-        25,
-        64,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        30,
+        36,
+        10,
         29,
-        183,
-        172,
-        198,
-        156,
-        6,
+        16,
+        28,
+        40,
+        116,
+        81,
+        244,
+        415,
+        386,
+        343,
+        46,
         0,
         0,
-        1
+        2
       ]
     },
     "regions": [
@@ -188,43 +188,43 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 152,
+        "posts": 304,
         "score": 83,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 39,
+        "posts": 78,
         "score": 88,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 37,
+        "posts": 74,
         "score": 87,
         "mood": "positive"
       },
       {
         "label": "VFX",
-        "posts": 19,
+        "posts": 38,
         "score": 88,
         "mood": "positive"
       },
       {
         "label": "Runtime",
-        "posts": 17,
+        "posts": 34,
         "score": 71,
         "mood": "positive"
       },
       {
         "label": "Lead pair",
-        "posts": 10,
+        "posts": 20,
         "score": 84,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 8,
+        "posts": 16,
         "score": 76,
         "mood": "positive"
       }

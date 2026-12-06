@@ -32,7 +32,7 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": null,
   "trackingStopped": false,
   "report": {
@@ -70,11 +70,11 @@
     },
     "reach": 5748,
     "mentions": {
-      "total": 183,
+      "total": 366,
       "daily": [
-        142,
-        17,
-        24
+        284,
+        22,
+        60
       ]
     },
     "regions": [
@@ -184,37 +184,37 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 10,
+        "posts": 20,
         "score": 89,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 6,
+        "posts": 12,
         "score": 87,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 5,
+        "posts": 10,
         "score": 84,
         "mood": "positive"
       },
       {
         "label": "VFX",
-        "posts": 5,
+        "posts": 10,
         "score": 86,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 3,
+        "posts": 6,
         "score": 78,
         "mood": "positive"
       },
       {
         "label": "Screenplay",
-        "posts": 2,
+        "posts": 4,
         "score": 88,
         "mood": "positive"
       }

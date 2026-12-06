@@ -56,12 +56,21 @@ export const PRIOR_WEIGHT = 50;
 
 /** A Whistle is listed, ranked and promoted only with at least this many genuine viewer posts behind it. */
 export const MIN_GENUINE_POSTS = 200;
-/** Shown with a Whistle worked out from fewer than MIN_GENUINE_POSTS genuine posts (film page only). */
+/**
+ * Languages whose films are talked about online far less, so the minimum is lower: even Kannada's
+ * biggest releases of Nov-Dec 2026 drew 100-425 genuine posts (Telugu's 1,300-3,400), and at 200 none
+ * but one was ever listed. 100 posts still pin a Whistle to about ±8 points.
+ */
+export const MIN_GENUINE_POSTS_BY_LANGUAGE: Record<string, number> = { Kannada: 100 };
+/** The genuine posts a film in this language needs for a listed Whistle. */
+export const minGenuinePosts = (language?: string | null) =>
+  (language && MIN_GENUINE_POSTS_BY_LANGUAGE[language]) || MIN_GENUINE_POSTS;
+/** Shown with a Whistle worked out from fewer than minGenuinePosts genuine posts (film page only). */
 export const FEW_POSTS_TAG = 'Very few genuine posts';
 /** Where a film has posts but too few genuine ones for a listed Whistle (cards, boards, Race). */
 export const FEW_POSTS_SHORT = 'Few posts';
-/** Enough genuine posts to show a Whistle (MIN_GENUINE_POSTS). */
-export const hasWhistle = (s: Sentiment) => totalPosts(s) >= MIN_GENUINE_POSTS;
+/** Enough genuine posts to show a Whistle (minGenuinePosts for the film's language). */
+export const hasWhistle = (s: Sentiment, language?: string | null) => totalPosts(s) >= minGenuinePosts(language);
 
 const cheers = (s: Sentiment) => s.positive + neutralWeight(totalPosts(s)) * s.neutral;
 
@@ -69,12 +78,12 @@ const cheers = (s: Sentiment) => s.positive + neutralWeight(totalPosts(s)) * s.n
 // from the film files at build time. Sample films (invented numbers) and films with no posts are left
 // out, and so are films below MIN_GENUINE_POSTS (no Whistle of their own). Falls back to 0.65 before there
 // are any such films.
-const filmFiles = import.meta.glob<{ sample?: boolean; report?: { sentiment: Sentiment } | null }>(
+const filmFiles = import.meta.glob<{ sample?: boolean; language?: string; report?: { sentiment: Sentiment } | null }>(
   '../data/films/*.json',
   { eager: true, import: 'default' },
 );
 const ratios = Object.values(filmFiles)
-  .filter((f) => !f.sample && f.report && hasWhistle(f.report.sentiment))
+  .filter((f) => !f.sample && f.report && hasWhistle(f.report.sentiment, f.language))
   .map((f) => cheers(f.report!.sentiment) / totalPosts(f.report!.sentiment));
 export const PRIOR_MEAN = ratios.length ? ratios.reduce((a, b) => a + b, 0) / ratios.length : 0.65;
 
@@ -87,9 +96,9 @@ export function whistleScore(s: Sentiment): number {
   return Math.round(whistleShare(s) * 100);
 }
 
-/** The Whistle lists and cards show for these counts: null below MIN_GENUINE_POSTS (FEW_POSTS_SHORT). */
-export function filmWhistle(s: Sentiment): number | null {
-  return hasWhistle(s) ? whistleScore(s) : null;
+/** The Whistle lists and cards show for these counts: null below minGenuinePosts (FEW_POSTS_SHORT). */
+export function filmWhistle(s: Sentiment, language?: string | null): number | null {
+  return hasWhistle(s, language) ? whistleScore(s) : null;
 }
 
 /** ± points around the Whistle (95% interval): about ±11 from 20 posts, ±2 from 1,000. */
@@ -104,7 +113,7 @@ export function whistleMargin(s: Sentiment): number {
 // half gets its own Whistle, worked out with the formula above:
 //   pre      posts before release day: the pre-release buzz
 //   current  posts from release day on: the "Current Whistle Score", what the crowd says having seen it
-// Each needs MIN_GENUINE_POSTS genuine posts of its own. The headline is the Current Whistle Score once the
+// Each needs minGenuinePosts (by language) genuine posts of its own. The headline is the Current Whistle Score once the
 // film is out and has enough posts since release. A released film without that falls back to the Whistle
 // from all its posts if those reach MIN_GENUINE_POSTS. An upcoming film shows its pre-release Whistle. With
 // neither, there is no listed score ('none'): head.sentiment is then all its genuine posts (pre-release
@@ -123,16 +132,17 @@ export const HEAD_LABEL: Record<HeadKind, string> = { current: 'Current Whistle 
 export function whistlePhases(
   report: { sentiment: Sentiment; phases?: { pre: Sentiment; post: Sentiment } | null },
   releaseDate: string | null,
+  language?: string | null,
   now = Date.now(),
 ): Phases {
   const head = (kind: HeadKind, sentiment: Sentiment) =>
     ({ kind, label: HEAD_LABEL[kind], sentiment, score: kind === 'none' ? null : whistleScore(sentiment) });
-  const overall = filmWhistle(report.sentiment);
+  const overall = filmWhistle(report.sentiment, language);
   const ph = report.phases;
   if (!ph) return { pre: null, current: null, head: head(overall !== null ? 'overall' : 'none', report.sentiment) };
   const released = !!releaseDate && Date.parse(`${releaseDate}T00:00:00Z`) <= now;
-  const pre = filmWhistle(ph.pre);
-  const current = released ? filmWhistle(ph.post) : null;
+  const pre = filmWhistle(ph.pre, language);
+  const current = released ? filmWhistle(ph.post, language) : null;
   if (current !== null) return { pre, current, head: head('current', ph.post) };
   if (released) return { pre, current, head: head(overall !== null ? 'overall' : 'none', report.sentiment) };
   return { pre, current, head: head(pre !== null ? 'pre' : 'none', ph.pre) };
@@ -146,9 +156,10 @@ export function whistlePhases(
 export function headWhistle(
   report: { sentiment: Sentiment; phases?: { pre: Sentiment; post: Sentiment } | null } | null | undefined,
   releaseDate: string | null,
+  language?: string | null,
   now = Date.now(),
 ): number | null {
-  return report ? whistlePhases(report, releaseDate, now).head.score : null;
+  return report ? whistlePhases(report, releaseDate, language, now).head.score : null;
 }
 
 export function tierFor(score: number): Tier {
@@ -222,8 +233,9 @@ export function releaseTimeline(daily: number[], start: string, end: string, rel
 export function fewWhistle(
   report: { sentiment: Sentiment; phases?: { pre: Sentiment; post: Sentiment } | null } | null | undefined,
   releaseDate: string | null,
+  language?: string | null,
 ): number | null {
   if (!report) return null;
-  const head = whistlePhases(report, releaseDate).head;
+  const head = whistlePhases(report, releaseDate, language).head;
   return head.kind === 'none' && totalPosts(head.sentiment) > 0 ? whistleScore(head.sentiment) : null;
 }

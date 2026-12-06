@@ -11,8 +11,8 @@ interface Props { film: CollectionEntry<'films'>; showFew?: boolean }
 const { film, showFew = false } = Astro.props;
 const f = film.data;
 const r = f.report;
-const score = headWhistle(r, f.releaseDate); // the film page's headline score; null below MIN_GENUINE_POSTS genuine posts
-const fewScore = score === null && showFew ? fewWhistle(r, f.releaseDate) : null;
+const score = headWhistle(r, f.releaseDate, f.language); // the film page's headline score; null below MIN_GENUINE_POSTS genuine posts
+const fewScore = score === null && showFew ? fewWhistle(r, f.releaseDate, f.language) : null;
 const shown = score ?? fewScore;
 const searchText = `${f.title} ${f.aka.join(' ')} ${f.language} ${f.director ?? ''} ${f.cast.join(' ')} ${f.genres.join(' ')}`.toLowerCase();
 ---

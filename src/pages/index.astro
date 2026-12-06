@@ -19,7 +19,7 @@ const all = await getFilms();
 // e.g. "Relax", "High") are left out of every row here; the counts that link to /films still include
 // them, since /films (and its search) still lists them.
 const listed = all.filter(isListed);
-const scoreOf = (f: Film) => headWhistle(f.data.report, f.data.releaseDate) ?? -1; // the film page's headline; -1: no Whistle yet
+const scoreOf = (f: Film) => headWhistle(f.data.report, f.data.releaseDate, f.data.language) ?? -1; // the film page's headline; -1: no Whistle yet
 const byScore = [...all].filter((f) => scoreOf(f) >= 0).sort((a, b) => scoreOf(b) - scoreOf(a));
 // Scores worth promoting: MIN_GENUINE_POSTS+ genuine posts behind the % (scoreSolid, src/lib/now.ts)
 const topScores = byScore.filter((f) => isListed(f) && scoreSolid(f));
@@ -83,7 +83,7 @@ const bandCount = (t: (typeof TIERS)[number]) => byScore.filter((f) => scoreOf(f
 const whyLine = (f: Film) => {
   const r = f.data.report!;
   const topic = r.audience.topics.find(([n]) => !['General', 'General discussion', 'Official promo'].includes(n))?.[0];
-  return `${sentimentShares(whistlePhases(r, f.data.releaseDate).head.sentiment).positive}% positive${topic ? ` · buzz led by ${plain(topic).replace(/^The /, '').toLowerCase()}` : ''}`;
+  return `${sentimentShares(whistlePhases(r, f.data.releaseDate, f.data.language).head.sentiment).positive}% positive${topic ? ` · buzz led by ${plain(topic).replace(/^The /, '').toLowerCase()}` : ''}`;
 };
 
 ---
@@ -235,7 +235,7 @@ const whyLine = (f: Film) => {
             {talked.map((film, i) => {
               const d = film.data;
               const s = scoreOf(film);
-              const few = s < 0 ? fewWhistle(d.report, d.releaseDate) : null; // too few genuine posts for a listed Whistle
+              const few = s < 0 ? fewWhistle(d.report, d.releaseDate, d.language) : null; // too few genuine posts for a listed Whistle
               const when = runLabel(film);
               return (
                 <li data-lang={d.language} hidden={i >= TALKED_SHOWN}>
@@ -270,7 +270,7 @@ const whyLine = (f: Film) => {
             {showcase.map((film, i) => {
               const d = film.data;
               const s = scoreOf(film);
-              const few = s < 0 ? fewWhistle(d.report, d.releaseDate) : null;
+              const few = s < 0 ? fewWhistle(d.report, d.releaseDate, d.language) : null;
               return (
                 <a class="still" href={`/films/${film.id}#trailer`} data-lang={d.language} hidden={i >= SHOWCASE_SHOWN}>
                   <img src={d.backdrop!} alt="" loading="lazy" />

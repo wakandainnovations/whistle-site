@@ -15,7 +15,7 @@ import Waves from '../../components/Waves.astro';
 import CrowdMood from '../../components/CrowdMood.astro';
 import Locked from '../../components/Locked.astro';
 import { plain, plainDriver, inTen, buzzWord, cheersPerBoo } from '../../lib/plain';
-import { TIERS, headWhistle, whistlePhases, MIN_GENUINE_POSTS, FEW_POSTS_TAG, totalPosts, whistleScore, tierFor, scoreLabel, compact, formatDate, daysBetween, sentimentShares } from '../../lib/score';
+import { TIERS, headWhistle, whistlePhases, minGenuinePosts, FEW_POSTS_TAG, totalPosts, whistleScore, tierFor, scoreLabel, compact, formatDate, daysBetween, sentimentShares } from '../../lib/score';
 import { dailyBuzz } from '../../lib/buzz';
 import { filmSummary } from '../../lib/summary';
 
@@ -33,7 +33,8 @@ const upcoming = !!f.releaseDate && Date.parse(`${f.releaseDate}T00:00:00Z`) > D
 // pre-release Whistle; the other one is shown beside it (whistlePhases in lib/score.ts). Each needs
 // MIN_GENUINE_POSTS genuine viewer posts. With fewer (but some), this page still shows the Whistle from
 // them, tagged FEW_POSTS_TAG (fewPosts); lists, the Race and the badge leave such a film unscored.
-const phases = r ? whistlePhases(r, f.releaseDate) : null;
+const minPosts = minGenuinePosts(f.language); // fewer for Kannada films
+const phases = r ? whistlePhases(r, f.releaseDate, f.language) : null;
 const fewPosts = phases?.head.kind === 'none' && totalPosts(phases.head.sentiment) > 0;
 const score = phases?.head.score ?? (fewPosts ? whistleScore(phases!.head.sentiment) : null);
 const tier = score !== null ? tierFor(score) : null;
@@ -133,8 +134,8 @@ const breadcrumbLd = {
 // "If you liked the buzz on this": well-scored films sharing a genre, same language first
 const shared = (x: CollectionEntry<'films'>) => x.data.genres.filter((g) => f.genres.includes(g)).length;
 const similar = films
-  .filter((x) => x.id !== film.id && (headWhistle(x.data.report, x.data.releaseDate) ?? 0) >= 70)
-  .map((x) => ({ x, rank: (x.data.language === f.language ? 2 : 0) + shared(x) + headWhistle(x.data.report, x.data.releaseDate)! / 100 }))
+  .filter((x) => x.id !== film.id && (headWhistle(x.data.report, x.data.releaseDate, x.data.language) ?? 0) >= 70)
+  .map((x) => ({ x, rank: (x.data.language === f.language ? 2 : 0) + shared(x) + headWhistle(x.data.report, x.data.releaseDate, x.data.language)! / 100 }))
   .filter(({ x }) => shared(x) > 0 || x.data.language === f.language)
   .sort((a, b) => b.rank - a.rank)
   .slice(0, 4)
@@ -187,7 +188,7 @@ const verdict = r && score !== null ? filmSummary(film.id, r, score, upcoming) :
               <Dial score={score} size={190} />
               <div class="score-meta">
                 <TierChip score={score} />
-                {fewPosts && <span class="few-tag" title={`Fewer than ${MIN_GENUINE_POSTS} genuine viewer posts so far, so this score can still swing a lot.`}>{FEW_POSTS_TAG}</span>}
+                {fewPosts && <span class="few-tag" title={`Fewer than ${minPosts} genuine viewer posts so far, so this score can still swing a lot.`}>{FEW_POSTS_TAG}</span>}
                 <span class="basis">{phases!.head.kind === 'current' ? 'How much of the talk since release cheered it' : phases!.head.kind === 'pre' ? 'How much of the talk before release cheered it' : 'How much of the public talk cheered it'}</span>
               </div>
               {r!.phases && (
@@ -215,7 +216,7 @@ const verdict = r && score !== null ? filmSummary(film.id, r, score, upcoming) :
               <div class="pending-dial" aria-hidden="true"><span>?</span></div>
               <span class="tier muted-tier">{r ? 'Not enough talk yet' : 'Score coming soon'}</span>
               <span class="basis">{r
-                ? `A Whistle needs at least ${MIN_GENUINE_POSTS} genuine viewer posts. Promotion, news and copied captions don't count.`
+                ? `A Whistle needs at least ${minPosts} genuine viewer posts. Promotion, news and copied captions don't count.`
                 : "We're counting the posts from the month before release to the month after."}</span>
               <div class="perf" aria-hidden="true"></div>
               <div class="actions">
@@ -321,7 +322,7 @@ const verdict = r && score !== null ? filmSummary(film.id, r, score, upcoming) :
                 <div class="panel-head" style="margin-bottom:10px"><div><h3>How we got {score}%</h3></div></div>
                 <p>We read the public posts about {f.title}{phases!.head.kind === 'current' ? ' from its release day on' : phases!.head.kind === 'pre' ? ' before its release' : ''}, leaving out promotion, the film's own team, news and box office posts, and counting a caption copied by many accounts once. <b>{shares!.positive}%</b> cheered the film, <b>{shares!.negative}%</b> complained, and {shares!.neutral}% didn't take a side.</p>
                 <p>Counting the on-the-fence posts as part of a cheer, that is <b>{scoreLabel(score)}</b>.</p>
-                {fewPosts && <p>That rests on fewer than {MIN_GENUINE_POSTS} genuine posts, so it can still move a lot. Until it has {MIN_GENUINE_POSTS}, {f.title} isn't ranked or listed with a score anywhere else on Whistle.</p>}
+                {fewPosts && <p>That rests on fewer than {minPosts} genuine posts, so it can still move a lot. Until it has {minPosts}, {f.title} isn't ranked or listed with a score anywhere else on Whistle.</p>}
               </div>
               <div>
                 <div class="panel-head" style="margin-bottom:10px"><div><h3>What the whistles mean</h3></div></div>

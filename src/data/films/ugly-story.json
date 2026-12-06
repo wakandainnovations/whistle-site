@@ -31,7 +31,7 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": null,
   "trackingStopped": false,
   "report": {
@@ -69,11 +69,11 @@
     },
     "reach": 756,
     "mentions": {
-      "total": 14,
+      "total": 28,
       "daily": [
-        3,
-        7,
-        4
+        4,
+        12,
+        12
       ]
     },
     "regions": [
@@ -127,7 +127,7 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 7,
+        "posts": 14,
         "score": 93,
         "mood": "positive"
       }

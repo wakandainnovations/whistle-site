@@ -23,7 +23,7 @@ const posts = (f: Film) => {
   const r = f.data.report;
   return r ? r.screened?.all ?? totalPosts(r.sentiment) : 0;
 };
-const whistleOf = (f: Film) => headWhistle(f.data.report, f.data.releaseDate); // the film page's headline
+const whistleOf = (f: Film) => headWhistle(f.data.report, f.data.releaseDate, f.data.language); // the film page's headline
 
 /** Days from today to release: negative = already out. null without a release date. */
 export function daysToRelease(f: Film, today = Date.now()): number | null {

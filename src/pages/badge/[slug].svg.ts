@@ -7,14 +7,14 @@ import { headWhistle, tierFor, scoreLabel } from '../../lib/score';
 export const getStaticPaths: GetStaticPaths = async () => {
   const films = await getFilms();
   // Only films with a Whistle (500+ genuine posts) get a badge
-  return films.filter((film) => headWhistle(film.data.report, film.data.releaseDate) !== null).map((film) => ({ params: { slug: film.id }, props: { film } }));
+  return films.filter((film) => headWhistle(film.data.report, film.data.releaseDate, film.data.language) !== null).map((film) => ({ params: { slug: film.id }, props: { film } }));
 };
 
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
 
 export const GET: APIRoute = ({ props }) => {
   const { film } = props as { film: CollectionEntry<'films'> };
-  const score = headWhistle(film.data.report, film.data.releaseDate)!; // as on the film page
+  const score = headWhistle(film.data.report, film.data.releaseDate, film.data.language)!; // as on the film page
   const t = tierFor(score);
   // Whistle mark with the band's sound waves, drawn on the gold square
   const arcs = [

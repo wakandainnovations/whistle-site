@@ -24,9 +24,9 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": {
-    "collected": 3363,
+    "collected": 3459,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 1.4041
@@ -35,7 +35,7 @@
   "report": {
     "tracking": {
       "start": "2026-07-31",
-      "end": "2026-11-28"
+      "end": "2026-11-29"
     },
     "sentiment": {
       "positive": 29,
@@ -60,118 +60,23 @@
       "copies": 1,
       "irrelevant": 0
     },
-    "netSentiment": 3.29,
+    "netSentiment": 3.98,
     "awareness": {
       "level": "Medium",
       "views": 2946197
     },
     "reach": 158,
     "mentions": {
-      "total": 326,
+      "total": 399,
       "daily": [
         1,
-        0,
-        0,
-        0,
         1,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        12,
-        0,
-        0,
-        1,
-        17,
-        4,
-        1,
-        1,
-        2,
-        1,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        21,
-        7,
         2,
         0,
         0,
         0,
-        1,
         0,
         0,
         0,
@@ -179,17 +84,113 @@
         0,
         0,
         0,
-        21,
-        27,
-        42,
-        8,
-        28,
-        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        24,
+        0,
+        0,
+        2,
+        31,
         10,
-        20,
-        42,
-        29,
-        16
+        3,
+        1,
+        5,
+        2,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        38,
+        18,
+        4,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        22,
+        44,
+        25,
+        28,
+        7,
+        9,
+        14,
+        22,
+        39,
+        31,
+        11
       ]
     },
     "regions": [
@@ -200,39 +201,47 @@
       [
         "Hindi Belt North India",
         1
+      ],
+      [
+        "International",
+        1
       ]
     ],
     "audience": {
       "where": [
         [
           "Tamil Nadu",
-          80
+          77
         ],
         [
           "Unknown",
-          19
+          21
         ],
         [
           "Hindi Belt North India",
+          1
+        ],
+        [
+          "International",
           1
         ]
       ],
       "who": [
         [
           "General public",
-          42
+          48
         ],
         [
           "Fan page",
-          37
+          34
         ],
         [
           "Media press",
-          17
+          15
         ],
         [
           "Official studio",
-          4
+          3
         ],
         [
           "Verified celebrity influencer",
@@ -242,33 +251,33 @@
       "postType": [
         [
           "Fan amplified promo",
-          49
+          50
         ],
         [
           "Organic opinion",
-          32
+          33
         ],
         [
           "News press coverage",
-          11
+          10
         ],
         [
           "Official promo",
-          8
+          7
         ]
       ],
       "topics": [
         [
           "General discussion",
-          54
+          60
         ],
         [
           "Music / songs",
-          23
+          20
         ],
         [
           "Story",
-          13
+          11
         ],
         [
           "Acting / cast performance",
@@ -279,7 +288,7 @@
           1
         ],
         [
-          "Climax",
+          "Direction",
           1
         ]
       ]
@@ -287,8 +296,8 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 76,
-        "score": 76,
+        "posts": 81,
+        "score": 77,
         "mood": "neutral"
       },
       {
@@ -299,8 +308,8 @@
       },
       {
         "label": "Acting / cast performance",
-        "posts": 24,
-        "score": 67,
+        "posts": 28,
+        "score": 64,
         "mood": "positive"
       },
       {
@@ -310,15 +319,15 @@
         "mood": "positive"
       },
       {
-        "label": "Climax",
-        "posts": 2,
-        "score": 76,
+        "label": "Direction",
+        "posts": 3,
+        "score": 86,
         "mood": "neutral"
       },
       {
-        "label": "Direction",
+        "label": "Climax",
         "posts": 2,
-        "score": 82,
+        "score": 76,
         "mood": "neutral"
       }
     ]

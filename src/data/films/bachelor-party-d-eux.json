@@ -25,9 +25,9 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": {
-    "collected": 3610,
+    "collected": 3715,
     "trackFrom": "2026-11-17",
     "trackUntil": "2026-11-21",
     "popularity": 6.8839
@@ -61,79 +61,79 @@
       "copies": 17,
       "irrelevant": 0
     },
-    "netSentiment": 0.48,
+    "netSentiment": 0.47,
     "awareness": {
       "level": "High",
       "views": 31346424
     },
     "reach": 2537,
     "mentions": {
-      "total": 2485,
+      "total": 2532,
       "daily": [
-        2,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        1,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        2,
         3,
         3,
         0,
-        1,
         0,
         0,
-        2,
-        20,
-        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         4,
         1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         2,
-        3,
+        4,
         6,
+        5,
+        1,
+        1,
+        1,
+        0,
+        4,
+        37,
+        6,
+        8,
         3,
-        72,
-        86,
-        216,
-        191,
-        110,
-        921,
-        598,
-        216,
-        14
+        0,
+        3,
+        7,
+        3,
+        19,
+        87,
+        131,
+        260,
+        121,
+        122,
+        1074,
+        489,
+        122
       ]
     },
     "regions": [
@@ -192,13 +192,13 @@
         ],
         [
           "Fan page",
-          1
+          2
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          81
+          80
         ],
         [
           "Fan amplified promo",
@@ -247,32 +247,32 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 339,
-        "score": 53,
+        "posts": 350,
+        "score": 52,
         "mood": "negative"
       },
       {
         "label": "Direction",
-        "posts": 171,
+        "posts": 172,
         "score": 55,
         "mood": "negative"
       },
       {
         "label": "Music / songs",
-        "posts": 128,
+        "posts": 129,
         "score": 48,
         "mood": "negative"
       },
       {
         "label": "Story",
-        "posts": 93,
-        "score": 51,
+        "posts": 96,
+        "score": 50,
         "mood": "negative"
       },
       {
         "label": "Screenplay",
-        "posts": 39,
-        "score": 47,
+        "posts": 40,
+        "score": 46,
         "mood": "negative"
       },
       {
@@ -282,21 +282,15 @@
         "mood": "negative"
       },
       {
-        "label": "Second half",
-        "posts": 10,
-        "score": 73,
-        "mood": "positive"
-      },
-      {
         "label": "Runtime",
         "posts": 10,
         "score": 42,
         "mood": "negative"
       },
       {
-        "label": "Lead pair",
-        "posts": 8,
-        "score": 81,
+        "label": "Second half",
+        "posts": 10,
+        "score": 73,
         "mood": "positive"
       },
       {
@@ -304,6 +298,12 @@
         "posts": 8,
         "score": 46,
         "mood": "negative"
+      },
+      {
+        "label": "Lead pair",
+        "posts": 8,
+        "score": 81,
+        "mood": "positive"
       },
       {
         "label": "VFX",

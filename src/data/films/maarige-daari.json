@@ -25,9 +25,9 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": {
-    "collected": 553,
+    "collected": 792,
     "trackFrom": "2026-11-18",
     "trackUntil": "2026-11-22",
     "popularity": 0.1821
@@ -61,16 +61,16 @@
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 1.36,
+    "netSentiment": 1.27,
     "awareness": {
       "level": "Medium",
       "views": 6409993
     },
     "reach": 415,
     "mentions": {
-      "total": 210,
+      "total": 232,
       "daily": [
-        1,
+        2,
         0,
         0,
         0,
@@ -112,11 +112,9 @@
         0,
         0,
         0,
-        1,
+        2,
         0,
-        1,
-        0,
-        0,
+        2,
         0,
         0,
         0,
@@ -126,6 +124,9 @@
         0,
         0,
         0,
+        0,
+        0,
+        2,
         2,
         0,
         0,
@@ -259,9 +260,7 @@
         0,
         0,
         0,
-        0,
-        1,
-        0,
+        2,
         0,
         0,
         0,
@@ -270,62 +269,63 @@
         0,
         0,
         0,
-        0,
-        1,
         0,
         0,
         2,
         0,
-        1,
         0,
-        0,
-        1,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        1,
         4,
-        2,
-        0,
         0,
         2,
         0,
         0,
+        2,
         0,
-        3,
         1,
         1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
         7,
-        6,
-        1,
-        3,
         5,
-        55,
-        15,
-        18,
-        32,
-        38,
-        3
+        0,
+        0,
+        3,
+        1,
+        0,
+        0,
+        1,
+        2,
+        1,
+        2,
+        7,
+        5,
+        3,
+        2,
+        45,
+        19,
+        13,
+        28,
+        20,
+        40
       ]
     },
     "regions": [
@@ -336,14 +336,6 @@
       [
         "Kannataka",
         2
-      ],
-      [
-        "Kannada",
-        1
-      ],
-      [
-        "Kannada South India",
-        1
       ],
       [
         "Kannada Film Industry",
@@ -358,19 +350,11 @@
         ],
         [
           "Unknown",
-          6
+          7
         ],
         [
           "Kannataka",
           2
-        ],
-        [
-          "Kannada",
-          1
-        ],
-        [
-          "Kannada South India",
-          1
         ],
         [
           "Kannada Film Industry",
@@ -402,7 +386,7 @@
       "postType": [
         [
           "Organic opinion",
-          37
+          38
         ],
         [
           "Official promo",
@@ -410,29 +394,29 @@
         ],
         [
           "Fan amplified promo",
-          28
+          26
         ],
         [
           "News press coverage",
-          6
+          7
         ]
       ],
       "topics": [
         [
           "General discussion",
-          75
+          73
         ],
         [
           "Acting / cast performance",
-          7
+          8
         ],
         [
           "Direction",
-          6
+          7
         ],
         [
           "Music / songs",
-          5
+          6
         ],
         [
           "Story",
@@ -447,20 +431,20 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 16,
+        "posts": 21,
         "score": 65,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 15,
-        "score": 70,
+        "posts": 19,
+        "score": 67,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 12,
-        "score": 75,
+        "posts": 18,
+        "score": 71,
         "mood": "positive"
       },
       {
@@ -471,20 +455,20 @@
       },
       {
         "label": "VFX",
-        "posts": 3,
-        "score": 69,
+        "posts": 4,
+        "score": 57,
         "mood": "positive"
+      },
+      {
+        "label": "First half",
+        "posts": 2,
+        "score": 20,
+        "mood": "negative"
       },
       {
         "label": "Screenplay",
         "posts": 1,
         "score": 25,
-        "mood": "negative"
-      },
-      {
-        "label": "First half",
-        "posts": 1,
-        "score": 20,
         "mood": "negative"
       }
     ]

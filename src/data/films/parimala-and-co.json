@@ -32,13 +32,13 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": null,
   "trackingStopped": false,
   "report": {
     "tracking": {
       "start": "2026-06-04",
-      "end": "2026-06-09"
+      "end": "2026-06-10"
     },
     "sentiment": {
       "positive": 117,
@@ -70,14 +70,15 @@
     },
     "reach": 2071,
     "mentions": {
-      "total": 1968,
+      "total": 3936,
       "daily": [
-        365,
-        360,
-        336,
-        488,
-        267,
-        152
+        563,
+        772,
+        644,
+        983,
+        598,
+        322,
+        54
       ]
     },
     "regions": [
@@ -183,61 +184,61 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 144,
+        "posts": 288,
         "score": 83,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 126,
+        "posts": 252,
         "score": 86,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 95,
+        "posts": 190,
         "score": 88,
         "mood": "positive"
       },
       {
         "label": "Screenplay",
-        "posts": 17,
+        "posts": 34,
         "score": 83,
         "mood": "positive"
       },
       {
         "label": "Lead pair",
-        "posts": 10,
+        "posts": 20,
         "score": 89,
         "mood": "positive"
       },
       {
         "label": "First half",
-        "posts": 8,
+        "posts": 16,
         "score": 90,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 7,
+        "posts": 14,
         "score": 83,
         "mood": "positive"
       },
       {
         "label": "Climax",
-        "posts": 4,
+        "posts": 8,
         "score": 87,
         "mood": "positive"
       },
       {
         "label": "Runtime",
-        "posts": 2,
+        "posts": 4,
         "score": 68,
         "mood": "neutral"
       },
       {
         "label": "Second half",
-        "posts": 2,
+        "posts": 4,
         "score": 65,
         "mood": "neutral"
       }

@@ -30,12 +30,12 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": null,
   "trackingStopped": false,
   "report": {
     "tracking": {
-      "start": "2026-05-19",
+      "start": "2026-05-20",
       "end": "2026-05-21"
     },
     "sentiment": {
@@ -68,11 +68,10 @@
     },
     "reach": 2507,
     "mentions": {
-      "total": 13,
+      "total": 26,
       "daily": [
-        0,
         13,
-        0
+        13
       ]
     },
     "regions": [

@@ -24,9 +24,9 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": {
-    "collected": 1724,
+    "collected": 1755,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 0.194
@@ -35,7 +35,7 @@
   "report": {
     "tracking": {
       "start": "2026-10-03",
-      "end": "2026-11-26"
+      "end": "2026-11-27"
     },
     "sentiment": {
       "positive": 9,
@@ -60,70 +60,71 @@
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 0.25,
+    "netSentiment": 0.24,
     "awareness": {
       "level": "Medium",
       "views": 4739296
     },
     "reach": 0,
     "mentions": {
-      "total": 67,
+      "total": 70,
       "daily": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         1,
-        1,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
         0,
         0,
         1,
         2,
-        10,
+        12,
         4,
-        4,
+        2,
         3,
-        4,
-        35
+        33,
+        6
       ]
     },
     "regions": [
@@ -144,7 +145,7 @@
       "where": [
         [
           "Unknown",
-          58
+          59
         ],
         [
           "Karnataka",
@@ -172,11 +173,11 @@
       "postType": [
         [
           "Organic opinion",
-          85
+          83
         ],
         [
           "Fan amplified promo",
-          15
+          17
         ]
       ],
       "topics": [
@@ -197,11 +198,11 @@
           3
         ],
         [
-          "Music / songs",
+          "Screenplay",
           1
         ],
         [
-          "Screenplay",
+          "Music / songs",
           1
         ]
       ]
@@ -226,15 +227,15 @@
         "mood": "negative"
       },
       {
-        "label": "Music / songs",
-        "posts": 1,
-        "score": 42,
-        "mood": "negative"
-      },
-      {
         "label": "Screenplay",
         "posts": 1,
         "score": 12,
+        "mood": "negative"
+      },
+      {
+        "label": "Music / songs",
+        "posts": 1,
+        "score": 42,
         "mood": "negative"
       }
     ]

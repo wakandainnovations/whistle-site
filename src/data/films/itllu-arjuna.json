@@ -30,9 +30,9 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": {
-    "collected": 2054,
+    "collected": 2132,
     "trackFrom": "2026-11-06",
     "trackUntil": "2026-11-20",
     "popularity": 3.5516
@@ -41,7 +41,7 @@
   "report": {
     "tracking": {
       "start": "2026-11-12",
-      "end": "2026-11-19"
+      "end": "2026-11-20"
     },
     "sentiment": {
       "positive": 179,
@@ -75,14 +75,15 @@
     "mentions": {
       "total": 1408,
       "daily": [
-        22,
-        10,
-        13,
-        130,
-        376,
-        668,
-        165,
-        24
+        11,
+        19,
+        5,
+        11,
+        380,
+        294,
+        609,
+        58,
+        21
       ]
     },
     "regions": [

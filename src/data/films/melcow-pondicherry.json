@@ -24,9 +24,9 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": {
-    "collected": 427,
+    "collected": 429,
     "trackFrom": "2026-11-06",
     "trackUntil": "2026-11-20",
     "popularity": 0.9133
@@ -34,8 +34,8 @@
   "trackingStopped": false,
   "report": {
     "tracking": {
-      "start": "2026-11-11",
-      "end": "2026-11-19"
+      "start": "2026-11-12",
+      "end": "2026-11-20"
     },
     "sentiment": {
       "positive": 22,
@@ -69,15 +69,15 @@
     "mentions": {
       "total": 185,
       "daily": [
-        2,
-        41,
+        7,
         87,
-        14,
-        14,
-        11,
-        10,
-        3,
-        3
+        45,
+        13,
+        13,
+        5,
+        12,
+        2,
+        1
       ]
     },
     "regions": [
@@ -123,11 +123,11 @@
           14
         ],
         [
-          "Fan page",
+          "Official studio",
           3
         ],
         [
-          "Official studio",
+          "Fan page",
           3
         ],
         [
@@ -175,7 +175,7 @@
           2
         ],
         [
-          "Direction",
+          "Screenplay",
           1
         ]
       ]
@@ -206,15 +206,15 @@
         "mood": "negative"
       },
       {
-        "label": "Direction",
-        "posts": 1,
-        "score": 12,
-        "mood": "negative"
-      },
-      {
         "label": "Screenplay",
         "posts": 1,
         "score": 42,
+        "mood": "negative"
+      },
+      {
+        "label": "Direction",
+        "posts": 1,
+        "score": 12,
         "mood": "negative"
       },
       {

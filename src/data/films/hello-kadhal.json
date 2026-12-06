@@ -25,9 +25,9 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": {
-    "collected": 2168,
+    "collected": 2298,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
     "popularity": 2.6004
@@ -36,11 +36,11 @@
   "report": {
     "tracking": {
       "start": "2026-08-04",
-      "end": "2026-12-05"
+      "end": "2026-12-06"
     },
     "sentiment": {
-      "positive": 103,
-      "neutral": 24,
+      "positive": 115,
+      "neutral": 28,
       "negative": 68
     },
     "phases": {
@@ -50,150 +50,151 @@
         "negative": 63
       },
       "post": {
-        "positive": 15,
-        "neutral": 8,
+        "positive": 27,
+        "neutral": 12,
         "negative": 5
       }
     },
     "screened": {
-      "all": 778,
-      "promotional": 581,
-      "copies": 2,
+      "all": 811,
+      "promotional": 597,
+      "copies": 3,
       "irrelevant": 0
     },
     "netSentiment": 4.57,
     "awareness": {
       "level": "High",
-      "views": 37091041
+      "views": 37555657
     },
     "reach": 835,
     "mentions": {
-      "total": 778,
+      "total": 849,
       "daily": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
         1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        1,
-        1,
-        1,
-        1,
-        1,
-        0,
-        0,
-        0,
-        1,
-        6,
+        13,
+        8,
         4,
-        3,
-        6,
-        1,
-        1,
-        1,
-        2,
-        0,
-        1,
-        2,
-        0,
-        0,
-        1,
-        1,
-        1,
-        0,
-        0,
-        0,
         13,
         3,
+        2,
+        1,
+        4,
+        1,
+        2,
+        3,
+        1,
+        0,
+        1,
+        3,
         1,
         1,
         0,
         0,
+        0,
+        14,
+        3,
+        0,
         1,
-        1,
+        0,
+        0,
+        2,
+        0,
         1,
         0,
         2,
-        10,
-        47,
-        18,
-        41,
-        31,
-        26,
-        37,
-        55,
-        58,
-        175,
-        56,
-        143,
         17,
-        3
+        46,
+        16,
+        44,
+        28,
+        26,
+        41,
+        56,
+        63,
+        202,
+        17,
+        153,
+        27,
+        14
       ]
     },
     "regions": [
@@ -218,11 +219,11 @@
       "where": [
         [
           "Tamil Nadu",
-          61
+          60
         ],
         [
           "Unknown",
-          34
+          35
         ],
         [
           "Kerala",
@@ -240,7 +241,7 @@
         ],
         [
           "Media press",
-          22
+          21
         ],
         [
           "Fan page",
@@ -262,7 +263,7 @@
         ],
         [
           "Organic opinion",
-          34
+          35
         ],
         [
           "Official promo",
@@ -270,7 +271,7 @@
         ],
         [
           "News press coverage",
-          13
+          12
         ],
         [
           "Trade box office update",
@@ -280,11 +281,11 @@
       "topics": [
         [
           "General discussion",
-          63
+          62
         ],
         [
           "Music / songs",
-          17
+          18
         ],
         [
           "Story",
@@ -307,8 +308,8 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 131,
-        "score": 76,
+        "posts": 148,
+        "score": 77,
         "mood": "positive"
       },
       {
@@ -319,14 +320,14 @@
       },
       {
         "label": "Acting / cast performance",
-        "posts": 46,
-        "score": 69,
+        "posts": 52,
+        "score": 68,
         "mood": "positive"
       },
       {
         "label": "Lead pair",
-        "posts": 18,
-        "score": 75,
+        "posts": 20,
+        "score": 74,
         "mood": "positive"
       },
       {
@@ -343,20 +344,20 @@
       },
       {
         "label": "Direction",
-        "posts": 2,
-        "score": 54,
+        "posts": 3,
+        "score": 51,
         "mood": "negative"
-      },
-      {
-        "label": "Second half",
-        "posts": 1,
-        "score": 76,
-        "mood": "positive"
       },
       {
         "label": "VFX",
         "posts": 1,
         "score": 82,
+        "mood": "positive"
+      },
+      {
+        "label": "Second half",
+        "posts": 1,
+        "score": 76,
         "mood": "positive"
       }
     ]

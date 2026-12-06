@@ -30,12 +30,12 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": null,
   "trackingStopped": false,
   "report": {
     "tracking": {
-      "start": "2026-05-21",
+      "start": "2026-05-22",
       "end": "2026-05-23"
     },
     "sentiment": {
@@ -68,11 +68,10 @@
     },
     "reach": 223,
     "mentions": {
-      "total": 4,
+      "total": 8,
       "daily": [
-        0,
-        4,
-        0
+        7,
+        1
       ]
     },
     "regions": [
@@ -102,11 +101,11 @@
       ],
       "who": [
         [
-          "Media press",
+          "General public",
           50
         ],
         [
-          "General public",
+          "Media press",
           50
         ]
       ],

@@ -24,9 +24,9 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": {
-    "collected": 445,
+    "collected": 634,
     "trackFrom": "2026-11-06",
     "trackUntil": "2026-11-20",
     "popularity": 0.7185
@@ -69,13 +69,13 @@
     "mentions": {
       "total": 145,
       "daily": [
-        30,
-        23,
-        5,
-        78,
-        4,
+        16,
+        32,
+        7,
+        69,
+        15,
         3,
-        1,
+        2,
         1
       ]
     },
@@ -162,11 +162,11 @@
           11
         ],
         [
-          "Lead pair",
+          "Music / songs",
           1
         ],
         [
-          "Music / songs",
+          "Lead pair",
           1
         ],
         [
@@ -189,16 +189,16 @@
         "mood": "positive"
       },
       {
-        "label": "Lead pair",
-        "posts": 2,
-        "score": 85,
-        "mood": "positive"
-      },
-      {
         "label": "Music / songs",
         "posts": 2,
         "score": 69,
         "mood": "negative"
+      },
+      {
+        "label": "Lead pair",
+        "posts": 2,
+        "score": 85,
+        "mood": "positive"
       },
       {
         "label": "Screenplay",

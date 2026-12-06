@@ -25,9 +25,9 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": {
-    "collected": 2176,
+    "collected": 2339,
     "trackFrom": "2026-11-06",
     "trackUntil": "2026-11-20",
     "popularity": 2.8092
@@ -35,8 +35,8 @@
   "trackingStopped": true,
   "report": {
     "tracking": {
-      "start": "2026-11-11",
-      "end": "2026-11-19"
+      "start": "2026-11-12",
+      "end": "2026-11-20"
     },
     "sentiment": {
       "positive": 71,
@@ -70,15 +70,15 @@
     "mentions": {
       "total": 328,
       "daily": [
-        1,
-        16,
-        52,
-        32,
+        6,
+        25,
+        46,
+        31,
+        78,
         44,
-        60,
-        70,
-        45,
-        8
+        72,
+        22,
+        4
       ]
     },
     "regions": [
@@ -95,11 +95,11 @@
         4
       ],
       [
-        "Hindi Belt North India",
+        "Karnataka",
         1
       ],
       [
-        "Karnataka",
+        "Hindi Belt North India",
         1
       ]
     ],

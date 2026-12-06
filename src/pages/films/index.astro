@@ -11,7 +11,7 @@ import { TIERS, headWhistle } from '../../lib/score';
 import { scoreSolid } from '../../lib/now';
 
 const all = await getFilms();
-const scoreOf = (f: (typeof all)[number]) => headWhistle(f.data.report, f.data.releaseDate) ?? -1;
+const scoreOf = (f: (typeof all)[number]) => headWhistle(f.data.report, f.data.releaseDate, f.data.language) ?? -1;
 // newest first, the default sort, so the page reads right before the script runs
 const released = (f: (typeof all)[number]) => f.data.releaseDate ?? `${f.data.year}-01-01`; // as FilmCard's data-release
 const ordered = [...all].sort((a, b) => released(b).localeCompare(released(a)));

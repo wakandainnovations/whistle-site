@@ -29,7 +29,7 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": null,
   "trackingStopped": false,
   "report": {
@@ -67,10 +67,10 @@
     },
     "reach": 1200,
     "mentions": {
-      "total": 6,
+      "total": 12,
       "daily": [
         3,
-        3
+        9
       ]
     },
     "regions": [
@@ -128,19 +128,19 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 2,
+        "posts": 4,
         "score": 76,
         "mood": "neutral"
       },
       {
         "label": "Music / songs",
-        "posts": 1,
+        "posts": 2,
         "score": 90,
         "mood": "positive"
       },
       {
         "label": "Lead pair",
-        "posts": 1,
+        "posts": 2,
         "score": 90,
         "mood": "positive"
       }

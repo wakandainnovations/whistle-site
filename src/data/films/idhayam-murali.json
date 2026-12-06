@@ -32,7 +32,7 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": null,
   "trackingStopped": false,
   "report": {
@@ -70,24 +70,24 @@
     },
     "reach": 3833,
     "mentions": {
-      "total": 2783,
+      "total": 5566,
       "daily": [
         11,
-        360,
-        285,
-        432,
-        860,
-        351,
-        200,
-        0,
-        123,
-        156,
+        615,
+        444,
+        989,
+        1762,
+        529,
+        613,
+        35,
+        246,
+        312,
         1,
-        0,
         1,
-        0,
         2,
-        1
+        0,
+        3,
+        3
       ]
     },
     "regions": [
@@ -201,55 +201,55 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 337,
+        "posts": 674,
         "score": 80,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 310,
+        "posts": 620,
         "score": 86,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 139,
+        "posts": 278,
         "score": 84,
         "mood": "positive"
       },
       {
         "label": "Lead pair",
-        "posts": 48,
+        "posts": 96,
         "score": 87,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 37,
+        "posts": 74,
         "score": 86,
         "mood": "positive"
       },
       {
         "label": "VFX",
-        "posts": 35,
+        "posts": 70,
         "score": 91,
         "mood": "positive"
       },
       {
         "label": "Screenplay",
-        "posts": 20,
+        "posts": 40,
         "score": 87,
         "mood": "positive"
       },
       {
         "label": "Runtime",
-        "posts": 13,
+        "posts": 26,
         "score": 67,
         "mood": "neutral"
       },
       {
         "label": "Climax",
-        "posts": 1,
+        "posts": 2,
         "score": 30,
         "mood": "negative"
       }

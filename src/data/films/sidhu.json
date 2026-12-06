@@ -25,9 +25,9 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": {
-    "collected": 1093,
+    "collected": 1202,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 0.405
@@ -68,9 +68,9 @@
     },
     "reach": 684,
     "mentions": {
-      "total": 69,
+      "total": 75,
       "daily": [
-        1,
+        2,
         0,
         0,
         0,
@@ -162,17 +162,6 @@
         0,
         0,
         1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         1,
         0,
         0,
@@ -181,81 +170,92 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
         0,
         0,
         0,
         2,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        3,
+        1,
         0,
         1,
         0,
         0,
         3,
         0,
+        0,
+        2,
         2,
         1,
-        2,
         0,
         1,
-        0,
         1,
         0,
-        3,
+        0,
         4,
-        19,
-        25,
-        1
+        5,
+        21,
+        22
       ]
     },
     "regions": [
       [
         "Hindi Belt North India",
-        75
+        77
       ],
       [
         "Andhra Telangana",
-        13
+        12
       ],
       [
         "Tamil Nadu",
-        13
+        12
       ]
     ],
     "audience": {
@@ -266,7 +266,7 @@
         ],
         [
           "Hindi Belt North India",
-          26
+          27
         ],
         [
           "Andhra Telangana",
@@ -280,17 +280,17 @@
       "who": [
         [
           "General public",
-          97
+          96
         ],
         [
           "Fan page",
-          3
+          4
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          88
+          89
         ],
         [
           "Fan amplified promo",
@@ -304,19 +304,19 @@
       "topics": [
         [
           "General discussion",
-          62
+          64
         ],
         [
           "Music / songs",
-          38
+          36
         ]
       ]
     },
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 23,
-        "score": 70,
+        "posts": 24,
+        "score": 69,
         "mood": "positive"
       }
     ]

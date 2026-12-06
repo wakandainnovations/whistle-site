@@ -30,7 +30,7 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": null,
   "trackingStopped": false,
   "report": {
@@ -68,10 +68,10 @@
     },
     "reach": 182,
     "mentions": {
-      "total": 4,
+      "total": 8,
       "daily": [
         0,
-        4,
+        8,
         0
       ]
     },

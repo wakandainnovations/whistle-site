@@ -28,7 +28,7 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": null,
   "trackingStopped": false,
   "report": {
@@ -66,28 +66,28 @@
     },
     "reach": 1735,
     "mentions": {
-      "total": 923,
+      "total": 1846,
       "daily": [
-        41,
-        57,
-        208,
-        104,
+        53,
+        124,
+        329,
+        299,
+        40,
+        72,
+        110,
+        310,
+        150,
+        84,
+        134,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
         13,
-        41,
-        82,
-        138,
-        74,
-        39,
-        58,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        13,
-        35,
-        2,
+        73,
+        14,
         0,
         0,
         0,
@@ -117,9 +117,9 @@
         0,
         0,
         0,
-        2,
-        12,
-        4
+        3,
+        17,
+        16
       ]
     },
     "regions": [
@@ -209,49 +209,49 @@
     "aspects": [
       {
         "label": "Story",
-        "posts": 184,
+        "posts": 368,
         "score": 84,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 149,
+        "posts": 298,
         "score": 79,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 88,
+        "posts": 176,
         "score": 82,
         "mood": "positive"
       },
       {
         "label": "Screenplay",
-        "posts": 8,
+        "posts": 16,
         "score": 89,
         "mood": "positive"
       },
       {
         "label": "Lead pair",
-        "posts": 4,
+        "posts": 8,
         "score": 81,
         "mood": "positive"
       },
       {
-        "label": "Music / songs",
-        "posts": 2,
-        "score": 83,
-        "mood": "positive"
-      },
-      {
         "label": "Climax",
-        "posts": 2,
+        "posts": 4,
         "score": 85,
         "mood": "positive"
       },
       {
+        "label": "Music / songs",
+        "posts": 4,
+        "score": 83,
+        "mood": "positive"
+      },
+      {
         "label": "Second half",
-        "posts": 1,
+        "posts": 2,
         "score": 88,
         "mood": "positive"
       }

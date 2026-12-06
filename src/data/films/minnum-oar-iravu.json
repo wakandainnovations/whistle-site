@@ -25,9 +25,9 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": {
-    "collected": 918,
+    "collected": 969,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 0.7129
@@ -36,7 +36,7 @@
   "report": {
     "tracking": {
       "start": "2026-05-03",
-      "end": "2026-11-28"
+      "end": "2026-11-29"
     },
     "sentiment": {
       "positive": 44,
@@ -61,16 +61,16 @@
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 13.19,
+    "netSentiment": 13.25,
     "awareness": {
       "level": "Medium",
       "views": 1595195
     },
     "reach": 310,
     "mentions": {
-      "total": 504,
+      "total": 546,
       "daily": [
-        1,
+        2,
         0,
         0,
         0,
@@ -248,7 +248,7 @@
         0,
         0,
         2,
-        22,
+        46,
         0,
         0,
         0,
@@ -258,28 +258,29 @@
         0,
         0,
         0,
-        5,
-        16,
-        0,
-        0,
-        0,
-        0,
-        0,
-        36,
-        34,
-        132,
-        85,
-        22,
-        13,
-        20,
         6,
-        5,
-        13,
-        13,
+        32,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        41,
+        59,
+        118,
+        79,
+        18,
+        7,
+        23,
+        3,
+        7,
+        16,
+        11,
+        21,
+        15,
         22,
-        17,
-        20,
-        20
+        18
       ]
     },
     "regions": [
@@ -292,17 +293,17 @@
       "where": [
         [
           "Unknown",
-          63
+          65
         ],
         [
           "Tamil Nadu",
-          37
+          35
         ]
       ],
       "who": [
         [
           "General public",
-          47
+          46
         ],
         [
           "Media press",
@@ -310,7 +311,7 @@
         ],
         [
           "Official studio",
-          20
+          21
         ],
         [
           "Fan page",
@@ -320,15 +321,15 @@
       "postType": [
         [
           "Fan amplified promo",
-          38
+          39
         ],
         [
           "Official promo",
-          32
+          33
         ],
         [
           "Organic opinion",
-          22
+          21
         ],
         [
           "News press coverage",
@@ -338,7 +339,7 @@
       "topics": [
         [
           "General discussion",
-          85
+          86
         ],
         [
           "Music / songs",
@@ -373,8 +374,8 @@
       },
       {
         "label": "Acting / cast performance",
-        "posts": 11,
-        "score": 81,
+        "posts": 12,
+        "score": 80,
         "mood": "positive"
       },
       {

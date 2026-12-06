@@ -8,7 +8,7 @@
 // before that move comes from src/data/score-history.json (see src/lib/history.ts).
 import Layout from '../layouts/Layout.astro';
 import { getListedFilms } from '../lib/films';
-import { whistlePhases, whistleScore, totalPosts, TIERS, FEW_POSTS_TAG, MIN_GENUINE_POSTS } from '../lib/score';
+import { whistlePhases, whistleScore, totalPosts, TIERS, FEW_POSTS_TAG, minGenuinePosts } from '../lib/score';
 import { LANGUAGES, RACE_HIDDEN } from '../site.config';
 import { inRace } from '../lib/now';
 import { scoreChanges } from '../lib/history';
@@ -23,7 +23,7 @@ const raceFilms = (await getListedFilms())
     // Whistle (whistlePhases). A film below MIN_GENUINE_POSTS genuine posts still races with the Whistle
     // from the posts it has, marked `few` (dashed score, FEW_POSTS_TAG), as on its own page.
     const r = f.data.report;
-    const ph = r ? whistlePhases(r, f.data.releaseDate) : null;
+    const ph = r ? whistlePhases(r, f.data.releaseDate, f.data.language) : null;
     const few = ph?.head.kind === 'none' && totalPosts(ph.head.sentiment) > 0;
     return {
       id: f.id,
@@ -33,6 +33,7 @@ const raceFilms = (await getListedFilms())
       poster: f.data.poster ? f.data.poster.replace('/w500/', '/w185/') : null,
       score: ph?.head.score ?? (few ? whistleScore(ph!.head.sentiment) : null),
       few,
+      minPosts: minGenuinePosts(f.data.language),
       label: ph?.head.label ?? null,
       pre: ph?.head.kind === 'current' ? ph.pre : null, // shown beside the Current Whistle Score
       // all posts, before and after release: drives "Loudest today" (posts in the last 24 hours)
@@ -82,7 +83,7 @@ const tiers = TIERS.map((t) => ({ name: t.name, min: t.min, max: t.max, waves: t
                   <b class="pop-title">{f.title}</b>
                   <span class="pop-when" data-when></span>
                   {f.label && <span class="pop-phase">{f.label}{f.pre !== null && <> · Pre-release {f.pre}%</>}</span>}
-                  {f.few && <span class="pop-few">{FEW_POSTS_TAG}: fewer than {MIN_GENUINE_POSTS} so far</span>}
+                  {f.few && <span class="pop-few">{FEW_POSTS_TAG}: fewer than {f.minPosts} so far</span>}
                   <span class="pop-row"><span class="pop-tier" data-tier></span><span class="pop-chg" data-chg></span></span>
                 </span>
               </span>

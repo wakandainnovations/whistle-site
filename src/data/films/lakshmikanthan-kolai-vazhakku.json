@@ -31,7 +31,7 @@
   ],
   "watchCheckedOn": null,
   "watchPlaceholder": true,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": null,
   "trackingStopped": false,
   "report": {
@@ -69,23 +69,23 @@
     },
     "reach": 576,
     "mentions": {
-      "total": 1464,
+      "total": 2928,
       "daily": [
-        28,
-        9,
+        43,
+        30,
+        4,
+        17,
+        39,
+        15,
+        119,
+        204,
+        190,
+        43,
+        27,
+        17,
+        6,
         2,
-        12,
-        16,
-        11,
-        80,
-        78,
-        104,
-        18,
-        8,
-        8,
-        3,
         2,
-        0,
         0,
         0,
         0,
@@ -93,23 +93,23 @@
         0,
         0,
         139,
-        66,
-        23,
-        150,
-        64,
-        13,
+        267,
+        48,
+        171,
+        245,
+        40,
+        28,
         15,
-        11,
-        88,
-        98,
-        37,
-        5,
-        1,
-        102,
-        107,
-        10,
-        124,
-        32
+        175,
+        128,
+        148,
+        13,
+        3,
+        149,
+        233,
+        47,
+        191,
+        130
       ]
     },
     "regions": [
@@ -199,43 +199,43 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 420,
+        "posts": 840,
         "score": 79,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 102,
+        "posts": 204,
         "score": 81,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 45,
+        "posts": 90,
         "score": 82,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 40,
+        "posts": 80,
         "score": 82,
         "mood": "positive"
       },
       {
         "label": "Screenplay",
-        "posts": 8,
+        "posts": 16,
         "score": 79,
         "mood": "positive"
       },
       {
         "label": "Runtime",
-        "posts": 7,
+        "posts": 14,
         "score": 82,
         "mood": "positive"
       },
       {
         "label": "Lead pair",
-        "posts": 1,
+        "posts": 2,
         "score": 90,
         "mood": "positive"
       }

@@ -24,9 +24,9 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": {
-    "collected": 1046,
+    "collected": 1190,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
     "popularity": 0.513
@@ -60,19 +60,19 @@
       "copies": 1,
       "irrelevant": 0
     },
-    "netSentiment": 9.66,
+    "netSentiment": 8.1,
     "awareness": {
       "level": "Medium",
       "views": 2236405
     },
     "reach": 662,
     "mentions": {
-      "total": 410,
+      "total": 440,
       "daily": [
-        1,
+        2,
         0,
         0,
-        1,
+        2,
         0,
         0,
         0,
@@ -86,7 +86,7 @@
         0,
         0,
         0,
-        1,
+        2,
         0,
         0,
         0,
@@ -291,44 +291,6 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        3,
         0,
         0,
         0,
@@ -339,81 +301,123 @@
         0,
         0,
         1,
-        0,
-        3,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         1,
         2,
         0,
-        1,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
         0,
         2,
-        1,
-        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         2,
-        2,
-        2,
         0,
-        1,
-        3,
-        1,
-        1,
-        1,
-        0,
-        2,
-        1,
-        2,
-        1,
-        2,
-        2,
-        2,
-        4,
-        2,
-        3,
-        3,
-        4,
         5,
-        7,
-        16,
-        42,
-        84,
-        146,
-        39,
-        5
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        4,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        4,
+        2,
+        5,
+        1,
+        3,
+        3,
+        5,
+        0,
+        0,
+        2,
+        2,
+        1,
+        1,
+        1,
+        0,
+        2,
+        1,
+        3,
+        0,
+        3,
+        2,
+        2,
+        3,
+        2,
+        3,
+        3,
+        5,
+        4,
+        8,
+        27,
+        44,
+        87,
+        166,
+        7
       ]
     },
     "regions": [
       [
         "Karnataka",
         99
+      ],
+      [
+        "Tamil Nadu",
+        1
       ]
     ],
     "audience": {
@@ -424,21 +428,21 @@
         ],
         [
           "Unknown",
-          5
+          6
         ]
       ],
       "who": [
         [
           "General public",
-          60
+          63
         ],
         [
           "Fan page",
-          14
+          13
         ],
         [
           "Verified celebrity influencer",
-          11
+          10
         ],
         [
           "Media press",
@@ -446,35 +450,35 @@
         ],
         [
           "Official studio",
-          7
+          6
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          43
+          47
         ],
         [
           "Fan amplified promo",
-          30
+          29
         ],
         [
           "Official promo",
-          19
+          18
         ],
         [
           "News press coverage",
-          7
+          6
         ]
       ],
       "topics": [
         [
           "General discussion",
-          81
+          79
         ],
         [
           "Acting / cast performance",
-          9
+          10
         ],
         [
           "Lead pair",
@@ -482,11 +486,11 @@
         ],
         [
           "VFX",
-          3
+          2
         ],
         [
           "Screenplay",
-          1
+          2
         ],
         [
           "Music / songs",
@@ -497,8 +501,8 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 38,
-        "score": 89,
+        "posts": 47,
+        "score": 88,
         "mood": "positive"
       },
       {
@@ -515,14 +519,14 @@
       },
       {
         "label": "Screenplay",
-        "posts": 6,
-        "score": 77,
+        "posts": 9,
+        "score": 71,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 5,
-        "score": 71,
+        "posts": 7,
+        "score": 75,
         "mood": "neutral"
       },
       {
@@ -532,16 +536,16 @@
         "mood": "neutral"
       },
       {
+        "label": "Story",
+        "posts": 3,
+        "score": 88,
+        "mood": "positive"
+      },
+      {
         "label": "First half",
         "posts": 2,
         "score": 80,
         "mood": "neutral"
-      },
-      {
-        "label": "Story",
-        "posts": 2,
-        "score": 88,
-        "mood": "positive"
       },
       {
         "label": "Climax",

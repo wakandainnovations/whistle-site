@@ -24,9 +24,9 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-05",
+  "syncedOn": "2026-12-06",
   "buzz": {
-    "collected": 2157,
+    "collected": 2319,
     "trackFrom": "2026-11-18",
     "trackUntil": "2026-11-22",
     "popularity": 2.5417
@@ -60,53 +60,53 @@
       "copies": 1,
       "irrelevant": 0
     },
-    "netSentiment": 2.04,
+    "netSentiment": 2.06,
     "awareness": {
       "level": "Medium",
       "views": 10868292
     },
     "reach": 539,
     "mentions": {
-      "total": 714,
+      "total": 730,
       "daily": [
-        3,
-        4,
-        1,
-        0,
-        0,
-        1,
-        0,
-        0,
-        1,
-        0,
-        0,
-        1,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
+        5,
+        8,
         3,
         0,
         0,
-        1,
-        1,
+        2,
+        0,
         0,
         1,
         1,
+        0,
+        2,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        5,
+        1,
+        0,
+        2,
+        1,
+        0,
+        1,
+        0,
+        1,
+        14,
+        13,
         4,
-        19,
-        7,
-        15,
-        60,
-        64,
-        126,
+        67,
+        42,
+        62,
+        127,
         135,
-        147,
-        109,
-        9
+        134,
+        97
       ]
     },
     "regions": [
@@ -157,7 +157,7 @@
       "who": [
         [
           "General public",
-          58
+          59
         ],
         [
           "Media press",
@@ -173,7 +173,7 @@
         ],
         [
           "Official studio",
-          3
+          2
         ]
       ],
       "postType": [
@@ -183,11 +183,11 @@
         ],
         [
           "News press coverage",
-          25
+          24
         ],
         [
           "Fan amplified promo",
-          19
+          20
         ],
         [
           "Official promo",
@@ -197,11 +197,11 @@
       "topics": [
         [
           "General discussion",
-          63
+          62
         ],
         [
           "Acting / cast performance",
-          15
+          16
         ],
         [
           "Music / songs",
@@ -216,15 +216,15 @@
           4
         ],
         [
-          "First half",
-          1
+          "Direction",
+          2
         ]
       ]
     },
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 109,
+        "posts": 115,
         "score": 77,
         "mood": "positive"
       },
@@ -236,8 +236,8 @@
       },
       {
         "label": "Story",
-        "posts": 40,
-        "score": 82,
+        "posts": 42,
+        "score": 83,
         "mood": "positive"
       },
       {
@@ -247,21 +247,21 @@
         "mood": "positive"
       },
       {
-        "label": "First half",
-        "posts": 10,
-        "score": 81,
+        "label": "Direction",
+        "posts": 12,
+        "score": 74,
         "mood": "positive"
       },
       {
         "label": "Screenplay",
-        "posts": 10,
-        "score": 77,
+        "posts": 11,
+        "score": 73,
         "mood": "positive"
       },
       {
-        "label": "Direction",
+        "label": "First half",
         "posts": 10,
-        "score": 77,
+        "score": 81,
         "mood": "positive"
       },
       {
