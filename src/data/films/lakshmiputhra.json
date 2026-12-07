@@ -41,13 +41,13 @@
       "end": "2026-11-29"
     },
     "sentiment": {
-      "positive": 42,
+      "positive": 41,
       "neutral": 4,
       "negative": 63
     },
     "phases": {
       "pre": {
-        "positive": 29,
+        "positive": 28,
         "neutral": 2,
         "negative": 54
       },
@@ -58,19 +58,19 @@
       }
     },
     "screened": {
-      "all": 511,
+      "all": 510,
       "promotional": 402,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 4.45,
+    "netSentiment": 4.44,
     "awareness": {
       "level": "High",
-      "views": 22459461
+      "views": 22458820
     },
     "reach": 651,
     "mentions": {
-      "total": 593,
+      "total": 592,
       "daily": [
         2,
         0,
@@ -396,7 +396,7 @@
         4,
         7,
         56,
-        17,
+        16,
         23,
         25,
         60,
@@ -428,7 +428,7 @@
         ],
         [
           "Official studio",
-          16
+          17
         ],
         [
           "Fan page",
@@ -454,11 +454,11 @@
         ],
         [
           "Official promo",
-          19
+          20
         ],
         [
           "News press coverage",
-          6
+          7
         ],
         [
           "Trade box office update",
@@ -468,7 +468,7 @@
       "topics": [
         [
           "Music / songs",
-          28
+          29
         ],
         [
           "Acting / cast performance",

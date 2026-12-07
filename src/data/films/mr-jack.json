@@ -43,13 +43,13 @@
     "sentiment": {
       "positive": 58,
       "neutral": 14,
-      "negative": 32
+      "negative": 29
     },
     "phases": {
       "pre": {
         "positive": 10,
         "neutral": 1,
-        "negative": 26
+        "negative": 23
       },
       "post": {
         "positive": 48,
@@ -58,19 +58,19 @@
       }
     },
     "screened": {
-      "all": 279,
+      "all": 276,
       "promotional": 175,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 4.14,
+    "netSentiment": 4.44,
     "awareness": {
       "level": "Medium",
-      "views": 8790256
+      "views": 8789054
     },
     "reach": 60,
     "mentions": {
-      "total": 287,
+      "total": 284,
       "daily": [
         1,
         1,
@@ -161,8 +161,8 @@
         0,
         1,
         3,
-        5,
-        9,
+        4,
+        7,
         4,
         6,
         24,
@@ -189,17 +189,17 @@
       "where": [
         [
           "Karnataka",
-          59
+          60
         ],
         [
           "Unknown",
-          40
+          39
         ]
       ],
       "who": [
         [
           "General public",
-          67
+          66
         ],
         [
           "Media press",
@@ -239,7 +239,7 @@
       "topics": [
         [
           "General discussion",
-          72
+          73
         ],
         [
           "Music / songs",
@@ -247,11 +247,11 @@
         ],
         [
           "Acting / cast performance",
-          6
+          5
         ],
         [
           "Story",
-          6
+          5
         ],
         [
           "Direction",
@@ -272,14 +272,14 @@
       },
       {
         "label": "Acting / cast performance",
-        "posts": 16,
-        "score": 69,
+        "posts": 15,
+        "score": 71,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 16,
-        "score": 42,
+        "posts": 14,
+        "score": 44,
         "mood": "negative"
       },
       {

@@ -40,13 +40,13 @@
       "end": "2026-11-29"
     },
     "sentiment": {
-      "positive": 31,
+      "positive": 30,
       "neutral": 6,
       "negative": 16
     },
     "phases": {
       "pre": {
-        "positive": 29,
+        "positive": 28,
         "neutral": 5,
         "negative": 15
       },
@@ -57,19 +57,19 @@
       }
     },
     "screened": {
-      "all": 326,
+      "all": 325,
       "promotional": 272,
       "copies": 1,
       "irrelevant": 0
     },
-    "netSentiment": 5.21,
+    "netSentiment": 5.19,
     "awareness": {
       "level": "Medium",
-      "views": 2955083
+      "views": 2954949
     },
     "reach": 158,
     "mentions": {
-      "total": 399,
+      "total": 398,
       "daily": [
         1,
         1,
@@ -183,7 +183,7 @@
         0,
         0,
         22,
-        44,
+        43,
         25,
         28,
         7,
@@ -239,7 +239,7 @@
         ],
         [
           "Media press",
-          15
+          14
         ],
         [
           "Official studio",
@@ -253,7 +253,7 @@
       "postType": [
         [
           "Fan amplified promo",
-          50
+          51
         ],
         [
           "Organic opinion",

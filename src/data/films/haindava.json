@@ -45,15 +45,15 @@
       "end": "2026-11-28"
     },
     "sentiment": {
-      "positive": 69,
-      "neutral": 23,
-      "negative": 50
+      "positive": 61,
+      "neutral": 18,
+      "negative": 31
     },
     "phases": {
       "pre": {
-        "positive": 69,
-        "neutral": 23,
-        "negative": 48
+        "positive": 61,
+        "neutral": 18,
+        "negative": 29
       },
       "post": {
         "positive": 0,
@@ -62,19 +62,19 @@
       }
     },
     "screened": {
-      "all": 970,
+      "all": 938,
       "promotional": 827,
       "copies": 1,
-      "irrelevant": 27
+      "irrelevant": 57
     },
-    "netSentiment": 2.78,
+    "netSentiment": 2.79,
     "awareness": {
       "level": "High",
-      "views": 347562429
+      "views": 341773397
     },
     "reach": 884,
     "mentions": {
-      "total": 1349,
+      "total": 1347,
       "daily": [
         3,
         1,
@@ -410,11 +410,11 @@
         32,
         13,
         29,
-        89,
+        88,
         28,
         19,
         15,
-        12,
+        11,
         11,
         3,
         6,
@@ -550,8 +550,8 @@
       },
       {
         "label": "Music / songs",
-        "posts": 170,
-        "score": 70,
+        "posts": 169,
+        "score": 71,
         "mood": "neutral"
       },
       {

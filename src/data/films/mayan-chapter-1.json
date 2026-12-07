@@ -40,36 +40,36 @@
       "end": "2026-12-06"
     },
     "sentiment": {
-      "positive": 411,
-      "neutral": 293,
-      "negative": 189
+      "positive": 385,
+      "neutral": 267,
+      "negative": 188
     },
     "phases": {
       "pre": {
-        "positive": 90,
+        "positive": 89,
         "neutral": 22,
         "negative": 87
       },
       "post": {
-        "positive": 321,
-        "neutral": 271,
-        "negative": 102
+        "positive": 296,
+        "neutral": 245,
+        "negative": 101
       }
     },
     "screened": {
-      "all": 1294,
-      "promotional": 393,
+      "all": 1240,
+      "promotional": 392,
       "copies": 8,
       "irrelevant": 0
     },
-    "netSentiment": 2.83,
+    "netSentiment": 2.72,
     "awareness": {
       "level": "Medium",
-      "views": 13034268
+      "views": 12911168
     },
     "reach": 14,
     "mentions": {
-      "total": 1299,
+      "total": 1245,
       "daily": [
         1,
         1,
@@ -222,7 +222,7 @@
         27,
         9,
         8,
-        5,
+        4,
         5,
         3,
         19,
@@ -232,8 +232,8 @@
         40,
         563,
         220,
-        258,
-        21
+        213,
+        13
       ]
     },
     "regions": [
@@ -243,7 +243,7 @@
       ],
       [
         "Tamil Nadu",
-        3
+        4
       ],
       [
         "International",
@@ -272,7 +272,7 @@
       "who": [
         [
           "General public",
-          75
+          74
         ],
         [
           "Media press",
@@ -280,7 +280,7 @@
         ],
         [
           "Verified celebrity influencer",
-          9
+          10
         ],
         [
           "Official studio",
@@ -294,7 +294,7 @@
       "postType": [
         [
           "Organic opinion",
-          77
+          76
         ],
         [
           "Official promo",
@@ -316,7 +316,7 @@
       "topics": [
         [
           "General discussion",
-          76
+          75
         ],
         [
           "Acting / cast performance",
@@ -343,19 +343,19 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 90,
+        "posts": 89,
         "score": 68,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 70,
-        "score": 71,
+        "posts": 66,
+        "score": 70,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 44,
+        "posts": 43,
         "score": 72,
         "mood": "positive"
       },

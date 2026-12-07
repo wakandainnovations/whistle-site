@@ -40,15 +40,15 @@
       "end": "2026-11-29"
     },
     "sentiment": {
-      "positive": 646,
-      "neutral": 89,
-      "negative": 704
+      "positive": 645,
+      "neutral": 88,
+      "negative": 695
     },
     "phases": {
       "pre": {
-        "positive": 293,
-        "neutral": 48,
-        "negative": 283
+        "positive": 292,
+        "neutral": 47,
+        "negative": 274
       },
       "post": {
         "positive": 353,
@@ -57,19 +57,19 @@
       }
     },
     "screened": {
-      "all": 2948,
-      "promotional": 1484,
+      "all": 2935,
+      "promotional": 1482,
       "copies": 25,
-      "irrelevant": 0
+      "irrelevant": 8
     },
-    "netSentiment": 1.84,
+    "netSentiment": 1.85,
     "awareness": {
       "level": "High",
-      "views": 299077181
+      "views": 298312948
     },
     "reach": 2619,
     "mentions": {
-      "total": 3116,
+      "total": 3111,
       "daily": [
         2,
         2,
@@ -378,12 +378,12 @@
         9,
         7,
         14,
-        8,
+        7,
         4,
+        9,
         10,
-        10,
-        32,
-        99,
+        31,
+        97,
         37,
         352,
         235,

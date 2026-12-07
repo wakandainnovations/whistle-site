@@ -40,13 +40,13 @@
       "end": "2026-12-07"
     },
     "sentiment": {
-      "positive": 30,
+      "positive": 29,
       "neutral": 18,
       "negative": 23
     },
     "phases": {
       "pre": {
-        "positive": 16,
+        "positive": 15,
         "neutral": 2,
         "negative": 14
       },
@@ -57,19 +57,19 @@
       }
     },
     "screened": {
-      "all": 260,
+      "all": 259,
       "promotional": 189,
       "copies": 0,
       "irrelevant": 4
     },
-    "netSentiment": 3.45,
+    "netSentiment": 3.43,
     "awareness": {
       "level": "Medium",
-      "views": 6318125
+      "views": 6318111
     },
     "reach": 20,
     "mentions": {
-      "total": 282,
+      "total": 281,
       "daily": [
         1,
         1,
@@ -138,7 +138,7 @@
         3,
         5,
         6,
-        31,
+        30,
         56,
         9,
         6,
@@ -155,7 +155,7 @@
       ],
       [
         "Tamil Nadu",
-        2
+        1
       ],
       [
         "Andhra Telangana",
