@@ -26,13 +26,21 @@
   "runtime": "2h 14m",
   "tmdbId": null,
   "watch": [
-    "JioHotstar",
-    "SonyLIV"
+    "ZEE5"
   ],
-  "watchCheckedOn": null,
-  "watchPlaceholder": true,
-  "syncedOn": "2026-12-06",
+  "watchCheckedOn": "2026-12-06",
+  "watchPlaceholder": false,
+  "ott": {
+    "platform": "ZEE5",
+    "date": "2026-04-17",
+    "checkedOn": "2026-12-06",
+    "manual": true,
+    "source": "https://www.zee5.com/movies/details/assi/0-0-1z5946669",
+    "streaming": true
+  },
+  "syncedOn": "2026-12-07",
   "buzz": null,
   "trackingStopped": false,
+  "postponed": null,
   "report": null
 }

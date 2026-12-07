@@ -33,3 +33,9 @@ export const LANGUAGES = ['Tamil', 'Telugu', 'Malayalam', 'Kannada', 'Hindi', 'E
 // Films kept off the Whistle Race page entirely (timeline, leaderboard and movers), e.g. pulled from
 // theatres early. They stay everywhere else on the site. Film ids (file names).
 export const RACE_HIDDEN: string[] = ['mysaa']; // Mysaa: not running in theatres (2026-12-04)
+
+// Films released before this date are test data: too little collected for their numbers to be trusted, so
+// they are kept off the whole site (no page, card, list, race spot, badge or sitemap entry). Their files in
+// src/data/films stay as test data. The first public film is G.D.N (2026-08-07); films with no release
+// date aren't affected. See isPublic in src/lib/films.ts.
+export const PUBLIC_FROM = '2026-08-07';

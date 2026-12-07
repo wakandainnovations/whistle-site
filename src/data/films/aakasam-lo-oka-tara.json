@@ -20,11 +20,19 @@
     "Romance"
   ],
   "runtime": null,
-  "tmdbId": null,
+  "tmdbId": 1322273,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": {
+    "platform": "Netflix",
+    "date": null,
+    "checkedOn": "2026-12-06",
+    "manual": true,
+    "streaming": false,
+    "source": "https://www.newsbytesapp.com/news/entertainment/dulquer-salmaans-aakasam-lo-oka-tara-is-coming-to-netflix-soon/tldr"
+  },
+  "syncedOn": "2026-12-07",
   "buzz": {
     "collected": 7868,
     "trackFrom": "2026-11-18",
@@ -32,35 +40,36 @@
     "popularity": 11.4547
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-01-20",
       "end": "2026-11-22"
     },
     "sentiment": {
-      "positive": 2396,
-      "neutral": 314,
-      "negative": 467
+      "positive": 2447,
+      "neutral": 339,
+      "negative": 536
     },
     "phases": {
       "pre": {
-        "positive": 1124,
-        "neutral": 146,
-        "negative": 247
+        "positive": 1158,
+        "neutral": 166,
+        "negative": 312
       },
       "post": {
-        "positive": 1272,
-        "neutral": 168,
-        "negative": 220
+        "positive": 1289,
+        "neutral": 173,
+        "negative": 224
       }
     },
     "screened": {
       "all": 6575,
-      "promotional": 3357,
+      "promotional": 3212,
       "copies": 41,
       "irrelevant": 0
     },
-    "netSentiment": 6.44,
+    "netSentiment": 6.45,
     "awareness": {
       "level": "High",
       "views": 59590675

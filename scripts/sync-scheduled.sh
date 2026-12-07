@@ -14,12 +14,20 @@ mkdir -p "${LOG:h}"
 
 {
   echo "=== $(date '+%Y-%m-%d %H:%M:%S') sync start"
+  # is each newly collected YouTube video about its film? (aura-llm, once per video; read by the sync's
+  # mention_signals). A failure only delays the check to the next run.
+  node scripts/check-video-relevance.mjs || echo "video relevance check failed, will retry next run"
   if npm run --silent sync; then
     result=ok
     # what the crowd said, by aura-llm; only stale films are redone, and a failure keeps the old text
     node scripts/summarise-crowd.mjs || echo "crowd summaries failed, keeping the old ones"
     if [[ "${WHISTLE_BUILD:-0}" == 1 ]]; then
-      npm run --silent build || result="build failed"
+      if npm run --silent build; then
+        # tell Bing/Yandex (IndexNow) which pages changed; never fails the run
+        node --env-file-if-exists=.env scripts/indexnow.mjs || echo "indexnow failed"
+      else
+        result="build failed"
+      fi
     fi
   else
     result="sync failed"

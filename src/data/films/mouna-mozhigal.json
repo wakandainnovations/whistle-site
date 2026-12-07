@@ -20,11 +20,12 @@
     "Drama"
   ],
   "runtime": "1h 59m",
-  "tmdbId": null,
+  "tmdbId": 1844991,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
     "collected": 395,
     "trackFrom": "2026-11-25",
@@ -32,6 +33,7 @@
     "popularity": 0.249
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-10-30",
@@ -40,13 +42,13 @@
     "sentiment": {
       "positive": 5,
       "neutral": 0,
-      "negative": 6
+      "negative": 3
     },
     "phases": {
       "pre": {
         "positive": 4,
         "neutral": 0,
-        "negative": 6
+        "negative": 3
       },
       "post": {
         "positive": 1,
@@ -55,12 +57,12 @@
       }
     },
     "screened": {
-      "all": 65,
-      "promotional": 54,
+      "all": 54,
+      "promotional": 46,
       "copies": 0,
-      "irrelevant": 0
+      "irrelevant": 11
     },
-    "netSentiment": 2.86,
+    "netSentiment": 3.33,
     "awareness": {
       "level": "High",
       "views": 47015856
@@ -182,7 +184,7 @@
       {
         "label": "Music / songs",
         "posts": 12,
-        "score": 71,
+        "score": 72,
         "mood": "positive"
       },
       {

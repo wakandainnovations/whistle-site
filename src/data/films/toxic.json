@@ -26,14 +26,21 @@
   ],
   "runtime": null,
   "tmdbId": null,
-  "watch": [
-    "JioHotstar"
-  ],
+  "watch": [],
   "watchCheckedOn": null,
-  "watchPlaceholder": true,
-  "syncedOn": "2026-12-06",
+  "watchPlaceholder": false,
+  "ott": {
+    "platform": "ZEE5",
+    "date": null,
+    "checkedOn": "2026-12-06",
+    "manual": true,
+    "streaming": false,
+    "source": "https://www.esquireindia.co.in/entertainment/what-to-stream/toxic-ott-release-date-when-and-where-to-watch-yash-nayanthara-kiara-advani-kannada-film-online-zee5-4-to-8-weeks"
+  },
+  "syncedOn": "2026-12-07",
   "buzz": null,
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-08-23",

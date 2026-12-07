@@ -19,17 +19,19 @@
     "Drama"
   ],
   "runtime": null,
-  "tmdbId": null,
+  "tmdbId": 1569041,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
     "collected": 0,
-    "trackFrom": "2026-12-02",
-    "trackUntil": "2026-12-06",
-    "popularity": 0.8232
+    "trackFrom": "2027-01-06",
+    "trackUntil": "2027-01-10",
+    "popularity": 1.3142
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": null
 }

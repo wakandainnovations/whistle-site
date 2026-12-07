@@ -21,17 +21,19 @@
     "Science Fiction"
   ],
   "runtime": "2h 38m",
-  "tmdbId": null,
+  "tmdbId": 1318314,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
     "collected": 0,
-    "trackFrom": "2026-12-09",
-    "trackUntil": "2026-12-13",
-    "popularity": 1.1691
+    "trackFrom": "2026-12-23",
+    "trackUntil": "2026-12-27",
+    "popularity": 1.4967
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": null
 }

@@ -30,23 +30,32 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": {
+    "platform": "Prime Video",
+    "date": null,
+    "checkedOn": "2026-12-06",
+    "manual": true,
+    "streaming": false,
+    "source": "https://www.filmibeat.com/telugu/news/2026/itllu-arjuna-ott-release-date-when-where-to-watch-aniesh-anaswara-rajan-film-online-540097.html"
+  },
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 2132,
+    "collected": 2134,
     "trackFrom": "2026-11-06",
     "trackUntil": "2026-11-20",
     "popularity": 3.5516
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-11-12",
       "end": "2026-11-20"
     },
     "sentiment": {
-      "positive": 179,
+      "positive": 196,
       "neutral": 57,
-      "negative": 100
+      "negative": 123
     },
     "phases": {
       "pre": {
@@ -55,18 +64,18 @@
         "negative": 4
       },
       "post": {
-        "positive": 174,
+        "positive": 191,
         "neutral": 56,
-        "negative": 96
+        "negative": 119
       }
     },
     "screened": {
       "all": 1408,
-      "promotional": 1033,
+      "promotional": 993,
       "copies": 39,
       "irrelevant": 0
     },
-    "netSentiment": 3.81,
+    "netSentiment": 3.84,
     "awareness": {
       "level": "High",
       "views": 57678852

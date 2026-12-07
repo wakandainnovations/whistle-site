@@ -25,14 +25,14 @@
   ],
   "runtime": "2h",
   "tmdbId": null,
-  "watch": [
-    "JioHotstar"
-  ],
+  "watch": [],
   "watchCheckedOn": null,
-  "watchPlaceholder": true,
-  "syncedOn": "2026-12-06",
+  "watchPlaceholder": false,
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": null,
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-07-08",

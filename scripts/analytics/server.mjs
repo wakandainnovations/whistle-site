@@ -380,8 +380,28 @@ async function admin(req, res, url) {
 
 // ---------- server ----------
 
+// ---------- canonical URLs: one address per page, for search engines ----------
+// www.whistle.ing -> whistle.ing, and /films/x/ -> /films/x (every link, canonical and sitemap entry uses no
+// trailing slash). GET/HEAD only, so the beacon and anything posted keep working; admin pages are left alone.
+const CANONICAL_HOST = process.env.CANONICAL_HOST ?? 'whistle.ing';
+
+function canonicalRedirect(req, url) {
+  if (req.method !== 'GET' && req.method !== 'HEAD') return null;
+  if (url.pathname.startsWith('/admin/') || url.pathname.startsWith('/_w/')) return null;
+  const host = String(req.headers.host ?? '').toLowerCase().split(':')[0];
+  const www = host === `www.${CANONICAL_HOST}`;
+  const p = url.pathname.length > 1 ? url.pathname.replace(/\/+$/, '') || '/' : url.pathname;
+  if (!www && p === url.pathname) return null;
+  return `${www ? `https://${CANONICAL_HOST}` : ''}${p}${url.search}`;
+}
+
 const server = http.createServer((req, res) => {
   const url = new URL(req.url, 'http://x');
+  const moved = canonicalRedirect(req, url);
+  if (moved) {
+    res.writeHead(301, { location: moved, 'cache-control': 'public, max-age=86400' });
+    return res.end();
+  }
   if (url.pathname === '/_w/e') return beacon(req, res);
   if (url.pathname === '/admin/analytics' || url.pathname.startsWith('/admin/analytics/')) return admin(req, res, url);
   proxy(req, res);

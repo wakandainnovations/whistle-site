@@ -25,13 +25,22 @@
   "runtime": "2h 20m",
   "tmdbId": null,
   "watch": [
-    "ZEE5"
+    "Netflix"
   ],
-  "watchCheckedOn": null,
-  "watchPlaceholder": true,
-  "syncedOn": "2026-12-06",
+  "watchCheckedOn": "2026-12-06",
+  "watchPlaceholder": false,
+  "ott": {
+    "platform": "Netflix",
+    "date": "2026-03-06",
+    "checkedOn": "2026-12-06",
+    "manual": true,
+    "source": "https://www.123telugu.com/mnews/with-love-ott-release-netflix-confirms-pan-indian-digital-premiere-hk.html?amp=1",
+    "streaming": true
+  },
+  "syncedOn": "2026-12-07",
   "buzz": null,
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-02-11",

@@ -20,27 +20,29 @@
     "Comedy"
   ],
   "runtime": "2h 8m",
-  "tmdbId": null,
+  "tmdbId": 1808841,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 634,
+    "collected": 644,
     "trackFrom": "2026-11-06",
     "trackUntil": "2026-11-20",
     "popularity": 0.7185
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-11-12",
       "end": "2026-11-19"
     },
     "sentiment": {
-      "positive": 22,
+      "positive": 23,
       "neutral": 0,
-      "negative": 8
+      "negative": 9
     },
     "phases": {
       "pre": {
@@ -49,18 +51,18 @@
         "negative": 1
       },
       "post": {
-        "positive": 13,
+        "positive": 14,
         "neutral": 0,
-        "negative": 7
+        "negative": 8
       }
     },
     "screened": {
       "all": 145,
-      "promotional": 114,
+      "promotional": 112,
       "copies": 1,
       "irrelevant": 0
     },
-    "netSentiment": 4.13,
+    "netSentiment": 4.77,
     "awareness": {
       "level": "Medium",
       "views": 9244559
@@ -191,8 +193,8 @@
       {
         "label": "Music / songs",
         "posts": 2,
-        "score": 69,
-        "mood": "negative"
+        "score": 76,
+        "mood": "neutral"
       },
       {
         "label": "Lead pair",

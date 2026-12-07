@@ -21,45 +21,47 @@
     "Crime"
   ],
   "runtime": "2h 9m",
-  "tmdbId": null,
+  "tmdbId": 1533928,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 3715,
+    "collected": 3720,
     "trackFrom": "2026-11-17",
     "trackUntil": "2026-11-21",
     "popularity": 6.8839
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-09-19",
       "end": "2026-11-21"
     },
     "sentiment": {
-      "positive": 464,
-      "neutral": 153,
-      "negative": 1101
+      "positive": 502,
+      "neutral": 175,
+      "negative": 1140
     },
     "phases": {
       "pre": {
-        "positive": 100,
-        "neutral": 61,
-        "negative": 365
+        "positive": 127,
+        "neutral": 70,
+        "negative": 390
       },
       "post": {
-        "positive": 364,
-        "neutral": 92,
-        "negative": 736
+        "positive": 375,
+        "neutral": 105,
+        "negative": 750
       }
     },
     "screened": {
-      "all": 2485,
-      "promotional": 750,
+      "all": 2478,
+      "promotional": 644,
       "copies": 17,
-      "irrelevant": 0
+      "irrelevant": 7
     },
     "netSentiment": 0.47,
     "awareness": {
@@ -248,7 +250,7 @@
       {
         "label": "Acting / cast performance",
         "posts": 350,
-        "score": 52,
+        "score": 53,
         "mood": "negative"
       },
       {

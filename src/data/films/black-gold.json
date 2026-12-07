@@ -23,13 +23,12 @@
     "Thriller"
   ],
   "runtime": "2h 2m",
-  "tmdbId": null,
-  "watch": [
-    "ZEE5"
-  ],
+  "tmdbId": 1531050,
+  "watch": [],
   "watchCheckedOn": null,
-  "watchPlaceholder": true,
-  "syncedOn": "2026-12-06",
+  "watchPlaceholder": false,
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
     "collected": 2351,
     "trackFrom": "2026-11-06",
@@ -37,5 +36,6 @@
     "popularity": 0.9031
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": null
 }

@@ -21,11 +21,19 @@
     "Thriller"
   ],
   "runtime": "2h 59m",
-  "tmdbId": null,
+  "tmdbId": 1384528,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": {
+    "platform": "Netflix",
+    "date": null,
+    "checkedOn": "2026-12-06",
+    "manual": true,
+    "streaming": false,
+    "source": "https://www.filmibeat.com/tamil/movies/om-operation-mole.html"
+  },
+  "syncedOn": "2026-12-07",
   "buzz": {
     "collected": 4336,
     "trackFrom": "2026-11-18",
@@ -33,31 +41,32 @@
     "popularity": 40.8047
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-11-14",
       "end": "2026-11-22"
     },
     "sentiment": {
-      "positive": 914,
-      "neutral": 212,
-      "negative": 593
+      "positive": 981,
+      "neutral": 221,
+      "negative": 654
     },
     "phases": {
       "pre": {
-        "positive": 446,
-        "neutral": 115,
-        "negative": 295
+        "positive": 500,
+        "neutral": 121,
+        "negative": 340
       },
       "post": {
-        "positive": 468,
-        "neutral": 97,
-        "negative": 298
+        "positive": 481,
+        "neutral": 100,
+        "negative": 314
       }
     },
     "screened": {
       "all": 3578,
-      "promotional": 1845,
+      "promotional": 1708,
       "copies": 14,
       "irrelevant": 0
     },

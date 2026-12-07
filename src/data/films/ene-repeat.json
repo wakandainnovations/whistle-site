@@ -20,47 +20,49 @@
     "Drama"
   ],
   "runtime": "2h 47m",
-  "tmdbId": null,
+  "tmdbId": 1505644,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 8080,
+    "collected": 8111,
     "trackFrom": "2026-11-17",
     "trackUntil": "2026-11-21",
     "popularity": 4.1731
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-09-05",
       "end": "2026-11-21"
     },
     "sentiment": {
-      "positive": 2190,
-      "neutral": 348,
-      "negative": 842
+      "positive": 2215,
+      "neutral": 363,
+      "negative": 898
     },
     "phases": {
       "pre": {
-        "positive": 748,
-        "neutral": 201,
-        "negative": 309
+        "positive": 766,
+        "neutral": 205,
+        "negative": 349
       },
       "post": {
-        "positive": 1442,
-        "neutral": 147,
-        "negative": 533
+        "positive": 1449,
+        "neutral": 158,
+        "negative": 549
       }
     },
     "screened": {
       "all": 5966,
-      "promotional": 2554,
-      "copies": 32,
+      "promotional": 2457,
+      "copies": 33,
       "irrelevant": 0
     },
-    "netSentiment": 3.44,
+    "netSentiment": 3.46,
     "awareness": {
       "level": "High",
       "views": 35168804

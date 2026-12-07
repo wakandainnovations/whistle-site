@@ -20,11 +20,12 @@
     "Drama"
   ],
   "runtime": "2h 24m",
-  "tmdbId": null,
+  "tmdbId": 1851167,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
     "collected": 309,
     "trackFrom": "2026-11-25",
@@ -32,19 +33,20 @@
     "popularity": 0.2717
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2025-12-17",
       "end": "2026-11-28"
     },
     "sentiment": {
-      "positive": 7,
+      "positive": 5,
       "neutral": 1,
       "negative": 4
     },
     "phases": {
       "pre": {
-        "positive": 6,
+        "positive": 4,
         "neutral": 1,
         "negative": 4
       },
@@ -56,7 +58,7 @@
     },
     "screened": {
       "all": 30,
-      "promotional": 18,
+      "promotional": 20,
       "copies": 0,
       "irrelevant": 0
     },

@@ -84,7 +84,7 @@ const bandCount = (t: (typeof TIERS)[number]) =>
 </style>
 
 <script>
-  import { TIERS } from '../../lib/score';
+  import { TIERS } from '../../lib/tiers';
   const grid = document.getElementById('grid')!;
   const cards = [...grid.querySelectorAll<HTMLElement>('.card')];
   const langButtons = [...document.querySelectorAll<HTMLButtonElement>('[data-langf]')];

@@ -19,18 +19,20 @@
     "Drama"
   ],
   "runtime": "1h 54m",
-  "tmdbId": null,
+  "tmdbId": 1776653,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 491,
+    "collected": 493,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 0.2994
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-06-30",
@@ -39,34 +41,34 @@
     "sentiment": {
       "positive": 10,
       "neutral": 2,
-      "negative": 20
+      "negative": 18
     },
     "phases": {
       "pre": {
         "positive": 7,
         "neutral": 0,
-        "negative": 10
+        "negative": 9
       },
       "post": {
         "positive": 3,
         "neutral": 2,
-        "negative": 10
+        "negative": 9
       }
     },
     "screened": {
       "all": 141,
-      "promotional": 109,
+      "promotional": 111,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 1.44,
+    "netSentiment": 1.55,
     "awareness": {
       "level": "Medium",
       "views": 1266336
     },
     "reach": 222,
     "mentions": {
-      "total": 165,
+      "total": 166,
       "daily": [
         2,
         0,
@@ -200,7 +202,7 @@
         9,
         0,
         0,
-        0,
+        1,
         2,
         0,
         0,
@@ -265,7 +267,7 @@
       "postType": [
         [
           "Organic opinion",
-          28
+          29
         ],
         [
           "Official promo",
@@ -277,20 +279,20 @@
         ],
         [
           "News press coverage",
-          21
+          20
         ]
       ],
       "topics": [
         [
           "General discussion",
-          73
-        ],
-        [
-          "Acting / cast performance",
-          10
+          72
         ],
         [
           "Music / songs",
+          11
+        ],
+        [
+          "Acting / cast performance",
           10
         ],
         [
@@ -301,15 +303,15 @@
     },
     "aspects": [
       {
-        "label": "Acting / cast performance",
-        "posts": 17,
-        "score": 70,
+        "label": "Music / songs",
+        "posts": 18,
+        "score": 77,
         "mood": "positive"
       },
       {
-        "label": "Music / songs",
+        "label": "Acting / cast performance",
         "posts": 17,
-        "score": 80,
+        "score": 70,
         "mood": "positive"
       },
       {

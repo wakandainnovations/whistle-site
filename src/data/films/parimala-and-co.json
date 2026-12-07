@@ -28,13 +28,22 @@
   "runtime": "2h 18m",
   "tmdbId": null,
   "watch": [
-    "Prime Video"
+    "ZEE5"
   ],
-  "watchCheckedOn": null,
-  "watchPlaceholder": true,
-  "syncedOn": "2026-12-06",
+  "watchCheckedOn": "2026-12-06",
+  "watchPlaceholder": false,
+  "ott": {
+    "platform": "ZEE5",
+    "date": "2026-07-10",
+    "checkedOn": "2026-12-06",
+    "manual": true,
+    "source": "https://www.zee5.com/movies/details/parimala-and-co/0-0-1z5995057",
+    "streaming": true
+  },
+  "syncedOn": "2026-12-07",
   "buzz": null,
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-06-04",

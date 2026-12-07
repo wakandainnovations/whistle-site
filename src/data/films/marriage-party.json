@@ -20,54 +20,56 @@
     "Drama"
   ],
   "runtime": null,
-  "tmdbId": null,
+  "tmdbId": 1782793,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 1663,
+    "collected": 1706,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 0.8293
+    "popularity": 0.6458
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-09-24",
-      "end": "2026-12-05"
+      "end": "2026-12-07"
     },
     "sentiment": {
-      "positive": 16,
-      "neutral": 2,
-      "negative": 16
+      "positive": 30,
+      "neutral": 18,
+      "negative": 23
     },
     "phases": {
       "pre": {
-        "positive": 15,
+        "positive": 16,
         "neutral": 2,
         "negative": 14
       },
       "post": {
-        "positive": 1,
-        "neutral": 0,
-        "negative": 2
+        "positive": 14,
+        "neutral": 16,
+        "negative": 9
       }
     },
     "screened": {
-      "all": 185,
-      "promotional": 151,
+      "all": 260,
+      "promotional": 189,
       "copies": 0,
-      "irrelevant": 0
+      "irrelevant": 4
     },
-    "netSentiment": 3.32,
+    "netSentiment": 3.45,
     "awareness": {
       "level": "Medium",
-      "views": 5459730
+      "views": 6318125
     },
-    "reach": 15,
+    "reach": 20,
     "mentions": {
-      "total": 203,
+      "total": 282,
       "daily": [
         1,
         1,
@@ -140,14 +142,20 @@
         56,
         9,
         6,
-        18,
-        3
+        24,
+        39,
+        35,
+        2
       ]
     },
     "regions": [
       [
         "Karnataka",
-        98
+        97
+      ],
+      [
+        "Tamil Nadu",
+        2
       ],
       [
         "Andhra Telangana",
@@ -158,7 +166,7 @@
         1
       ],
       [
-        "Tamil Nadu",
+        "Telugu Belt Andhra Telangana",
         1
       ]
     ],
@@ -166,19 +174,11 @@
       "where": [
         [
           "Karnataka",
-          81
+          76
         ],
         [
           "Unknown",
-          17
-        ],
-        [
-          "Andhra Telangana",
-          1
-        ],
-        [
-          "Hindi Belt North India",
-          1
+          22
         ],
         [
           "Tamil Nadu",
@@ -188,51 +188,51 @@
       "who": [
         [
           "General public",
-          50
-        ],
-        [
-          "Official studio",
-          20
+          51
         ],
         [
           "Media press",
-          16
+          20
+        ],
+        [
+          "Official studio",
+          15
         ],
         [
           "Fan page",
-          12
+          9
         ],
         [
           "Verified celebrity influencer",
-          2
+          5
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          34
+          40
         ],
         [
           "Official promo",
-          30
+          26
         ],
         [
           "Fan amplified promo",
-          28
+          23
         ],
         [
           "News press coverage",
-          8
+          11
         ]
       ],
       "topics": [
         [
           "General discussion",
-          76
+          78
         ],
         [
           "Music / songs",
-          16
+          13
         ],
         [
           "Acting / cast performance",
@@ -240,10 +240,14 @@
         ],
         [
           "Story",
-          2
+          3
         ],
         [
           "VFX",
+          1
+        ],
+        [
+          "Screenplay",
           1
         ]
       ]
@@ -251,21 +255,21 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 33,
+        "posts": 34,
         "score": 62,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 7,
-        "score": 67,
+        "posts": 8,
+        "score": 70,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 4,
-        "score": 65,
-        "mood": "negative"
+        "posts": 7,
+        "score": 74,
+        "mood": "positive"
       },
       {
         "label": "VFX",
@@ -275,15 +279,21 @@
       },
       {
         "label": "Screenplay",
-        "posts": 1,
-        "score": 92,
-        "mood": "positive"
+        "posts": 2,
+        "score": 77,
+        "mood": "neutral"
       },
       {
         "label": "Direction",
-        "posts": 1,
-        "score": 55,
+        "posts": 2,
+        "score": 58,
         "mood": "neutral"
+      },
+      {
+        "label": "Runtime",
+        "posts": 1,
+        "score": 15,
+        "mood": "negative"
       }
     ]
   }

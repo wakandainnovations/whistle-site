@@ -20,18 +20,20 @@
     "Thriller"
   ],
   "runtime": "2h 25m",
-  "tmdbId": null,
+  "tmdbId": 1847055,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 1755,
+    "collected": 1757,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 0.194
   },
   "trackingStopped": true,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-10-03",
@@ -39,14 +41,14 @@
     },
     "sentiment": {
       "positive": 9,
-      "neutral": 0,
-      "negative": 45
+      "neutral": 1,
+      "negative": 40
     },
     "phases": {
       "pre": {
         "positive": 9,
-        "neutral": 0,
-        "negative": 45
+        "neutral": 1,
+        "negative": 40
       },
       "post": {
         "positive": 0,
@@ -55,10 +57,10 @@
       }
     },
     "screened": {
-      "all": 67,
+      "all": 63,
       "promotional": 13,
       "copies": 0,
-      "irrelevant": 0
+      "irrelevant": 4
     },
     "netSentiment": 0.24,
     "awareness": {

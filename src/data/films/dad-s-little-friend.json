@@ -17,18 +17,20 @@
   "cast": [],
   "genres": [],
   "runtime": "2h 16m",
-  "tmdbId": null,
+  "tmdbId": 1847783,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 1479,
+    "collected": 1485,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 0.318
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-10-29",
@@ -57,7 +59,7 @@
       "copies": 4,
       "irrelevant": 0
     },
-    "netSentiment": 6.15,
+    "netSentiment": 7.27,
     "awareness": {
       "level": "Medium",
       "views": 4359691
@@ -220,8 +222,8 @@
       {
         "label": "Direction",
         "posts": 3,
-        "score": 75,
-        "mood": "negative"
+        "score": 80,
+        "mood": "neutral"
       },
       {
         "label": "Screenplay",

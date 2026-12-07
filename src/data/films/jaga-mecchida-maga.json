@@ -20,56 +20,59 @@
     "Drama"
   ],
   "runtime": "2h 41m",
-  "tmdbId": null,
+  "tmdbId": 301636,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 1190,
+    "collected": 1449,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 0.513
+    "popularity": 0.4885
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
-      "start": "2026-01-01",
-      "end": "2026-12-05"
+      "start": "2025-12-23",
+      "end": "2026-12-07"
     },
     "sentiment": {
-      "positive": 76,
-      "neutral": 16,
-      "negative": 18
+      "positive": 258,
+      "neutral": 77,
+      "negative": 27
     },
     "phases": {
       "pre": {
-        "positive": 49,
-        "neutral": 16,
-        "negative": 18
+        "positive": 68,
+        "neutral": 19,
+        "negative": 14
       },
       "post": {
-        "positive": 27,
-        "neutral": 0,
-        "negative": 0
+        "positive": 190,
+        "neutral": 58,
+        "negative": 13
       }
     },
     "screened": {
-      "all": 424,
-      "promotional": 313,
-      "copies": 1,
-      "irrelevant": 0
+      "all": 835,
+      "promotional": 466,
+      "copies": 7,
+      "irrelevant": 1
     },
-    "netSentiment": 8.1,
+    "netSentiment": 14.26,
     "awareness": {
       "level": "Medium",
-      "views": 2236405
+      "views": 6263812
     },
-    "reach": 662,
+    "reach": 739,
     "mentions": {
-      "total": 440,
+      "total": 851,
       "daily": [
-        2,
+        1,
+        1,
         0,
         0,
         2,
@@ -77,6 +80,14 @@
         0,
         0,
         0,
+        2,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        0,
         0,
         0,
         0,
@@ -249,7 +260,7 @@
         0,
         0,
         0,
-        0,
+        2,
         0,
         0,
         0,
@@ -308,6 +319,10 @@
         0,
         0,
         2,
+        2,
+        0,
+        0,
+        2,
         0,
         0,
         0,
@@ -324,63 +339,59 @@
         0,
         0,
         0,
+        7,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        2,
+        0,
+        5,
+        1,
+        4,
         0,
         0,
         0,
         0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        4,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        4,
+        2,
+        5,
+        1,
+        3,
+        3,
         6,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        5,
-        1,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        4,
-        0,
-        1,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        4,
-        2,
-        5,
-        1,
-        3,
-        3,
-        5,
         0,
         0,
         2,
@@ -406,94 +417,100 @@
         27,
         44,
         87,
-        166,
-        7
+        241,
+        139,
+        177,
+        4
       ]
     },
     "regions": [
       [
         "Karnataka",
         99
-      ],
-      [
-        "Tamil Nadu",
-        1
       ]
     ],
     "audience": {
       "where": [
         [
           "Karnataka",
-          94
+          90
         ],
         [
           "Unknown",
-          6
+          10
         ]
       ],
       "who": [
         [
           "General public",
-          63
+          73
         ],
         [
           "Fan page",
-          13
-        ],
-        [
-          "Verified celebrity influencer",
-          10
+          8
         ],
         [
           "Media press",
+          8
+        ],
+        [
+          "Verified celebrity influencer",
           7
         ],
         [
           "Official studio",
-          6
+          4
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          47
+          58
         ],
         [
           "Fan amplified promo",
-          29
+          21
         ],
         [
           "Official promo",
-          18
+          12
         ],
         [
           "News press coverage",
-          6
+          7
+        ],
+        [
+          "Trade box office update",
+          1
+        ],
+        [
+          "Ticket merch marketplace",
+          1
         ]
       ],
       "topics": [
         [
           "General discussion",
-          79
+          77
         ],
         [
           "Acting / cast performance",
-          10
-        ],
-        [
-          "Lead pair",
-          3
+          14
         ],
         [
           "VFX",
+          3
+        ],
+        [
+          "Lead pair",
           2
+        ],
+        [
+          "Story",
+          1
         ],
         [
           "Screenplay",
-          2
-        ],
-        [
-          "Music / songs",
           1
         ]
       ]
@@ -501,45 +518,45 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 47,
+        "posts": 111,
+        "score": 89,
+        "mood": "positive"
+      },
+      {
+        "label": "VFX",
+        "posts": 20,
         "score": 88,
         "mood": "positive"
       },
       {
         "label": "Lead pair",
-        "posts": 14,
-        "score": 84,
+        "posts": 17,
+        "score": 85,
         "mood": "positive"
       },
       {
-        "label": "VFX",
-        "posts": 11,
-        "score": 86,
+        "label": "Story",
+        "posts": 9,
+        "score": 84,
         "mood": "positive"
       },
       {
         "label": "Screenplay",
         "posts": 9,
-        "score": 71,
+        "score": 72,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 7,
-        "score": 75,
+        "posts": 8,
+        "score": 73,
         "mood": "neutral"
       },
       {
         "label": "Direction",
-        "posts": 3,
-        "score": 46,
+        "posts": 4,
+        "score": 58,
         "mood": "neutral"
-      },
-      {
-        "label": "Story",
-        "posts": 3,
-        "score": 88,
-        "mood": "positive"
       },
       {
         "label": "First half",

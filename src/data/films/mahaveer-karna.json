@@ -21,54 +21,56 @@
     "Adventure"
   ],
   "runtime": null,
-  "tmdbId": null,
+  "tmdbId": 1754328,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 1353,
+    "collected": 1412,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 0.7781
+    "popularity": 0.7036
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-04-17",
-      "end": "2026-12-05"
+      "end": "2026-12-06"
     },
     "sentiment": {
-      "positive": 20,
-      "neutral": 8,
-      "negative": 117
+      "positive": 23,
+      "neutral": 9,
+      "negative": 119
     },
     "phases": {
       "pre": {
-        "positive": 20,
+        "positive": 21,
         "neutral": 8,
-        "negative": 117
+        "negative": 118
       },
       "post": {
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0
+        "positive": 2,
+        "neutral": 1,
+        "negative": 1
       }
     },
     "screened": {
-      "all": 272,
-      "promotional": 125,
+      "all": 289,
+      "promotional": 136,
       "copies": 2,
-      "irrelevant": 0
+      "irrelevant": 48
     },
-    "netSentiment": 0.74,
+    "netSentiment": 0.82,
     "awareness": {
-      "level": "Medium",
-      "views": 2217928
+      "level": "High",
+      "views": 59946404
     },
-    "reach": 549,
+    "reach": 513,
     "mentions": {
-      "total": 440,
+      "total": 509,
       "daily": [
         3,
         3,
@@ -228,8 +230,8 @@
         0,
         0,
         33,
-        61,
-        12,
+        62,
+        15,
         0,
         0,
         0,
@@ -244,8 +246,8 @@
         4,
         2,
         0,
-        1,
-        1,
+        2,
+        2,
         0,
         0,
         0,
@@ -265,7 +267,7 @@
         0,
         2,
         15,
-        29,
+        31,
         4,
         0,
         0,
@@ -302,13 +304,14 @@
         0,
         1,
         0,
-        1
+        16,
+        46
       ]
     },
     "regions": [
       [
         "Tamil Nadu",
-        41
+        40
       ],
       [
         "Hindi Belt North India",
@@ -331,11 +334,11 @@
       "where": [
         [
           "Unknown",
-          42
+          44
         ],
         [
           "Tamil Nadu",
-          24
+          23
         ],
         [
           "Hindi Belt North India",
@@ -357,11 +360,11 @@
       "who": [
         [
           "General public",
-          70
+          67
         ],
         [
           "Official studio",
-          12
+          16
         ],
         [
           "Media press",
@@ -369,39 +372,35 @@
         ],
         [
           "Fan page",
-          7
-        ],
-        [
-          "Verified celebrity influencer",
-          1
+          6
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          58
-        ],
-        [
-          "Fan amplified promo",
-          19
+          55
         ],
         [
           "Official promo",
-          14
+          19
+        ],
+        [
+          "Fan amplified promo",
+          18
         ],
         [
           "News press coverage",
-          9
+          8
         ]
       ],
       "topics": [
         [
           "General discussion",
-          55
+          58
         ],
         [
           "VFX",
-          17
+          16
         ],
         [
           "Story",
@@ -409,7 +408,7 @@
         ],
         [
           "Acting / cast performance",
-          11
+          10
         ],
         [
           "Direction",
@@ -420,14 +419,14 @@
     "aspects": [
       {
         "label": "VFX",
-        "posts": 94,
+        "posts": 95,
         "score": 35,
         "mood": "negative"
       },
       {
         "label": "Story",
-        "posts": 77,
-        "score": 44,
+        "posts": 84,
+        "score": 46,
         "mood": "negative"
       },
       {
@@ -441,6 +440,12 @@
         "posts": 8,
         "score": 81,
         "mood": "neutral"
+      },
+      {
+        "label": "Music / songs",
+        "posts": 2,
+        "score": 95,
+        "mood": "positive"
       },
       {
         "label": "Screenplay",

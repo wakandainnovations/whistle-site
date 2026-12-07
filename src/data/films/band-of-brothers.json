@@ -20,17 +20,19 @@
     "Thriller"
   ],
   "runtime": null,
-  "tmdbId": null,
+  "tmdbId": 1842621,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
     "collected": 0,
     "trackFrom": "2026-12-09",
     "trackUntil": "2026-12-13",
-    "popularity": 0.3483
+    "popularity": 0.7626
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": null
 }

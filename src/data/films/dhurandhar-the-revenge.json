@@ -27,13 +27,21 @@
   "runtime": "3h 49m",
   "tmdbId": null,
   "watch": [
-    "JioHotstar",
-    "ZEE5"
+    "JioHotstar"
   ],
-  "watchCheckedOn": null,
-  "watchPlaceholder": true,
-  "syncedOn": "2026-12-06",
+  "watchCheckedOn": "2026-12-06",
+  "watchPlaceholder": false,
+  "ott": {
+    "platform": "JioHotstar",
+    "date": "2026-06-04",
+    "checkedOn": "2026-12-06",
+    "manual": true,
+    "source": "https://www.pinkvilla.com/cinema/dhurandhar-the-revenge-ott-release-when-and-where-to-watch-ranveer-singhs-spy-thriller-1402144",
+    "streaming": true
+  },
+  "syncedOn": "2026-12-07",
   "buzz": null,
   "trackingStopped": false,
+  "postponed": null,
   "report": null
 }

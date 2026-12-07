@@ -9,7 +9,7 @@ import { tierFor, scoreLabel, FEW_POSTS_TAG } from '../lib/score';
 ---
 <div class="poster">
   {poster
-    ? <img src={poster} alt={`Poster for ${title}`} loading={eager ? 'eager' : 'lazy'} />
+    ? <img src={poster} alt={`${title} movie poster`} loading={eager ? 'eager' : 'lazy'} />
     : <span class="pt">{label ?? 'Title to confirm'}</span>}
   {showMeta && <span class="pl">{language} · {year}</span>}
   {score != null

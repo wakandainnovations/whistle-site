@@ -21,54 +21,56 @@
     "Thriller"
   ],
   "runtime": "2h 37m",
-  "tmdbId": null,
+  "tmdbId": 1504630,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 3421,
+    "collected": 3445,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 2.2986
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2025-12-20",
       "end": "2026-11-27"
     },
     "sentiment": {
-      "positive": 483,
+      "positive": 512,
       "neutral": 25,
-      "negative": 223
+      "negative": 213
     },
     "phases": {
       "pre": {
-        "positive": 483,
+        "positive": 512,
         "neutral": 25,
-        "negative": 216
+        "negative": 207
       },
       "post": {
         "positive": 0,
         "neutral": 0,
-        "negative": 7
+        "negative": 6
       }
     },
     "screened": {
       "all": 1781,
-      "promotional": 1038,
+      "promotional": 1019,
       "copies": 12,
       "irrelevant": 0
     },
-    "netSentiment": 1.84,
+    "netSentiment": 1.87,
     "awareness": {
       "level": "High",
       "views": 62438076
     },
     "reach": 1939,
     "mentions": {
-      "total": 2025,
+      "total": 2031,
       "daily": [
         2,
         0,
@@ -393,8 +395,8 @@
         13,
         9,
         9,
-        15,
-        5,
+        17,
+        9,
         1,
         5,
         3,
@@ -530,14 +532,14 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 459,
-        "score": 82,
+        "posts": 460,
+        "score": 83,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
         "posts": 373,
-        "score": 78,
+        "score": 79,
         "mood": "positive"
       },
       {

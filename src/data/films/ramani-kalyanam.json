@@ -26,13 +26,22 @@
   "runtime": "2h 10m",
   "tmdbId": null,
   "watch": [
-    "Netflix"
+    "Sun NXT"
   ],
-  "watchCheckedOn": null,
-  "watchPlaceholder": true,
-  "syncedOn": "2026-12-06",
+  "watchCheckedOn": "2026-12-06",
+  "watchPlaceholder": false,
+  "ott": {
+    "platform": "Sun NXT",
+    "date": "2026-06-12",
+    "checkedOn": "2026-12-06",
+    "manual": true,
+    "source": "https://www.sakshipost.com/news/entertainment/ramani-kalyanam-ott-release-when-and-where-watch-480214",
+    "streaming": true
+  },
+  "syncedOn": "2026-12-07",
   "buzz": null,
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-05-22",

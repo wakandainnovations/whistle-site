@@ -20,54 +20,56 @@
     "Drama"
   ],
   "runtime": null,
-  "tmdbId": null,
+  "tmdbId": 1735403,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 1611,
+    "collected": 1629,
     "trackFrom": "2026-11-18",
     "trackUntil": "2026-11-22",
     "popularity": 0.744
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-05-04",
       "end": "2026-11-22"
     },
     "sentiment": {
-      "positive": 123,
-      "neutral": 51,
-      "negative": 251
+      "positive": 108,
+      "neutral": 59,
+      "negative": 233
     },
     "phases": {
       "pre": {
-        "positive": 28,
+        "positive": 26,
         "neutral": 17,
-        "negative": 40
+        "negative": 41
       },
       "post": {
-        "positive": 95,
-        "neutral": 34,
-        "negative": 211
+        "positive": 82,
+        "neutral": 42,
+        "negative": 192
       }
     },
     "screened": {
       "all": 825,
-      "promotional": 397,
+      "promotional": 422,
       "copies": 3,
       "irrelevant": 0
     },
-    "netSentiment": 0.68,
+    "netSentiment": 0.69,
     "awareness": {
       "level": "High",
       "views": 39934207
     },
     "reach": 969,
     "mentions": {
-      "total": 892,
+      "total": 896,
       "daily": [
         2,
         0,
@@ -258,7 +260,7 @@
         0,
         0,
         0,
-        4,
+        8,
         1,
         0,
         6,
@@ -314,7 +316,7 @@
         ],
         [
           "Media press",
-          20
+          19
         ],
         [
           "Fan page",
@@ -361,11 +363,11 @@
           8
         ],
         [
-          "Story",
+          "Music / songs",
           7
         ],
         [
-          "Music / songs",
+          "Story",
           7
         ],
         [
@@ -386,16 +388,16 @@
         "mood": "positive"
       },
       {
+        "label": "Music / songs",
+        "posts": 67,
+        "score": 64,
+        "mood": "positive"
+      },
+      {
         "label": "Story",
         "posts": 66,
         "score": 51,
         "mood": "negative"
-      },
-      {
-        "label": "Music / songs",
-        "posts": 66,
-        "score": 64,
-        "mood": "positive"
       },
       {
         "label": "Runtime",
@@ -424,7 +426,7 @@
       {
         "label": "Lead pair",
         "posts": 11,
-        "score": 77,
+        "score": 78,
         "mood": "positive"
       },
       {

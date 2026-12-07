@@ -73,6 +73,9 @@ const films = defineCollection({
     // true = the collector stopped tracking it as off-topic (most posts its keywords found weren't about
     // the film). Kept off the homepage and the Whistle Race; still on /films, searchable, with its page.
     trackingStopped: z.boolean().default(false),
+    // Release postponed with no new date (src/data/postponed.json): releaseDate is null, the film counts as
+    // upcoming, and like trackingStopped it's kept off the homepage and the Whistle Race. `was` is the old date.
+    postponed: z.object({ was: z.string(), since: z.string() }).nullable().default(null),
     title: z.string(),
     // Other names people search for, e.g. ["GD Naidu"]
     aka: z.array(z.string()).default([]),
@@ -96,6 +99,21 @@ const films = defineCollection({
     watchCheckedOn: z.string().nullable().default(null),
     // true = `watch` is placeholder data (AuraService has no streaming API yet). The film page says so.
     watchPlaceholder: z.boolean().default(false),
+    // The OTT (streaming) release in India: the platform it streams on or will, and its digital release
+    // date, from TMDB (scripts/tmdb.mjs) or set by hand with manual: true (the sync then keeps it).
+    // null = never checked. platform/date null = not announced as of checkedOn. A platform with streaming:
+    // false and no date = platform announced, OTT date not yet.
+    ott: z.object({
+      platform: z.string().nullable().default(null),
+      date: z.string().nullable().default(null),
+      checkedOn: z.string().nullable().default(null),
+      manual: z.boolean().default(false),
+      // false = the platform is announced (it holds the rights) but the film isn't streaming yet. null = not
+      // said: a platform with no date then counts as streaming now (what TMDB's provider list means).
+      streaming: z.boolean().nullable().default(null),
+      // where a hand-set value came from (the announcement's URL)
+      source: z.string().nullable().default(null),
+    }).nullable().default(null),
 
     report: report.nullable().default(null),
   }),

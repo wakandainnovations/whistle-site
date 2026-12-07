@@ -20,56 +20,57 @@
     "Thriller"
   ],
   "runtime": null,
-  "tmdbId": null,
+  "tmdbId": 1822049,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 1830,
-    "trackFrom": "2026-12-01",
-    "trackUntil": "2026-12-05",
-    "popularity": 1.0988
+    "collected": 1831,
+    "trackFrom": "2026-12-08",
+    "trackUntil": "2026-12-12",
+    "popularity": 1.1225
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
-      "start": "2025-12-07",
-      "end": "2026-12-05"
+      "start": "2025-12-08",
+      "end": "2026-12-06"
     },
     "sentiment": {
-      "positive": 30,
-      "neutral": 8,
-      "negative": 171
+      "positive": 39,
+      "neutral": 10,
+      "negative": 173
     },
     "phases": {
       "pre": {
-        "positive": 30,
+        "positive": 31,
         "neutral": 7,
-        "negative": 171
+        "negative": 170
       },
       "post": {
-        "positive": 0,
-        "neutral": 1,
-        "negative": 0
+        "positive": 8,
+        "neutral": 3,
+        "negative": 3
       }
     },
     "screened": {
-      "all": 301,
-      "promotional": 92,
+      "all": 340,
+      "promotional": 118,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 0.28,
+    "netSentiment": 0.34,
     "awareness": {
       "level": "Medium",
-      "views": 9049818
+      "views": 9062428
     },
     "reach": 13,
     "mentions": {
-      "total": 246,
+      "total": 281,
       "daily": [
-        4,
         2,
         2,
         0,
@@ -430,34 +431,35 @@
         0,
         2,
         9,
+        32,
+        15,
         31,
-        7,
-        3
+        2
       ]
     },
     "regions": [
       [
         "Kerala",
-        57
+        59
       ],
       [
         "Tamil Nadu",
-        43
+        41
       ]
     ],
     "audience": {
       "where": [
         [
           "Kerala",
-          51
+          52
         ],
         [
           "Tamil Nadu",
-          39
+          37
         ],
         [
           "Unknown",
-          9
+          11
         ]
       ],
       "who": [
@@ -475,7 +477,7 @@
         ],
         [
           "Official studio",
-          2
+          1
         ],
         [
           "Verified celebrity influencer",
@@ -485,11 +487,11 @@
       "postType": [
         [
           "Organic opinion",
-          82
+          79
         ],
         [
           "Fan amplified promo",
-          7
+          10
         ],
         [
           "Official promo",
@@ -522,26 +524,26 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 61,
-        "score": 72,
+        "posts": 65,
+        "score": 73,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 21,
-        "score": 67,
+        "posts": 22,
+        "score": 65,
         "mood": "neutral"
       },
       {
         "label": "Story",
-        "posts": 9,
-        "score": 33,
+        "posts": 12,
+        "score": 41,
         "mood": "negative"
       },
       {
         "label": "Lead pair",
         "posts": 2,
-        "score": 85,
+        "score": 83,
         "mood": "positive"
       },
       {

@@ -1,0 +1,4 @@
+{
+  "_about": "Films whose announced release was called off with no new date yet. scripts/sync-aura.mjs writes them with releaseDate null (TMDB and tracked_releases may still have the old date) and this note, so every post counts as pre-release and the site treats the film as upcoming. They stay off the homepage and the Whistle Race (like a film no longer tracked) but keep their page. Remove the entry once a new date is announced and TMDB has it.",
+  "father": { "was": "2026-12-04", "since": "2026-12-02", "source": "Kannada film news on Instagram and X, Dec 2-4: release postponed over pending technical work, new date to be announced" }
+}

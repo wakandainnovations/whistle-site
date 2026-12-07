@@ -21,54 +21,56 @@
     "Drama"
   ],
   "runtime": "2h 4m",
-  "tmdbId": null,
+  "tmdbId": 1830175,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 792,
+    "collected": 796,
     "trackFrom": "2026-11-18",
     "trackUntil": "2026-11-22",
     "popularity": 0.1821
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-03-12",
       "end": "2026-11-22"
     },
     "sentiment": {
-      "positive": 28,
+      "positive": 36,
       "neutral": 2,
-      "negative": 27
+      "negative": 21
     },
     "phases": {
       "pre": {
-        "positive": 22,
+        "positive": 26,
         "neutral": 0,
-        "negative": 11
+        "negative": 10
       },
       "post": {
-        "positive": 6,
+        "positive": 10,
         "neutral": 2,
-        "negative": 16
+        "negative": 11
       }
     },
     "screened": {
       "all": 234,
-      "promotional": 177,
+      "promotional": 175,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 1.27,
+    "netSentiment": 1.3,
     "awareness": {
       "level": "Medium",
       "views": 6409993
     },
     "reach": 415,
     "mentions": {
-      "total": 232,
+      "total": 234,
       "daily": [
         2,
         0,
@@ -312,7 +314,7 @@
         1,
         0,
         0,
-        1,
+        3,
         2,
         1,
         2,
@@ -368,11 +370,11 @@
         ],
         [
           "Media press",
-          19
+          20
         ],
         [
           "Official studio",
-          14
+          13
         ],
         [
           "Fan page",
@@ -431,8 +433,8 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 21,
-        "score": 65,
+        "posts": 22,
+        "score": 66,
         "mood": "positive"
       },
       {

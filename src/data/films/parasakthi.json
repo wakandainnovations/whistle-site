@@ -35,11 +35,20 @@
   "watch": [
     "ZEE5"
   ],
-  "watchCheckedOn": "2026-11-16",
+  "watchCheckedOn": "2026-12-06",
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": {
+    "platform": "ZEE5",
+    "date": "2026-02-07",
+    "checkedOn": "2026-12-06",
+    "manual": true,
+    "source": "https://www.bollywoodlife.com/news-gossip/parasakthi-ott-release-confirmed-sivakarthikeyan-and-ravi-mohans-adventure-drama-to-stream-on-zee5-3307751/",
+    "streaming": true
+  },
+  "syncedOn": "2026-12-07",
   "buzz": null,
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-01-17",

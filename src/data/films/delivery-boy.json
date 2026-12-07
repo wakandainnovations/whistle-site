@@ -20,54 +20,56 @@
     "Drama"
   ],
   "runtime": "2h 13m",
-  "tmdbId": null,
+  "tmdbId": 1728047,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 1832,
+    "collected": 1845,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 1.029
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-04-06",
       "end": "2026-11-29"
     },
     "sentiment": {
-      "positive": 75,
-      "neutral": 1,
-      "negative": 43
+      "positive": 64,
+      "neutral": 2,
+      "negative": 19
     },
     "phases": {
       "pre": {
-        "positive": 73,
+        "positive": 61,
         "neutral": 1,
-        "negative": 41
+        "negative": 18
       },
       "post": {
-        "positive": 2,
-        "neutral": 0,
-        "negative": 2
+        "positive": 3,
+        "neutral": 1,
+        "negative": 1
       }
     },
     "screened": {
-      "all": 417,
-      "promotional": 298,
+      "all": 357,
+      "promotional": 272,
       "copies": 0,
-      "irrelevant": 0
+      "irrelevant": 60
     },
-    "netSentiment": 2.4,
+    "netSentiment": 2.49,
     "awareness": {
       "level": "High",
       "views": 76819681
     },
     "reach": 267,
     "mentions": {
-      "total": 533,
+      "total": 542,
       "daily": [
         2,
         0,
@@ -285,8 +287,8 @@
         8,
         7,
         2,
-        4,
-        3,
+        5,
+        11,
         7,
         2,
         3,
@@ -330,11 +332,11 @@
     "audience": {
       "where": [
         [
-          "Tamil Nadu",
+          "Unknown",
           39
         ],
         [
-          "Unknown",
+          "Tamil Nadu",
           39
         ],
         [
@@ -345,11 +347,11 @@
       "who": [
         [
           "General public",
-          66
+          65
         ],
         [
           "Media press",
-          16
+          17
         ],
         [
           "Official studio",
@@ -379,7 +381,7 @@
         ],
         [
           "News press coverage",
-          8
+          9
         ]
       ],
       "topics": [
@@ -393,7 +395,7 @@
         ],
         [
           "Acting / cast performance",
-          10
+          9
         ],
         [
           "Story",
@@ -424,8 +426,8 @@
       },
       {
         "label": "Story",
-        "posts": 49,
-        "score": 58,
+        "posts": 51,
+        "score": 59,
         "mood": "negative"
       },
       {

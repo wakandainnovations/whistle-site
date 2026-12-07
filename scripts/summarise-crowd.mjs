@@ -3,7 +3,8 @@
 //
 // Output: src/data/crowd-summaries.json, { "<slug>": { text, posts, on } }. A film is re-summarised only
 // when its post count has grown by SUMMARY_REFRESH_PCT (default 15%) or the summary is SUMMARY_MAX_AGE_DAYS
-// (default 3) old, so running this every 10 minutes after the sync is cheap.
+// (default 3) old, so running this every 10 minutes after the sync is cheap. Until SUMMARY_DAILY_UNTIL_DAYS
+// (default 2) days after release, while the crowd's view is still forming, a film is redone every day instead.
 //
 //   AURA_DB=aura                              psql database holding `mentions` (default aura)
 //   AURA_LLM_URL=http://localhost:1025/api/chat
@@ -22,11 +23,19 @@ const DB = process.env.AURA_DB || 'aura';
 const LLM_URL = process.env.AURA_LLM_URL || 'http://localhost:1025/api/chat';
 const REFRESH = Number(process.env.SUMMARY_REFRESH_PCT || 15) / 100;
 const MAX_AGE_DAYS = Number(process.env.SUMMARY_MAX_AGE_DAYS || 3);
+const DAILY_UNTIL_DAYS = Number(process.env.SUMMARY_DAILY_UNTIL_DAYS || 2);
 const FORCE = process.env.SUMMARY_FORCE === '1';
 const ONLY = process.env.SUMMARY_ONLY?.split(',').map((s) => s.trim()).filter(Boolean);
 const PER_SIDE = 40; // posts sampled from each side (positive, negative)
 const PARALLEL = 4;
-const today = new Date().toISOString().slice(0, 10);
+// IST, like the release dates, so "a day old" turns over at Indian midnight
+const today = new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10);
+
+/** Upcoming, or released no more than DAILY_UNTIL_DAYS ago: summarised afresh every day. */
+function inDailyWindow(film) {
+  if (!film.releaseDate) return false;
+  return (Date.parse(today) - Date.parse(film.releaseDate)) / 864e5 <= DAILY_UNTIL_DAYS;
+}
 
 /**
  * Random sample of one film's genuine viewer posts with one sentiment, skipping posts that are only tags and
@@ -75,7 +84,7 @@ Write 2 to 3 plain-English sentences that:
 - name specific things: performances (by actor name if posts name them), story, music, direction, pacing, climax, visuals;
 - mention anything that stood out (a scene, cameo, performance) or a warning, if posts mention them.
 Do not end with a recommendation or verdict of your own (no "it is recommended", "a must-watch", "worth watching", "skip it"); the site adds its own.
-Do not quote posts, give numbers, percentages or ratios, mention social media, promotions, fans or hashtags, or invent anything the posts don't say. Silently ignore posts unrelated to this film. Never comment on the posts themselves (how many there were, that some were unrelated, or that one side had none); if one side has nothing relevant, just leave it out. Reply with only the summary.`;
+Do not quote posts, give numbers, percentages or ratios, mention social media, promotions, fans or hashtags, or invent anything the posts don't say. Silently ignore posts unrelated to this film. Also leave out off-screen matters: controversies, disputes, allegations or news about the cast, crew or production, box-office talk and release or ticketing issues; summarise only what people thought of the film itself. Never comment on the posts themselves (how many there were, that some were unrelated, or that one side had none); if one side has nothing relevant, just leave it out. Reply with only the summary.`;
 }
 
 // aura-llm answers HTTP 200 even when the model fails, with "Error from Ollama: <status>" or
@@ -132,10 +141,15 @@ async function main() {
         const posts = counts.POSITIVE + counts.NEGATIVE;
         const prev = store[slug];
         const ageDays = prev ? (Date.parse(today) - Date.parse(prev.on)) / 864e5 : Infinity;
-        if (!FORCE && prev && posts < prev.posts * (1 + REFRESH) && ageDays < MAX_AGE_DAYS) { skipped++; continue; }
+        const daily = inDailyWindow(film);
+        const maxAge = daily ? 1 : MAX_AGE_DAYS;
+        // written from pre-release (trailer) reactions but the film is out now: always redo
+        const preRelease = prev && film.releaseDate && prev.on < film.releaseDate && film.releaseDate <= today;
+        if (!FORCE && !preRelease && prev && posts < prev.posts * (1 + REFRESH) && ageDays < maxAge) { skipped++; continue; }
         // fewer posts than last time: AuraDataCopierService deleted the old ones (older than 28 days), so the
-        // summary written from the fuller set is kept rather than redone from what is left
-        if (!FORCE && prev && posts < prev.posts) { skipped++; continue; }
+        // summary written from the fuller set is kept rather than redone from what is left (except around
+        // release, when the newest reactions matter more than the old pre-release ones)
+        if (!FORCE && !daily && !preRelease && prev && posts < prev.posts) { skipped++; continue; }
         if (posts < 10) { skipped++; continue; }
         // sample in proportion to each side, so a mostly negative film shows the model mostly complaints
         const share = counts.POSITIVE / posts;

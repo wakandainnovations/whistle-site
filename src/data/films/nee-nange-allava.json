@@ -20,18 +20,20 @@
     "Romance"
   ],
   "runtime": "2h 11m",
-  "tmdbId": null,
+  "tmdbId": 1727517,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 1150,
+    "collected": 1161,
     "trackFrom": "2026-11-06",
     "trackUntil": "2026-11-20",
     "popularity": 0.1708
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-11-11",
@@ -39,7 +41,7 @@
     },
     "sentiment": {
       "positive": 5,
-      "neutral": 3,
+      "neutral": 2,
       "negative": 2
     },
     "phases": {
@@ -50,17 +52,17 @@
       },
       "post": {
         "positive": 5,
-        "neutral": 3,
+        "neutral": 2,
         "negative": 2
       }
     },
     "screened": {
-      "all": 86,
-      "promotional": 75,
+      "all": 82,
+      "promotional": 72,
       "copies": 1,
-      "irrelevant": 0
+      "irrelevant": 4
     },
-    "netSentiment": 5.82,
+    "netSentiment": 7.11,
     "awareness": {
       "level": "High",
       "views": 28046043

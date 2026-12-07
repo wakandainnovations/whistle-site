@@ -8,7 +8,7 @@ The build checks every file against the schema in `src/content.config.ts` and st
 
 The Whistle Score itself is **not** in the file. The site works it out from the sentiment counts, so the formula lives in one place (`src/lib/score.ts`): (positive + w·neutral) ÷ all posts, averaged toward the typical film's share by 50 posts' worth, so films with few posts sit near the middle. A neutral post counts as w of a cheer: ⅓ up to 1,000 posts, rising evenly to ½ at 4,000 posts.
 
-Files with an `auraId` are written by `npm run sync` (`scripts/sync-aura.mjs`) from AuraService; edit the curated fields only (title, aka, trailer, backdrop, tmdbId, featured, watch), the rest is overwritten on the next sync.
+Files with an `auraId` are written by `npm run sync` (`scripts/sync-aura.mjs`) from AuraService; edit the curated fields only (title, aka, trailer, backdrop, tmdbId, featured, watch, ott with `"manual": true`), the rest is overwritten on the next sync.
 
 ## Fields
 
@@ -36,6 +36,7 @@ Files with an `auraId` are written by `npm run sync` (`scripts/sync-aura.mjs`) f
 | `watchPlaceholder` | true / false | `true` = `watch` is placeholder data (AuraService has no streaming API yet). The page says so |
 | `buzz` | object or null | From the Aura collector (Tracked Releases): `collected` (posts gathered so far, sentiment-scored or not), `trackFrom` / `trackUntil` (the scan window, 7 days either side of release), `popularity` (TMDB). Drives "Most talked about". Set by the sync |
 | `watchCheckedOn` | `"YYYY-MM-DD"` or `null` | When `watch` was last checked. Shown on the film page |
+| `ott` | `{ "platform": "Netflix", "date": "2027-01-02", "checkedOn": "YYYY-MM-DD", "manual": false }` or `null` | The OTT release in India, for the film page's "OTT release date" section and /ott-releases. Filled by the sync from TMDB when `TMDB_API_KEY` is set (`platform`/`date` `null` = not announced). To set it by hand from an official announcement, write it with `"manual": true` and the sync keeps it |
 | `report` | object or `null` | The Whistle data below. `null` lists the film with "Score coming soon" |
 
 A film needs both `backdrop` and `trailer` to appear in the homepage's "Now on Whistle" row.

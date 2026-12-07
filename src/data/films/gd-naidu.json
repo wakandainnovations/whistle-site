@@ -35,11 +35,20 @@
   "watch": [
     "Netflix"
   ],
-  "watchCheckedOn": "2026-11-16",
+  "watchCheckedOn": "2026-12-06",
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": {
+    "platform": "Netflix",
+    "date": "2026-09-04",
+    "checkedOn": "2026-12-06",
+    "manual": true,
+    "source": "https://www.esquireindia.co.in/entertainment/what-to-stream/r-madhavans-gdn-netflix-release-date-confirmed-biographical-drama-on-gd-naidu-streams-from-sept-4",
+    "streaming": true
+  },
+  "syncedOn": "2026-12-07",
   "buzz": null,
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-05-21",

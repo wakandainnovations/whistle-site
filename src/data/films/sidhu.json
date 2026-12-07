@@ -21,33 +21,35 @@
     "Thriller"
   ],
   "runtime": null,
-  "tmdbId": null,
+  "tmdbId": 1842602,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 1202,
+    "collected": 1215,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 0.405
   },
   "trackingStopped": true,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-06-08",
       "end": "2026-11-26"
     },
     "sentiment": {
-      "positive": 18,
-      "neutral": 3,
-      "negative": 29
+      "positive": 4,
+      "neutral": 2,
+      "negative": 16
     },
     "phases": {
       "pre": {
-        "positive": 18,
-        "neutral": 3,
-        "negative": 29
+        "positive": 4,
+        "neutral": 2,
+        "negative": 16
       },
       "post": {
         "positive": 0,
@@ -56,19 +58,19 @@
       }
     },
     "screened": {
-      "all": 69,
-      "promotional": 19,
+      "all": 30,
+      "promotional": 8,
       "copies": 0,
-      "irrelevant": 0
+      "irrelevant": 39
     },
-    "netSentiment": 1.06,
+    "netSentiment": 1.16,
     "awareness": {
       "level": "High",
       "views": 888778538
     },
     "reach": 684,
     "mentions": {
-      "total": 75,
+      "total": 76,
       "daily": [
         2,
         0,
@@ -224,7 +226,7 @@
         3,
         1,
         0,
-        1,
+        2,
         0,
         0,
         3,
@@ -262,11 +264,11 @@
       "where": [
         [
           "Unknown",
-          65
+          66
         ],
         [
           "Hindi Belt North India",
-          27
+          26
         ],
         [
           "Andhra Telangana",

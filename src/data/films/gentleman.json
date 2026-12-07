@@ -20,17 +20,19 @@
     "Crime"
   ],
   "runtime": "2h 40m",
-  "tmdbId": null,
+  "tmdbId": 66530,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
     "collected": 0,
     "trackFrom": "2026-12-09",
     "trackUntil": "2026-12-13",
-    "popularity": 0.9023
+    "popularity": 1.006
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": null
 }

@@ -19,54 +19,56 @@
     "Drama"
   ],
   "runtime": null,
-  "tmdbId": null,
+  "tmdbId": 1783784,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 3035,
+    "collected": 3079,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 0.7085
+    "popularity": 0.572
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-02-06",
-      "end": "2026-12-05"
+      "end": "2026-12-06"
     },
     "sentiment": {
-      "positive": 28,
-      "neutral": 1,
-      "negative": 10
+      "positive": 20,
+      "neutral": 3,
+      "negative": 1
     },
     "phases": {
       "pre": {
-        "positive": 28,
+        "positive": 10,
         "neutral": 1,
-        "negative": 10
+        "negative": 1
       },
       "post": {
-        "positive": 0,
-        "neutral": 0,
+        "positive": 10,
+        "neutral": 2,
         "negative": 0
       }
     },
     "screened": {
-      "all": 173,
-      "promotional": 134,
+      "all": 212,
+      "promotional": 188,
       "copies": 0,
-      "irrelevant": 0
+      "irrelevant": 11
     },
-    "netSentiment": 7.09,
+    "netSentiment": 9.25,
     "awareness": {
       "level": "Medium",
-      "views": 6018787
+      "views": 6387125
     },
     "reach": 62,
     "mentions": {
-      "total": 198,
+      "total": 248,
       "daily": [
         2,
         0,
@@ -358,7 +360,7 @@
         1,
         0,
         2,
-        1,
+        0,
         1,
         1,
         17,
@@ -368,19 +370,20 @@
         51,
         17,
         10,
-        2,
-        0,
-        21
+        8,
+        13,
+        50,
+        3
       ]
     },
     "regions": [
       [
         "Tamil Nadu",
-        93
+        94
       ],
       [
         "Hindi Belt North India",
-        4
+        3
       ],
       [
         "Andhra Telangana",
@@ -389,17 +392,21 @@
       [
         "International",
         1
+      ],
+      [
+        "Karnataka",
+        1
       ]
     ],
     "audience": {
       "where": [
         [
           "Tamil Nadu",
-          55
+          53
         ],
         [
           "Unknown",
-          41
+          44
         ],
         [
           "Hindi Belt North India",
@@ -408,24 +415,20 @@
         [
           "Andhra Telangana",
           1
-        ],
-        [
-          "International",
-          1
         ]
       ],
       "who": [
         [
           "General public",
-          74
-        ],
-        [
-          "Official studio",
-          10
+          75
         ],
         [
           "Media press",
-          9
+          10
+        ],
+        [
+          "Official studio",
+          8
         ],
         [
           "Verified celebrity influencer",
@@ -433,21 +436,21 @@
         ],
         [
           "Fan page",
-          2
+          1
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          50
+          53
         ],
         [
           "Fan amplified promo",
-          26
+          23
         ],
         [
           "Official promo",
-          20
+          18
         ],
         [
           "News press coverage",
@@ -457,11 +460,11 @@
       "topics": [
         [
           "General discussion",
-          56
+          60
         ],
         [
           "Music / songs",
-          27
+          22
         ],
         [
           "Acting / cast performance",
@@ -469,35 +472,27 @@
         ],
         [
           "Story",
-          4
-        ],
-        [
-          "Direction",
-          1
-        ],
-        [
-          "Lead pair",
-          1
+          5
         ]
       ]
     },
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 54,
-        "score": 85,
+        "posts": 55,
+        "score": 84,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 24,
-        "score": 88,
+        "posts": 29,
+        "score": 86,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 7,
-        "score": 86,
+        "posts": 13,
+        "score": 84,
         "mood": "positive"
       },
       {

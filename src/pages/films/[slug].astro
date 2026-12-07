@@ -18,6 +18,7 @@ import { plain, plainDriver, inTen, buzzWord, cheersPerBoo } from '../../lib/pla
 import { TIERS, headWhistle, whistlePhases, minGenuinePosts, FEW_POSTS_TAG, totalPosts, whistleScore, tierFor, scoreLabel, compact, formatDate, daysBetween, sentimentShares } from '../../lib/score';
 import { dailyBuzz } from '../../lib/buzz';
 import { filmSummary } from '../../lib/summary';
+import { audienceVerdict, verdictFrom, VERDICT_AFTER_DAYS, ottSentence, ottStatus, releaseSentence, creditsSentence, todayIST, daysFrom, longDay } from '../../lib/seo';
 
 export async function getStaticPaths() {
   const films = await getFilms();
@@ -28,7 +29,8 @@ const { film, films } = Astro.props as { film: CollectionEntry<'films'>; films: 
 const f = film.data;
 const r = f.report;
 // as of the build; a film whose release is still ahead shows its pre-release buzz
-const upcoming = !!f.releaseDate && Date.parse(`${f.releaseDate}T00:00:00Z`) > Date.now();
+// a postponed film (no new date yet) is upcoming too
+const upcoming = !!f.postponed || (!!f.releaseDate && Date.parse(`${f.releaseDate}T00:00:00Z`) > Date.now());
 // The headline is the Current Whistle Score (posts from release day on) once the film is out, else the
 // pre-release Whistle; the other one is shown beside it (whistlePhases in lib/score.ts). Each needs
 // MIN_GENUINE_POSTS genuine viewer posts. With fewer (but some), this page still shows the Whistle from
@@ -55,23 +57,60 @@ const topTopic = r ? plainRows(r.audience.topics).find(([k]) => k !== 'The film 
 const topRegion = r ? plain(r.regions[0]?.[0] ?? '') : '';
 
 // ---------- search: title, description, structured data ----------
-// Written for what people type: "<film> review", "<film> rating", "<film> public talk"
+// Written for what people type: "<film> review rating", "<film> hit or flop", "<film> OTT release date",
+// "<film> release date", "<film> public talk"
 const site = Astro.site!;
-const pageUrl = new URL(`/films/${film.id}/`, site).href;
-const lead = f.cast[0] ? `${f.cast[0]}'s ` : 'the ';
+const pageUrl = new URL(`/films/${film.id}`, site).href;
+const today = todayIST();
+const lead = f.cast[0] ? `${f.cast[0]}'s ` : f.director ? `${f.director}'s ` : 'the ';
 const kind = f.genres.length ? `${f.genres.slice(0, 2).join(' ').toLowerCase()} film` : 'film';
-const streaming = f.watch.length && !f.watchPlaceholder ? ` Streaming on ${f.watch.slice(0, 2).join(' and ')}.` : '';
+const ott = ottStatus(f, today);
+const ottLine = ottSentence(f, today);
+const ottShort = ott.kind === 'streaming' ? ` Streaming on ${ott.platform}.` : ott.kind === 'announced' ? ` Coming to ${ott.platform}.` : ott.kind === 'dated' ? ` OTT release ${formatDate(ott.date, longDate)}${ott.platform ? ` on ${ott.platform}` : ''}.` : '';
+const releasedOn = f.releaseDate ? formatDate(f.releaseDate, longDate) : null;
+// The audience's hit-or-flop verdict (word of mouth, not box office), shown only once VERDICT_AFTER_DAYS
+// have passed since release so an early call doesn't sway the film's run. Before that the section and the
+// answer say when it will be in (verdictDate).
+const verdictDate = !upcoming ? verdictFrom(f.releaseDate) : null;
+const verdictReady = !!verdictDate && verdictDate <= today;
+const verdictOf = score !== null && verdictReady ? audienceVerdict(score) : null;
 const fullTitle = score !== null
   ? upcoming
-    ? `${f.title} Pre-release Buzz & Early Audience Reactions | Whistle`
-    : `${f.title} Review: ${score}% Audience Rating${f.title.length <= 18 ? " & Public Talk" : ""} | Whistle`
-  : `${f.title} (${f.language}, ${f.year}) Trailer, Release Date & Buzz | Whistle`;
-const h1Sub = score !== null ? (upcoming ? 'Pre-release buzz' : 'Review & audience rating') : 'Trailer & audience buzz';
+    ? `${f.title} Release Date & Pre-release Buzz: ${score}% Whistle | Whistle`
+    : `${f.title} Review & Rating: ${score}%${f.title.length <= 18 ? ' Audience Verdict' : ''} | Whistle`
+  : upcoming
+    ? `${f.title} (${f.language}, ${f.year}) Release Date, Trailer & Buzz | Whistle`
+    : `${f.title} (${f.language}) Review, Public Talk & OTT Release Date | Whistle`;
+const h1Sub = score !== null ? (upcoming ? 'Release date & pre-release buzz' : 'Review & rating') : upcoming ? 'Release date & trailer' : 'Review & public talk';
 const description = r && score !== null
   ? upcoming
-    ? `${f.title} (${f.language}, ${f.year}) pre-release buzz: ${score}% Whistle from public posts so far about ${lead}${kind}. See what fans are saying before release.${streaming}`
-    : `${f.title} (${f.language}, ${f.year}) audience review: ${score}% Whistle from public posts about ${lead}${kind}. What fans loved, what they didn't, and whether it's worth watching.${streaming}`
-  : `${f.title} (${f.language}, ${f.year}): trailer, release date, cast and audience buzz. Audience rating coming soon.${streaming}`;
+    ? `${f.title} (${f.language}) release date ${releasedOn ?? 'TBA'} and pre-release buzz: ${score}% Whistle from public posts so far about ${lead}${kind}. What fans are saying before release.${ottShort}`
+    : `${f.title} (${f.language}, ${f.year}) review & rating: ${score}% audience Whistle for ${lead}${kind}. ${verdictOf ? 'Hit or flop? The crowd\'s verdict, what fans loved and the OTT release date.' : 'What fans loved, what they didn\'t, and the OTT release date.'}${ottShort}`
+  : upcoming
+    ? `${f.title} (${f.language}, ${f.year}) release date ${releasedOn ?? 'TBA'}, trailer, cast and audience buzz for ${lead}${kind}. Audience rating after release.${ottShort}`
+    : `${f.title} (${f.language}, ${f.year}) review and public talk for ${lead}${kind}: release date, cast, OTT release date and audience buzz. Audience rating coming soon.${ottShort}`;
+
+// Quick answers: one question per thing people search, answered in a sentence. Shown on the page and
+// marked up as FAQPage (the text is what counts for search; FAQ rich results are rare now).
+const scoreAnswer = score === null
+  ? upcoming
+    ? `${f.title} hasn't released yet, so there's no audience rating. The Whistle Score fills in from public posts once it's out.`
+    : `There isn't an audience rating for ${f.title} yet: a Whistle needs at least ${minPosts} genuine viewer posts, and it doesn't have that many so far.`
+  : upcoming
+    ? `Before release, ${f.title} has a ${score}% pre-release Whistle: ${score}% of the public talk so far is looking forward to it.`
+    : `${f.title}'s audience rating is a ${score}% Whistle${phases?.head.kind === 'current' ? ', from public posts since its release' : ''}. That puts it in the "${tier!.name}" band: ${tier!.text}${fewPosts ? ` It rests on fewer than ${minPosts} genuine posts, so it can still change a lot.` : ''}`;
+const faq: [string, string][] = [
+  ...(verdictOf ? [[`Is ${f.title} a hit or flop?`, `With audiences, ${f.title} is ${verdictOf.short === 'Hit' || verdictOf.short === 'Flop' ? `a ${verdictOf.short.toLowerCase()}` : verdictOf.short === 'Average' ? 'average: the crowd is split' : 'above average'}, going by its ${score}% Whistle from public posts. This is the word-of-mouth verdict, not box office collections.`] as [string, string]]
+    : verdictDate && !verdictReady ? [[`Is ${f.title} a hit or flop?`, `It's too early to call. Whistle gives its hit-or-flop verdict ${VERDICT_AFTER_DAYS} days after release, once the crowd has had time to see the film: for ${f.title}, on ${longDay(verdictDate)}.`] as [string, string]]
+    : []),
+  [`What is ${f.title}'s review and rating?`, scoreAnswer],
+  [`When is ${f.title}'s OTT release date?`, ottLine],
+  [`When ${upcoming ? 'does' : 'did'} ${f.title} release?`, releaseSentence(f, today)],
+  ...(creditsSentence(f) ? [[`Who directed ${f.title}, and who is in the cast?`, creditsSentence(f)] as [string, string]] : []),
+  ...(score !== null && !upcoming ? [[`Is ${f.title} worth watching?`, `${recommendationFor(score)} ${inTen(score)} people posting about it loved it${topTopic ? `, and most of the talk was about ${topTopic.toLowerCase()}` : ''}.`] as [string, string]] : []),
+];
+
+function recommendationFor(s: number) { return s >= 75 ? 'Worth your night.' : s >= 60 ? 'A safe pick.' : s >= 40 ? 'Watch the trailer first.' : 'The crowd says skip.'; }
 
 // "2h 36m" -> "PT2H36M"
 const isoRuntime = f.runtime ? (() => { const m = f.runtime!.match(/(?:(\d+)\s*h)?\s*(?:(\d+)\s*m)?/i); return m && (m[1] || m[2]) ? `PT${m[1] ? `${m[1]}H` : ''}${m[2] ? `${m[2]}M` : ''}` : undefined; })() : undefined;
@@ -120,12 +159,17 @@ const webPageLd = {
   about: { '@id': `${pageUrl}#movie` },
   ...(f.syncedOn && { dateModified: f.syncedOn }),
 };
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+};
 const breadcrumbLd = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Home', item: new URL('/', site).href },
-    { '@type': 'ListItem', position: 2, name: 'Films', item: new URL('/films/', site).href },
+    { '@type': 'ListItem', position: 2, name: 'Films', item: new URL('/films', site).href },
     { '@type': 'ListItem', position: 3, name: `${f.language} films`, item: new URL(`/films?lang=${encodeURIComponent(f.language)}`, site).href },
     { '@type': 'ListItem', position: 4, name: f.title, item: pageUrl },
   ],
@@ -141,11 +185,11 @@ const similar = films
   .slice(0, 4)
   .map(({ x }) => x);
 
-const recommendation = score === null ? '' : upcoming ? (score >= 60 ? 'One to watch for.' : 'The buzz is mixed so far.') : score >= 75 ? 'Worth your night.' : score >= 60 ? 'A safe pick.' : score >= 40 ? 'Watch the trailer first.' : 'The crowd says skip.';
+const recommendation = score === null ? '' : upcoming ? (score >= 60 ? 'One to watch for.' : 'The buzz is mixed so far.') : recommendationFor(score);
 
 const verdict = r && score !== null ? filmSummary(film.id, r, score, upcoming) : '';
 ---
-<Layout fullTitle={fullTitle} description={description} image={shareImage ?? undefined} ogType="video.movie" noindex={f.sample} jsonLd={[webPageLd, movieLd, breadcrumbLd]}>
+<Layout fullTitle={fullTitle} description={description} image={shareImage ?? undefined} ogType="video.movie" noindex={f.sample} jsonLd={[webPageLd, movieLd, breadcrumbLd, faqLd]}>
   <main>
     <section class:list={['film-top', { 'has-backdrop': !!f.backdrop }]}>
       {f.backdrop && <div class="backdrop" style={`background-image:url('${f.backdrop}')`} aria-hidden="true"></div>}
@@ -162,6 +206,7 @@ const verdict = r && score !== null ? filmSummary(film.id, r, score, upcoming) :
               {f.sample && <span class="sample-chip">Sample data</span>}
               <span>{f.language}</span>
               {f.releaseDate && <span class="num">{upcoming ? 'Releases' : 'Released'} {formatDate(f.releaseDate, longDate)}</span>}
+              {f.postponed && <span class="num">Release postponed from {formatDate(f.postponed.was, longDate)}, new date to be announced</span>}
               {f.runtime && <span class="num">{f.runtime}</span>}
               {f.genres.length > 0 && <span>{f.genres.join(', ')}</span>}
             </div>
@@ -175,8 +220,8 @@ const verdict = r && score !== null ? filmSummary(film.id, r, score, upcoming) :
             {f.watch.length > 0 && (
               <div class="where">
                 <WatchChips watch={f.watch} tmdbId={f.tmdbId} title={f.title} size="md" label />
-                {f.watchPlaceholder
-                  ? <span class="where-note">Placeholder: streaming platforms aren't confirmed for this film yet.</span>
+                {f.ott?.manual && f.ott.source
+                  ? <span class="where-note">Streaming in India, per <a href={f.ott.source} target="_blank" rel="noopener">the announcement</a>. Checked {formatDate(f.ott.checkedOn ?? f.watchCheckedOn ?? today, longDate)}.</span>
                   : f.watchCheckedOn && <span class="where-note">Streaming in India, from JustWatch via TMDB. Checked {formatDate(f.watchCheckedOn, longDate)}.</span>}
               </div>
             )}
@@ -189,7 +234,7 @@ const verdict = r && score !== null ? filmSummary(film.id, r, score, upcoming) :
               <div class="score-meta">
                 <TierChip score={score} />
                 {fewPosts && <span class="few-tag" title={`Fewer than ${minPosts} genuine viewer posts so far, so this score can still swing a lot.`}>{FEW_POSTS_TAG}</span>}
-                <span class="basis">{phases!.head.kind === 'current' ? 'How much of the talk since release cheered it' : phases!.head.kind === 'pre' ? 'How much of the talk before release cheered it' : 'How much of the public talk cheered it'}</span>
+                <span class="basis">{phases!.head.from === 'post' ? 'How much of the talk since release cheered it' : phases!.head.from === 'pre' ? 'How much of the talk before release cheered it' : 'How much of the public talk cheered it'}</span>
               </div>
               {r!.phases && (
                 <dl class="phase-row">
@@ -242,7 +287,7 @@ const verdict = r && score !== null ? filmSummary(film.id, r, score, upcoming) :
           <>
             <div class="section-head verdict-head">
               <span class="eyebrow">{upcoming ? 'Pre-release buzz' : "The crowd's verdict"}</span>
-              <h2>{upcoming ? `What people are saying about ${f.title} so far` : `${f.title} public talk: what people really thought`}</h2>
+              <h2>{upcoming ? `What people are saying about ${f.title} so far` : `${f.title} review & rating: what the audience really thought`}</h2>
             </div>
 
             <div class="headline">
@@ -300,6 +345,35 @@ const verdict = r && score !== null ? filmSummary(film.id, r, score, upcoming) :
               )}
             </div>
 
+            {verdictDate && !verdictReady && (
+              <div class="panel hitflop" id="hit-or-flop">
+                <div class="hf-head">
+                  <span class="eyebrow">Hit or flop?</span>
+                  <h2>Is {f.title} a hit or flop?</h2>
+                </div>
+                <p class="hf-wait">Too early to call. We give the crowd's hit-or-flop verdict {VERDICT_AFTER_DAYS} days after release, once enough people have seen it: for {f.title}, that's <b>{longDay(verdictDate)}</b>.</p>
+              </div>
+            )}
+            {verdictOf && (
+              <div class:list={['panel', 'hitflop', `tone-${verdictOf.tone}`]} id="hit-or-flop">
+                <div class="hf-head">
+                  <span class="eyebrow">Hit or flop?</span>
+                  <h2>Is {f.title} a hit or flop?</h2>
+                </div>
+                <div class="hf-body">
+                  <div class="hf-verdict">
+                    <span class="hf-label mono">Audience verdict</span>
+                    <b class="hf-word">{verdictOf.short}</b>
+                  </div>
+                  <p>
+                    With a <b>{scoreLabel(score!)}</b>{phases!.head.kind === 'current' ? ' from the talk since its release' : ''}, {f.title} is <b>{verdictOf.label}</b>. {tier!.text}
+                    {fewPosts && <> That rests on fewer than {minPosts} genuine posts, so the verdict can still change.</>}
+                  </p>
+                  <p class="hf-note">This is the verdict of the crowd's word of mouth on social media, not box office collections.</p>
+                </div>
+              </div>
+            )}
+
             <div class="pro-block">
               <div class="pro-head">
                 <div>
@@ -346,6 +420,33 @@ const verdict = r && score !== null ? filmSummary(film.id, r, score, upcoming) :
           </div>
         )}
 
+        <div class="panel ott" id="ott">
+          <div class="panel-head"><div>
+            <span class="eyebrow">Where to watch</span>
+            <h2>{f.title} OTT release date</h2>
+          </div></div>
+          <dl class="ott-facts">
+            <div><dt>Theatrical release</dt><dd>{releasedOn ?? 'Not announced'}</dd></div>
+            <div><dt>OTT platform</dt><dd>{ott.kind === 'unannounced' ? 'Not announced' : ott.platform ?? 'Not confirmed'}</dd></div>
+            <div><dt>OTT release date</dt><dd>{ott.kind === 'dated' ? longDay(ott.date) : ott.kind === 'streaming' ? (ott.since ? longDay(ott.since) : 'Streaming now') : ott.kind === 'announced' ? 'To be announced' : 'Not announced'}</dd></div>
+          </dl>
+          <p>{ottLine}</p>
+          <p class="where-note">
+            {ott.kind === 'unannounced' && ott.checkedOn && <>Last checked {formatDate(ott.checkedOn, longDate)}. </>}
+            <a href="/ott-releases">New OTT releases</a> · <a href="/release-dates">Upcoming release dates</a>
+          </p>
+        </div>
+
+        <div class="panel faq" id="faq">
+          <div class="panel-head"><div>
+            <span class="eyebrow">Quick answers</span>
+            <h2>{f.title}: review, rating, release and OTT</h2>
+          </div></div>
+          <dl class="faq-list">
+            {faq.map(([q, a]) => <div><dt><h3>{q}</h3></dt><dd>{a}</dd></div>)}
+          </dl>
+        </div>
+
         {similar.length > 0 && (
           <div class="similar">
             <div class="section-head" style="margin-bottom:20px">
@@ -388,11 +489,39 @@ const verdict = r && score !== null ? filmSummary(film.id, r, score, upcoming) :
   .rec { color: var(--gold-text) !important; }
   .where { margin-top: 20px; display: flex; flex-direction: column; gap: 8px; }
   .where-note { font-size: 12px; color: var(--faint); }
+  .where-note a { color: inherit; text-decoration: underline; }
   .similar { margin-top: 40px; }
   .aka { margin-top: 8px; font-size: 15px; color: var(--muted); }
   /* "Review & audience rating" under the title: part of the h1 for search, styled like the eyebrow */
   .h1-sub { display: block; margin-top: 10px; font-family: var(--font-mono); font-weight: 500; font-size: 13px; line-height: 1.3; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
   .empty { font-size: 14px; color: var(--faint); }
+
+  /* hit or flop, OTT release date, quick answers */
+  .hitflop, .ott, .faq { scroll-margin-top: 90px; }
+  .hitflop h2, .ott h2, .faq h2 { font-family: var(--font-display); font-weight: 800; font-size: clamp(26px, 3.4vw, 36px); text-transform: uppercase; line-height: 1; margin-top: 8px; }
+  .hf-body { display: grid; grid-template-columns: auto 1fr; gap: 14px 28px; align-items: center; margin-top: 18px; }
+  .hf-body p { margin: 0; color: var(--muted); }
+  .hf-body p b { color: var(--fg); font-weight: 600; }
+  .hf-verdict { grid-row: span 2; display: flex; flex-direction: column; gap: 4px; padding: 16px 22px; border-radius: var(--radius); border: 1px solid var(--line); background: var(--surface-2); }
+  .hf-label { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--faint); }
+  .hf-word { font-family: var(--font-display); font-weight: 900; font-size: 44px; line-height: 1; text-transform: uppercase; }
+  .tone-pos .hf-word { color: var(--pos); }
+  .tone-mid .hf-word { color: var(--gold-text); }
+  .tone-neg .hf-word { color: var(--neg); }
+  .hf-wait { margin: 14px 0 0; color: var(--muted); }
+  .hf-wait b { color: var(--fg); font-weight: 600; }
+  .hf-note { font-size: 13px; color: var(--faint) !important; }
+  @media (max-width: 640px) { .hf-body { grid-template-columns: 1fr; } .hf-verdict { grid-row: auto; } }
+  .ott-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin: 18px 0 14px; }
+  .ott-facts div { padding: 14px 16px; border-radius: var(--radius); border: 1px solid var(--line); background: var(--surface-2); }
+  .ott-facts dt { font-family: var(--font-mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--faint); }
+  .ott-facts dd { margin: 4px 0 0; font-weight: 600; font-size: 17px; }
+  .ott p { color: var(--muted); margin: 0 0 6px; }
+  .ott .where-note a, .faq a { color: var(--gold-text); }
+  .faq-list { margin: 16px 0 0; display: flex; flex-direction: column; }
+  .faq-list div { padding: 14px 0; border-top: 1px dashed var(--line); }
+  .faq-list dt h3 { font-size: 17px; font-weight: 600; margin: 0; }
+  .faq-list dd { margin: 6px 0 0; color: var(--muted); }
 
   /* plain-language report */
   .verdict-head { margin: 16px 0 -4px; }

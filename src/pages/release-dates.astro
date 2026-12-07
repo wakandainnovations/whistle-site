@@ -1,0 +1,86 @@
+---
+// /release-dates: upcoming Tamil, Telugu, Malayalam and Kannada releases by month, and what released in the
+// last two weeks with its Whistle. For "new movie release date", "<language> movies releasing this week".
+// "Today" is the IST date at build (the site rebuilds every 10 minutes). Upcoming films are listed even
+// before they have enough talk for a page of their own (getFilms); those rows just aren't links.
+import Layout from '../layouts/Layout.astro';
+import ReleaseRow from '../components/ReleaseRow.astro';
+import { getCollection } from 'astro:content';
+import { isShown, isListed, isPublic } from '../lib/films';
+import { todayIST, daysFrom } from '../lib/seo';
+import { formatDate } from '../lib/score';
+
+const today = todayIST();
+const films = await getCollection('films', (f) => !f.data.sample && !!f.data.releaseDate && isListed(f) && isPublic(f));
+const rel = (f: (typeof films)[number]) => f.data.releaseDate!;
+const upcoming = films.filter((f) => rel(f) >= today).sort((a, b) => rel(a).localeCompare(rel(b)));
+const recent = films.filter((f) => isShown(f) && rel(f) < today && daysFrom(rel(f), today) <= 14).sort((a, b) => rel(b).localeCompare(rel(a)));
+// upcoming, by month: "December 2026"
+const months = new Map<string, typeof upcoming>();
+for (const f of upcoming) {
+  const k = rel(f).slice(0, 7);
+  months.set(k, [...(months.get(k) ?? []), f]);
+}
+const monthName = (k: string) => formatDate(`${k}-01`, { month: 'long', year: 'numeric' });
+const thisWeek = upcoming.filter((f) => daysFrom(today, rel(f)) <= 6);
+const note = (f: (typeof films)[number]) => {
+  const d = daysFrom(today, rel(f));
+  return d === 0 ? 'Today' : d === 1 ? 'Tomorrow' : undefined;
+};
+const year = today.slice(0, 4);
+const first = upcoming[0];
+
+const site = Astro.site!;
+const itemList = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: 'Upcoming South Indian movie release dates',
+  itemListElement: upcoming.map((f, i) => ({ '@type': 'ListItem', position: i + 1, ...(isShown(f) && { url: new URL(`/films/${f.id}`, site).href }), name: `${f.data.title} (${f.data.language}), ${f.data.releaseDate}` })),
+};
+---
+<Layout
+  fullTitle={`New Movie Release Dates ${year}: Tamil, Telugu, Malayalam & Kannada | Whistle`}
+  description={`Upcoming Tamil, Telugu, Malayalam and Kannada movie release dates, month by month${first ? `, starting with ${first.data.title} on ${formatDate(rel(first), { month: 'short', day: 'numeric' })}` : ''}. New releases this week and their audience ratings.`}
+  jsonLd={[itemList]}
+>
+  <main>
+    <section class="wrap page-head">
+      <span class="eyebrow">Release dates</span>
+      <h1>New movie <em>release dates</em></h1>
+      <p>
+        {[
+          `${upcoming.length} upcoming films we're tracking, by release date.`,
+          thisWeek.length > 0 ? `${thisWeek.length === 1 ? '1 releases' : `${thisWeek.length} release`} this week.` : '',
+          "Each one gets a Whistle from the crowd's posts once it's out.",
+        ].filter(Boolean).join(' ')}
+      </p>
+    </section>
+
+    <section class="wrap rel-page">
+      {[...months].map(([k, list]) => (
+        <div class="rel-group">
+          <h2>Movies releasing in {monthName(k)}</h2>
+          <ul class="list-plain">{list.map((f) => <ReleaseRow film={f} date={rel(f)} dateNote={note(f)} linked={isShown(f)} />)}</ul>
+        </div>
+      ))}
+      {upcoming.length === 0 && <p class="empty">No upcoming releases on our list right now.</p>}
+
+      {recent.length > 0 && (
+        <div class="rel-group">
+          <h2>Released in the last two weeks</h2>
+          <p class="rel-sub">New in theatres, with the crowd's Whistle so far. Open a film for its review, rating and OTT release date.</p>
+          <ul class="list-plain">{recent.map((f) => <ReleaseRow film={f} date={rel(f)} />)}</ul>
+        </div>
+      )}
+      <p class="rel-links"><a href="/ott-releases">New OTT releases</a> · <a href="/race">The Whistle Race</a> · <a href="/films">Every film</a></p>
+    </section>
+  </main>
+</Layout>
+
+<style>
+  .rel-page { padding-block: 24px 72px; display: flex; flex-direction: column; gap: 40px; max-width: 860px; }
+  .rel-group h2 { font-family: var(--font-display); font-weight: 800; font-size: clamp(26px, 3.4vw, 36px); text-transform: uppercase; line-height: 1; margin-bottom: 14px; }
+  .rel-sub { color: var(--muted); margin: -6px 0 12px; }
+  .rel-links a { color: var(--gold-text); }
+  .empty { color: var(--faint); }
+</style>

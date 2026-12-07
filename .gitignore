@@ -25,3 +25,7 @@ pnpm-debug.log*
 
 # editor swap files (.env.swp holds secrets)
 *.swp
+
+# TMDB answers cached by the sync
+scripts/.tmdb-cache.json
+scripts/.indexnow-state.json

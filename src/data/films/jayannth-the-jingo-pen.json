@@ -20,43 +20,45 @@
     "Family"
   ],
   "runtime": "2h 11m",
-  "tmdbId": null,
+  "tmdbId": 1826465,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 481,
+    "collected": 486,
     "trackFrom": "2026-11-12",
     "trackUntil": "2026-11-16",
     "popularity": 0.6451
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-09-25",
       "end": "2026-11-21"
     },
     "sentiment": {
-      "positive": 2,
+      "positive": 5,
       "neutral": 1,
-      "negative": 12
+      "negative": 14
     },
     "phases": {
       "pre": {
         "positive": 0,
         "neutral": 0,
-        "negative": 7
+        "negative": 8
       },
       "post": {
-        "positive": 2,
+        "positive": 5,
         "neutral": 1,
-        "negative": 5
+        "negative": 6
       }
     },
     "screened": {
       "all": 86,
-      "promotional": 71,
+      "promotional": 66,
       "copies": 0,
       "irrelevant": 0
     },

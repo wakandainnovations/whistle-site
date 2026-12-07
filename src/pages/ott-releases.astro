@@ -1,0 +1,72 @@
+---
+// /ott-releases: films with an announced OTT date ahead, and films that started streaming recently, with
+// their Whistle. For "new OTT releases", "<language> OTT release this week". Built from film.ott (TMDB or
+// set by hand) and real streaming data only, never the placeholder platforms (lib/seo.ts ottLists).
+// With nothing to list, the page is kept out of search (noindex) and out of the sitemap.
+import Layout from '../layouts/Layout.astro';
+import ReleaseRow from '../components/ReleaseRow.astro';
+import { getFilms } from '../lib/films';
+import { todayIST, ottLists, daysFrom } from '../lib/seo';
+
+const today = todayIST();
+const { coming, fresh, announced } = ottLists((await getFilms()).filter((f) => !f.data.sample), today);
+const empty = coming.length + fresh.length + announced.length === 0;
+const year = today.slice(0, 4);
+const note = (date: string) => {
+  const d = daysFrom(today, date);
+  return d === 0 ? 'Today' : d === 1 ? 'Tomorrow' : undefined;
+};
+const named = [...coming, ...fresh, ...announced].slice(0, 3).map((x) => x.film.data.title);
+
+const site = Astro.site!;
+const itemList = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: 'New and upcoming OTT releases',
+  itemListElement: [...coming, ...fresh, ...announced].map((x, i) => ({ '@type': 'ListItem', position: i + 1, url: new URL(`/films/${x.film.id}`, site).href, name: `${x.film.data.title} on ${x.platform ?? 'OTT'}` })),
+};
+---
+<Layout
+  fullTitle={`New OTT Releases This Week ${year}: Tamil, Telugu, Malayalam & Kannada Movies | Whistle`}
+  description={`New and upcoming OTT releases: Tamil, Telugu, Malayalam and Kannada movies on Netflix, Prime Video, JioHotstar, ZEE5, Sun NXT and aha, with OTT release dates and audience ratings${named.length ? `. ${named.join(', ')} and more` : ''}.`}
+  noindex={empty}
+  jsonLd={empty ? [] : [itemList]}
+>
+  <main>
+    <section class="wrap page-head">
+      <span class="eyebrow">OTT releases</span>
+      <h1>New on <em>OTT</em></h1>
+      <p>New Tamil, Telugu, Malayalam and Kannada films coming to streaming in India, with their OTT release dates and the crowd's Whistle from their run in theatres.</p>
+    </section>
+
+    <section class="wrap rel-page">
+      {coming.length > 0 && (
+        <div class="rel-group">
+          <h2>Coming to OTT</h2>
+          <ul class="list-plain">{coming.map((x) => <ReleaseRow film={x.film} date={x.date} dateNote={note(x.date)} extra={x.platform ?? 'Platform not confirmed'} />)}</ul>
+        </div>
+      )}
+      {announced.length > 0 && (
+        <div class="rel-group">
+          <h2>OTT platform confirmed, date to be announced</h2>
+          <ul class="list-plain">{announced.map((x) => <ReleaseRow film={x.film} date={null} noDate="TBA" extra={x.platform} />)}</ul>
+        </div>
+      )}
+      {fresh.length > 0 && (
+        <div class="rel-group">
+          <h2>Now streaming</h2>
+          <ul class="list-plain">{fresh.map((x) => <ReleaseRow film={x.film} date={x.date} extra={x.platform} />)}</ul>
+        </div>
+      )}
+      {empty && <p class="empty">No OTT release dates have been announced for the films we track yet. Check back soon, or see <a href="/release-dates">what's releasing in theatres</a>.</p>}
+      <p class="rel-links"><a href="/release-dates">Upcoming release dates</a> · <a href="/films">Every film</a></p>
+    </section>
+  </main>
+</Layout>
+
+<style>
+  .rel-page { padding-block: 24px 72px; display: flex; flex-direction: column; gap: 40px; max-width: 860px; }
+  .rel-group h2 { font-family: var(--font-display); font-weight: 800; font-size: clamp(26px, 3.4vw, 36px); text-transform: uppercase; line-height: 1; margin-bottom: 14px; }
+  .rel-links a, .empty a { color: var(--gold-text); }
+  .empty { color: var(--faint); }
+</style>

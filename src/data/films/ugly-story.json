@@ -26,14 +26,22 @@
   "runtime": "2h 3m",
   "tmdbId": null,
   "watch": [
-    "ZEE5",
-    "JioHotstar"
+    "aha"
   ],
-  "watchCheckedOn": null,
-  "watchPlaceholder": true,
-  "syncedOn": "2026-12-06",
+  "watchCheckedOn": "2026-12-06",
+  "watchPlaceholder": false,
+  "ott": {
+    "platform": "aha",
+    "date": "2026-06-05",
+    "checkedOn": "2026-12-06",
+    "manual": true,
+    "source": "https://cinejosh.com/news/1/127552/ugly-story-ott-streaming-details.html",
+    "streaming": true
+  },
+  "syncedOn": "2026-12-07",
   "buzz": null,
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-05-21",

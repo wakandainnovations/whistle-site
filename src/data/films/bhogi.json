@@ -20,54 +20,56 @@
     "Drama"
   ],
   "runtime": null,
-  "tmdbId": null,
+  "tmdbId": 1450342,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 4820,
+    "collected": 4858,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 2.2824
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-01-12",
       "end": "2026-11-29"
     },
     "sentiment": {
-      "positive": 612,
-      "neutral": 78,
-      "negative": 689
+      "positive": 646,
+      "neutral": 89,
+      "negative": 704
     },
     "phases": {
       "pre": {
-        "positive": 261,
-        "neutral": 41,
-        "negative": 265
+        "positive": 293,
+        "neutral": 48,
+        "negative": 283
       },
       "post": {
-        "positive": 351,
-        "neutral": 37,
-        "negative": 424
+        "positive": 353,
+        "neutral": 41,
+        "negative": 421
       }
     },
     "screened": {
       "all": 2948,
-      "promotional": 1544,
+      "promotional": 1484,
       "copies": 25,
       "irrelevant": 0
     },
-    "netSentiment": 1.84,
+    "netSentiment": 1.85,
     "awareness": {
       "level": "High",
       "views": 299077181
     },
     "reach": 2619,
     "mentions": {
-      "total": 3080,
+      "total": 3114,
       "daily": [
         2,
         2,
@@ -369,8 +371,8 @@
         0,
         13,
         32,
-        29,
-        20,
+        45,
+        38,
         18,
         13,
         9,
@@ -433,7 +435,7 @@
         ],
         [
           "Media press",
-          18
+          17
         ],
         [
           "Fan page",
@@ -476,11 +478,11 @@
           55
         ],
         [
-          "Acting / cast performance",
+          "Music / songs",
           14
         ],
         [
-          "Music / songs",
+          "Acting / cast performance",
           14
         ],
         [
@@ -499,20 +501,20 @@
     },
     "aspects": [
       {
-        "label": "Acting / cast performance",
-        "posts": 439,
-        "score": 86,
-        "mood": "positive"
-      },
-      {
         "label": "Music / songs",
-        "posts": 421,
+        "posts": 444,
         "score": 81,
         "mood": "positive"
       },
       {
+        "label": "Acting / cast performance",
+        "posts": 440,
+        "score": 86,
+        "mood": "positive"
+      },
+      {
         "label": "Direction",
-        "posts": 235,
+        "posts": 236,
         "score": 78,
         "mood": "positive"
       },

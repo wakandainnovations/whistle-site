@@ -20,54 +20,56 @@
     "Crime"
   ],
   "runtime": "2h 16m",
-  "tmdbId": null,
+  "tmdbId": 1540824,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 2319,
+    "collected": 2337,
     "trackFrom": "2026-11-18",
     "trackUntil": "2026-11-22",
     "popularity": 2.5417
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-10-16",
       "end": "2026-11-22"
     },
     "sentiment": {
-      "positive": 153,
-      "neutral": 26,
-      "negative": 64
+      "positive": 152,
+      "neutral": 27,
+      "negative": 62
     },
     "phases": {
       "pre": {
-        "positive": 81,
+        "positive": 80,
         "neutral": 8,
         "negative": 25
       },
       "post": {
         "positive": 72,
-        "neutral": 18,
-        "negative": 39
+        "neutral": 19,
+        "negative": 37
       }
     },
     "screened": {
       "all": 714,
-      "promotional": 470,
+      "promotional": 472,
       "copies": 1,
       "irrelevant": 0
     },
-    "netSentiment": 2.06,
+    "netSentiment": 2.09,
     "awareness": {
       "level": "Medium",
       "views": 10868292
     },
     "reach": 539,
     "mentions": {
-      "total": 730,
+      "total": 731,
       "daily": [
         5,
         8,
@@ -92,7 +94,7 @@
         1,
         0,
         2,
-        1,
+        2,
         0,
         1,
         0,
@@ -135,11 +137,11 @@
       "where": [
         [
           "Tamil Nadu",
-          62
+          63
         ],
         [
           "Unknown",
-          34
+          33
         ],
         [
           "Andhra Telangana",
@@ -179,7 +181,7 @@
       "postType": [
         [
           "Organic opinion",
-          48
+          47
         ],
         [
           "News press coverage",
@@ -187,7 +189,7 @@
         ],
         [
           "Fan amplified promo",
-          20
+          21
         ],
         [
           "Official promo",
@@ -224,7 +226,7 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 115,
+        "posts": 116,
         "score": 77,
         "mood": "positive"
       },

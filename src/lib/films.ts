@@ -5,10 +5,14 @@
 // it over the line. Scored posts also decide whether a Whistle % is promoted or banded (scoreSolid).
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { hasEnoughTalk } from './now';
+import { PUBLIC_FROM } from '../site.config';
 
 export type Film = CollectionEntry<'films'>;
 
-export const isShown = (f: Film) => hasEnoughTalk(f);
+// Released before PUBLIC_FROM = test data, never shown (the file stays for testing)
+export const isPublic = (f: Film) => !f.data.releaseDate || f.data.releaseDate >= PUBLIC_FROM;
+
+export const isShown = (f: Film) => isPublic(f) && hasEnoughTalk(f);
 
 export async function getFilms(): Promise<Film[]> {
   return getCollection('films', isShown);
@@ -17,7 +21,8 @@ export async function getFilms(): Promise<Film[]> {
 // The homepage and the Whistle Race leave out films the collector stopped tracking as off-topic
 // (trackingStopped: its keywords mostly found posts about something else, e.g. "Relax", "High").
 // /films, search and the film pages still use getFilms(), so those films stay findable.
-export const isListed = (f: Film) => !f.data.trackingStopped;
+// Films whose release was postponed with no new date (postponed) are left out the same way.
+export const isListed = (f: Film) => !f.data.trackingStopped && !f.data.postponed;
 
 export async function getListedFilms(): Promise<Film[]> {
   return (await getFilms()).filter(isListed);

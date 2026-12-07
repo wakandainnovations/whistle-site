@@ -2,17 +2,22 @@
 // pages are also noindex), and so are the badge SVGs.
 import type { APIRoute } from 'astro';
 import { getFilms } from '../lib/films';
+import { ottLists } from '../lib/seo';
 
-const PAGES = ['/', '/films/', '/race/', '/how/', '/creators/', '/contact/', '/privacy/', '/terms/'];
+// No trailing slashes: the canonical form (the server 301s /x/ to /x)
+const PAGES = ['/', '/films', '/release-dates', '/race', '/how', '/creators', '/contact', '/privacy', '/terms'];
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
 export const GET: APIRoute = async ({ site }) => {
   const films = (await getFilms()).filter((f) => !f.data.sample);
   const built = new Date().toISOString().slice(0, 10);
+  // /ott-releases is noindex while it has nothing to list (src/pages/ott-releases.astro)
+  const ott = ottLists(films);
+  const pages = ott.coming.length + ott.fresh.length + ott.announced.length ? [...PAGES, '/ott-releases'] : PAGES;
   const urls = [
-    ...PAGES.map((p) => ({ loc: new URL(p, site).href, lastmod: built })),
-    ...films.map((f) => ({ loc: new URL(`/films/${f.id}/`, site).href, lastmod: f.data.syncedOn ?? f.data.watchCheckedOn ?? built })),
+    ...pages.map((p) => ({ loc: new URL(p, site).href, lastmod: built })),
+    ...films.map((f) => ({ loc: new URL(`/films/${f.id}`, site).href, lastmod: f.data.syncedOn ?? f.data.watchCheckedOn ?? built })),
   ];
   const body = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

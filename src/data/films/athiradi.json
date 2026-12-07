@@ -25,14 +25,22 @@
   "runtime": "2h 37m",
   "tmdbId": null,
   "watch": [
-    "JioHotstar",
-    "Prime Video"
+    "SonyLIV"
   ],
-  "watchCheckedOn": null,
-  "watchPlaceholder": true,
-  "syncedOn": "2026-12-06",
+  "watchCheckedOn": "2026-12-06",
+  "watchPlaceholder": false,
+  "ott": {
+    "platform": "SonyLIV",
+    "date": "2026-06-19",
+    "checkedOn": "2026-12-06",
+    "manual": true,
+    "source": "https://www.onmanorama.com/entertainment/entertainment-news/2026/06/18/missing-your-college-days-athiradi-locks-ott-release-date.amp.html",
+    "streaming": true
+  },
+  "syncedOn": "2026-12-07",
   "buzz": null,
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-05-20",

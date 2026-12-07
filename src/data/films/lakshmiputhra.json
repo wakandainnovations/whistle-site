@@ -21,54 +21,56 @@
     "Romance"
   ],
   "runtime": null,
-  "tmdbId": null,
+  "tmdbId": 1837212,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 1821,
+    "collected": 1832,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 0.4909
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-01-04",
       "end": "2026-11-29"
     },
     "sentiment": {
-      "positive": 44,
-      "neutral": 5,
-      "negative": 68
+      "positive": 42,
+      "neutral": 4,
+      "negative": 63
     },
     "phases": {
       "pre": {
         "positive": 29,
         "neutral": 2,
-        "negative": 59
+        "negative": 54
       },
       "post": {
-        "positive": 15,
-        "neutral": 3,
+        "positive": 13,
+        "neutral": 2,
         "negative": 9
       }
     },
     "screened": {
       "all": 511,
-      "promotional": 394,
+      "promotional": 402,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 4.28,
+    "netSentiment": 4.45,
     "awareness": {
       "level": "High",
       "views": 22459461
     },
     "reach": 651,
     "mentions": {
-      "total": 592,
+      "total": 593,
       "daily": [
         2,
         0,
@@ -378,7 +380,7 @@
         3,
         1,
         1,
-        0,
+        1,
         1,
         2,
         1,
@@ -444,7 +446,7 @@
       "postType": [
         [
           "Organic opinion",
-          40
+          39
         ],
         [
           "Fan amplified promo",
@@ -456,7 +458,7 @@
         ],
         [
           "News press coverage",
-          7
+          6
         ],
         [
           "Trade box office update",
@@ -466,7 +468,7 @@
       "topics": [
         [
           "Music / songs",
-          29
+          28
         ],
         [
           "Acting / cast performance",
@@ -494,7 +496,7 @@
       {
         "label": "Music / songs",
         "posts": 171,
-        "score": 76,
+        "score": 77,
         "mood": "positive"
       },
       {

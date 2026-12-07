@@ -20,54 +20,56 @@
     "Drama"
   ],
   "runtime": null,
-  "tmdbId": null,
+  "tmdbId": 1721040,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 1508,
+    "collected": 1671,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 0.6394
+    "popularity": 0.5012
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-02-26",
-      "end": "2026-12-06"
+      "end": "2026-12-07"
     },
     "sentiment": {
-      "positive": 100,
-      "neutral": 5,
-      "negative": 29
+      "positive": 95,
+      "neutral": 25,
+      "negative": 30
     },
     "phases": {
       "pre": {
-        "positive": 66,
-        "neutral": 4,
-        "negative": 24
+        "positive": 69,
+        "neutral": 6,
+        "negative": 21
       },
       "post": {
-        "positive": 34,
-        "neutral": 1,
-        "negative": 5
+        "positive": 26,
+        "neutral": 19,
+        "negative": 9
       }
     },
     "screened": {
-      "all": 439,
-      "promotional": 302,
+      "all": 506,
+      "promotional": 353,
       "copies": 3,
       "irrelevant": 0
     },
-    "netSentiment": 9.04,
+    "netSentiment": 9.8,
     "awareness": {
       "level": "Medium",
-      "views": 2298477
+      "views": 2397382
     },
-    "reach": 774,
+    "reach": 793,
     "mentions": {
-      "total": 531,
+      "total": 616,
       "daily": [
         1,
         1,
@@ -324,8 +326,8 @@
         0,
         0,
         0,
-        0,
-        18,
+        13,
+        23,
         0,
         0,
         1,
@@ -350,9 +352,10 @@
         22,
         90,
         30,
-        51,
-        34,
-        3
+        59,
+        76,
+        19,
+        1
       ]
     },
     "regions": [
@@ -369,11 +372,15 @@
       "where": [
         [
           "Karnataka",
-          78
+          75
         ],
         [
           "Unknown",
-          22
+          24
+        ],
+        [
+          "Tamil Nadu",
+          1
         ]
       ],
       "who": [
@@ -383,11 +390,11 @@
         ],
         [
           "Media press",
-          17
+          18
         ],
         [
           "Official studio",
-          5
+          4
         ],
         [
           "Fan page",
@@ -401,15 +408,15 @@
       "postType": [
         [
           "Organic opinion",
-          42
+          48
         ],
         [
           "Fan amplified promo",
-          39
+          35
         ],
         [
           "Official promo",
-          10
+          9
         ],
         [
           "News press coverage",
@@ -423,15 +430,15 @@
         ],
         [
           "Acting / cast performance",
-          29
+          27
         ],
         [
           "Music / songs",
-          5
+          8
         ],
         [
           "Story",
-          4
+          3
         ],
         [
           "Direction",
@@ -442,19 +449,19 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 159,
+        "posts": 163,
         "score": 88,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 29,
-        "score": 80,
+        "posts": 47,
+        "score": 84,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 19,
+        "posts": 20,
         "score": 81,
         "mood": "positive"
       },
@@ -473,7 +480,7 @@
       {
         "label": "Lead pair",
         "posts": 1,
-        "score": 91,
+        "score": 88,
         "mood": "positive"
       }
     ]

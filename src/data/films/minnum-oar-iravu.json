@@ -21,54 +21,56 @@
     "Thriller"
   ],
   "runtime": null,
-  "tmdbId": null,
+  "tmdbId": 1830763,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 969,
+    "collected": 974,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 0.7129
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-05-03",
       "end": "2026-11-29"
     },
     "sentiment": {
-      "positive": 44,
-      "neutral": 3,
-      "negative": 6
+      "positive": 74,
+      "neutral": 6,
+      "negative": 4
     },
     "phases": {
       "pre": {
-        "positive": 36,
-        "neutral": 2,
-        "negative": 4
+        "positive": 66,
+        "neutral": 5,
+        "negative": 3
       },
       "post": {
         "positive": 8,
         "neutral": 1,
-        "negative": 2
+        "negative": 1
       }
     },
     "screened": {
       "all": 504,
-      "promotional": 451,
+      "promotional": 420,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 13.25,
+    "netSentiment": 17.67,
     "awareness": {
       "level": "Medium",
       "views": 1595195
     },
     "reach": 310,
     "mentions": {
-      "total": 546,
+      "total": 550,
       "daily": [
         2,
         0,
@@ -259,7 +261,7 @@
         0,
         0,
         6,
-        32,
+        36,
         0,
         0,
         0,
@@ -303,7 +305,7 @@
       "who": [
         [
           "General public",
-          46
+          47
         ],
         [
           "Media press",
@@ -315,7 +317,7 @@
         ],
         [
           "Fan page",
-          12
+          11
         ]
       ],
       "postType": [
@@ -329,7 +331,7 @@
         ],
         [
           "Organic opinion",
-          21
+          20
         ],
         [
           "News press coverage",

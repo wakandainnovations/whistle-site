@@ -20,17 +20,19 @@
     "Comedy"
   ],
   "runtime": "2h 13m",
-  "tmdbId": null,
+  "tmdbId": 1404362,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
     "collected": 0,
     "trackFrom": "2026-12-09",
     "trackUntil": "2026-12-13",
-    "popularity": 0.7145
+    "popularity": 0.8097
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": null
 }

@@ -34,11 +34,20 @@
   "watch": [
     "Prime Video"
   ],
-  "watchCheckedOn": "2026-11-16",
+  "watchCheckedOn": "2026-12-06",
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": {
+    "platform": "Prime Video",
+    "date": "2026-06-12",
+    "checkedOn": "2026-12-06",
+    "manual": true,
+    "source": "https://www.hollywoodreporter.com/movies/movie-news/tamil-karuppu-amazon-prime-video-release-date-1236616290/",
+    "streaming": true
+  },
+  "syncedOn": "2026-12-07",
   "buzz": null,
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-05-16",

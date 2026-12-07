@@ -17,17 +17,19 @@
   "cast": [],
   "genres": [],
   "runtime": null,
-  "tmdbId": null,
+  "tmdbId": 1783023,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
     "collected": 0,
     "trackFrom": "2026-12-09",
     "trackUntil": "2026-12-13",
-    "popularity": 0.5419
+    "popularity": 0.6357
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": null
 }

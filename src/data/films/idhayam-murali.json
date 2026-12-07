@@ -30,11 +30,20 @@
   "watch": [
     "Netflix"
   ],
-  "watchCheckedOn": null,
-  "watchPlaceholder": true,
-  "syncedOn": "2026-12-06",
+  "watchCheckedOn": "2026-12-06",
+  "watchPlaceholder": false,
+  "ott": {
+    "platform": "Netflix",
+    "date": "2026-08-07",
+    "checkedOn": "2026-12-06",
+    "manual": true,
+    "source": "https://www.dtnext.in/entertainment/ott/atharvaas-idhayam-murali-locks-ott-release-date-heres-when-and-where-to-watch",
+    "streaming": true
+  },
+  "syncedOn": "2026-12-07",
   "buzz": null,
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-07-01",

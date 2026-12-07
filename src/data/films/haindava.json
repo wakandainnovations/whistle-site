@@ -29,29 +29,31 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 2472,
+    "collected": 2508,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 0.6872
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2025-12-13",
       "end": "2026-11-28"
     },
     "sentiment": {
-      "positive": 71,
+      "positive": 69,
       "neutral": 23,
-      "negative": 69
+      "negative": 50
     },
     "phases": {
       "pre": {
-        "positive": 71,
+        "positive": 69,
         "neutral": 23,
-        "negative": 67
+        "negative": 48
       },
       "post": {
         "positive": 0,
@@ -60,10 +62,10 @@
       }
     },
     "screened": {
-      "all": 997,
-      "promotional": 833,
+      "all": 970,
+      "promotional": 827,
       "copies": 1,
-      "irrelevant": 0
+      "irrelevant": 27
     },
     "netSentiment": 2.78,
     "awareness": {
@@ -72,7 +74,7 @@
     },
     "reach": 884,
     "mentions": {
-      "total": 1323,
+      "total": 1349,
       "daily": [
         3,
         1,
@@ -404,8 +406,8 @@
         1,
         10,
         17,
-        34,
-        17,
+        45,
+        32,
         13,
         29,
         89,
@@ -496,11 +498,11 @@
       ],
       "postType": [
         [
-          "Fan amplified promo",
+          "Official promo",
           32
         ],
         [
-          "Official promo",
+          "Fan amplified promo",
           32
         ],
         [
@@ -542,8 +544,8 @@
     "aspects": [
       {
         "label": "Story",
-        "posts": 194,
-        "score": 79,
+        "posts": 200,
+        "score": 78,
         "mood": "positive"
       },
       {
@@ -554,7 +556,7 @@
       },
       {
         "label": "Acting / cast performance",
-        "posts": 127,
+        "posts": 130,
         "score": 74,
         "mood": "positive"
       },
@@ -566,7 +568,7 @@
       },
       {
         "label": "Direction",
-        "posts": 10,
+        "posts": 11,
         "score": 64,
         "mood": "positive"
       },

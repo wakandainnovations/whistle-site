@@ -20,11 +20,12 @@
     "Comedy"
   ],
   "runtime": null,
-  "tmdbId": null,
+  "tmdbId": 1555984,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
     "collected": 1274,
     "trackFrom": "2026-11-25",
@@ -32,35 +33,36 @@
     "popularity": 4.1121
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-03-25",
       "end": "2026-11-29"
     },
     "sentiment": {
-      "positive": 99,
-      "neutral": 10,
-      "negative": 129
+      "positive": 109,
+      "neutral": 9,
+      "negative": 117
     },
     "phases": {
       "pre": {
-        "positive": 44,
+        "positive": 57,
         "neutral": 4,
-        "negative": 28
+        "negative": 27
       },
       "post": {
-        "positive": 55,
-        "neutral": 6,
-        "negative": 101
+        "positive": 52,
+        "neutral": 5,
+        "negative": 90
       }
     },
     "screened": {
       "all": 762,
-      "promotional": 522,
+      "promotional": 525,
       "copies": 2,
       "irrelevant": 0
     },
-    "netSentiment": 2.19,
+    "netSentiment": 2.38,
     "awareness": {
       "level": "Medium",
       "views": 12358589

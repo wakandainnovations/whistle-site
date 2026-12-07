@@ -21,17 +21,19 @@
     "Fantasy"
   ],
   "runtime": null,
-  "tmdbId": null,
+  "tmdbId": 1827631,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
     "collected": 0,
-    "trackFrom": "2026-12-16",
-    "trackUntil": "2026-12-20",
-    "popularity": 0.7369
+    "trackFrom": "2026-12-30",
+    "trackUntil": "2027-01-03",
+    "popularity": 0.8669
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": null
 }

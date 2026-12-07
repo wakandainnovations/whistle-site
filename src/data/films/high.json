@@ -17,18 +17,20 @@
   "cast": [],
   "genres": [],
   "runtime": null,
-  "tmdbId": null,
+  "tmdbId": 1631306,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 2671,
+    "collected": 2673,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 0.3226
   },
   "trackingStopped": true,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-10-01",
@@ -52,10 +54,10 @@
       }
     },
     "screened": {
-      "all": 62,
-      "promotional": 22,
+      "all": 61,
+      "promotional": 21,
       "copies": 0,
-      "irrelevant": 0
+      "irrelevant": 1
     },
     "netSentiment": 1.28,
     "awareness": {

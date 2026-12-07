@@ -19,33 +19,35 @@
     "Horror"
   ],
   "runtime": "1h 51m",
-  "tmdbId": null,
+  "tmdbId": 1827989,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 180,
+    "collected": 182,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 1.0245
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-07-26",
       "end": "2026-11-27"
     },
     "sentiment": {
-      "positive": 14,
-      "neutral": 1,
-      "negative": 3
+      "positive": 10,
+      "neutral": 0,
+      "negative": 2
     },
     "phases": {
       "pre": {
-        "positive": 14,
-        "neutral": 1,
-        "negative": 3
+        "positive": 10,
+        "neutral": 0,
+        "negative": 2
       },
       "post": {
         "positive": 0,
@@ -54,10 +56,10 @@
       }
     },
     "screened": {
-      "all": 40,
-      "promotional": 22,
+      "all": 33,
+      "promotional": 21,
       "copies": 0,
-      "irrelevant": 0
+      "irrelevant": 7
     },
     "netSentiment": 4,
     "awareness": {
@@ -66,7 +68,7 @@
     },
     "reach": 101,
     "mentions": {
-      "total": 52,
+      "total": 53,
       "daily": [
         2,
         0,
@@ -174,7 +176,7 @@
         0,
         0,
         0,
-        1,
+        2,
         1,
         0,
         0,
@@ -209,21 +211,21 @@
       "where": [
         [
           "Tamil Nadu",
-          75
+          73
         ],
         [
           "Unknown",
-          23
+          24
         ],
         [
           "International",
-          3
+          2
         ]
       ],
       "who": [
         [
           "General public",
-          73
+          74
         ],
         [
           "Media press",
@@ -231,7 +233,7 @@
         ],
         [
           "Fan page",
-          10
+          9
         ],
         [
           "Verified celebrity influencer",
@@ -241,15 +243,15 @@
       "postType": [
         [
           "Organic opinion",
-          50
+          49
         ],
         [
           "Fan amplified promo",
-          35
+          36
         ],
         [
           "News press coverage",
-          12
+          11
         ],
         [
           "Official promo",
@@ -259,7 +261,7 @@
       "topics": [
         [
           "General discussion",
-          88
+          89
         ],
         [
           "Acting / cast performance",

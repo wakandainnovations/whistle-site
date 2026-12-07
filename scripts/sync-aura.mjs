@@ -46,6 +46,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
+import { tmdbDetails, tmdbEnabled, saveTmdbCache } from './tmdb.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const FILMS_DIR = path.join(ROOT, 'src/data/films');
@@ -134,24 +135,6 @@ const regionLabel = (r) => (/international|diaspora|overseas|abroad|outside/i.te
 // AuraService has no streaming data yet. Until it does, released films get a made-up but stable pick of
 // platforms that carry films in that language, and the film page labels it as placeholder.
 // TODO: replace with the AuraService streaming API once it exists.
-const PLATFORMS_BY_LANGUAGE = {
-  Tamil: ['Prime Video', 'Netflix', 'Sun NXT', 'JioHotstar', 'ZEE5'],
-  Telugu: ['aha', 'Prime Video', 'Netflix', 'JioHotstar', 'ZEE5'],
-  Kannada: ['ZEE5', 'Prime Video', 'Sun NXT', 'JioHotstar'],
-  Malayalam: ['JioHotstar', 'Prime Video', 'Netflix', 'ZEE5'],
-  Hindi: ['Netflix', 'Prime Video', 'JioHotstar', 'ZEE5', 'SonyLIV'],
-  English: ['Netflix', 'Prime Video', 'JioHotstar'],
-};
-function placeholderStreaming(slug, language, releaseDate) {
-  // films still in theatres (or not out yet) aren't streaming
-  if (!releaseDate || addDays(releaseDate, 28) > today) return [];
-  const list = PLATFORMS_BY_LANGUAGE[language] ?? PLATFORMS_BY_LANGUAGE.English;
-  let h = 0;
-  for (const c of slug) h = (h * 31 + c.charCodeAt(0)) >>> 0;
-  const first = list[h % list.length];
-  const second = list[(h >>> 8) % list.length];
-  return h % 3 === 0 && second !== first ? [first, second] : [first];
-}
 
 // ---------- AuraService client ----------
 
@@ -595,17 +578,22 @@ async function savePoster(id, slug, warnings) {
   }
 }
 
+// Films whose release was postponed with no new date (src/data/postponed.json): written with no release date
+let postponed = {};
+try { postponed = JSON.parse(await readFile(path.join(ROOT, 'src/data/postponed.json'), 'utf8')); } catch { postponed = {}; }
+const postponedOf = (slug) => (slug !== '_about' && postponed[slug]) || null;
+
 async function readExisting(slug) {
   try { return JSON.parse(await readFile(path.join(FILMS_DIR, `${slug}.json`), 'utf8')); } catch { return null; }
 }
 
 // ---------- one film ----------
 
-async function syncFilm({ movie, slug, stats, release }) {
+async function syncFilm({ movie, slug, stats, release, tmdbId: trackedTmdbId }) {
   const id = movie.id;
   const warnings = [];
   const existing = await readExisting(slug);
-  const knownRelease = movie.releaseDate ?? existing?.releaseDate ?? null;
+  const knownRelease = postponedOf(slug) ? null : movie.releaseDate ?? existing?.releaseDate ?? null;
   const releaseEnd = knownRelease ? addDays(knownRelease, AFTER_RELEASE_DAYS) : null;
   const end = releaseEnd && releaseEnd < today ? releaseEnd : today, start = addDays(end, -(LOOKBACK_DAYS - 1));
 
@@ -636,7 +624,8 @@ async function syncFilm({ movie, slug, stats, release }) {
   const awareness = archAwareness ? { totalViews: archAwareness.views, awarenessLevel: archAwareness.level, fromArchive: true } : awarenessAura;
 
   const m = { ...movie, ...(detail ?? {}) };
-  const releaseDate = m.releaseDate ?? existing?.releaseDate ?? null;
+  // a postponed film has no release date until a new one is announced (TMDB may still show the old one)
+  const releaseDate = postponedOf(slug) ? null : m.releaseDate ?? existing?.releaseDate ?? null;
   const language = m.language ?? existing?.language ?? 'Tamil';
 
   // AuraService's totals decide whether the film has a report at all; the Whistle uses the screened counts.
@@ -693,9 +682,22 @@ async function syncFilm({ movie, slug, stats, release }) {
     });
   }
 
-  // Real platforms someone checked by hand win over the placeholder
+  // TMDB (scripts/tmdb.mjs): cast, director, streaming in India and the OTT date. null without TMDB_API_KEY.
+  const tmdbId = existing?.tmdbId ?? release?.tmdbId ?? trackedTmdbId ?? null;
+  const tmdb = await tmdbDetails(tmdbId, releaseDate, warnings);
+
+  // Streaming platforms: TMDB's (JustWatch) when it lists any, else ones someone checked by hand, else none.
+  // (Made-up placeholder platforms were dropped on 2026-12-06: only real ones are shown.)
   const hasRealWatch = existing?.watch?.length > 0 && !existing.watchPlaceholder;
-  const watch = hasRealWatch ? existing.watch : placeholderStreaming(slug, language, releaseDate);
+  const fromTmdb = tmdb?.watch.length > 0;
+  const watch = fromTmdb ? tmdb.watch : hasRealWatch ? existing.watch : [];
+  // The OTT release: platform it streams on (or will) and its Indian digital release date. A film file
+  // with "ott": { ..., "manual": true } was set by hand (e.g. from the platform's announcement) and is kept.
+  const ott = existing?.ott?.manual
+    ? existing.ott
+    : tmdb
+      ? { platform: tmdb.watch[0] ?? null, date: tmdb.digitalDate, checkedOn: tmdb.checkedOn, manual: false, streaming: tmdb.watch.length > 0 }
+      : existing?.ott ?? null;
 
   // A title someone set by hand (e.g. "G.D.N" for GD Naidu) is kept and the aura name becomes an alias;
   // a file this script created follows the name in AuraService.
@@ -719,14 +721,15 @@ async function syncFilm({ movie, slug, stats, release }) {
     poster: poster ?? existing?.poster ?? null,
     backdrop: existing?.backdrop ?? null,
     trailer: existing?.trailer ?? null,
-    director: m.director || existing?.director || null,
-    cast: m.actors?.length ? m.actors.slice(0, 4) : existing?.cast ?? [],
+    director: m.director || tmdb?.director || existing?.director || null,
+    cast: m.actors?.length ? m.actors.slice(0, 4) : tmdb?.cast.length ? tmdb.cast : existing?.cast ?? [],
     genres: genres.length ? genres : existing?.genres ?? [],
     runtime: formatRuntime(m.runtime) ?? existing?.runtime ?? null,
-    tmdbId: existing?.tmdbId ?? null,
+    tmdbId,
     watch,
-    watchCheckedOn: hasRealWatch ? existing.watchCheckedOn ?? null : null,
-    watchPlaceholder: !hasRealWatch && watch.length > 0,
+    watchCheckedOn: fromTmdb ? tmdb.checkedOn : hasRealWatch ? existing.watchCheckedOn ?? null : tmdb ? tmdb.checkedOn : null,
+    watchPlaceholder: false,
+    ott,
     syncedOn: today,
     // What the collector has gathered for this film (Tracked Releases admin page): every post collected,
     // scored for sentiment yet or not, summed over x_posts, instagram_posts, reddit_posts and
@@ -743,6 +746,8 @@ async function syncFilm({ movie, slug, stats, release }) {
     // page (searchable) but is kept off the homepage and the Whistle Race. If the tracked-releases call
     // failed this run (or an older AuraService doesn't send lowRelevance), the previous value is kept.
     trackingStopped: release?.lowRelevance ?? existing?.trackingStopped ?? false,
+    // { was, since, source } when the release was postponed with no new date (src/data/postponed.json)
+    postponed: postponedOf(slug) ? { was: postponedOf(slug).was, since: postponedOf(slug).since } : null,
     report,
   };
 
@@ -830,8 +835,25 @@ async function main() {
     for (const [k, n] of Object.entries(extra)) r.collected[k] = (Number(r.collected[k]) || 0) + n;
     r.collectedTotal = (r.collectedTotal ?? 0) + Object.values(extra).reduce((a, b) => a + b, 0);
   }
+  // TMDB ids of the collector's tracked releases, by entity name (for cast, streaming and OTT dates)
+  const tmdbByName = new Map();
+  if (tmdbEnabled()) {
+    try {
+      const { stdout } = await execFileP('psql', ['-d', AURA_DB, '-v', 'ON_ERROR_STOP=1', '-AtF', '|', '-c',
+        'SELECT entity_name, tmdb_id FROM tracked_releases WHERE tmdb_id IS NOT NULL']);
+      for (const line of stdout.trim().split('\n').filter(Boolean)) {
+        const [name, id] = line.split('|');
+        tmdbByName.set(name.toLowerCase(), Number(id));
+      }
+    } catch (e) {
+      console.log(`  ! tracked_releases tmdb ids: ${e.message.split('\n')[0]} (films without a tmdbId get no TMDB details)`);
+    }
+  } else {
+    console.log('  (no TMDB_API_KEY: cast, streaming and OTT dates are left as they are)');
+  }
   for (const x of bySlug.values()) {
     x.release = releaseById.get(x.movie.id) ?? releaseByName.get(String(x.movie.name).toLowerCase()) ?? null;
+    x.tmdbId = tmdbByName.get(String(x.release?.entityName ?? x.movie.name).toLowerCase()) ?? null;
   }
   let targets = [...bySlug.values()];
   if (only) {
@@ -847,6 +869,7 @@ async function main() {
     return r;
   });
 
+  await saveTmdbCache();
   const scored = results.filter((r) => r.score !== null).length;
   console.log(`\nWrote ${results.length} films (${scored} scored, ${results.length - scored} coming soon) to src/data/films/.`);
 }

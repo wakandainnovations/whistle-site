@@ -31,50 +31,52 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 6401,
+    "collected": 7189,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
-    "popularity": 6.0407
+    "popularity": 13.2799
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2025-12-16",
-      "end": "2026-12-06"
+      "end": "2026-12-07"
     },
     "sentiment": {
-      "positive": 1051,
-      "neutral": 276,
-      "negative": 289
+      "positive": 1449,
+      "neutral": 610,
+      "negative": 516
     },
     "phases": {
       "pre": {
-        "positive": 568,
-        "neutral": 203,
+        "positive": 605,
+        "neutral": 243,
         "negative": 205
       },
       "post": {
-        "positive": 483,
-        "neutral": 73,
-        "negative": 84
+        "positive": 844,
+        "neutral": 367,
+        "negative": 311
       }
     },
     "screened": {
-      "all": 3803,
-      "promotional": 2172,
-      "copies": 15,
+      "all": 6123,
+      "promotional": 3529,
+      "copies": 19,
       "irrelevant": 0
     },
-    "netSentiment": 5.79,
+    "netSentiment": 5.34,
     "awareness": {
       "level": "High",
-      "views": 42374977
+      "views": 53486090
     },
-    "reach": 3550,
+    "reach": 3871,
     "mentions": {
-      "total": 3824,
+      "total": 6145,
       "daily": [
         2,
         0,
@@ -403,7 +405,7 @@
         0,
         0,
         0,
-        0,
+        1,
         1,
         0,
         0,
@@ -428,31 +430,32 @@
         22,
         505,
         525,
-        805,
-        1568,
-        224,
-        83
+        889,
+        2138,
+        1066,
+        763,
+        144
       ]
     },
     "regions": [
       [
         "Andhra Telangana",
-        89
+        91
       ],
       [
         "International",
-        5
+        4
       ],
       [
         "Tamil Nadu",
-        3
-      ],
-      [
-        "Hindi Belt North India",
-        1
+        2
       ],
       [
         "Karnataka",
+        1
+      ],
+      [
+        "Hindi Belt North India",
         1
       ]
     ],
@@ -460,11 +463,11 @@
       "where": [
         [
           "Andhra Telangana",
-          60
+          56
         ],
         [
           "Unknown",
-          33
+          38
         ],
         [
           "International",
@@ -472,29 +475,29 @@
         ],
         [
           "Tamil Nadu",
-          2
-        ],
-        [
-          "Hindi Belt North India",
           1
         ],
         [
           "Karnataka",
+          1
+        ],
+        [
+          "Hindi Belt North India",
           1
         ]
       ],
       "who": [
         [
           "General public",
-          65
+          70
         ],
         [
           "Media press",
-          18
+          16
         ],
         [
           "Verified celebrity influencer",
-          8
+          6
         ],
         [
           "Fan page",
@@ -502,29 +505,29 @@
         ],
         [
           "Official studio",
-          4
+          3
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          58
+          60
         ],
         [
           "Fan amplified promo",
-          14
-        ],
-        [
-          "News press coverage",
-          12
-        ],
-        [
-          "Official promo",
-          11
+          13
         ],
         [
           "Trade box office update",
-          4
+          10
+        ],
+        [
+          "Official promo",
+          8
+        ],
+        [
+          "News press coverage",
+          8
         ],
         [
           "Ticket merch marketplace",
@@ -534,7 +537,7 @@
       "topics": [
         [
           "General discussion",
-          89
+          87
         ],
         [
           "Acting / cast performance",
@@ -550,10 +553,10 @@
         ],
         [
           "VFX",
-          1
+          2
         ],
         [
-          "Music / songs",
+          "Climax",
           1
         ]
       ]
@@ -561,69 +564,69 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 142,
-        "score": 81,
+        "posts": 199,
+        "score": 80,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 79,
+        "posts": 108,
         "score": 74,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 61,
-        "score": 80,
+        "posts": 82,
+        "score": 78,
         "mood": "positive"
       },
       {
         "label": "VFX",
-        "posts": 40,
-        "score": 69,
-        "mood": "positive"
-      },
-      {
-        "label": "Music / songs",
-        "posts": 28,
-        "score": 76,
-        "mood": "positive"
-      },
-      {
-        "label": "First half",
-        "posts": 23,
-        "score": 77,
-        "mood": "positive"
-      },
-      {
-        "label": "Screenplay",
-        "posts": 13,
-        "score": 87,
-        "mood": "positive"
-      },
-      {
-        "label": "Lead pair",
-        "posts": 13,
-        "score": 80,
+        "posts": 80,
+        "score": 66,
         "mood": "positive"
       },
       {
         "label": "Climax",
-        "posts": 11,
-        "score": 89,
+        "posts": 41,
+        "score": 70,
+        "mood": "positive"
+      },
+      {
+        "label": "Music / songs",
+        "posts": 41,
+        "score": 78,
+        "mood": "positive"
+      },
+      {
+        "label": "First half",
+        "posts": 34,
+        "score": 78,
+        "mood": "positive"
+      },
+      {
+        "label": "Screenplay",
+        "posts": 25,
+        "score": 79,
+        "mood": "positive"
+      },
+      {
+        "label": "Second half",
+        "posts": 18,
+        "score": 66,
         "mood": "positive"
       },
       {
         "label": "Runtime",
-        "posts": 6,
-        "score": 67,
+        "posts": 14,
+        "score": 62,
         "mood": "neutral"
       },
       {
-        "label": "Second half",
-        "posts": 5,
-        "score": 72,
-        "mood": "positive"
+        "label": "Lead pair",
+        "posts": 13,
+        "score": 76,
+        "mood": "neutral"
       }
     ]
   }

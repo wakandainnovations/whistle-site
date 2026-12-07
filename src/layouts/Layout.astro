@@ -1,4 +1,16 @@
 ---
+// Fonts are self-hosted (Fontsource packages, bundled into the site's CSS) instead of loaded from Google
+// Fonts, so no render-blocking request goes to another domain. Only the weights the site uses.
+import '@fontsource/big-shoulders-display/600';
+import '@fontsource/big-shoulders-display/700';
+import '@fontsource/big-shoulders-display/800';
+import '@fontsource/big-shoulders-display/900';
+import '@fontsource/instrument-sans/400';
+import '@fontsource/instrument-sans/500';
+import '@fontsource/instrument-sans/600';
+import '@fontsource/instrument-sans/700';
+import '@fontsource/ibm-plex-mono/400';
+import '@fontsource/ibm-plex-mono/500';
 import '../styles/global.css';
 import { getFilms, isListed } from '../lib/films';
 import Logo from '../components/Logo.astro';
@@ -23,7 +35,8 @@ interface Props {
 }
 const { title, fullTitle, description = SITE.description, image, noindex = false, jsonLd = [], ogType = 'website' } = Astro.props;
 const pageTitle = fullTitle ?? (title ? `${title} · ${SITE.brand}` : `${SITE.brand} Score: Tamil, Telugu, Malayalam & Kannada Movie Audience Reviews`);
-const canonical = new URL(Astro.url.pathname, Astro.site);
+// No trailing slash (except the home page), matching every internal link; the server 301s /x/ to /x
+const canonical = new URL(Astro.url.pathname.length > 1 ? Astro.url.pathname.replace(/\/+$/, '') : '/', Astro.site);
 const siteLd = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -73,9 +86,6 @@ const here = Astro.url.pathname.replace(/\/$/, '');
     {image && <meta name="twitter:image" content={new URL(image, Astro.site)} />}
     <script type="application/ld+json" set:html={ld(siteLd)} />
     {jsonLd.map((o) => <script type="application/ld+json" set:html={ld(o)} />)}
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" />
   </head>
   <body>
     {SITE.previewNote && (
@@ -110,6 +120,8 @@ const here = Astro.url.pathname.replace(/\/$/, '');
                   <a href="/films?sort=score">Highest Whistle</a>
                   <a href="/films?sort=posts">Most talked about</a>
                   <a href="/films">Newest</a>
+                  <a href="/release-dates">Release dates</a>
+                  <a href="/ott-releases">New on OTT</a>
                   <a href="/#picks">Tonight's picks</a>
                   <a href="/race"><span class="mi"><i class="live-dot"></i>The Whistle Race</span></a>
                 </div>
@@ -176,6 +188,8 @@ const here = Astro.url.pathname.replace(/\/$/, '');
         <nav class="foot-links" aria-label="Footer">
           <a href="/films">Films</a>
           <a href="/race">Whistle Race</a>
+          <a href="/release-dates">Release dates</a>
+          <a href="/ott-releases">New on OTT</a>
           <a href="/how">How it's scored</a>
           <a href="/creators">For creators</a>
           <a href="/contact">Contact us</a>

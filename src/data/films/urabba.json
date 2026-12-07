@@ -25,15 +25,14 @@
   ],
   "runtime": "1h 59m",
   "tmdbId": null,
-  "watch": [
-    "Prime Video",
-    "ZEE5"
-  ],
+  "watch": [],
   "watchCheckedOn": null,
-  "watchPlaceholder": true,
-  "syncedOn": "2026-12-06",
+  "watchPlaceholder": false,
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": null,
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-06-10",

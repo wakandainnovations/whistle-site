@@ -1,15 +1,7 @@
 // The Whistle Score and its bands. Keep this the only place the formula lives.
 
-// A score is said as "62% Whistle", the way people say "8.2 on IMDb".
-// The bands are named after how loud the whistle is; `waves` is how many sound waves the band's icon shows.
-export type Tier = { name: string; min: number; max: number; waves: 0 | 1 | 2 | 3; line: string; text: string };
-
-export const TIERS: Tier[] = [
-  { name: 'Full Whistle', min: 75, max: 100, waves: 3, line: 'The hall is on its feet.', text: 'The crowd loved it. Opening-day energy that lasted.' },
-  { name: 'Whistle-worthy', min: 60, max: 74, waves: 2, line: 'Loud and happy.', text: 'Clearly positive, with a vocal minority against.' },
-  { name: 'Half Whistle', min: 40, max: 59, waves: 1, line: 'Split down the aisle.', text: 'The house is split. Expect debate.' },
-  { name: 'No Whistle', min: 0, max: 39, waves: 0, line: 'Crickets.', text: 'The conversation turned against the film.' },
-];
+export { TIERS, type Tier } from './tiers';
+import { TIERS, type Tier } from './tiers';
 
 /** 62 -> "62% Whistle" */
 export const scoreLabel = (score: number) => `${score}% Whistle`;
@@ -116,16 +108,21 @@ export function whistleMargin(s: Sentiment): number {
 // Each needs minGenuinePosts (by language) genuine posts of its own. The headline is the Current Whistle Score once the
 // film is out and has enough posts since release. A released film without that falls back to the Whistle
 // from all its posts if those reach MIN_GENUINE_POSTS. An upcoming film shows its pre-release Whistle. With
-// neither, there is no listed score ('none'): head.sentiment is then all its genuine posts (pre-release
-// ones for an upcoming film), which the film page still scores, tagged FEW_POSTS_TAG. A film without
-// phases (no release date) has its single Whistle or none.
+// neither, there is no listed score ('none'): head.sentiment is then the posts the film page still scores,
+// tagged FEW_POSTS_TAG: for a released film its posts from release day on once there are
+// MIN_POSTS_SINCE_RELEASE of them (since 2026-12-07; before, all its posts, so trailer hype and comment bots
+// outweighed the few real reactions, e.g. Pizza Boys 72 vs 62), else all its posts (a handful would only
+// show the catalog prior μ); for an upcoming film its pre-release posts. head.from says which. A film without phases (no release date) has its single Whistle or none.
+
+/** Posts since release a released film below the minimum needs before its few-posts Whistle uses only them. */
+export const MIN_POSTS_SINCE_RELEASE = 10;
 
 export type HeadKind = 'current' | 'pre' | 'overall' | 'none';
 export type Phases = {
   pre: number | null; // null below MIN_GENUINE_POSTS pre-release posts
   current: number | null; // null until there are MIN_GENUINE_POSTS posts from release day on
   // `sentiment` is what the headline is (or, for 'none', would be) worked out from; `score` is null for 'none'
-  head: { kind: HeadKind; label: string; sentiment: Sentiment; score: number | null };
+  head: { kind: HeadKind; label: string; sentiment: Sentiment; score: number | null; from: 'pre' | 'post' | 'all' };
 };
 export const HEAD_LABEL: Record<HeadKind, string> = { current: 'Current Whistle Score', pre: 'Pre-release Whistle', overall: 'Whistle Score', none: 'Whistle Score' };
 
@@ -135,17 +132,19 @@ export function whistlePhases(
   language?: string | null,
   now = Date.now(),
 ): Phases {
-  const head = (kind: HeadKind, sentiment: Sentiment) =>
-    ({ kind, label: HEAD_LABEL[kind], sentiment, score: kind === 'none' ? null : whistleScore(sentiment) });
+  const head = (kind: HeadKind, sentiment: Sentiment, from: 'pre' | 'post' | 'all', label = HEAD_LABEL[kind]) =>
+    ({ kind, label, sentiment, score: kind === 'none' ? null : whistleScore(sentiment), from });
   const overall = filmWhistle(report.sentiment, language);
   const ph = report.phases;
-  if (!ph) return { pre: null, current: null, head: head(overall !== null ? 'overall' : 'none', report.sentiment) };
+  if (!ph) return { pre: null, current: null, head: head(overall !== null ? 'overall' : 'none', report.sentiment, 'all') };
   const released = !!releaseDate && Date.parse(`${releaseDate}T00:00:00Z`) <= now;
   const pre = filmWhistle(ph.pre, language);
   const current = released ? filmWhistle(ph.post, language) : null;
-  if (current !== null) return { pre, current, head: head('current', ph.post) };
-  if (released) return { pre, current, head: head(overall !== null ? 'overall' : 'none', report.sentiment) };
-  return { pre, current, head: head(pre !== null ? 'pre' : 'none', ph.pre) };
+  if (current !== null) return { pre, current, head: head('current', ph.post, 'post') };
+  if (released && overall !== null) return { pre, current, head: head('overall', report.sentiment, 'all') };
+  if (released && totalPosts(ph.post) >= MIN_POSTS_SINCE_RELEASE) return { pre, current, head: head('none', ph.post, 'post', HEAD_LABEL.current) };
+  if (released) return { pre, current, head: head('none', report.sentiment, 'all') };
+  return { pre, current, head: head(pre !== null ? 'pre' : 'none', ph.pre, 'pre') };
 }
 
 /**

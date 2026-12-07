@@ -21,47 +21,56 @@
     "Thriller"
   ],
   "runtime": "2h 29m",
-  "tmdbId": null,
+  "tmdbId": 1655020,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": {
+    "platform": "Netflix",
+    "date": null,
+    "checkedOn": "2026-12-06",
+    "manual": true,
+    "streaming": false,
+    "source": "https://filmibeat.com/tamil/news/2026/john-doe-ott-release-where-to-watch-arjun-das-sanchana-natarajan-film-after-its-theatrical-run-538373.html"
+  },
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 2339,
+    "collected": 2350,
     "trackFrom": "2026-11-06",
     "trackUntil": "2026-11-20",
     "popularity": 2.8092
   },
   "trackingStopped": true,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-11-12",
       "end": "2026-11-20"
     },
     "sentiment": {
-      "positive": 71,
-      "neutral": 35,
-      "negative": 87
+      "positive": 72,
+      "neutral": 37,
+      "negative": 94
     },
     "phases": {
       "pre": {
-        "positive": 2,
+        "positive": 3,
         "neutral": 0,
-        "negative": 2
+        "negative": 3
       },
       "post": {
         "positive": 69,
-        "neutral": 35,
-        "negative": 85
+        "neutral": 37,
+        "negative": 91
       }
     },
     "screened": {
-      "all": 328,
-      "promotional": 134,
+      "all": 326,
+      "promotional": 122,
       "copies": 1,
-      "irrelevant": 0
+      "irrelevant": 2
     },
-    "netSentiment": 1,
+    "netSentiment": 1.01,
     "awareness": {
       "level": "Medium",
       "views": 6120645

@@ -1,0 +1,45 @@
+---
+// One film in a dated list (/release-dates, /ott-releases): date, poster, title, language, credits and
+// its Whistle. Plain text, so search engines read "<film> release date" right off the list.
+import type { CollectionEntry } from 'astro:content';
+import { headWhistle, tierFor, formatDate } from '../lib/score';
+
+// linked = false for a film without a page yet (too little talk so far: lib/films.ts getFilms)
+interface Props { film: CollectionEntry<'films'>; date: string | null; dateNote?: string; extra?: string; linked?: boolean; noDate?: string }
+const { film, date, dateNote, extra, linked = true, noDate = 'Now' } = Astro.props;
+const Tag = linked ? 'a' : 'div';
+const f = film.data;
+const score = headWhistle(f.report, f.releaseDate, f.language);
+const credits = [f.director && `Dir. ${f.director}`, f.cast.length && f.cast.slice(0, 3).join(', ')].filter(Boolean).join(' · ');
+---
+<li class="rel-row">
+  <span class="rel-date num">
+    {date ? <><b>{formatDate(date, { day: 'numeric' })}</b>{formatDate(date, { month: 'short' })}</> : <b class="tba">{noDate}</b>}
+    {dateNote && <small>{dateNote}</small>}
+  </span>
+  <Tag class="rel-film" href={linked ? `/films/${film.id}` : undefined}>
+    {f.poster ? <img src={f.poster} alt={`${f.title} movie poster`} width="46" height="69" loading="lazy" /> : <span class="rel-noposter" aria-hidden="true"></span>}
+    <span class="rel-text">
+      <span class="rel-title">{f.title}</span>
+      <span class="rel-meta">{f.language}{f.genres.length > 0 && ` · ${f.genres.slice(0, 2).join(', ')}`}{extra && ` · ${extra}`}</span>
+      {credits && <span class="rel-meta">{credits}</span>}
+    </span>
+  </Tag>
+  <span class="rel-score num">{score !== null ? <>{score}%<small>{tierFor(score).name}</small></> : <small>No Whistle yet</small>}</span>
+</li>
+
+<style>
+  .rel-row { display: grid; grid-template-columns: 64px 1fr auto; gap: 16px; align-items: center; padding: 12px 0; border-top: 1px solid var(--line); }
+  .rel-date { display: flex; flex-direction: column; align-items: center; line-height: 1; font-family: var(--font-mono); font-size: 12px; text-transform: uppercase; color: var(--muted); }
+  .rel-date b { font-family: var(--font-display); font-weight: 900; font-size: 30px; color: var(--fg); }
+  .rel-date b.tba { font-size: 18px; }
+  .rel-date small { margin-top: 4px; font-size: 10px; color: var(--gold-text); }
+  .rel-film { display: flex; gap: 14px; align-items: center; min-width: 0; color: inherit; text-decoration: none; }
+  .rel-film img, .rel-noposter { width: 46px; height: 69px; flex: none; border-radius: 6px; object-fit: cover; background: var(--surface-2); }
+  .rel-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+  .rel-title { font-weight: 700; font-size: 17px; }
+  a.rel-film:hover .rel-title { color: var(--gold-text); }
+  .rel-meta { font-size: 13px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .rel-score { display: flex; flex-direction: column; align-items: flex-end; font-family: var(--font-display); font-weight: 900; font-size: 24px; line-height: 1; }
+  .rel-score small { font-family: var(--font-mono); font-weight: 400; font-size: 10px; text-transform: uppercase; letter-spacing: .06em; color: var(--faint); margin-top: 4px; }
+</style>

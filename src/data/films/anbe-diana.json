@@ -26,14 +26,22 @@
   "runtime": "2h 20m",
   "tmdbId": null,
   "watch": [
-    "Prime Video",
-    "JioHotstar"
+    "SonyLIV"
   ],
-  "watchCheckedOn": null,
-  "watchPlaceholder": true,
-  "syncedOn": "2026-12-06",
+  "watchCheckedOn": "2026-12-06",
+  "watchPlaceholder": false,
+  "ott": {
+    "platform": "SonyLIV",
+    "date": "2026-08-28",
+    "checkedOn": "2026-12-06",
+    "manual": true,
+    "source": "https://ianslive.in/pari-elavazhagans-anbe-diana-to-release-on-ott-on-august-28--20260822173643",
+    "streaming": true
+  },
+  "syncedOn": "2026-12-07",
   "buzz": null,
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-07-14",

@@ -20,54 +20,56 @@
     "Thriller"
   ],
   "runtime": null,
-  "tmdbId": null,
+  "tmdbId": 1733594,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 2360,
+    "collected": 2405,
     "trackFrom": "2026-11-18",
     "trackUntil": "2026-11-22",
     "popularity": 0.9361
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-02-15",
       "end": "2026-11-22"
     },
     "sentiment": {
-      "positive": 135,
-      "neutral": 47,
-      "negative": 65
+      "positive": 130,
+      "neutral": 59,
+      "negative": 62
     },
     "phases": {
       "pre": {
-        "positive": 62,
-        "neutral": 26,
-        "negative": 32
+        "positive": 59,
+        "neutral": 31,
+        "negative": 34
       },
       "post": {
-        "positive": 73,
-        "neutral": 21,
-        "negative": 33
+        "positive": 71,
+        "neutral": 28,
+        "negative": 28
       }
     },
     "screened": {
-      "all": 640,
-      "promotional": 390,
+      "all": 631,
+      "promotional": 377,
       "copies": 3,
-      "irrelevant": 0
+      "irrelevant": 9
     },
-    "netSentiment": 2.21,
+    "netSentiment": 2.34,
     "awareness": {
-      "level": "High",
+      "level": "Medium",
       "views": 19782260
     },
     "reach": 1253,
     "mentions": {
-      "total": 678,
+      "total": 704,
       "daily": [
         2,
         0,
@@ -335,8 +337,8 @@
         2,
         4,
         0,
-        1,
-        24,
+        2,
+        49,
         22,
         18,
         7,
@@ -370,7 +372,7 @@
       "where": [
         [
           "Karnataka",
-          74
+          75
         ],
         [
           "Unknown",
@@ -384,11 +386,11 @@
       "who": [
         [
           "General public",
-          65
+          67
         ],
         [
           "Media press",
-          23
+          22
         ],
         [
           "Fan page",
@@ -406,19 +408,19 @@
       "postType": [
         [
           "Organic opinion",
-          57
+          56
         ],
         [
           "Fan amplified promo",
-          19
+          20
         ],
         [
           "News press coverage",
-          15
+          14
         ],
         [
           "Official promo",
-          10
+          9
         ]
       ],
       "topics": [
@@ -457,8 +459,8 @@
       },
       {
         "label": "Story",
-        "posts": 28,
-        "score": 74,
+        "posts": 29,
+        "score": 75,
         "mood": "positive"
       },
       {
@@ -469,8 +471,8 @@
       },
       {
         "label": "Direction",
-        "posts": 16,
-        "score": 78,
+        "posts": 17,
+        "score": 77,
         "mood": "positive"
       },
       {

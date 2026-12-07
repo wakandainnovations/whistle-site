@@ -19,11 +19,12 @@
     "Romance"
   ],
   "runtime": null,
-  "tmdbId": null,
+  "tmdbId": 1516102,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
     "collected": 0,
     "trackFrom": "2026-12-01",
@@ -31,5 +32,6 @@
     "popularity": 1.0562
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": null
 }

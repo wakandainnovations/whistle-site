@@ -17,11 +17,12 @@
   "cast": [],
   "genres": [],
   "runtime": null,
-  "tmdbId": null,
+  "tmdbId": 1522435,
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "syncedOn": "2026-12-06",
+  "ott": null,
+  "syncedOn": "2026-12-07",
   "buzz": {
     "collected": 629,
     "trackFrom": "2026-12-02",
@@ -29,21 +30,22 @@
     "popularity": 1.2759
   },
   "trackingStopped": false,
+  "postponed": null,
   "report": {
     "tracking": {
       "start": "2025-12-22",
       "end": "2026-12-02"
     },
     "sentiment": {
-      "positive": 11,
+      "positive": 12,
       "neutral": 0,
-      "negative": 23
+      "negative": 17
     },
     "phases": {
       "pre": {
-        "positive": 11,
+        "positive": 12,
         "neutral": 0,
-        "negative": 23
+        "negative": 17
       },
       "post": {
         "positive": 0,
@@ -52,12 +54,12 @@
       }
     },
     "screened": {
-      "all": 137,
-      "promotional": 103,
+      "all": 134,
+      "promotional": 105,
       "copies": 0,
-      "irrelevant": 0
+      "irrelevant": 3
     },
-    "netSentiment": 3.5,
+    "netSentiment": 3.86,
     "awareness": {
       "level": "High",
       "views": 23854001
