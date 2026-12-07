@@ -8,7 +8,7 @@
   "language": "Telugu",
   "industry": "south",
   "year": 2026,
-  "releaseDate": "2026-12-04",
+  "releaseDate": null,
   "featured": false,
   "poster": "/posters/mahaveer-karna.jpg",
   "backdrop": null,
@@ -34,43 +34,37 @@
     "popularity": 0.7036
   },
   "trackingStopped": false,
-  "postponed": null,
+  "postponed": {
+    "was": "2026-12-04",
+    "since": "2026-12-07",
+    "wrongDate": true,
+    "expected": "2027"
+  },
   "report": {
     "tracking": {
       "start": "2026-04-17",
       "end": "2026-12-06"
     },
     "sentiment": {
-      "positive": 23,
-      "neutral": 9,
-      "negative": 119
+      "positive": 10,
+      "neutral": 4,
+      "negative": 114
     },
-    "phases": {
-      "pre": {
-        "positive": 21,
-        "neutral": 8,
-        "negative": 118
-      },
-      "post": {
-        "positive": 2,
-        "neutral": 1,
-        "negative": 1
-      }
-    },
+    "phases": null,
     "screened": {
-      "all": 289,
-      "promotional": 136,
-      "copies": 2,
-      "irrelevant": 48
+      "all": 229,
+      "promotional": 100,
+      "copies": 1,
+      "irrelevant": 104
     },
-    "netSentiment": 0.82,
+    "netSentiment": 0.81,
     "awareness": {
       "level": "High",
       "views": 59946404
     },
     "reach": 513,
     "mentions": {
-      "total": 509,
+      "total": 505,
       "daily": [
         3,
         3,
@@ -304,7 +298,7 @@
         0,
         1,
         0,
-        16,
+        12,
         46
       ]
     },
@@ -334,7 +328,7 @@
       "where": [
         [
           "Unknown",
-          44
+          43
         ],
         [
           "Tamil Nadu",
@@ -360,7 +354,7 @@
       "who": [
         [
           "General public",
-          67
+          66
         ],
         [
           "Official studio",
@@ -378,7 +372,7 @@
       "postType": [
         [
           "Organic opinion",
-          55
+          54
         ],
         [
           "Official promo",
@@ -425,8 +419,8 @@
       },
       {
         "label": "Story",
-        "posts": 84,
-        "score": 46,
+        "posts": 80,
+        "score": 45,
         "mood": "negative"
       },
       {

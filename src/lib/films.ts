@@ -9,8 +9,10 @@ import { PUBLIC_FROM } from '../site.config';
 
 export type Film = CollectionEntry<'films'>;
 
-// Released before PUBLIC_FROM = test data, never shown (the file stays for testing)
-export const isPublic = (f: Film) => !f.data.releaseDate || f.data.releaseDate >= PUBLIC_FROM;
+// Released before PUBLIC_FROM = test data, never shown (the file stays for testing).
+// A film with no release date (not announced yet, or postponed / wrongly listed per src/data/postponed.json)
+// isn't shown either: no page, card or listing until a date is known. The sync keeps its file and data.
+export const isPublic = (f: Film) => !!f.data.releaseDate && f.data.releaseDate >= PUBLIC_FROM;
 
 export const isShown = (f: Film) => isPublic(f) && hasEnoughTalk(f);
 

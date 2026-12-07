@@ -59,7 +59,8 @@ function filmBlock(f) {
   const bits = [
     `Title: ${f.title}${f.original && f.original !== f.title ? ` (original title: ${f.original})` : ''}${f.aka?.length ? `; also called ${f.aka.join(', ')}` : ''}`,
     `Language: ${f.language}`,
-    f.postponed ? `Release: was due ${f.postponed.was}, postponed, no new date` : `Release date: ${f.releaseDate ?? 'not announced'}`,
+    f.postponed?.wrongDate ? `Release date: not announced${f.postponed.expected ? ` (expected ${f.postponed.expected})` : ''}`
+      : f.postponed ? `Release: was due ${f.postponed.was}, postponed, no new date` : `Release date: ${f.releaseDate ?? 'not announced'}`,
     f.director && `Director: ${f.director}`,
     (f.context || f.cast?.length) && `Cast and crew: ${f.context || f.cast.join(', ')}`,
     (f.trGenres || f.genres?.length) && `Genres: ${f.trGenres || f.genres.join(', ')}`,

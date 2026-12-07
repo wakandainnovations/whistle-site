@@ -28,7 +28,7 @@
   "ott": null,
   "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 4222,
+    "collected": 4223,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
     "popularity": 4.5519
@@ -63,14 +63,14 @@
       "copies": 5,
       "irrelevant": 0
     },
-    "netSentiment": 4.91,
+    "netSentiment": 4.9,
     "awareness": {
       "level": "High",
       "views": 34747168
     },
     "reach": 2106,
     "mentions": {
-      "total": 2693,
+      "total": 2694,
       "daily": [
         1,
         1,
@@ -370,7 +370,7 @@
         0,
         4,
         0,
-        0,
+        1,
         2,
         7,
         10,
@@ -471,7 +471,7 @@
       "postType": [
         [
           "Organic opinion",
-          48
+          49
         ],
         [
           "Fan amplified promo",

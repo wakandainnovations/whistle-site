@@ -206,7 +206,8 @@ const verdict = r && score !== null ? filmSummary(film.id, r, score, upcoming) :
               {f.sample && <span class="sample-chip">Sample data</span>}
               <span>{f.language}</span>
               {f.releaseDate && <span class="num">{upcoming ? 'Releases' : 'Released'} {formatDate(f.releaseDate, longDate)}</span>}
-              {f.postponed && <span class="num">Release postponed from {formatDate(f.postponed.was, longDate)}, new date to be announced</span>}
+              {f.postponed?.wrongDate && <span class="num">Release date not announced{f.postponed.expected ? `, expected ${f.postponed.expected}` : ''}</span>}
+              {f.postponed && !f.postponed.wrongDate && <span class="num">Release postponed from {formatDate(f.postponed.was, longDate)}, new date to be announced</span>}
               {f.runtime && <span class="num">{f.runtime}</span>}
               {f.genres.length > 0 && <span>{f.genres.join(', ')}</span>}
             </div>

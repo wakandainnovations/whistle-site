@@ -27,7 +27,7 @@
   "ott": null,
   "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 2627,
+    "collected": 2628,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 1.3999
@@ -69,7 +69,7 @@
     },
     "reach": 1079,
     "mentions": {
-      "total": 1168,
+      "total": 1169,
       "daily": [
         2,
         0,
@@ -403,7 +403,7 @@
         1,
         4,
         18,
-        8,
+        9,
         2,
         0,
         1,
@@ -429,7 +429,7 @@
     "regions": [
       [
         "Kerala",
-        70
+        69
       ],
       [
         "Tamil Nadu",

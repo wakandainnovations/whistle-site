@@ -34,7 +34,9 @@
   "trackingStopped": false,
   "postponed": {
     "was": "2026-12-04",
-    "since": "2026-12-02"
+    "since": "2026-12-02",
+    "wrongDate": false,
+    "expected": null
   },
   "report": {
     "tracking": {

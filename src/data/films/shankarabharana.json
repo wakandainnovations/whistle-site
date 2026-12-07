@@ -27,7 +27,7 @@
   "ott": null,
   "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 2405,
+    "collected": 2412,
     "trackFrom": "2026-11-18",
     "trackUntil": "2026-11-22",
     "popularity": 0.9361
@@ -62,14 +62,14 @@
       "copies": 3,
       "irrelevant": 9
     },
-    "netSentiment": 2.34,
+    "netSentiment": 2.38,
     "awareness": {
       "level": "Medium",
       "views": 19782260
     },
     "reach": 1253,
     "mentions": {
-      "total": 704,
+      "total": 711,
       "daily": [
         2,
         0,
@@ -338,7 +338,7 @@
         4,
         0,
         2,
-        49,
+        56,
         22,
         18,
         7,
@@ -376,7 +376,7 @@
         ],
         [
           "Unknown",
-          20
+          19
         ],
         [
           "Andhra Telangana",
@@ -412,7 +412,7 @@
         ],
         [
           "Fan amplified promo",
-          20
+          21
         ],
         [
           "News press coverage",

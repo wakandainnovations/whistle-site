@@ -40,15 +40,15 @@
       "end": "2026-11-29"
     },
     "sentiment": {
-      "positive": 64,
+      "positive": 15,
       "neutral": 2,
-      "negative": 19
+      "negative": 6
     },
     "phases": {
       "pre": {
-        "positive": 61,
+        "positive": 12,
         "neutral": 1,
-        "negative": 18
+        "negative": 5
       },
       "post": {
         "positive": 3,
@@ -57,19 +57,19 @@
       }
     },
     "screened": {
-      "all": 357,
-      "promotional": 272,
+      "all": 296,
+      "promotional": 273,
       "copies": 0,
-      "irrelevant": 60
+      "irrelevant": 119
     },
-    "netSentiment": 2.49,
+    "netSentiment": 2.53,
     "awareness": {
       "level": "High",
-      "views": 76819681
+      "views": 76498148
     },
     "reach": 267,
     "mentions": {
-      "total": 542,
+      "total": 540,
       "daily": [
         2,
         0,
@@ -294,13 +294,13 @@
         3,
         68,
         8,
-        6,
+        5,
         6,
         9,
         5,
         15,
         3,
-        22,
+        21,
         6,
         9,
         4,
@@ -347,11 +347,11 @@
       "who": [
         [
           "General public",
-          65
+          66
         ],
         [
           "Media press",
-          17
+          16
         ],
         [
           "Official studio",
@@ -369,7 +369,7 @@
       "postType": [
         [
           "Organic opinion",
-          51
+          50
         ],
         [
           "Fan amplified promo",
@@ -377,7 +377,7 @@
         ],
         [
           "Official promo",
-          18
+          19
         ],
         [
           "News press coverage",
@@ -395,7 +395,7 @@
         ],
         [
           "Acting / cast performance",
-          9
+          10
         ],
         [
           "Story",

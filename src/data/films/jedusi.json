@@ -26,7 +26,7 @@
   "ott": null,
   "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 493,
+    "collected": 494,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 0.2994
@@ -61,14 +61,14 @@
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 1.55,
+    "netSentiment": 1.52,
     "awareness": {
       "level": "Medium",
       "views": 1266336
     },
     "reach": 222,
     "mentions": {
-      "total": 166,
+      "total": 167,
       "daily": [
         2,
         0,
@@ -202,7 +202,7 @@
         9,
         0,
         0,
-        1,
+        2,
         2,
         0,
         0,
@@ -245,7 +245,7 @@
       "who": [
         [
           "General public",
-          48
+          49
         ],
         [
           "Media press",
@@ -288,12 +288,12 @@
           72
         ],
         [
-          "Music / songs",
+          "Acting / cast performance",
           11
         ],
         [
-          "Acting / cast performance",
-          10
+          "Music / songs",
+          11
         ],
         [
           "Story",
@@ -303,15 +303,15 @@
     },
     "aspects": [
       {
-        "label": "Music / songs",
+        "label": "Acting / cast performance",
         "posts": 18,
-        "score": 77,
+        "score": 68,
         "mood": "positive"
       },
       {
-        "label": "Acting / cast performance",
-        "posts": 17,
-        "score": 70,
+        "label": "Music / songs",
+        "posts": 18,
+        "score": 77,
         "mood": "positive"
       },
       {

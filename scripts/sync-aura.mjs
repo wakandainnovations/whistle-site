@@ -746,8 +746,10 @@ async function syncFilm({ movie, slug, stats, release, tmdbId: trackedTmdbId }) 
     // page (searchable) but is kept off the homepage and the Whistle Race. If the tracked-releases call
     // failed this run (or an older AuraService doesn't send lowRelevance), the previous value is kept.
     trackingStopped: release?.lowRelevance ?? existing?.trackingStopped ?? false,
-    // { was, since, source } when the release was postponed with no new date (src/data/postponed.json)
-    postponed: postponedOf(slug) ? { was: postponedOf(slug).was, since: postponedOf(slug).since } : null,
+    // { was, since } when the release was postponed with no new date (src/data/postponed.json); wrongDate and
+    // expected when the listed date was simply wrong (the film was never due then)
+    postponed: postponedOf(slug) ? { was: postponedOf(slug).was, since: postponedOf(slug).since,
+      wrongDate: !!postponedOf(slug).wrongDate, expected: postponedOf(slug).expected ?? null } : null,
     report,
   };
 

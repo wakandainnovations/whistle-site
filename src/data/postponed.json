@@ -1,4 +1,15 @@
 {
-  "_about": "Films whose announced release was called off with no new date yet. scripts/sync-aura.mjs writes them with releaseDate null (TMDB and tracked_releases may still have the old date) and this note, so every post counts as pre-release and the site treats the film as upcoming. They stay off the homepage and the Whistle Race (like a film no longer tracked) but keep their page. Remove the entry once a new date is announced and TMDB has it.",
-  "father": { "was": "2026-12-04", "since": "2026-12-02", "source": "Kannada film news on Instagram and X, Dec 2-4: release postponed over pending technical work, new date to be announced" }
+  "_about": "Films whose announced release was called off with no new date yet, or whose listed date was wrong (\"wrongDate\": true, with \"expected\" as the makers' own word, e.g. \"2027\"). scripts/sync-aura.mjs writes them with releaseDate null (TMDB and tracked_releases may still have the old date) and this note, so every post counts as pre-release and the site treats the film as upcoming. They stay off the homepage and the Whistle Race (like a film no longer tracked) but keep their page. Remove the entry once a new date is announced and TMDB has it.",
+  "father": {
+    "was": "2026-12-04",
+    "since": "2026-12-02",
+    "source": "Kannada film news on Instagram and X, Dec 2-4: release postponed over pending technical work, new date to be announced"
+  },
+  "mahaveer-karna": {
+    "was": "2026-12-04",
+    "since": "2026-12-07",
+    "wrongDate": true,
+    "expected": "2027",
+    "source": "TMDB listed 4 Dec 2026; the makers announced a 2027 five-language release with the first look (Sept 2026), exact date not set (Sacnilk, Only Kollywood)"
+  }
 }

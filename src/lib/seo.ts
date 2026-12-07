@@ -78,6 +78,7 @@ export function ottSentence(f: Film['data'], today = todayIST()): string {
 
 /** "Released in theatres on ..." / "Releases in theatres on ..." */
 export function releaseSentence(f: Film['data'], today = todayIST()): string {
+  if (f.postponed?.wrongDate) return `${f.title} hasn't been released yet; its release date hasn't been announced${f.postponed.expected ? ` (the makers expect ${f.postponed.expected})` : ''}.`;
   if (f.postponed) return `${f.title} was due in theatres on ${longDay(f.postponed.was)}, but its release was postponed; the new date hasn't been announced yet.`;
   if (!f.releaseDate) return `${f.title}'s release date hasn't been announced yet.`;
   const d = daysFrom(today, f.releaseDate);

@@ -27,7 +27,7 @@
   "ott": null,
   "syncedOn": "2026-12-07",
   "buzz": {
-    "collected": 4858,
+    "collected": 4861,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 2.2824
@@ -62,14 +62,14 @@
       "copies": 25,
       "irrelevant": 0
     },
-    "netSentiment": 1.85,
+    "netSentiment": 1.84,
     "awareness": {
       "level": "High",
       "views": 299077181
     },
     "reach": 2619,
     "mentions": {
-      "total": 3114,
+      "total": 3116,
       "daily": [
         2,
         2,
@@ -372,7 +372,7 @@
         13,
         32,
         45,
-        38,
+        40,
         18,
         13,
         9,

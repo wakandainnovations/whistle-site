@@ -75,7 +75,9 @@ const films = defineCollection({
     trackingStopped: z.boolean().default(false),
     // Release postponed with no new date (src/data/postponed.json): releaseDate is null, the film counts as
     // upcoming, and like trackingStopped it's kept off the homepage and the Whistle Race. `was` is the old date.
-    postponed: z.object({ was: z.string(), since: z.string() }).nullable().default(null),
+    // wrongDate: the listed date was wrong (the film was never due then); expected: the makers' word, e.g. "2027".
+    postponed: z.object({ was: z.string(), since: z.string(), wrongDate: z.boolean().default(false),
+      expected: z.string().nullable().default(null) }).nullable().default(null),
     title: z.string(),
     // Other names people search for, e.g. ["GD Naidu"]
     aka: z.array(z.string()).default([]),
