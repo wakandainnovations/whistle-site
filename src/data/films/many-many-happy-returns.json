@@ -40,9 +40,9 @@
       "end": "2026-12-07"
     },
     "sentiment": {
-      "positive": 84,
+      "positive": 81,
       "neutral": 30,
-      "negative": 44
+      "negative": 47
     },
     "phases": {
       "pre": {
@@ -51,9 +51,9 @@
         "negative": 25
       },
       "post": {
-        "positive": 65,
+        "positive": 62,
         "neutral": 27,
-        "negative": 19
+        "negative": 22
       }
     },
     "screened": {
@@ -62,7 +62,7 @@
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 2.92,
+    "netSentiment": 2.78,
     "awareness": {
       "level": "High",
       "views": 24037565

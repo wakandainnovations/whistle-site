@@ -41,36 +41,36 @@
       "end": "2026-11-29"
     },
     "sentiment": {
-      "positive": 106,
-      "neutral": 4,
-      "negative": 27
+      "positive": 90,
+      "neutral": 3,
+      "negative": 20
     },
     "phases": {
       "pre": {
-        "positive": 84,
-        "neutral": 4,
-        "negative": 19
+        "positive": 80,
+        "neutral": 3,
+        "negative": 18
       },
       "post": {
-        "positive": 22,
+        "positive": 10,
         "neutral": 0,
-        "negative": 8
+        "negative": 2
       }
     },
     "screened": {
-      "all": 294,
-      "promotional": 153,
+      "all": 288,
+      "promotional": 171,
       "copies": 4,
       "irrelevant": 0
     },
-    "netSentiment": 6.11,
+    "netSentiment": 7.08,
     "awareness": {
       "level": "Medium",
-      "views": 4660786
+      "views": 4634246
     },
     "reach": 497,
     "mentions": {
-      "total": 271,
+      "total": 265,
       "daily": [
         2,
         0,
@@ -366,8 +366,8 @@
         14,
         11,
         59,
-        52,
-        22,
+        50,
+        18,
         7
       ]
     },
@@ -385,7 +385,7 @@
       "where": [
         [
           "Andhra Telangana",
-          66
+          65
         ],
         [
           "Unknown",
@@ -403,7 +403,7 @@
         ],
         [
           "Media press",
-          8
+          9
         ],
         [
           "Fan page",
@@ -421,15 +421,15 @@
       "postType": [
         [
           "Organic opinion",
-          67
+          61
         ],
         [
           "Fan amplified promo",
-          17
+          22
         ],
         [
           "News press coverage",
-          9
+          10
         ],
         [
           "Official promo",
@@ -439,7 +439,7 @@
       "topics": [
         [
           "General discussion",
-          68
+          67
         ],
         [
           "Acting / cast performance",

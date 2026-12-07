@@ -40,15 +40,15 @@
       "end": "2026-12-07"
     },
     "sentiment": {
-      "positive": 95,
+      "positive": 90,
       "neutral": 25,
-      "negative": 30
+      "negative": 28
     },
     "phases": {
       "pre": {
-        "positive": 69,
+        "positive": 64,
         "neutral": 6,
-        "negative": 21
+        "negative": 19
       },
       "post": {
         "positive": 26,
@@ -57,10 +57,10 @@
       }
     },
     "screened": {
-      "all": 506,
+      "all": 499,
       "promotional": 353,
       "copies": 3,
-      "irrelevant": 0
+      "irrelevant": 7
     },
     "netSentiment": 9.8,
     "awareness": {
