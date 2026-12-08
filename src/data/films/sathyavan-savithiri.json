@@ -27,7 +27,7 @@
   "ott": null,
   "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 2339,
+    "collected": 2342,
     "trackFrom": "2026-11-18",
     "trackUntil": "2026-11-22",
     "popularity": 2.5417
@@ -69,7 +69,7 @@
     },
     "reach": 539,
     "mentions": {
-      "total": 731,
+      "total": 732,
       "daily": [
         5,
         8,
@@ -96,7 +96,7 @@
         2,
         2,
         0,
-        1,
+        2,
         0,
         1,
         14,
@@ -244,7 +244,7 @@
       },
       {
         "label": "Climax",
-        "posts": 26,
+        "posts": 27,
         "score": 82,
         "mood": "positive"
       },

@@ -28,7 +28,7 @@
   "ott": null,
   "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 346,
+    "collected": 353,
     "trackFrom": "2026-11-06",
     "trackUntil": "2026-11-20",
     "popularity": 0.6922
@@ -63,20 +63,20 @@
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 11.2,
+    "netSentiment": 11.4,
     "awareness": {
-      "level": "Medium",
+      "level": "Low",
       "views": 900355
     },
     "reach": 10,
     "mentions": {
-      "total": 65,
+      "total": 66,
       "daily": [
         4,
         0,
         0,
         0,
-        0,
+        1,
         1,
         0,
         3,
@@ -97,11 +97,11 @@
       "where": [
         [
           "Unknown",
-          71
+          70
         ],
         [
           "Karnataka",
-          29
+          30
         ]
       ],
       "who": [
@@ -117,7 +117,7 @@
       "postType": [
         [
           "Organic opinion",
-          78
+          79
         ],
         [
           "Fan amplified promo",
@@ -131,11 +131,11 @@
       "topics": [
         [
           "Story",
-          31
+          30
         ],
         [
           "Music / songs",
-          9
+          11
         ],
         [
           "Acting / cast performance",
@@ -156,8 +156,8 @@
       },
       {
         "label": "Music / songs",
-        "posts": 6,
-        "score": 85,
+        "posts": 7,
+        "score": 86,
         "mood": "positive"
       },
       {

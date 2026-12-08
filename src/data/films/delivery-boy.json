@@ -27,7 +27,7 @@
   "ott": null,
   "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 1848,
+    "collected": 1854,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 1.029
@@ -62,14 +62,14 @@
       "copies": 0,
       "irrelevant": 119
     },
-    "netSentiment": 2.51,
+    "netSentiment": 2.52,
     "awareness": {
       "level": "High",
       "views": 76498148
     },
     "reach": 267,
     "mentions": {
-      "total": 542,
+      "total": 543,
       "daily": [
         2,
         0,
@@ -290,7 +290,7 @@
         5,
         12,
         8,
-        2,
+        3,
         3,
         68,
         8,
@@ -318,7 +318,7 @@
       ],
       [
         "Hindi Belt North India",
-        36
+        35
       ],
       [
         "Andhra Telangana",
@@ -337,7 +337,7 @@
         ],
         [
           "Tamil Nadu",
-          38
+          39
         ],
         [
           "Hindi Belt North India",
@@ -347,7 +347,7 @@
       "who": [
         [
           "General public",
-          66
+          65
         ],
         [
           "Media press",

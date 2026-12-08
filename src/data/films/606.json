@@ -28,12 +28,174 @@
   "ott": null,
   "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 0,
+    "collected": 250,
     "trackFrom": "2026-12-09",
     "trackUntil": "2026-12-13",
-    "popularity": 0.4944
+    "popularity": 0.4566
   },
   "trackingStopped": false,
   "postponed": null,
-  "report": null
+  "report": {
+    "tracking": {
+      "start": "2026-11-08",
+      "end": "2026-12-08"
+    },
+    "sentiment": {
+      "positive": 31,
+      "neutral": 35,
+      "negative": 2
+    },
+    "phases": {
+      "pre": {
+        "positive": 7,
+        "neutral": 1,
+        "negative": 1
+      },
+      "post": {
+        "positive": 24,
+        "neutral": 34,
+        "negative": 1
+      }
+    },
+    "screened": {
+      "all": 114,
+      "promotional": 46,
+      "copies": 0,
+      "irrelevant": 0
+    },
+    "netSentiment": 27.33,
+    "awareness": {
+      "level": "Low",
+      "views": 1609125
+    },
+    "reach": 136,
+    "mentions": {
+      "total": 144,
+      "daily": [
+        21,
+        25,
+        17,
+        4,
+        0,
+        4,
+        2,
+        0,
+        0,
+        1,
+        1,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        5,
+        2,
+        10,
+        24,
+        21
+      ]
+    },
+    "regions": [
+      [
+        "Tamil Nadu",
+        98
+      ],
+      [
+        "Karnataka",
+        2
+      ]
+    ],
+    "audience": {
+      "where": [
+        [
+          "Unknown",
+          56
+        ],
+        [
+          "Tamil Nadu",
+          43
+        ],
+        [
+          "Karnataka",
+          1
+        ]
+      ],
+      "who": [
+        [
+          "General public",
+          97
+        ],
+        [
+          "Official studio",
+          1
+        ],
+        [
+          "Fan page",
+          1
+        ]
+      ],
+      "postType": [
+        [
+          "Organic opinion",
+          50
+        ],
+        [
+          "Fan amplified promo",
+          49
+        ],
+        [
+          "Official promo",
+          1
+        ]
+      ],
+      "topics": [
+        [
+          "General discussion",
+          71
+        ],
+        [
+          "VFX",
+          14
+        ],
+        [
+          "Music / songs",
+          7
+        ],
+        [
+          "Story",
+          7
+        ]
+      ]
+    },
+    "aspects": [
+      {
+        "label": "VFX",
+        "posts": 2,
+        "score": 74,
+        "mood": "neutral"
+      },
+      {
+        "label": "Music / songs",
+        "posts": 1,
+        "score": 92,
+        "mood": "positive"
+      },
+      {
+        "label": "Story",
+        "posts": 1,
+        "score": 81,
+        "mood": "positive"
+      }
+    ]
+  }
 }

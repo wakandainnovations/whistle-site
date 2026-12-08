@@ -28,12 +28,123 @@
   "ott": null,
   "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 0,
+    "collected": 202,
     "trackFrom": "2026-12-09",
     "trackUntil": "2026-12-13",
-    "popularity": 0.615
+    "popularity": 0.5924
   },
   "trackingStopped": false,
   "postponed": null,
-  "report": null
+  "report": {
+    "tracking": {
+      "start": "2026-11-24",
+      "end": "2026-12-08"
+    },
+    "sentiment": {
+      "positive": 18,
+      "neutral": 4,
+      "negative": 1
+    },
+    "phases": {
+      "pre": {
+        "positive": 18,
+        "neutral": 4,
+        "negative": 1
+      },
+      "post": {
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0
+      }
+    },
+    "screened": {
+      "all": 58,
+      "promotional": 35,
+      "copies": 0,
+      "irrelevant": 0
+    },
+    "netSentiment": 41,
+    "awareness": {
+      "level": "Low",
+      "views": 6540
+    },
+    "reach": 170,
+    "mentions": {
+      "total": 58,
+      "daily": [
+        1,
+        14,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        25,
+        4,
+        3,
+        5
+      ]
+    },
+    "regions": [
+      [
+        "Kerala",
+        100
+      ]
+    ],
+    "audience": {
+      "where": [
+        [
+          "Kerala",
+          55
+        ],
+        [
+          "Unknown",
+          45
+        ]
+      ],
+      "who": [
+        [
+          "General public",
+          97
+        ],
+        [
+          "Official studio",
+          2
+        ],
+        [
+          "Media press",
+          2
+        ]
+      ],
+      "postType": [
+        [
+          "Fan amplified promo",
+          57
+        ],
+        [
+          "Organic opinion",
+          40
+        ],
+        [
+          "Official promo",
+          2
+        ],
+        [
+          "News press coverage",
+          2
+        ]
+      ],
+      "topics": [
+        [
+          "General discussion",
+          100
+        ]
+      ]
+    },
+    "aspects": []
+  }
 }

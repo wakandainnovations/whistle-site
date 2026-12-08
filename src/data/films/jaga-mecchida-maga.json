@@ -27,7 +27,7 @@
   "ott": null,
   "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 1450,
+    "collected": 1452,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
     "popularity": 0.4885
@@ -62,14 +62,14 @@
       "copies": 7,
       "irrelevant": 1
     },
-    "netSentiment": 14.26,
+    "netSentiment": 14.28,
     "awareness": {
       "level": "Medium",
-      "views": 6263812
+      "views": 6265933
     },
     "reach": 739,
     "mentions": {
-      "total": 851,
+      "total": 852,
       "daily": [
         1,
         1,
@@ -394,7 +394,7 @@
         6,
         0,
         0,
-        2,
+        3,
         2,
         1,
         1,
@@ -491,7 +491,7 @@
       "topics": [
         [
           "General discussion",
-          77
+          78
         ],
         [
           "Acting / cast performance",
@@ -518,7 +518,7 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 115,
+        "posts": 117,
         "score": 90,
         "mood": "positive"
       },
@@ -530,7 +530,7 @@
       },
       {
         "label": "Lead pair",
-        "posts": 17,
+        "posts": 18,
         "score": 85,
         "mood": "positive"
       },

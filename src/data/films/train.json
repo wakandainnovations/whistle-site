@@ -32,7 +32,7 @@
   "ott": null,
   "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 3068,
+    "collected": 3078,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
     "popularity": 6.4421
@@ -70,11 +70,11 @@
     "netSentiment": 1.31,
     "awareness": {
       "level": "High",
-      "views": 87315374
+      "views": 87317918
     },
     "reach": 272,
     "mentions": {
-      "total": 1088,
+      "total": 1090,
       "daily": [
         2,
         2,
@@ -174,8 +174,8 @@
         0,
         3,
         2,
+        4,
         3,
-        2,
         0,
         0,
         1,
@@ -327,7 +327,7 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 70,
+        "posts": 71,
         "score": 67,
         "mood": "positive"
       },
@@ -339,8 +339,8 @@
       },
       {
         "label": "Direction",
-        "posts": 52,
-        "score": 74,
+        "posts": 54,
+        "score": 75,
         "mood": "positive"
       },
       {
@@ -368,15 +368,15 @@
         "mood": "negative"
       },
       {
-        "label": "Runtime",
-        "posts": 5,
-        "score": 33,
+        "label": "Climax",
+        "posts": 6,
+        "score": 63,
         "mood": "negative"
       },
       {
-        "label": "Climax",
+        "label": "Runtime",
         "posts": 5,
-        "score": 63,
+        "score": 33,
         "mood": "negative"
       },
       {

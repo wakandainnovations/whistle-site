@@ -28,7 +28,7 @@
   "ott": null,
   "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 4251,
+    "collected": 4257,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
     "popularity": 4.5519
@@ -63,14 +63,14 @@
       "copies": 5,
       "irrelevant": 0
     },
-    "netSentiment": 4.9,
+    "netSentiment": 4.86,
     "awareness": {
       "level": "High",
-      "views": 34747967
+      "views": 34823832
     },
     "reach": 2106,
     "mentions": {
-      "total": 2695,
+      "total": 2697,
       "daily": [
         1,
         1,
@@ -372,7 +372,7 @@
         0,
         1,
         3,
-        7,
+        9,
         10,
         13,
         2,
@@ -505,7 +505,7 @@
         ],
         [
           "Music / songs",
-          3
+          2
         ],
         [
           "Direction",
@@ -520,32 +520,32 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 208,
+        "posts": 220,
         "score": 82,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 144,
+        "posts": 164,
         "score": 64,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 65,
+        "posts": 66,
         "score": 66,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 39,
-        "score": 71,
+        "posts": 41,
+        "score": 70,
         "mood": "positive"
       },
       {
         "label": "Screenplay",
-        "posts": 19,
-        "score": 75,
+        "posts": 22,
+        "score": 78,
         "mood": "positive"
       },
       {
@@ -556,8 +556,8 @@
       },
       {
         "label": "First half",
-        "posts": 4,
-        "score": 81,
+        "posts": 6,
+        "score": 79,
         "mood": "positive"
       },
       {

@@ -27,7 +27,7 @@
   "ott": null,
   "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 487,
+    "collected": 494,
     "trackFrom": "2026-11-12",
     "trackUntil": "2026-11-16",
     "popularity": 0.6451
@@ -62,14 +62,14 @@
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 0.81,
+    "netSentiment": 0.75,
     "awareness": {
       "level": "High",
       "views": 362628174
     },
     "reach": 304,
     "mentions": {
-      "total": 91,
+      "total": 95,
       "daily": [
         2,
         0,
@@ -118,7 +118,7 @@
         0,
         0,
         0,
-        9,
+        13,
         1,
         4,
         16,
@@ -149,11 +149,11 @@
       "where": [
         [
           "Andhra Telangana",
-          75
+          77
         ],
         [
           "Unknown",
-          22
+          21
         ],
         [
           "Karnataka",
@@ -167,11 +167,11 @@
       "who": [
         [
           "General public",
-          62
+          63
         ],
         [
           "Official studio",
-          22
+          21
         ],
         [
           "Media press",
@@ -192,11 +192,11 @@
           34
         ],
         [
-          "Official promo",
-          32
+          "Organic opinion",
+          33
         ],
         [
-          "Organic opinion",
+          "Official promo",
           31
         ],
         [
@@ -207,11 +207,11 @@
       "topics": [
         [
           "General discussion",
-          80
+          81
         ],
         [
           "Story",
-          9
+          8
         ],
         [
           "Acting / cast performance",

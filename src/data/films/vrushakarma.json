@@ -548,11 +548,11 @@
           2
         ],
         [
-          "VFX",
+          "Direction",
           2
         ],
         [
-          "Direction",
+          "VFX",
           2
         ],
         [
@@ -564,55 +564,55 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 225,
+        "posts": 256,
         "score": 80,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 136,
-        "score": 75,
-        "mood": "positive"
-      },
-      {
-        "label": "VFX",
-        "posts": 92,
-        "score": 64,
+        "posts": 147,
+        "score": 73,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 87,
-        "score": 78,
+        "posts": 96,
+        "score": 77,
+        "mood": "positive"
+      },
+      {
+        "label": "VFX",
+        "posts": 95,
+        "score": 65,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 63,
+        "posts": 67,
         "score": 81,
         "mood": "positive"
       },
       {
         "label": "Climax",
-        "posts": 50,
-        "score": 72,
+        "posts": 59,
+        "score": 73,
         "mood": "positive"
       },
       {
         "label": "First half",
-        "posts": 45,
-        "score": 75,
+        "posts": 46,
+        "score": 74,
         "mood": "positive"
       },
       {
         "label": "Screenplay",
-        "posts": 30,
-        "score": 78,
+        "posts": 33,
+        "score": 77,
         "mood": "positive"
       },
       {
         "label": "Second half",
-        "posts": 20,
+        "posts": 21,
         "score": 68,
         "mood": "positive"
       },

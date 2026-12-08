@@ -27,7 +27,7 @@
   "ott": null,
   "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 2789,
+    "collected": 2800,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
     "popularity": 1.6163
@@ -69,7 +69,7 @@
     },
     "reach": 26,
     "mentions": {
-      "total": 434,
+      "total": 438,
       "daily": [
         2,
         3,
@@ -136,7 +136,7 @@
         1,
         7,
         2,
-        5,
+        9,
         3,
         2,
         5,
@@ -236,7 +236,7 @@
         ],
         [
           "Official promo",
-          21
+          20
         ],
         [
           "News press coverage",
@@ -277,14 +277,14 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 44,
-        "score": 59,
-        "mood": "positive"
+        "posts": 49,
+        "score": 57,
+        "mood": "negative"
       },
       {
         "label": "Music / songs",
-        "posts": 17,
-        "score": 80,
+        "posts": 19,
+        "score": 81,
         "mood": "positive"
       },
       {

@@ -27,12 +27,262 @@
   "ott": null,
   "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 0,
+    "collected": 440,
     "trackFrom": "2026-12-09",
     "trackUntil": "2026-12-13",
-    "popularity": 0.5468
+    "popularity": 0.5526
   },
   "trackingStopped": false,
   "postponed": null,
-  "report": null
+  "report": {
+    "tracking": {
+      "start": "2026-07-12",
+      "end": "2026-12-08"
+    },
+    "sentiment": {
+      "positive": 34,
+      "neutral": 4,
+      "negative": 2
+    },
+    "phases": {
+      "pre": {
+        "positive": 34,
+        "neutral": 4,
+        "negative": 2
+      },
+      "post": {
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0
+      }
+    },
+    "screened": {
+      "all": 163,
+      "promotional": 123,
+      "copies": 0,
+      "irrelevant": 0
+    },
+    "netSentiment": 58,
+    "awareness": {
+      "level": "Low",
+      "views": 1368993
+    },
+    "reach": 255,
+    "mentions": {
+      "total": 244,
+      "daily": [
+        7,
+        5,
+        6,
+        5,
+        2,
+        4,
+        3,
+        0,
+        7,
+        3,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        26,
+        43,
+        11,
+        8,
+        2,
+        0,
+        2,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        2,
+        0,
+        11,
+        1,
+        1,
+        1,
+        3,
+        41,
+        10
+      ]
+    },
+    "regions": [
+      [
+        "Tamil Nadu",
+        100
+      ]
+    ],
+    "audience": {
+      "where": [
+        [
+          "Unknown",
+          54
+        ],
+        [
+          "Tamil Nadu",
+          46
+        ]
+      ],
+      "who": [
+        [
+          "General public",
+          94
+        ],
+        [
+          "Media press",
+          3
+        ],
+        [
+          "Fan page",
+          3
+        ],
+        [
+          "Verified celebrity influencer",
+          1
+        ]
+      ],
+      "postType": [
+        [
+          "Fan amplified promo",
+          69
+        ],
+        [
+          "Organic opinion",
+          27
+        ],
+        [
+          "Official promo",
+          2
+        ],
+        [
+          "News press coverage",
+          2
+        ]
+      ],
+      "topics": [
+        [
+          "General discussion",
+          100
+        ]
+      ]
+    },
+    "aspects": []
+  }
 }

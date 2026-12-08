@@ -26,12 +26,465 @@
   "ott": null,
   "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 0,
+    "collected": 903,
     "trackFrom": "2026-12-09",
     "trackUntil": "2026-12-13",
-    "popularity": 0.6522
+    "popularity": 0.8589
   },
   "trackingStopped": false,
   "postponed": null,
-  "report": null
+  "report": {
+    "tracking": {
+      "start": "2026-03-08",
+      "end": "2026-12-08"
+    },
+    "sentiment": {
+      "positive": 34,
+      "neutral": 12,
+      "negative": 70
+    },
+    "phases": {
+      "pre": {
+        "positive": 34,
+        "neutral": 12,
+        "negative": 70
+      },
+      "post": {
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0
+      }
+    },
+    "screened": {
+      "all": 485,
+      "promotional": 369,
+      "copies": 0,
+      "irrelevant": 72
+    },
+    "netSentiment": 1.46,
+    "awareness": {
+      "level": "Medium",
+      "views": 15603603
+    },
+    "reach": 643,
+    "mentions": {
+      "total": 439,
+      "daily": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        2,
+        11,
+        20,
+        4,
+        4,
+        4,
+        1,
+        0,
+        4,
+        0,
+        1,
+        1,
+        2,
+        2,
+        6,
+        4,
+        2,
+        48,
+        77,
+        226
+      ]
+    },
+    "regions": [
+      [
+        "Tamil Nadu",
+        98
+      ],
+      [
+        "International",
+        2
+      ],
+      [
+        "Kerala",
+        1
+      ]
+    ],
+    "audience": {
+      "where": [
+        [
+          "Unknown",
+          53
+        ],
+        [
+          "Tamil Nadu",
+          46
+        ],
+        [
+          "International",
+          1
+        ]
+      ],
+      "who": [
+        [
+          "General public",
+          60
+        ],
+        [
+          "Media press",
+          19
+        ],
+        [
+          "Official studio",
+          16
+        ],
+        [
+          "Fan page",
+          5
+        ],
+        [
+          "Verified celebrity influencer",
+          1
+        ]
+      ],
+      "postType": [
+        [
+          "Organic opinion",
+          36
+        ],
+        [
+          "Fan amplified promo",
+          28
+        ],
+        [
+          "Official promo",
+          23
+        ],
+        [
+          "News press coverage",
+          13
+        ],
+        [
+          "Trade box office update",
+          1
+        ]
+      ],
+      "topics": [
+        [
+          "General discussion",
+          59
+        ],
+        [
+          "Acting / cast performance",
+          14
+        ],
+        [
+          "Story",
+          9
+        ],
+        [
+          "Direction",
+          7
+        ],
+        [
+          "Music / songs",
+          7
+        ],
+        [
+          "Runtime",
+          2
+        ]
+      ]
+    },
+    "aspects": [
+      {
+        "label": "Acting / cast performance",
+        "posts": 6,
+        "score": 85,
+        "mood": "positive"
+      },
+      {
+        "label": "Story",
+        "posts": 4,
+        "score": 67,
+        "mood": "positive"
+      },
+      {
+        "label": "Direction",
+        "posts": 3,
+        "score": 91,
+        "mood": "positive"
+      },
+      {
+        "label": "Music / songs",
+        "posts": 3,
+        "score": 89,
+        "mood": "positive"
+      },
+      {
+        "label": "Runtime",
+        "posts": 1,
+        "score": 88,
+        "mood": "positive"
+      },
+      {
+        "label": "VFX",
+        "posts": 1,
+        "score": 32,
+        "mood": "negative"
+      }
+    ]
+  }
 }

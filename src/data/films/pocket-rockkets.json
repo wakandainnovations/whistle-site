@@ -24,12 +24,175 @@
   "ott": null,
   "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 0,
+    "collected": 721,
     "trackFrom": "2026-12-09",
     "trackUntil": "2026-12-13",
-    "popularity": 0.6357
+    "popularity": 1.016
   },
   "trackingStopped": false,
   "postponed": null,
-  "report": null
+  "report": {
+    "tracking": {
+      "start": "2026-10-28",
+      "end": "2026-12-08"
+    },
+    "sentiment": {
+      "positive": 32,
+      "neutral": 10,
+      "negative": 4
+    },
+    "phases": {
+      "pre": {
+        "positive": 32,
+        "neutral": 10,
+        "negative": 4
+      },
+      "post": {
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0
+      }
+    },
+    "screened": {
+      "all": 383,
+      "promotional": 337,
+      "copies": 0,
+      "irrelevant": 0
+    },
+    "netSentiment": 18.13,
+    "awareness": {
+      "level": "Medium",
+      "views": 5527099
+    },
+    "reach": 276,
+    "mentions": {
+      "total": 589,
+      "daily": [
+        33,
+        43,
+        4,
+        0,
+        0,
+        22,
+        52,
+        110,
+        64,
+        4,
+        10,
+        6,
+        52,
+        12,
+        6,
+        6,
+        4,
+        3,
+        0,
+        4,
+        3,
+        0,
+        0,
+        3,
+        1,
+        5,
+        25,
+        20,
+        22,
+        1,
+        59,
+        4,
+        4,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        2,
+        2
+      ]
+    },
+    "regions": [
+      [
+        "Andhra Telangana",
+        100
+      ]
+    ],
+    "audience": {
+      "where": [
+        [
+          "Andhra Telangana",
+          57
+        ],
+        [
+          "Unknown",
+          43
+        ]
+      ],
+      "who": [
+        [
+          "General public",
+          42
+        ],
+        [
+          "Media press",
+          35
+        ],
+        [
+          "Official studio",
+          20
+        ],
+        [
+          "Fan page",
+          2
+        ],
+        [
+          "Verified celebrity influencer",
+          1
+        ]
+      ],
+      "postType": [
+        [
+          "Official promo",
+          39
+        ],
+        [
+          "Organic opinion",
+          24
+        ],
+        [
+          "Fan amplified promo",
+          20
+        ],
+        [
+          "News press coverage",
+          17
+        ]
+      ],
+      "topics": [
+        [
+          "Music / songs",
+          85
+        ],
+        [
+          "Screenplay",
+          2
+        ]
+      ]
+    },
+    "aspects": [
+      {
+        "label": "Music / songs",
+        "posts": 47,
+        "score": 91,
+        "mood": "positive"
+      },
+      {
+        "label": "Screenplay",
+        "posts": 1,
+        "score": 89,
+        "mood": "positive"
+      }
+    ]
+  }
 }

@@ -27,7 +27,7 @@
   "ott": null,
   "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 4867,
+    "collected": 4887,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 2.2824
@@ -69,7 +69,7 @@
     },
     "reach": 2619,
     "mentions": {
-      "total": 3117,
+      "total": 3132,
       "daily": [
         2,
         2,
@@ -373,8 +373,8 @@
         32,
         45,
         41,
-        23,
-        13,
+        36,
+        15,
         9,
         7,
         14,
@@ -453,7 +453,7 @@
       "postType": [
         [
           "Organic opinion",
-          60
+          59
         ],
         [
           "Fan amplified promo",
@@ -479,7 +479,7 @@
         ],
         [
           "Music / songs",
-          14
+          15
         ],
         [
           "Acting / cast performance",
@@ -502,7 +502,7 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 449,
+        "posts": 454,
         "score": 80,
         "mood": "positive"
       },
@@ -520,8 +520,8 @@
       },
       {
         "label": "Story",
-        "posts": 174,
-        "score": 64,
+        "posts": 175,
+        "score": 65,
         "mood": "positive"
       },
       {

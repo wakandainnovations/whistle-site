@@ -28,12 +28,338 @@
   "ott": null,
   "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 0,
+    "collected": 958,
     "trackFrom": "2026-12-09",
     "trackUntil": "2026-12-13",
-    "popularity": 1.1447
+    "popularity": 1.1644
   },
   "trackingStopped": false,
   "postponed": null,
-  "report": null
+  "report": {
+    "tracking": {
+      "start": "2026-06-25",
+      "end": "2026-12-08"
+    },
+    "sentiment": {
+      "positive": 78,
+      "neutral": 29,
+      "negative": 29
+    },
+    "phases": {
+      "pre": {
+        "positive": 78,
+        "neutral": 29,
+        "negative": 29
+      },
+      "post": {
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0
+      }
+    },
+    "screened": {
+      "all": 842,
+      "promotional": 703,
+      "copies": 3,
+      "irrelevant": 0
+    },
+    "netSentiment": 9.62,
+    "awareness": {
+      "level": "High",
+      "views": 57884934
+    },
+    "reach": 377,
+    "mentions": {
+      "total": 333,
+      "daily": [
+        3,
+        1,
+        1,
+        3,
+        6,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        8,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        4,
+        4,
+        2,
+        3,
+        9,
+        5,
+        5,
+        0,
+        23,
+        21,
+        9,
+        6,
+        4,
+        3,
+        3,
+        5,
+        0,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        1,
+        8,
+        4,
+        1,
+        1,
+        2,
+        9,
+        2,
+        10,
+        67,
+        29,
+        32
+      ]
+    },
+    "regions": [
+      [
+        "Andhra Telangana",
+        97
+      ],
+      [
+        "International",
+        3
+      ]
+    ],
+    "audience": {
+      "where": [
+        [
+          "Andhra Telangana",
+          57
+        ],
+        [
+          "Unknown",
+          41
+        ],
+        [
+          "International",
+          2
+        ]
+      ],
+      "who": [
+        [
+          "General public",
+          47
+        ],
+        [
+          "Media press",
+          38
+        ],
+        [
+          "Fan page",
+          8
+        ],
+        [
+          "Official studio",
+          5
+        ],
+        [
+          "Verified celebrity influencer",
+          2
+        ]
+      ],
+      "postType": [
+        [
+          "News press coverage",
+          31
+        ],
+        [
+          "Fan amplified promo",
+          31
+        ],
+        [
+          "Organic opinion",
+          27
+        ],
+        [
+          "Official promo",
+          11
+        ]
+      ],
+      "topics": [
+        [
+          "Music / songs",
+          26
+        ],
+        [
+          "Story",
+          13
+        ],
+        [
+          "Acting / cast performance",
+          10
+        ],
+        [
+          "Lead pair",
+          3
+        ],
+        [
+          "Direction",
+          1
+        ]
+      ]
+    },
+    "aspects": [
+      {
+        "label": "Music / songs",
+        "posts": 18,
+        "score": 81,
+        "mood": "positive"
+      },
+      {
+        "label": "Story",
+        "posts": 9,
+        "score": 70,
+        "mood": "positive"
+      },
+      {
+        "label": "Acting / cast performance",
+        "posts": 7,
+        "score": 59,
+        "mood": "neutral"
+      },
+      {
+        "label": "Lead pair",
+        "posts": 2,
+        "score": 76,
+        "mood": "neutral"
+      },
+      {
+        "label": "Direction",
+        "posts": 1,
+        "score": 88,
+        "mood": "positive"
+      }
+    ]
+  }
 }

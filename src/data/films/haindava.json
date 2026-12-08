@@ -32,7 +32,7 @@
   "ott": null,
   "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 2513,
+    "collected": 2539,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 0.6872
@@ -74,7 +74,7 @@
     },
     "reach": 884,
     "mentions": {
-      "total": 1352,
+      "total": 1375,
       "daily": [
         3,
         1,
@@ -408,8 +408,8 @@
         17,
         45,
         33,
-        17,
-        29,
+        38,
+        31,
         88,
         28,
         19,
@@ -432,7 +432,7 @@
     "regions": [
       [
         "Andhra Telangana",
-        82
+        81
       ],
       [
         "Hindi Belt North India",
@@ -440,7 +440,7 @@
       ],
       [
         "International",
-        3
+        4
       ],
       [
         "Tamil Nadu",
@@ -459,7 +459,7 @@
         ],
         [
           "Andhra Telangana",
-          32
+          31
         ],
         [
           "Hindi Belt North India",
@@ -477,7 +477,7 @@
       "who": [
         [
           "General public",
-          46
+          45
         ],
         [
           "Media press",
@@ -499,7 +499,7 @@
       "postType": [
         [
           "Official promo",
-          32
+          33
         ],
         [
           "Fan amplified promo",
@@ -507,17 +507,17 @@
         ],
         [
           "Organic opinion",
-          24
+          23
         ],
         [
           "News press coverage",
-          13
+          12
         ]
       ],
       "topics": [
         [
           "General discussion",
-          67
+          66
         ],
         [
           "Story",
@@ -525,7 +525,7 @@
         ],
         [
           "Music / songs",
-          10
+          11
         ],
         [
           "Acting / cast performance",
@@ -544,13 +544,13 @@
     "aspects": [
       {
         "label": "Story",
-        "posts": 200,
+        "posts": 201,
         "score": 78,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 169,
+        "posts": 189,
         "score": 71,
         "mood": "neutral"
       },

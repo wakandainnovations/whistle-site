@@ -27,7 +27,7 @@
   "ott": null,
   "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 2419,
+    "collected": 2445,
     "trackFrom": "2026-11-18",
     "trackUntil": "2026-11-22",
     "popularity": 0.9361
@@ -62,14 +62,14 @@
       "copies": 3,
       "irrelevant": 14
     },
-    "netSentiment": 2.42,
+    "netSentiment": 2.43,
     "awareness": {
       "level": "Medium",
       "views": 19782260
     },
     "reach": 1253,
     "mentions": {
-      "total": 718,
+      "total": 733,
       "daily": [
         2,
         0,
@@ -339,8 +339,8 @@
         0,
         2,
         59,
-        26,
-        18,
+        39,
+        20,
         7,
         4,
         3,
@@ -412,11 +412,11 @@
         ],
         [
           "Fan amplified promo",
-          21
+          22
         ],
         [
           "News press coverage",
-          14
+          15
         ],
         [
           "Official promo",

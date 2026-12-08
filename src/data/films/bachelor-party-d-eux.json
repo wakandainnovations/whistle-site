@@ -28,7 +28,7 @@
   "ott": null,
   "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 3725,
+    "collected": 3729,
     "trackFrom": "2026-11-17",
     "trackUntil": "2026-11-21",
     "popularity": 6.8839
@@ -70,7 +70,7 @@
     },
     "reach": 2537,
     "mentions": {
-      "total": 2526,
+      "total": 2527,
       "daily": [
         3,
         3,
@@ -124,7 +124,7 @@
         8,
         3,
         0,
-        5,
+        6,
         7,
         3,
         19,

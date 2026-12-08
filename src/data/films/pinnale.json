@@ -27,10 +27,10 @@
   "ott": null,
   "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 1858,
+    "collected": 1897,
     "trackFrom": "2026-12-08",
     "trackUntil": "2026-12-12",
-    "popularity": 1.1225
+    "popularity": 1.0484
   },
   "trackingStopped": false,
   "postponed": null,
@@ -40,8 +40,8 @@
       "end": "2026-12-08"
     },
     "sentiment": {
-      "positive": 14,
-      "neutral": 8,
+      "positive": 15,
+      "neutral": 14,
       "negative": 24
     },
     "phases": {
@@ -51,25 +51,25 @@
         "negative": 21
       },
       "post": {
-        "positive": 8,
-        "neutral": 4,
+        "positive": 9,
+        "neutral": 10,
         "negative": 3
       }
     },
     "screened": {
-      "all": 188,
-      "promotional": 142,
+      "all": 217,
+      "promotional": 164,
       "copies": 0,
       "irrelevant": 173
     },
-    "netSentiment": 0.39,
+    "netSentiment": 0.43,
     "awareness": {
       "level": "Medium",
-      "views": 9073309
+      "views": 18791012
     },
-    "reach": 35,
+    "reach": 42,
     "mentions": {
-      "total": 300,
+      "total": 309,
       "daily": [
         2,
         0,
@@ -435,28 +435,28 @@
         32,
         4,
         8,
-        14
+        23
       ]
     },
     "regions": [
       [
         "Kerala",
-        61
+        63
       ],
       [
         "Tamil Nadu",
-        39
+        37
       ]
     ],
     "audience": {
       "where": [
         [
           "Kerala",
-          54
+          56
         ],
         [
           "Tamil Nadu",
-          35
+          33
         ],
         [
           "Unknown",
@@ -466,15 +466,15 @@
       "who": [
         [
           "General public",
-          84
+          83
         ],
         [
           "Media press",
-          8
+          9
         ],
         [
           "Fan page",
-          5
+          6
         ],
         [
           "Official studio",
@@ -488,11 +488,11 @@
       "postType": [
         [
           "Organic opinion",
-          76
+          74
         ],
         [
           "Fan amplified promo",
-          13
+          14
         ],
         [
           "Official promo",
@@ -500,7 +500,7 @@
         ],
         [
           "News press coverage",
-          5
+          6
         ]
       ],
       "topics": [
@@ -510,7 +510,7 @@
         ],
         [
           "Music / songs",
-          12
+          11
         ],
         [
           "Acting / cast performance",
@@ -525,20 +525,20 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 65,
+        "posts": 66,
         "score": 73,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 22,
-        "score": 65,
+        "posts": 26,
+        "score": 69,
         "mood": "neutral"
       },
       {
         "label": "Story",
-        "posts": 12,
-        "score": 41,
+        "posts": 14,
+        "score": 48,
         "mood": "negative"
       },
       {

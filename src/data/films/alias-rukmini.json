@@ -40,36 +40,36 @@
       "end": "2026-12-07"
     },
     "sentiment": {
-      "positive": 1372,
-      "neutral": 483,
-      "negative": 496
+      "positive": 1370,
+      "neutral": 478,
+      "negative": 495
     },
     "phases": {
       "pre": {
-        "positive": 450,
-        "neutral": 229,
-        "negative": 322
+        "positive": 449,
+        "neutral": 228,
+        "negative": 321
       },
       "post": {
-        "positive": 922,
-        "neutral": 254,
+        "positive": 921,
+        "neutral": 250,
         "negative": 174
       }
     },
     "screened": {
-      "all": 4777,
+      "all": 4768,
       "promotional": 2399,
-      "copies": 27,
+      "copies": 26,
       "irrelevant": 0
     },
     "netSentiment": 4.39,
     "awareness": {
       "level": "High",
-      "views": 81370650
+      "views": 80952232
     },
     "reach": 3159,
     "mentions": {
-      "total": 4791,
+      "total": 4782,
       "daily": [
         2,
         0,
@@ -188,15 +188,15 @@
         1,
         10,
         14,
-        25,
-        21,
+        23,
+        20,
         47,
-        509,
+        508,
         112,
         720,
-        1585,
-        817,
-        893,
+        1584,
+        815,
+        891,
         1
       ]
     },
@@ -296,7 +296,7 @@
         ],
         [
           "Music / songs",
-          3
+          4
         ],
         [
           "Screenplay",
@@ -311,56 +311,56 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 286,
+        "posts": 307,
         "score": 83,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 166,
+        "posts": 179,
         "score": 78,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 136,
+        "posts": 170,
         "score": 84,
         "mood": "positive"
       },
       {
         "label": "Screenplay",
-        "posts": 60,
+        "posts": 65,
         "score": 81,
         "mood": "positive"
       },
       {
         "label": "Lead pair",
-        "posts": 49,
+        "posts": 52,
         "score": 83,
         "mood": "positive"
       },
       {
-        "label": "Direction",
-        "posts": 40,
-        "score": 85,
+        "label": "Second half",
+        "posts": 43,
+        "score": 69,
         "mood": "positive"
       },
       {
-        "label": "Second half",
-        "posts": 38,
-        "score": 71,
+        "label": "Direction",
+        "posts": 42,
+        "score": 84,
+        "mood": "positive"
+      },
+      {
+        "label": "First half",
+        "posts": 27,
+        "score": 82,
         "mood": "positive"
       },
       {
         "label": "Climax",
         "posts": 26,
         "score": 87,
-        "mood": "positive"
-      },
-      {
-        "label": "First half",
-        "posts": 24,
-        "score": 82,
         "mood": "positive"
       },
       {
@@ -371,8 +371,8 @@
       },
       {
         "label": "VFX",
-        "posts": 3,
-        "score": 57,
+        "posts": 5,
+        "score": 46,
         "mood": "negative"
       }
     ]

@@ -27,12 +27,278 @@
   "ott": null,
   "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 0,
+    "collected": 300,
     "trackFrom": "2026-12-09",
     "trackUntil": "2026-12-13",
-    "popularity": 1.4238
+    "popularity": 1.8938
   },
   "trackingStopped": false,
   "postponed": null,
-  "report": null
+  "report": {
+    "tracking": {
+      "start": "2026-06-29",
+      "end": "2026-12-08"
+    },
+    "sentiment": {
+      "positive": 20,
+      "neutral": 13,
+      "negative": 27
+    },
+    "phases": {
+      "pre": {
+        "positive": 20,
+        "neutral": 13,
+        "negative": 27
+      },
+      "post": {
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0
+      }
+    },
+    "screened": {
+      "all": 186,
+      "promotional": 126,
+      "copies": 0,
+      "irrelevant": 0
+    },
+    "netSentiment": 2.19,
+    "awareness": {
+      "level": "Low",
+      "views": 526681
+    },
+    "reach": 218,
+    "mentions": {
+      "total": 140,
+      "daily": [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        17,
+        11,
+        14,
+        11,
+        9,
+        5,
+        7,
+        0,
+        36,
+        11,
+        9
+      ]
+    },
+    "regions": [
+      [
+        "Kerala",
+        99
+      ],
+      [
+        "Tamil Nadu",
+        1
+      ]
+    ],
+    "audience": {
+      "where": [
+        [
+          "Kerala",
+          53
+        ],
+        [
+          "Unknown",
+          47
+        ],
+        [
+          "Tamil Nadu",
+          1
+        ]
+      ],
+      "who": [
+        [
+          "General public",
+          98
+        ],
+        [
+          "Fan page",
+          2
+        ]
+      ],
+      "postType": [
+        [
+          "Fan amplified promo",
+          66
+        ],
+        [
+          "Organic opinion",
+          34
+        ]
+      ],
+      "topics": [
+        [
+          "General discussion",
+          96
+        ],
+        [
+          "Direction",
+          4
+        ]
+      ]
+    },
+    "aspects": [
+      {
+        "label": "Direction",
+        "posts": 1,
+        "score": 60,
+        "mood": "neutral"
+      }
+    ]
+  }
 }

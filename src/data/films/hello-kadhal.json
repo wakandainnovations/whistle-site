@@ -28,7 +28,7 @@
   "ott": null,
   "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 2430,
+    "collected": 2432,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
     "popularity": 2.6528
@@ -66,7 +66,7 @@
     "netSentiment": 3.65,
     "awareness": {
       "level": "High",
-      "views": 38919688
+      "views": 39053960
     },
     "reach": 934,
     "mentions": {
@@ -287,11 +287,11 @@
       "topics": [
         [
           "General discussion",
-          65
+          66
         ],
         [
           "Music / songs",
-          15
+          14
         ],
         [
           "Acting / cast performance",
@@ -307,7 +307,7 @@
         ],
         [
           "Runtime",
-          2
+          1
         ]
       ]
     },
@@ -320,20 +320,20 @@
       },
       {
         "label": "Acting / cast performance",
-        "posts": 85,
-        "score": 68,
+        "posts": 88,
+        "score": 66,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 80,
+        "posts": 82,
         "score": 73,
         "mood": "positive"
       },
       {
         "label": "Lead pair",
-        "posts": 24,
-        "score": 75,
+        "posts": 25,
+        "score": 76,
         "mood": "positive"
       },
       {

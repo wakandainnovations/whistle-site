@@ -27,12 +27,227 @@
   "ott": null,
   "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 0,
+    "collected": 542,
     "trackFrom": "2026-12-09",
     "trackUntil": "2026-12-13",
-    "popularity": 1.0362
+    "popularity": 1.2879
   },
   "trackingStopped": false,
   "postponed": null,
-  "report": null
+  "report": {
+    "tracking": {
+      "start": "2026-08-31",
+      "end": "2026-12-08"
+    },
+    "sentiment": {
+      "positive": 33,
+      "neutral": 24,
+      "negative": 33
+    },
+    "phases": {
+      "pre": {
+        "positive": 33,
+        "neutral": 24,
+        "negative": 33
+      },
+      "post": {
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0
+      }
+    },
+    "screened": {
+      "all": 124,
+      "promotional": 34,
+      "copies": 0,
+      "irrelevant": 0
+    },
+    "netSentiment": 1.41,
+    "awareness": {
+      "level": "Low",
+      "views": 940349
+    },
+    "reach": 302,
+    "mentions": {
+      "total": 164,
+      "daily": [
+        5,
+        3,
+        4,
+        4,
+        0,
+        0,
+        2,
+        6,
+        0,
+        2,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        5,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        3,
+        2,
+        5,
+        1,
+        3,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        2,
+        2,
+        0,
+        3,
+        1,
+        4,
+        4,
+        3,
+        2,
+        1,
+        0,
+        0,
+        4,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        2,
+        2,
+        7,
+        4,
+        3,
+        0,
+        1,
+        9,
+        14,
+        8,
+        8,
+        5,
+        2,
+        1,
+        4
+      ]
+    },
+    "regions": [
+      [
+        "Tamil Nadu",
+        57
+      ],
+      [
+        "Kerala",
+        43
+      ]
+    ],
+    "audience": {
+      "where": [
+        [
+          "Tamil Nadu",
+          51
+        ],
+        [
+          "Kerala",
+          39
+        ],
+        [
+          "Unknown",
+          11
+        ]
+      ],
+      "who": [
+        [
+          "General public",
+          98
+        ],
+        [
+          "Media press",
+          1
+        ],
+        [
+          "Fan page",
+          1
+        ]
+      ],
+      "postType": [
+        [
+          "Organic opinion",
+          80
+        ],
+        [
+          "Fan amplified promo",
+          19
+        ],
+        [
+          "Official promo",
+          1
+        ],
+        [
+          "News press coverage",
+          1
+        ]
+      ],
+      "topics": [
+        [
+          "General discussion",
+          61
+        ],
+        [
+          "Acting / cast performance",
+          39
+        ]
+      ]
+    },
+    "aspects": [
+      {
+        "label": "Acting / cast performance",
+        "posts": 11,
+        "score": 59,
+        "mood": "neutral"
+      }
+    ]
+  }
 }

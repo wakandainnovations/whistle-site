@@ -27,7 +27,7 @@
   "ott": null,
   "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 1673,
+    "collected": 1674,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
     "popularity": 0.5012
@@ -64,8 +64,8 @@
     },
     "netSentiment": 9.8,
     "awareness": {
-      "level": "Medium",
-      "views": 2397382
+      "level": "Low",
+      "views": 2403951
     },
     "reach": 793,
     "mentions": {
@@ -470,6 +470,12 @@
         "posts": 5,
         "score": 83,
         "mood": "positive"
+      },
+      {
+        "label": "Screenplay",
+        "posts": 1,
+        "score": 68,
+        "mood": "neutral"
       },
       {
         "label": "Climax",

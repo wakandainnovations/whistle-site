@@ -24,12 +24,204 @@
   "ott": null,
   "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 0,
+    "collected": 380,
     "trackFrom": "2026-12-09",
     "trackUntil": "2026-12-13",
-    "popularity": 0.4218
+    "popularity": 0.4531
   },
   "trackingStopped": false,
   "postponed": null,
-  "report": null
+  "report": {
+    "tracking": {
+      "start": "2026-09-07",
+      "end": "2026-12-08"
+    },
+    "sentiment": {
+      "positive": 58,
+      "neutral": 6,
+      "negative": 16
+    },
+    "phases": {
+      "pre": {
+        "positive": 58,
+        "neutral": 6,
+        "negative": 16
+      },
+      "post": {
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0
+      }
+    },
+    "screened": {
+      "all": 199,
+      "promotional": 119,
+      "copies": 0,
+      "irrelevant": 1
+    },
+    "netSentiment": 9.24,
+    "awareness": {
+      "level": "Medium",
+      "views": 5471234
+    },
+    "reach": 266,
+    "mentions": {
+      "total": 155,
+      "daily": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        93,
+        39,
+        0,
+        6,
+        6,
+        4,
+        2
+      ]
+    },
+    "regions": [
+      [
+        "Karnataka",
+        100
+      ]
+    ],
+    "audience": {
+      "where": [
+        [
+          "Karnataka",
+          55
+        ],
+        [
+          "Unknown",
+          45
+        ]
+      ],
+      "who": [
+        [
+          "General public",
+          96
+        ],
+        [
+          "Fan page",
+          4
+        ],
+        [
+          "Official studio",
+          1
+        ]
+      ],
+      "postType": [
+        [
+          "Fan amplified promo",
+          58
+        ],
+        [
+          "Organic opinion",
+          41
+        ],
+        [
+          "Official promo",
+          1
+        ]
+      ],
+      "topics": [
+        [
+          "Acting / cast performance",
+          50
+        ]
+      ]
+    },
+    "aspects": [
+      {
+        "label": "Acting / cast performance",
+        "posts": 1,
+        "score": 81,
+        "mood": "positive"
+      }
+    ]
+  }
 }

@@ -27,12 +27,104 @@
   "ott": null,
   "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 0,
+    "collected": 226,
     "trackFrom": "2026-12-09",
     "trackUntil": "2026-12-13",
-    "popularity": 0.2665
+    "popularity": 0.3568
   },
   "trackingStopped": false,
   "postponed": null,
-  "report": null
+  "report": {
+    "tracking": {
+      "start": "2026-12-04",
+      "end": "2026-12-08"
+    },
+    "sentiment": {
+      "positive": 1,
+      "neutral": 2,
+      "negative": 17
+    },
+    "phases": {
+      "pre": {
+        "positive": 1,
+        "neutral": 2,
+        "negative": 17
+      },
+      "post": {
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0
+      }
+    },
+    "screened": {
+      "all": 50,
+      "promotional": 30,
+      "copies": 0,
+      "irrelevant": 0
+    },
+    "netSentiment": 0.74,
+    "awareness": {
+      "level": "Low",
+      "views": 628364
+    },
+    "reach": 159,
+    "mentions": {
+      "total": 50,
+      "daily": [
+        27,
+        6,
+        6,
+        6,
+        5
+      ]
+    },
+    "regions": [
+      [
+        "Andhra Telangana",
+        100
+      ]
+    ],
+    "audience": {
+      "where": [
+        [
+          "Andhra Telangana",
+          80
+        ],
+        [
+          "Unknown",
+          20
+        ]
+      ],
+      "who": [
+        [
+          "General public",
+          88
+        ],
+        [
+          "Official studio",
+          10
+        ],
+        [
+          "Media press",
+          2
+        ]
+      ],
+      "postType": [
+        [
+          "Fan amplified promo",
+          48
+        ],
+        [
+          "Organic opinion",
+          40
+        ],
+        [
+          "Official promo",
+          12
+        ]
+      ],
+      "topics": []
+    },
+    "aspects": []
+  }
 }

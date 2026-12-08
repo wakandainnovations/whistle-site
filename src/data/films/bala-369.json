@@ -28,7 +28,7 @@
   "ott": null,
   "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 1156,
+    "collected": 1162,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 0.3665
@@ -63,14 +63,14 @@
       "copies": 4,
       "irrelevant": 0
     },
-    "netSentiment": 6.9,
+    "netSentiment": 7,
     "awareness": {
       "level": "Medium",
       "views": 4634246
     },
     "reach": 497,
     "mentions": {
-      "total": 267,
+      "total": 272,
       "daily": [
         2,
         0,
@@ -349,8 +349,8 @@
         0,
         0,
         0,
-        8,
-        1,
+        12,
+        2,
         0,
         11,
         3,
@@ -385,11 +385,11 @@
       "where": [
         [
           "Andhra Telangana",
-          65
+          66
         ],
         [
           "Unknown",
-          34
+          33
         ],
         [
           "Tamil Nadu",
@@ -462,7 +462,7 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 45,
+        "posts": 46,
         "score": 80,
         "mood": "positive"
       },
