@@ -25,9 +25,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-07",
+  "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 1831,
+    "collected": 1858,
     "trackFrom": "2026-12-08",
     "trackUntil": "2026-12-12",
     "popularity": 1.1225
@@ -36,42 +36,41 @@
   "postponed": null,
   "report": {
     "tracking": {
-      "start": "2025-12-08",
-      "end": "2026-12-06"
+      "start": "2025-12-09",
+      "end": "2026-12-08"
     },
     "sentiment": {
-      "positive": 39,
-      "neutral": 10,
-      "negative": 173
+      "positive": 14,
+      "neutral": 8,
+      "negative": 24
     },
     "phases": {
       "pre": {
-        "positive": 31,
-        "neutral": 7,
-        "negative": 170
+        "positive": 6,
+        "neutral": 4,
+        "negative": 21
       },
       "post": {
         "positive": 8,
-        "neutral": 3,
+        "neutral": 4,
         "negative": 3
       }
     },
     "screened": {
-      "all": 340,
-      "promotional": 118,
+      "all": 188,
+      "promotional": 142,
       "copies": 0,
-      "irrelevant": 0
+      "irrelevant": 173
     },
-    "netSentiment": 0.34,
+    "netSentiment": 0.39,
     "awareness": {
       "level": "Medium",
-      "views": 9062428
+      "views": 9073309
     },
-    "reach": 13,
+    "reach": 35,
     "mentions": {
-      "total": 281,
+      "total": 300,
       "daily": [
-        2,
         2,
         0,
         4,
@@ -411,7 +410,6 @@
         0,
         0,
         0,
-        1,
         0,
         0,
         0,
@@ -419,10 +417,11 @@
         0,
         0,
         0,
-        10,
+        0,
+        9,
         2,
-        3,
-        1,
+        2,
+        0,
         2,
         0,
         5,
@@ -433,29 +432,31 @@
         9,
         32,
         15,
-        31,
-        2
+        32,
+        4,
+        8,
+        14
       ]
     },
     "regions": [
       [
         "Kerala",
-        59
+        61
       ],
       [
         "Tamil Nadu",
-        41
+        39
       ]
     ],
     "audience": {
       "where": [
         [
           "Kerala",
-          52
+          54
         ],
         [
           "Tamil Nadu",
-          37
+          35
         ],
         [
           "Unknown",
@@ -465,7 +466,7 @@
       "who": [
         [
           "General public",
-          85
+          84
         ],
         [
           "Media press",
@@ -473,11 +474,11 @@
         ],
         [
           "Fan page",
-          4
+          5
         ],
         [
           "Official studio",
-          1
+          2
         ],
         [
           "Verified celebrity influencer",
@@ -487,15 +488,15 @@
       "postType": [
         [
           "Organic opinion",
-          79
+          76
         ],
         [
           "Fan amplified promo",
-          10
+          13
         ],
         [
           "Official promo",
-          6
+          7
         ],
         [
           "News press coverage",

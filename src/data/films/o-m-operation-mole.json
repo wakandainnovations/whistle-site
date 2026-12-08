@@ -33,7 +33,7 @@
     "streaming": false,
     "source": "https://www.filmibeat.com/tamil/movies/om-operation-mole.html"
   },
-  "syncedOn": "2026-12-07",
+  "syncedOn": "2026-12-08",
   "buzz": {
     "collected": 4336,
     "trackFrom": "2026-11-18",
@@ -48,7 +48,7 @@
       "end": "2026-11-22"
     },
     "sentiment": {
-      "positive": 981,
+      "positive": 977,
       "neutral": 221,
       "negative": 654
     },
@@ -59,14 +59,14 @@
         "negative": 340
       },
       "post": {
-        "positive": 481,
+        "positive": 477,
         "neutral": 100,
         "negative": 314
       }
     },
     "screened": {
       "all": 3578,
-      "promotional": 1708,
+      "promotional": 1712,
       "copies": 14,
       "irrelevant": 0
     },
@@ -172,7 +172,7 @@
       "postType": [
         [
           "Organic opinion",
-          67
+          66
         ],
         [
           "Fan amplified promo",

@@ -25,9 +25,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-07",
+  "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 8116,
+    "collected": 8126,
     "trackFrom": "2026-11-17",
     "trackUntil": "2026-11-21",
     "popularity": 4.1731
@@ -40,36 +40,36 @@
       "end": "2026-11-21"
     },
     "sentiment": {
-      "positive": 2215,
-      "neutral": 363,
-      "negative": 898
+      "positive": 2213,
+      "neutral": 362,
+      "negative": 893
     },
     "phases": {
       "pre": {
         "positive": 766,
-        "neutral": 205,
-        "negative": 349
+        "neutral": 204,
+        "negative": 345
       },
       "post": {
-        "positive": 1449,
+        "positive": 1447,
         "neutral": 158,
-        "negative": 549
+        "negative": 548
       }
     },
     "screened": {
-      "all": 5966,
-      "promotional": 2457,
+      "all": 5960,
+      "promotional": 2459,
       "copies": 33,
       "irrelevant": 0
     },
-    "netSentiment": 3.46,
+    "netSentiment": 3.47,
     "awareness": {
       "level": "High",
-      "views": 35168804
+      "views": 35165730
     },
     "reach": 3273,
     "mentions": {
-      "total": 5970,
+      "total": 5964,
       "daily": [
         2,
         0,
@@ -145,9 +145,9 @@
         18,
         259,
         256,
-        1457,
+        1452,
         2453,
-        1258,
+        1257,
         204
       ]
     },
@@ -173,7 +173,7 @@
       "where": [
         [
           "Andhra Telangana",
-          55
+          56
         ],
         [
           "Unknown",
@@ -266,7 +266,7 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 658,
+        "posts": 657,
         "score": 82,
         "mood": "positive"
       },

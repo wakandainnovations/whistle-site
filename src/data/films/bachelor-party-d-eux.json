@@ -26,9 +26,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-07",
+  "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 3720,
+    "collected": 3725,
     "trackFrom": "2026-11-17",
     "trackUntil": "2026-11-21",
     "popularity": 6.8839
@@ -41,9 +41,9 @@
       "end": "2026-11-21"
     },
     "sentiment": {
-      "positive": 502,
+      "positive": 490,
       "neutral": 175,
-      "negative": 1140
+      "negative": 1132
     },
     "phases": {
       "pre": {
@@ -52,15 +52,15 @@
         "negative": 390
       },
       "post": {
-        "positive": 375,
+        "positive": 363,
         "neutral": 105,
-        "negative": 750
+        "negative": 742
       }
     },
     "screened": {
-      "all": 2478,
-      "promotional": 644,
-      "copies": 17,
+      "all": 2470,
+      "promotional": 657,
+      "copies": 16,
       "irrelevant": 7
     },
     "netSentiment": 0.47,
@@ -70,7 +70,7 @@
     },
     "reach": 2537,
     "mentions": {
-      "total": 2532,
+      "total": 2526,
       "daily": [
         3,
         3,
@@ -124,7 +124,7 @@
         8,
         3,
         0,
-        3,
+        5,
         7,
         3,
         19,
@@ -134,8 +134,8 @@
         121,
         122,
         1074,
-        489,
-        122
+        484,
+        119
       ]
     },
     "regions": [
@@ -204,7 +204,7 @@
         ],
         [
           "Fan amplified promo",
-          11
+          12
         ],
         [
           "Official promo",

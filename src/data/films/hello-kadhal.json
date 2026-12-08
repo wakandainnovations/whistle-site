@@ -26,7 +26,7 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-07",
+  "syncedOn": "2026-12-08",
   "buzz": {
     "collected": 2430,
     "trackFrom": "2026-12-02",
@@ -66,7 +66,7 @@
     "netSentiment": 3.65,
     "awareness": {
       "level": "High",
-      "views": 38919683
+      "views": 38919688
     },
     "reach": 934,
     "mentions": {
@@ -287,11 +287,11 @@
       "topics": [
         [
           "General discussion",
-          64
+          65
         ],
         [
           "Music / songs",
-          16
+          15
         ],
         [
           "Acting / cast performance",
@@ -314,26 +314,26 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 164,
+        "posts": 166,
         "score": 76,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 76,
-        "score": 69,
+        "posts": 85,
+        "score": 68,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 67,
+        "posts": 80,
         "score": 73,
         "mood": "positive"
       },
       {
         "label": "Lead pair",
-        "posts": 23,
-        "score": 76,
+        "posts": 24,
+        "score": 75,
         "mood": "positive"
       },
       {
@@ -344,9 +344,9 @@
       },
       {
         "label": "Screenplay",
-        "posts": 9,
-        "score": 61,
-        "mood": "negative"
+        "posts": 10,
+        "score": 62,
+        "mood": "positive"
       },
       {
         "label": "Direction",

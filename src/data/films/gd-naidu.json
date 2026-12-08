@@ -45,7 +45,7 @@
     "source": "https://www.esquireindia.co.in/entertainment/what-to-stream/r-madhavans-gdn-netflix-release-date-confirmed-biographical-drama-on-gd-naidu-streams-from-sept-4",
     "streaming": true
   },
-  "syncedOn": "2026-12-07",
+  "syncedOn": "2026-12-08",
   "buzz": null,
   "trackingStopped": false,
   "postponed": null,
@@ -55,15 +55,15 @@
       "end": "2026-08-08"
     },
     "sentiment": {
-      "positive": 25,
+      "positive": 20,
       "neutral": 3,
-      "negative": 5
+      "negative": 2
     },
     "phases": {
       "pre": {
-        "positive": 25,
+        "positive": 20,
         "neutral": 3,
-        "negative": 4
+        "negative": 1
       },
       "post": {
         "positive": 0,
@@ -72,10 +72,10 @@
       }
     },
     "screened": {
-      "all": 1354,
+      "all": 1346,
       "promotional": 1315,
       "copies": 6,
-      "irrelevant": 0
+      "irrelevant": 8
     },
     "netSentiment": 69.71,
     "awareness": {

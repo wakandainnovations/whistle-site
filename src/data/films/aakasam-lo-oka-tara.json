@@ -32,9 +32,9 @@
     "streaming": false,
     "source": "https://www.newsbytesapp.com/news/entertainment/dulquer-salmaans-aakasam-lo-oka-tara-is-coming-to-netflix-soon/tldr"
   },
-  "syncedOn": "2026-12-07",
+  "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 7868,
+    "collected": 7869,
     "trackFrom": "2026-11-18",
     "trackUntil": "2026-11-22",
     "popularity": 11.4547
@@ -47,36 +47,36 @@
       "end": "2026-11-22"
     },
     "sentiment": {
-      "positive": 2447,
-      "neutral": 339,
-      "negative": 536
+      "positive": 2441,
+      "neutral": 338,
+      "negative": 526
     },
     "phases": {
       "pre": {
-        "positive": 1158,
-        "neutral": 166,
-        "negative": 312
+        "positive": 1156,
+        "neutral": 165,
+        "negative": 310
       },
       "post": {
-        "positive": 1289,
+        "positive": 1285,
         "neutral": 173,
-        "negative": 224
+        "negative": 216
       }
     },
     "screened": {
-      "all": 6575,
-      "promotional": 3212,
+      "all": 6561,
+      "promotional": 3215,
       "copies": 41,
       "irrelevant": 0
     },
-    "netSentiment": 6.45,
+    "netSentiment": 6.53,
     "awareness": {
       "level": "High",
-      "views": 59590675
+      "views": 59589256
     },
     "reach": 2024,
     "mentions": {
-      "total": 6616,
+      "total": 6602,
       "daily": [
         2,
         0,
@@ -380,10 +380,10 @@
         99,
         786,
         436,
-        474,
-        1214,
-        2825,
-        466,
+        473,
+        1213,
+        2822,
+        457,
         226
       ]
     },
@@ -524,7 +524,7 @@
       },
       {
         "label": "Story",
-        "posts": 359,
+        "posts": 358,
         "score": 81,
         "mood": "positive"
       },

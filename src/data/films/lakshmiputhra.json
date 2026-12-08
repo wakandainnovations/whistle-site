@@ -26,9 +26,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-07",
+  "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 1832,
+    "collected": 1835,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 0.4909
@@ -63,14 +63,14 @@
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 4.44,
+    "netSentiment": 4.4,
     "awareness": {
       "level": "High",
       "views": 22458820
     },
     "reach": 651,
     "mentions": {
-      "total": 592,
+      "total": 594,
       "daily": [
         2,
         0,
@@ -381,7 +381,7 @@
         1,
         1,
         1,
-        1,
+        3,
         2,
         1,
         1,
@@ -428,7 +428,7 @@
         ],
         [
           "Official studio",
-          17
+          16
         ],
         [
           "Fan page",
@@ -454,11 +454,11 @@
         ],
         [
           "Official promo",
-          20
+          19
         ],
         [
           "News press coverage",
-          7
+          6
         ],
         [
           "Trade box office update",
@@ -485,17 +485,13 @@
         [
           "Lead pair",
           1
-        ],
-        [
-          "Direction",
-          1
         ]
       ]
     },
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 171,
+        "posts": 172,
         "score": 77,
         "mood": "positive"
       },

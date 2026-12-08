@@ -25,9 +25,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-07",
+  "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 2412,
+    "collected": 2419,
     "trackFrom": "2026-11-18",
     "trackUntil": "2026-11-22",
     "popularity": 0.9361
@@ -42,13 +42,13 @@
     "sentiment": {
       "positive": 130,
       "neutral": 59,
-      "negative": 62
+      "negative": 57
     },
     "phases": {
       "pre": {
         "positive": 59,
         "neutral": 31,
-        "negative": 34
+        "negative": 29
       },
       "post": {
         "positive": 71,
@@ -57,19 +57,19 @@
       }
     },
     "screened": {
-      "all": 631,
+      "all": 626,
       "promotional": 377,
       "copies": 3,
-      "irrelevant": 9
+      "irrelevant": 14
     },
-    "netSentiment": 2.38,
+    "netSentiment": 2.42,
     "awareness": {
       "level": "Medium",
       "views": 19782260
     },
     "reach": 1253,
     "mentions": {
-      "total": 711,
+      "total": 718,
       "daily": [
         2,
         0,
@@ -338,8 +338,8 @@
         4,
         0,
         2,
-        56,
-        22,
+        59,
+        26,
         18,
         7,
         4,
@@ -408,7 +408,7 @@
       "postType": [
         [
           "Organic opinion",
-          56
+          55
         ],
         [
           "Fan amplified promo",
@@ -426,7 +426,7 @@
       "topics": [
         [
           "General discussion",
-          79
+          80
         ],
         [
           "Acting / cast performance",

@@ -25,9 +25,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-07",
+  "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 1845,
+    "collected": 1848,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 1.029
@@ -62,14 +62,14 @@
       "copies": 0,
       "irrelevant": 119
     },
-    "netSentiment": 2.53,
+    "netSentiment": 2.51,
     "awareness": {
       "level": "High",
       "views": 76498148
     },
     "reach": 267,
     "mentions": {
-      "total": 540,
+      "total": 542,
       "daily": [
         2,
         0,
@@ -288,8 +288,8 @@
         7,
         2,
         5,
-        11,
-        7,
+        12,
+        8,
         2,
         3,
         68,
@@ -318,7 +318,7 @@
       ],
       [
         "Hindi Belt North India",
-        35
+        36
       ],
       [
         "Andhra Telangana",
@@ -337,7 +337,7 @@
         ],
         [
           "Tamil Nadu",
-          39
+          38
         ],
         [
           "Hindi Belt North India",
@@ -395,7 +395,7 @@
         ],
         [
           "Acting / cast performance",
-          10
+          9
         ],
         [
           "Story",

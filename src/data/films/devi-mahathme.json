@@ -25,9 +25,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-07",
+  "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 1671,
+    "collected": 1673,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
     "popularity": 0.5012
@@ -426,19 +426,19 @@
       "topics": [
         [
           "General discussion",
-          60
+          62
         ],
         [
           "Acting / cast performance",
-          27
+          26
         ],
         [
           "Music / songs",
-          8
+          7
         ],
         [
           "Story",
-          3
+          4
         ],
         [
           "Direction",
@@ -461,8 +461,8 @@
       },
       {
         "label": "Story",
-        "posts": 20,
-        "score": 81,
+        "posts": 23,
+        "score": 76,
         "mood": "positive"
       },
       {
@@ -475,6 +475,12 @@
         "label": "Climax",
         "posts": 1,
         "score": 96,
+        "mood": "positive"
+      },
+      {
+        "label": "Second half",
+        "posts": 1,
+        "score": 78,
         "mood": "positive"
       },
       {

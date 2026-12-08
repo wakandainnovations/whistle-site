@@ -25,9 +25,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-07",
+  "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 2786,
+    "collected": 2789,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
     "popularity": 1.6163
@@ -62,14 +62,14 @@
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 2.78,
+    "netSentiment": 2.75,
     "awareness": {
       "level": "High",
       "views": 24037565
     },
     "reach": 26,
     "mentions": {
-      "total": 433,
+      "total": 434,
       "daily": [
         2,
         3,
@@ -136,7 +136,7 @@
         1,
         7,
         2,
-        4,
+        5,
         3,
         2,
         5,
@@ -250,7 +250,7 @@
       "topics": [
         [
           "General discussion",
-          80
+          79
         ],
         [
           "Acting / cast performance",
@@ -267,6 +267,10 @@
         [
           "Direction",
           2
+        ],
+        [
+          "Screenplay",
+          1
         ]
       ]
     },
@@ -279,13 +283,13 @@
       },
       {
         "label": "Music / songs",
-        "posts": 15,
-        "score": 84,
+        "posts": 17,
+        "score": 80,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 12,
+        "posts": 13,
         "score": 79,
         "mood": "positive"
       },
@@ -297,9 +301,9 @@
       },
       {
         "label": "Screenplay",
-        "posts": 2,
-        "score": 73,
-        "mood": "neutral"
+        "posts": 3,
+        "score": 76,
+        "mood": "positive"
       },
       {
         "label": "VFX",

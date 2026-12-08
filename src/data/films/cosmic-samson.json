@@ -24,9 +24,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-07",
+  "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 3768,
+    "collected": 3769,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 2.2629
@@ -35,30 +35,30 @@
   "postponed": null,
   "report": {
     "tracking": {
-      "start": "2025-12-08",
+      "start": "2025-12-09",
       "end": "2026-11-29"
     },
     "sentiment": {
-      "positive": 389,
+      "positive": 314,
       "neutral": 73,
       "negative": 425
     },
     "phases": {
       "pre": {
-        "positive": 208,
+        "positive": 185,
         "neutral": 31,
         "negative": 157
       },
       "post": {
-        "positive": 181,
+        "positive": 129,
         "neutral": 42,
         "negative": 268
       }
     },
     "screened": {
       "all": 1871,
-      "promotional": 973,
-      "copies": 11,
+      "promotional": 1053,
+      "copies": 6,
       "irrelevant": 0
     },
     "netSentiment": 1.94,
@@ -68,9 +68,8 @@
     },
     "reach": 799,
     "mentions": {
-      "total": 2221,
+      "total": 2214,
       "daily": [
-        8,
         21,
         2,
         1,
@@ -407,7 +406,7 @@
         6,
         2,
         11,
-        5,
+        6,
         2,
         3,
         4,
@@ -507,11 +506,11 @@
       "postType": [
         [
           "Organic opinion",
-          53
+          49
         ],
         [
           "Fan amplified promo",
-          23
+          26
         ],
         [
           "Official promo",
@@ -556,7 +555,7 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 242,
+        "posts": 243,
         "score": 78,
         "mood": "positive"
       },

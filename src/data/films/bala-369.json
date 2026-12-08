@@ -26,9 +26,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-07",
+  "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 1153,
+    "collected": 1156,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 0.3665
@@ -63,14 +63,14 @@
       "copies": 4,
       "irrelevant": 0
     },
-    "netSentiment": 7.08,
+    "netSentiment": 6.9,
     "awareness": {
       "level": "Medium",
       "views": 4634246
     },
     "reach": 497,
     "mentions": {
-      "total": 265,
+      "total": 267,
       "daily": [
         2,
         0,
@@ -349,7 +349,7 @@
         0,
         0,
         0,
-        6,
+        8,
         1,
         0,
         11,
@@ -439,7 +439,7 @@
       "topics": [
         [
           "General discussion",
-          67
+          68
         ],
         [
           "Acting / cast performance",

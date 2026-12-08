@@ -32,7 +32,7 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-07",
+  "syncedOn": "2026-12-08",
   "buzz": {
     "collected": 7189,
     "trackFrom": "2026-12-02",
@@ -72,7 +72,7 @@
     "netSentiment": 5.34,
     "awareness": {
       "level": "High",
-      "views": 53486090
+      "views": 53495676
     },
     "reach": 3871,
     "mentions": {
@@ -537,7 +537,7 @@
       "topics": [
         [
           "General discussion",
-          87
+          86
         ],
         [
           "Acting / cast performance",
@@ -548,15 +548,15 @@
           2
         ],
         [
-          "Direction",
-          2
-        ],
-        [
           "VFX",
           2
         ],
         [
-          "Climax",
+          "Direction",
+          2
+        ],
+        [
+          "Music / songs",
           1
         ]
       ]
@@ -564,56 +564,56 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 199,
+        "posts": 225,
         "score": 80,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 108,
-        "score": 74,
-        "mood": "positive"
-      },
-      {
-        "label": "Direction",
-        "posts": 82,
-        "score": 78,
+        "posts": 136,
+        "score": 75,
         "mood": "positive"
       },
       {
         "label": "VFX",
-        "posts": 80,
-        "score": 66,
+        "posts": 92,
+        "score": 64,
         "mood": "positive"
       },
       {
-        "label": "Climax",
-        "posts": 41,
-        "score": 70,
+        "label": "Direction",
+        "posts": 87,
+        "score": 78,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 41,
-        "score": 78,
+        "posts": 63,
+        "score": 81,
+        "mood": "positive"
+      },
+      {
+        "label": "Climax",
+        "posts": 50,
+        "score": 72,
         "mood": "positive"
       },
       {
         "label": "First half",
-        "posts": 34,
-        "score": 78,
+        "posts": 45,
+        "score": 75,
         "mood": "positive"
       },
       {
         "label": "Screenplay",
-        "posts": 25,
-        "score": 79,
+        "posts": 30,
+        "score": 78,
         "mood": "positive"
       },
       {
         "label": "Second half",
-        "posts": 18,
-        "score": 66,
+        "posts": 20,
+        "score": 68,
         "mood": "positive"
       },
       {

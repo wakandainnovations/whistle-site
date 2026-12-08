@@ -25,9 +25,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-07",
+  "syncedOn": "2026-12-08",
   "buzz": {
-    "collected": 1629,
+    "collected": 1632,
     "trackFrom": "2026-11-18",
     "trackUntil": "2026-11-22",
     "popularity": 0.744
@@ -69,7 +69,7 @@
     },
     "reach": 969,
     "mentions": {
-      "total": 896,
+      "total": 897,
       "daily": [
         2,
         0,
@@ -260,7 +260,7 @@
         0,
         0,
         0,
-        8,
+        9,
         1,
         0,
         6,
@@ -316,7 +316,7 @@
         ],
         [
           "Media press",
-          19
+          20
         ],
         [
           "Fan page",
@@ -364,7 +364,7 @@
         ],
         [
           "Music / songs",
-          7
+          8
         ],
         [
           "Story",
@@ -389,7 +389,7 @@
       },
       {
         "label": "Music / songs",
-        "posts": 67,
+        "posts": 68,
         "score": 64,
         "mood": "positive"
       },
