@@ -39,39 +39,39 @@
       "end": "2026-12-14"
     },
     "sentiment": {
-      "positive": 137,
-      "neutral": 24,
+      "positive": 59,
+      "neutral": 6,
       "negative": 0,
-      "people": 161
+      "people": 65
     },
     "phases": {
       "pre": {
-        "positive": 136,
-        "neutral": 24,
+        "positive": 59,
+        "neutral": 6,
         "negative": 0,
-        "people": 160
+        "people": 65
       },
       "post": {
-        "positive": 1,
+        "positive": 0,
         "neutral": 0,
         "negative": 0,
-        "people": 1
+        "people": 0
       }
     },
     "screened": {
-      "all": 279,
-      "promotional": 118,
+      "all": 224,
+      "promotional": 159,
       "copies": 0,
-      "irrelevant": 0
+      "irrelevant": 55
     },
-    "netSentiment": 190,
+    "netSentiment": 150,
     "awareness": {
       "level": "Medium",
       "views": 1630769
     },
-    "reach": 459,
+    "reach": 425,
     "mentions": {
-      "total": 232,
+      "total": 228,
       "daily": [
         26,
         7,
@@ -224,7 +224,6 @@
         0,
         0,
         0,
-        1,
         0,
         0,
         0,
@@ -243,7 +242,8 @@
         0,
         0,
         0,
-        1,
+        0,
+        0,
         0,
         0,
         0,
@@ -290,7 +290,7 @@
         0,
         1,
         0,
-        8,
+        6,
         2,
         1,
         0,
@@ -413,11 +413,11 @@
       "who": [
         [
           "General public",
-          71
+          65
         ],
         [
           "Official studio",
-          24
+          29
         ],
         [
           "Verified celebrity influencer",
@@ -435,15 +435,15 @@
       "postType": [
         [
           "Fan amplified promo",
-          60
+          74
         ],
         [
           "Official promo",
-          28
+          20
         ],
         [
           "Organic opinion",
-          12
+          5
         ]
       ],
       "topics": [

@@ -55,10 +55,10 @@
       "end": "2026-11-20"
     },
     "sentiment": {
-      "positive": 193,
-      "neutral": 42,
-      "negative": 73,
-      "people": 271
+      "positive": 195,
+      "neutral": 51,
+      "negative": 83,
+      "people": 292
     },
     "phases": {
       "pre": {
@@ -68,16 +68,16 @@
         "people": 15
       },
       "post": {
-        "positive": 186,
-        "neutral": 40,
-        "negative": 67,
-        "people": 256
+        "positive": 188,
+        "neutral": 49,
+        "negative": 77,
+        "people": 277
       }
     },
     "screened": {
       "all": 1350,
-      "promotional": 1019,
-      "copies": 23,
+      "promotional": 996,
+      "copies": 25,
       "irrelevant": 0
     },
     "netSentiment": 5.35,

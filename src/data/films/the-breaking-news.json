@@ -39,17 +39,17 @@
       "end": "2026-12-08"
     },
     "sentiment": {
-      "positive": 24,
+      "positive": 22,
       "neutral": 10,
       "negative": 1,
-      "people": 39
+      "people": 37
     },
     "phases": {
       "pre": {
-        "positive": 24,
+        "positive": 22,
         "neutral": 10,
         "negative": 1,
-        "people": 35
+        "people": 33
       },
       "post": {
         "positive": 0,
@@ -60,7 +60,7 @@
     },
     "screened": {
       "all": 68,
-      "promotional": 33,
+      "promotional": 35,
       "copies": 0,
       "irrelevant": 0
     },

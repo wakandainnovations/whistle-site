@@ -41,32 +41,32 @@
       "end": "2026-12-14"
     },
     "sentiment": {
-      "positive": 656,
-      "neutral": 374,
-      "negative": 101,
-      "people": 921
+      "positive": 637,
+      "neutral": 382,
+      "negative": 99,
+      "people": 915
     },
     "phases": {
       "pre": {
-        "positive": 203,
-        "neutral": 80,
+        "positive": 204,
+        "neutral": 79,
         "negative": 36,
         "people": 289
       },
       "post": {
-        "positive": 453,
-        "neutral": 294,
-        "negative": 65,
-        "people": 636
+        "positive": 433,
+        "neutral": 303,
+        "negative": 63,
+        "people": 630
       }
     },
     "screened": {
       "all": 3161,
-      "promotional": 2018,
+      "promotional": 2031,
       "copies": 12,
       "irrelevant": 0
     },
-    "netSentiment": 11.6,
+    "netSentiment": 11.7,
     "awareness": {
       "level": "High",
       "views": 109327665
@@ -282,7 +282,7 @@
         ],
         [
           "Media press",
-          29
+          30
         ],
         [
           "Official studio",
@@ -300,7 +300,7 @@
       "postType": [
         [
           "Organic opinion",
-          42
+          41
         ],
         [
           "News press coverage",
@@ -366,7 +366,7 @@
       {
         "label": "Music / songs",
         "posts": 149,
-        "score": 81,
+        "score": 80,
         "mood": "positive"
       },
       {
@@ -396,7 +396,7 @@
       {
         "label": "Screenplay",
         "posts": 20,
-        "score": 64,
+        "score": 62,
         "mood": "positive"
       },
       {

@@ -40,37 +40,37 @@
       "end": "2026-12-07"
     },
     "sentiment": {
-      "positive": 95,
-      "neutral": 35,
-      "negative": 29,
-      "people": 145
+      "positive": 92,
+      "neutral": 34,
+      "negative": 27,
+      "people": 140
     },
     "phases": {
       "pre": {
-        "positive": 71,
-        "neutral": 7,
-        "negative": 19,
-        "people": 92
+        "positive": 69,
+        "neutral": 6,
+        "negative": 18,
+        "people": 88
       },
       "post": {
-        "positive": 24,
+        "positive": 23,
         "neutral": 28,
-        "negative": 10,
-        "people": 53
+        "negative": 9,
+        "people": 52
       }
     },
     "screened": {
-      "all": 499,
-      "promotional": 337,
+      "all": 494,
+      "promotional": 338,
       "copies": 3,
-      "irrelevant": 7
+      "irrelevant": 12
     },
-    "netSentiment": 9.05,
+    "netSentiment": 9.65,
     "awareness": {
       "level": "Medium",
-      "views": 2423015
+      "views": 2421234
     },
-    "reach": 793,
+    "reach": 784,
     "mentions": {
       "total": 496,
       "daily": [
@@ -388,11 +388,11 @@
       "who": [
         [
           "General public",
-          68
+          67
         ],
         [
           "Media press",
-          19
+          20
         ],
         [
           "Official studio",
@@ -410,7 +410,7 @@
       "postType": [
         [
           "Organic opinion",
-          49
+          48
         ],
         [
           "Fan amplified promo",
@@ -418,7 +418,7 @@
         ],
         [
           "Official promo",
-          10
+          11
         ],
         [
           "News press coverage",
@@ -441,10 +441,6 @@
         [
           "Story",
           4
-        ],
-        [
-          "Direction",
-          1
         ]
       ]
     },
@@ -469,8 +465,8 @@
       },
       {
         "label": "Direction",
-        "posts": 3,
-        "score": 84,
+        "posts": 2,
+        "score": 90,
         "mood": "positive"
       },
       {

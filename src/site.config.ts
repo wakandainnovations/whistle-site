@@ -34,6 +34,11 @@ export const LANGUAGES = ['Tamil', 'Telugu', 'Malayalam', 'Kannada', 'Hindi', 'E
 // have none.
 export const OPTIONAL_LANGUAGES: ReadonlySet<string> = new Set(['Gujarati', 'Odia', 'Assamese', 'Bhojpuri', 'Tulu', 'Haryanvi']);
 
+// Whistle Race groups: "All South-Indian Movies" and "All North-Indian Movies". English films (mostly
+// Hollywood) play across India, so they sit in both. Any other language goes to North.
+export const SOUTH_LANGUAGES: ReadonlySet<string> = new Set(['Tamil', 'Telugu', 'Malayalam', 'Kannada', 'Tulu', 'English']);
+export const NORTH_EXCLUDED: ReadonlySet<string> = new Set(['Tamil', 'Telugu', 'Malayalam', 'Kannada', 'Tulu']);
+
 // Films kept off the Whistle Race page entirely (timeline, leaderboard and movers), e.g. pulled from
 // theatres early. They stay everywhere else on the site. Film ids (file names).
 export const RACE_HIDDEN: string[] = ['mysaa']; // Mysaa: not running in theatres (2026-12-04)

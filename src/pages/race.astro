@@ -9,7 +9,7 @@
 import Layout from '../layouts/Layout.astro';
 import { getListedFilms } from '../lib/films';
 import { whistlePhases, whistleScore, totalPosts, TIERS, FEW_POSTS_TAG, minGenuinePeople } from '../lib/score';
-import { LANGUAGES, RACE_HIDDEN } from '../site.config';
+import { LANGUAGES, RACE_HIDDEN, SOUTH_LANGUAGES, NORTH_EXCLUDED } from '../site.config';
 import { inRace } from '../lib/now';
 import { scoreChanges } from '../lib/history';
 
@@ -44,6 +44,8 @@ const { changes, builtAt } = scoreChanges(raceFilms.filter((f) => f.score !== nu
 const films = raceFilms.map((f) => ({ ...f, prev: changes[f.id]?.prev ?? null, changedAt: changes[f.id]?.changedAt ?? null, postsDay: changes[f.id]?.postsDay ?? 0 }));
 // languages with a film in the race, for the language filter
 const raceLangs = LANGUAGES.filter((l) => films.some((f) => f.language === l));
+// the "All South-Indian Movies" / "All North-Indian Movies" groups (English is in both; see site.config.ts)
+const langGroups = { south: LANGUAGES.filter((l) => SOUTH_LANGUAGES.has(l)), north: LANGUAGES.filter((l) => !NORTH_EXCLUDED.has(l)) };
 const tiers = TIERS.map((t) => ({ name: t.name, min: t.min, max: t.max, waves: t.waves }));
 ---
 <Layout title="The Whistle Race" description="Every film we track, pinned to its release date with its Whistle, ranked and updated through the day.">
@@ -116,12 +118,12 @@ const tiers = TIERS.map((t) => ({ name: t.name, min: t.min, max: t.max, waves: t
               <button class="pill" type="button" data-show="released" aria-pressed="false">In theatres</button>
               <button class="pill" type="button" data-show="upcoming" aria-pressed="false">Coming soon</button>
             </div>
-            {raceLangs.length > 1 && (
-              <div class="pill-row" role="group" aria-label="Filter by language">
-                <button class="pill" type="button" data-rlang="all" aria-pressed="true">All languages</button>
-                {raceLangs.map((l) => <button class="pill" type="button" data-rlang={l} aria-pressed="false">{l}</button>)}
-              </div>
-            )}
+            <div class="pill-row" role="group" aria-label="Filter by language">
+              <button class="pill" type="button" data-rlang="south" aria-pressed="true">All South-Indian Movies</button>
+              <button class="pill" type="button" data-rlang="north" aria-pressed="false">All North-Indian Movies</button>
+              <button class="pill" type="button" data-rlang="all" aria-pressed="false">All languages</button>
+              {raceLangs.length > 1 && raceLangs.map((l) => <button class="pill" type="button" data-rlang={l} aria-pressed="false">{l}</button>)}
+            </div>
           </div>
         </div>
 
@@ -143,8 +145,8 @@ const tiers = TIERS.map((t) => ({ name: t.name, min: t.min, max: t.max, waves: t
   </main>
 </Layout>
 
-<script is:inline define:vars={{ films, tiers, builtAt, fewTag: FEW_POSTS_TAG }}>
-  window.__RACE = { films, tiers, builtAt, fewTag };
+<script is:inline define:vars={{ films, tiers, builtAt, fewTag: FEW_POSTS_TAG, langGroups }}>
+  window.__RACE = { films, tiers, builtAt, fewTag, langGroups };
 </script>
 
 <style is:global>
@@ -281,7 +283,7 @@ const tiers = TIERS.map((t) => ({ name: t.name, min: t.min, max: t.max, waves: t
 <script>
   type Film = { id: string; title: string; language: string; release: string; poster: string | null; score: number | null; few: boolean; posts: number; prev: number | null; changedAt: string | null; postsDay: number };
   type Tier = { name: string; min: number; max: number; waves: number };
-  const { films, tiers, builtAt, fewTag } = (window as any).__RACE as { films: Film[]; tiers: Tier[]; builtAt: string; fewTag: string };
+  const { films, tiers, builtAt, fewTag, langGroups } = (window as any).__RACE as { films: Film[]; tiers: Tier[]; builtAt: string; fewTag: string; langGroups: Record<'south' | 'north', string[]> };
 
   const DAY = 864e5;
   const utc = (iso: string) => Date.parse(`${iso}T00:00:00Z`);
@@ -468,8 +470,11 @@ const tiers = TIERS.map((t) => ({ name: t.name, min: t.min, max: t.max, waves: t
   // ---------- leaderboard ----------
   const lb = document.getElementById('lb')!;
   let show = 'all';
-  let lang = 'all';
-  const langOk = (f: Film) => lang === 'all' || f.language === lang;
+  // lang: 'south' | 'north' (language groups), 'all', or one language. Opens on South (see pickLang below).
+  let lang = 'south';
+  const GROUPS: Record<string, Set<string>> = { south: new Set(langGroups.south), north: new Set(langGroups.north) };
+  const langMatch = (l: string) => lang === 'all' || (GROUPS[lang] ? GROUPS[lang].has(l) : l === lang);
+  const langOk = (f: Film) => langMatch(f.language);
   const ROW = 64;
   const rows = new Map<string, HTMLLIElement>();
   for (const f of onBoard) {
@@ -571,7 +576,50 @@ const tiers = TIERS.map((t) => ({ name: t.name, min: t.min, max: t.max, waves: t
     renderMovers();
     playHour();
   }
-  refresh();
+
+  // language: filters the leaderboard and movers, and fades the other languages' posters on the timeline
+  function applyLang(v: string) {
+    lang = v;
+    document.querySelectorAll<HTMLElement>('[data-rlang]').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.rlang === v)));
+    pins.forEach((p) => p.classList.toggle('faded', lang !== 'all' && !langMatch(p.dataset.lang!)));
+  }
+
+  // Which filter the board opens on: the visitor's own last pick, else South or North Indian films by where
+  // they are. Location is the Indian state Cloudflare puts on the request (CF-Region-Code, read back from
+  // /_w/geo on our own server: nothing is sent elsewhere), else the browser's languages. Outside India, or when
+  // nothing says, South. A group with nothing on the board falls back to South.
+  const LANG_KEY = 'whistle-race-lang';
+  const SOUTH_STATES = new Set(['TN', 'KL', 'KA', 'AP', 'TG', 'TS', 'PY', 'LD', 'AN']);
+  const SOUTH_TONGUES = new Set(['ta', 'te', 'ml', 'kn', 'tcy']);
+  const NORTH_TONGUES = new Set(['hi', 'gu', 'or', 'as', 'bho', 'pa', 'mr', 'bn', 'ur', 'bgc']);
+  const hasLang = (v: string) => document.querySelector(`[data-rlang="${CSS.escape(v)}"]`) !== null;
+  async function pickLang(): Promise<string> {
+    try {
+      const saved = localStorage.getItem(LANG_KEY);
+      if (saved && hasLang(saved)) return saved;
+    } catch { /* storage blocked */ }
+    let group: 'south' | 'north' | null = null;
+    try {
+      const ctl = new AbortController();
+      const t = setTimeout(() => ctl.abort(), 800);
+      const r = await fetch('/_w/geo', { signal: ctl.signal, cache: 'no-store' });
+      clearTimeout(t);
+      if (r.ok) {
+        const g = (await r.json()) as { country: string | null; region: string | null };
+        if (g.country && g.country !== 'IN') group = 'south';
+        else if (g.country === 'IN' && g.region) group = SOUTH_STATES.has(g.region) ? 'south' : 'north';
+      }
+    } catch { /* no proxy (local preview) or slow: fall through */ }
+    if (!group) {
+      const tongues = (navigator.languages ?? [navigator.language]).map((l) => l.toLowerCase().split('-')[0]);
+      const first = tongues.find((l) => SOUTH_TONGUES.has(l) || NORTH_TONGUES.has(l));
+      group = first && NORTH_TONGUES.has(first) ? 'north' : 'south';
+    }
+    if (group === 'north' && !onBoard.some((f) => GROUPS.north.has(f.language))) group = 'south';
+    return group;
+  }
+
+  pickLang().then((v) => { applyLang(v); refresh(); });
   replayBtn.addEventListener('click', playHour);
 
 
@@ -581,11 +629,9 @@ const tiers = TIERS.map((t) => ({ name: t.name, min: t.min, max: t.max, waves: t
     render('now');
   }));
 
-  // language: filters the leaderboard and movers, and fades the other languages' posters on the timeline
   document.querySelectorAll<HTMLButtonElement>('[data-rlang]').forEach((b) => b.addEventListener('click', () => {
-    lang = b.dataset.rlang!;
-    document.querySelectorAll('[data-rlang]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-    pins.forEach((p) => p.classList.toggle('faded', lang !== 'all' && p.dataset.lang !== lang));
+    applyLang(b.dataset.rlang!);
+    try { localStorage.setItem(LANG_KEY, lang); } catch { /* storage blocked */ }
     renderMovers();
     render('now');
   }));

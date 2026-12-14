@@ -35,100 +35,47 @@
   "postponed": null,
   "report": {
     "tracking": {
-      "start": "2026-01-21",
+      "start": "2026-03-15",
       "end": "2026-12-14"
     },
     "sentiment": {
-      "positive": 88,
-      "neutral": 25,
-      "negative": 17,
-      "people": 126
+      "positive": 58,
+      "neutral": 12,
+      "negative": 1,
+      "people": 67
     },
     "phases": {
       "pre": {
-        "positive": 82,
-        "neutral": 22,
-        "negative": 17,
-        "people": 117
+        "positive": 53,
+        "neutral": 9,
+        "negative": 1,
+        "people": 59
       },
       "post": {
-        "positive": 6,
+        "positive": 5,
         "neutral": 3,
         "negative": 0,
-        "people": 9
+        "people": 8
       }
     },
     "screened": {
-      "all": 479,
-      "promotional": 349,
+      "all": 368,
+      "promotional": 297,
       "copies": 0,
-      "irrelevant": 117
+      "irrelevant": 228
     },
-    "netSentiment": 9.18,
+    "netSentiment": 16.63,
     "awareness": {
-      "level": "High",
-      "views": 24204020
+      "level": "Medium",
+      "views": 9931681
     },
-    "reach": 794,
+    "reach": 705,
     "mentions": {
-      "total": 441,
+      "total": 438,
       "daily": [
         1,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
         1,
         0,
         0,
@@ -172,10 +119,10 @@
         0,
         0,
         0,
-        1,
         0,
         0,
-        1,
+        0,
+        0,
         0,
         0,
         0,
@@ -406,11 +353,11 @@
     "regions": [
       [
         "Tamil Nadu",
-        57
+        67
       ],
       [
         "Kerala",
-        42
+        32
       ],
       [
         "International",
@@ -421,55 +368,55 @@
       "where": [
         [
           "Unknown",
-          45
+          46
         ],
         [
           "Tamil Nadu",
-          31
+          36
         ],
         [
           "Kerala",
-          23
+          17
         ]
       ],
       "who": [
         [
           "General public",
-          67
+          62
         ],
         [
           "Media press",
-          20
+          21
         ],
         [
           "Official studio",
-          8
-        ],
-        [
-          "Fan page",
-          3
+          10
         ],
         [
           "Verified celebrity influencer",
+          3
+        ],
+        [
+          "Fan page",
           3
         ]
       ],
       "postType": [
         [
-          "Organic opinion",
-          42
+          "Fan amplified promo",
+          34
         ],
         [
-          "Fan amplified promo",
-          29
+          "Organic opinion",
+          32
         ],
         [
           "Official promo",
-          17
+          21
         ],
         [
           "News press coverage",
-          12
+          13
         ]
       ],
       "topics": [

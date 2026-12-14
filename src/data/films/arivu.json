@@ -39,32 +39,32 @@
       "end": "2026-12-14"
     },
     "sentiment": {
-      "positive": 155,
-      "neutral": 224,
-      "negative": 30,
-      "people": 384
+      "positive": 150,
+      "neutral": 228,
+      "negative": 29,
+      "people": 383
     },
     "phases": {
       "pre": {
-        "positive": 83,
-        "neutral": 112,
+        "positive": 82,
+        "neutral": 111,
         "negative": 12,
-        "people": 200
+        "people": 199
       },
       "post": {
-        "positive": 72,
-        "neutral": 112,
-        "negative": 18,
+        "positive": 68,
+        "neutral": 117,
+        "negative": 17,
         "people": 189
       }
     },
     "screened": {
       "all": 963,
-      "promotional": 553,
+      "promotional": 555,
       "copies": 1,
       "irrelevant": 75
     },
-    "netSentiment": 5.31,
+    "netSentiment": 5.33,
     "awareness": {
       "level": "High",
       "views": 30909168
@@ -403,7 +403,7 @@
       "postType": [
         [
           "Organic opinion",
-          42
+          41
         ],
         [
           "Fan amplified promo",

@@ -41,65 +41,46 @@
   "postponed": null,
   "report": {
     "tracking": {
-      "start": "2026-08-04",
+      "start": "2026-10-21",
       "end": "2026-12-07"
     },
     "sentiment": {
-      "positive": 179,
-      "neutral": 258,
-      "negative": 196,
-      "people": 585
+      "positive": 174,
+      "neutral": 252,
+      "negative": 185,
+      "people": 563
     },
     "phases": {
       "pre": {
-        "positive": 34,
-        "neutral": 61,
-        "negative": 60,
-        "people": 146
+        "positive": 30,
+        "neutral": 60,
+        "negative": 51,
+        "people": 132
       },
       "post": {
-        "positive": 145,
-        "neutral": 197,
-        "negative": 136,
-        "people": 443
+        "positive": 144,
+        "neutral": 192,
+        "negative": 134,
+        "people": 435
       }
     },
     "screened": {
-      "all": 1034,
-      "promotional": 399,
-      "copies": 2,
-      "irrelevant": 16
+      "all": 1021,
+      "promotional": 409,
+      "copies": 1,
+      "irrelevant": 29
     },
-    "netSentiment": 1.41,
+    "netSentiment": 1.44,
     "awareness": {
       "level": "High",
-      "views": 87350162
+      "views": 36659570
     },
     "reach": 272,
     "mentions": {
-      "total": 1050,
+      "total": 1035,
       "daily": [
         1,
-        1,
         0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
         1,
         0,
         1,
@@ -107,65 +88,6 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        1,
-        0,
-        0,
-        0,
-        1,
-        0,
-        1,
-        0,
-        2,
-        0,
-        0,
-        0,
-        1,
         1,
         0,
         0,
@@ -177,12 +99,12 @@
         0,
         1,
         1,
-        2,
+        1,
         2,
         0,
         0,
         1,
-        1,
+        0,
         0,
         1,
         0,
@@ -210,7 +132,7 @@
     "regions": [
       [
         "Tamil Nadu",
-        82
+        84
       ],
       [
         "Kerala",
@@ -218,7 +140,7 @@
       ],
       [
         "Hindi Belt North India",
-        5
+        2
       ],
       [
         "Karnataka",
@@ -233,7 +155,7 @@
       "where": [
         [
           "Tamil Nadu",
-          54
+          55
         ],
         [
           "Unknown",
@@ -245,7 +167,7 @@
         ],
         [
           "Hindi Belt North India",
-          3
+          2
         ],
         [
           "Karnataka",
@@ -259,11 +181,11 @@
       "who": [
         [
           "General public",
-          66
+          65
         ],
         [
           "Media press",
-          16
+          17
         ],
         [
           "Verified celebrity influencer",
@@ -281,15 +203,15 @@
       "postType": [
         [
           "Organic opinion",
-          60
+          59
         ],
         [
           "Fan amplified promo",
-          18
+          19
         ],
         [
           "News press coverage",
-          11
+          13
         ],
         [
           "Official promo",
@@ -311,7 +233,7 @@
         ],
         [
           "Story",
-          6
+          5
         ],
         [
           "Direction",
@@ -330,13 +252,13 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 63,
-        "score": 68,
+        "posts": 61,
+        "score": 67,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 58,
+        "posts": 55,
         "score": 59,
         "mood": "negative"
       },
@@ -377,15 +299,15 @@
         "mood": "negative"
       },
       {
-        "label": "VFX",
-        "posts": 5,
-        "score": 53,
-        "mood": "negative"
-      },
-      {
         "label": "Lead pair",
         "posts": 4,
         "score": 75,
+        "mood": "neutral"
+      },
+      {
+        "label": "VFX",
+        "posts": 3,
+        "score": 70,
         "mood": "neutral"
       }
     ]

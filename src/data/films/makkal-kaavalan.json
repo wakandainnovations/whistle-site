@@ -41,29 +41,29 @@
       "end": "2026-12-07"
     },
     "sentiment": {
-      "positive": 552,
-      "neutral": 445,
-      "negative": 183,
-      "people": 1043
+      "positive": 514,
+      "neutral": 436,
+      "negative": 182,
+      "people": 1004
     },
     "phases": {
       "pre": {
-        "positive": 239,
-        "neutral": 124,
-        "negative": 102,
-        "people": 426
+        "positive": 226,
+        "neutral": 121,
+        "negative": 101,
+        "people": 411
       },
       "post": {
-        "positive": 313,
-        "neutral": 321,
+        "positive": 288,
+        "neutral": 315,
         "negative": 81,
-        "people": 641
+        "people": 616
       }
     },
     "screened": {
       "all": 2623,
-      "promotional": 1437,
-      "copies": 6,
+      "promotional": 1487,
+      "copies": 4,
       "irrelevant": 0
     },
     "netSentiment": 4.9,
@@ -451,11 +451,11 @@
       "who": [
         [
           "General public",
-          60
+          59
         ],
         [
           "Media press",
-          23
+          24
         ],
         [
           "Verified celebrity influencer",
@@ -473,7 +473,7 @@
       "postType": [
         [
           "Organic opinion",
-          51
+          49
         ],
         [
           "Fan amplified promo",
@@ -481,7 +481,7 @@
         ],
         [
           "News press coverage",
-          15
+          16
         ],
         [
           "Official promo",

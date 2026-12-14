@@ -40,28 +40,28 @@
       "end": "2026-12-07"
     },
     "sentiment": {
-      "positive": 80,
+      "positive": 78,
       "neutral": 62,
-      "negative": 60,
-      "people": 182
+      "negative": 59,
+      "people": 179
     },
     "phases": {
       "pre": {
-        "positive": 22,
+        "positive": 20,
         "neutral": 3,
         "negative": 26,
-        "people": 47
+        "people": 45
       },
       "post": {
         "positive": 58,
         "neutral": 59,
-        "negative": 34,
-        "people": 135
+        "negative": 33,
+        "people": 134
       }
     },
     "screened": {
       "all": 405,
-      "promotional": 203,
+      "promotional": 206,
       "copies": 0,
       "irrelevant": 0
     },
@@ -224,7 +224,7 @@
         ],
         [
           "Fan page",
-          6
+          5
         ],
         [
           "Official studio",
@@ -234,7 +234,7 @@
       "postType": [
         [
           "Organic opinion",
-          60
+          59
         ],
         [
           "Official promo",
@@ -242,7 +242,7 @@
         ],
         [
           "News press coverage",
-          12
+          13
         ],
         [
           "Fan amplified promo",

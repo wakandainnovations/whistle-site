@@ -41,29 +41,29 @@
       "end": "2026-12-06"
     },
     "sentiment": {
-      "positive": 159,
-      "neutral": 160,
-      "negative": 116,
-      "people": 381
+      "positive": 144,
+      "neutral": 158,
+      "negative": 112,
+      "people": 364
     },
     "phases": {
       "pre": {
-        "positive": 92,
-        "neutral": 22,
-        "negative": 62,
-        "people": 142
+        "positive": 85,
+        "neutral": 21,
+        "negative": 60,
+        "people": 134
       },
       "post": {
-        "positive": 67,
-        "neutral": 138,
-        "negative": 54,
-        "people": 246
+        "positive": 59,
+        "neutral": 137,
+        "negative": 52,
+        "people": 237
       }
     },
     "screened": {
       "all": 1127,
-      "promotional": 688,
-      "copies": 4,
+      "promotional": 711,
+      "copies": 2,
       "irrelevant": 0
     },
     "netSentiment": 3.91,
@@ -246,11 +246,11 @@
       "who": [
         [
           "General public",
-          58
+          57
         ],
         [
           "Media press",
-          22
+          23
         ],
         [
           "Fan page",
@@ -268,7 +268,7 @@
       "postType": [
         [
           "Organic opinion",
-          45
+          43
         ],
         [
           "Fan amplified promo",
@@ -280,7 +280,7 @@
         ],
         [
           "News press coverage",
-          10
+          12
         ],
         [
           "Trade box office update",

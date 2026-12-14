@@ -41,8 +41,8 @@
     },
     "sentiment": {
       "positive": 149,
-      "neutral": 133,
-      "negative": 182,
+      "neutral": 132,
+      "negative": 183,
       "people": 435
     },
     "phases": {
@@ -54,8 +54,8 @@
       },
       "post": {
         "positive": 34,
-        "neutral": 84,
-        "negative": 139,
+        "neutral": 83,
+        "negative": 140,
         "people": 238
       }
     },
@@ -65,7 +65,7 @@
       "copies": 0,
       "irrelevant": 5
     },
-    "netSentiment": 1.08,
+    "netSentiment": 1.07,
     "awareness": {
       "level": "High",
       "views": 46269323
@@ -447,7 +447,7 @@
       {
         "label": "Acting / cast performance",
         "posts": 79,
-        "score": 54,
+        "score": 53,
         "mood": "negative"
       },
       {

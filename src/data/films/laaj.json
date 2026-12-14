@@ -35,21 +35,21 @@
   "postponed": null,
   "report": {
     "tracking": {
-      "start": "2025-12-15",
+      "start": "2026-06-15",
       "end": "2026-12-13"
     },
     "sentiment": {
-      "positive": 43,
-      "neutral": 9,
-      "negative": 2,
-      "people": 53
+      "positive": 8,
+      "neutral": 5,
+      "negative": 0,
+      "people": 12
     },
     "phases": {
       "pre": {
-        "positive": 40,
-        "neutral": 9,
-        "negative": 2,
-        "people": 50
+        "positive": 5,
+        "neutral": 5,
+        "negative": 0,
+        "people": 9
       },
       "post": {
         "positive": 3,
@@ -59,202 +59,20 @@
       }
     },
     "screened": {
-      "all": 73,
-      "promotional": 19,
+      "all": 31,
+      "promotional": 18,
       "copies": 0,
-      "irrelevant": 33
+      "irrelevant": 75
     },
-    "netSentiment": 24.67,
+    "netSentiment": 38,
     "awareness": {
       "level": "Medium",
-      "views": 3592978
+      "views": 1724178
     },
     "reach": 4,
     "mentions": {
-      "total": 71,
+      "total": 64,
       "daily": [
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         9,
         0,
         1,
@@ -449,51 +267,51 @@
       "where": [
         [
           "Unknown",
-          74
+          56
         ],
         [
           "Hindi Belt North India",
-          26
+          44
         ]
       ],
       "who": [
         [
           "General public",
-          82
+          70
         ],
         [
           "Media press",
-          12
+          20
         ],
         [
           "Official studio",
-          4
+          6
         ],
         [
           "Fan page",
-          1
+          2
         ],
         [
           "Verified celebrity influencer",
-          1
+          2
         ]
       ],
       "postType": [
         [
-          "Organic opinion",
-          57
+          "Fan amplified promo",
+          44
         ],
         [
-          "Fan amplified promo",
-          26
+          "Organic opinion",
+          28
         ],
         [
           "News press coverage",
-          9
+          16
         ],
         [
           "Official promo",
-          8
+          13
         ]
       ],
       "topics": [

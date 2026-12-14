@@ -39,8 +39,8 @@
       "end": "2026-12-14"
     },
     "sentiment": {
-      "positive": 237,
-      "neutral": 86,
+      "positive": 230,
+      "neutral": 93,
       "negative": 5,
       "people": 280
     },
@@ -52,8 +52,8 @@
         "people": 86
       },
       "post": {
-        "positive": 169,
-        "neutral": 66,
+        "positive": 162,
+        "neutral": 73,
         "negative": 2,
         "people": 202
       }
@@ -64,7 +64,7 @@
       "copies": 2,
       "irrelevant": 0
     },
-    "netSentiment": 58.4,
+    "netSentiment": 57,
     "awareness": {
       "level": "Medium",
       "views": 17958884
@@ -290,13 +290,13 @@
       {
         "label": "Music / songs",
         "posts": 76,
-        "score": 87,
+        "score": 86,
         "mood": "positive"
       },
       {
         "label": "Story",
         "posts": 40,
-        "score": 76,
+        "score": 75,
         "mood": "positive"
       },
       {

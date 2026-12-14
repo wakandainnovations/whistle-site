@@ -41,10 +41,10 @@
       "end": "2026-12-13"
     },
     "sentiment": {
-      "positive": 131,
+      "positive": 123,
       "neutral": 24,
       "negative": 6,
-      "people": 150
+      "people": 143
     },
     "phases": {
       "pre": {
@@ -54,15 +54,15 @@
         "people": 79
       },
       "post": {
-        "positive": 69,
+        "positive": 61,
         "neutral": 5,
         "negative": 4,
-        "people": 71
+        "people": 64
       }
     },
     "screened": {
       "all": 174,
-      "promotional": 13,
+      "promotional": 21,
       "copies": 0,
       "irrelevant": 0
     },

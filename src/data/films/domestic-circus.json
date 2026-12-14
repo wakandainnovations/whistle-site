@@ -26,10 +26,10 @@
   "ott": null,
   "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 94,
+    "collected": 165,
     "trackFrom": "2026-12-14",
     "trackUntil": "2026-12-18",
-    "popularity": 0.8163
+    "popularity": 0.7072
   },
   "trackingStopped": false,
   "postponed": null,
@@ -39,17 +39,17 @@
       "end": "2026-12-11"
     },
     "sentiment": {
-      "positive": 8,
+      "positive": 5,
       "neutral": 6,
       "negative": 0,
-      "people": 13
+      "people": 11
     },
     "phases": {
       "pre": {
-        "positive": 8,
+        "positive": 5,
         "neutral": 6,
         "negative": 0,
-        "people": 13
+        "people": 11
       },
       "post": {
         "positive": 0,
@@ -60,14 +60,14 @@
     },
     "screened": {
       "all": 18,
-      "promotional": 4,
+      "promotional": 7,
       "copies": 0,
       "irrelevant": 0
     },
     "netSentiment": null,
     "awareness": {
       "level": "Low",
-      "views": 1102
+      "views": 1160
     },
     "reach": 86,
     "mentions": {

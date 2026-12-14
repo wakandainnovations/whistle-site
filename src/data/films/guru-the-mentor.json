@@ -39,8 +39,8 @@
       "end": "2026-12-13"
     },
     "sentiment": {
-      "positive": 44,
-      "neutral": 24,
+      "positive": 43,
+      "neutral": 25,
       "negative": 3,
       "people": 67
     },
@@ -52,8 +52,8 @@
         "people": 47
       },
       "post": {
-        "positive": 6,
-        "neutral": 16,
+        "positive": 5,
+        "neutral": 17,
         "negative": 0,
         "people": 20
       }
@@ -64,7 +64,7 @@
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 17.75,
+    "netSentiment": 17.5,
     "awareness": {
       "level": "Low",
       "views": 1478575
@@ -177,7 +177,7 @@
       {
         "label": "Acting / cast performance",
         "posts": 14,
-        "score": 86,
+        "score": 85,
         "mood": "positive"
       },
       {

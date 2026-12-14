@@ -37,8 +37,8 @@
       "end": "2026-12-13"
     },
     "sentiment": {
-      "positive": 144,
-      "neutral": 111,
+      "positive": 143,
+      "neutral": 112,
       "negative": 17,
       "people": 229
     },
@@ -50,8 +50,8 @@
         "people": 157
       },
       "post": {
-        "positive": 71,
-        "neutral": 34,
+        "positive": 70,
+        "neutral": 35,
         "negative": 2,
         "people": 74
       }
@@ -62,7 +62,7 @@
       "copies": 1,
       "irrelevant": 45
     },
-    "netSentiment": 9.3,
+    "netSentiment": 9.25,
     "awareness": {
       "level": "High",
       "views": 29229698

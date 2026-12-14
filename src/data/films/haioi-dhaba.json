@@ -40,10 +40,10 @@
       "end": "2026-12-13"
     },
     "sentiment": {
-      "positive": 91,
-      "neutral": 33,
-      "negative": 27,
-      "people": 133
+      "positive": 90,
+      "neutral": 34,
+      "negative": 26,
+      "people": 132
     },
     "phases": {
       "pre": {
@@ -53,19 +53,19 @@
         "people": 118
       },
       "post": {
-        "positive": 13,
-        "neutral": 4,
-        "negative": 3,
-        "people": 18
+        "positive": 12,
+        "neutral": 5,
+        "negative": 2,
+        "people": 17
       }
     },
     "screened": {
       "all": 178,
-      "promotional": 27,
+      "promotional": 28,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 3.59,
+    "netSentiment": 3.71,
     "awareness": {
       "level": "Low",
       "views": 1295076
@@ -195,7 +195,7 @@
       {
         "label": "Story",
         "posts": 7,
-        "score": 64,
+        "score": 71,
         "mood": "positive"
       },
       {

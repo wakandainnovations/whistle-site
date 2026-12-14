@@ -41,8 +41,8 @@
       "end": "2026-12-14"
     },
     "sentiment": {
-      "positive": 42,
-      "neutral": 2,
+      "positive": 41,
+      "neutral": 3,
       "negative": 0,
       "people": 37
     },
@@ -54,8 +54,8 @@
         "people": 28
       },
       "post": {
-        "positive": 11,
-        "neutral": 1,
+        "positive": 10,
+        "neutral": 2,
         "negative": 0,
         "people": 11
       }
@@ -254,8 +254,8 @@
       {
         "label": "Direction",
         "posts": 2,
-        "score": 88,
-        "mood": "positive"
+        "score": 74,
+        "mood": "neutral"
       },
       {
         "label": "Screenplay",

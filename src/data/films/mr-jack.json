@@ -41,39 +41,39 @@
       "end": "2026-12-06"
     },
     "sentiment": {
-      "positive": 97,
-      "neutral": 25,
-      "negative": 29,
-      "people": 137
+      "positive": 73,
+      "neutral": 28,
+      "negative": 20,
+      "people": 113
     },
     "phases": {
       "pre": {
         "positive": 17,
         "neutral": 1,
-        "negative": 23,
-        "people": 40
+        "negative": 18,
+        "people": 35
       },
       "post": {
-        "positive": 80,
-        "neutral": 24,
-        "negative": 6,
-        "people": 98
+        "positive": 56,
+        "neutral": 27,
+        "negative": 2,
+        "people": 79
       }
     },
     "screened": {
-      "all": 276,
-      "promotional": 125,
+      "all": 271,
+      "promotional": 150,
       "copies": 0,
-      "irrelevant": 0
+      "irrelevant": 1
     },
-    "netSentiment": 5.45,
+    "netSentiment": 7.46,
     "awareness": {
       "level": "Medium",
-      "views": 8789054
+      "views": 8788787
     },
     "reach": 60,
     "mentions": {
-      "total": 275,
+      "total": 271,
       "daily": [
         1,
         0,
@@ -163,8 +163,8 @@
         0,
         1,
         3,
-        4,
-        7,
+        2,
+        5,
         4,
         6,
         24,
@@ -181,21 +181,17 @@
       [
         "Kannada",
         1
-      ],
-      [
-        "International",
-        1
       ]
     ],
     "audience": {
       "where": [
         [
           "Karnataka",
-          59
+          60
         ],
         [
           "Unknown",
-          40
+          39
         ]
       ],
       "who": [
@@ -205,14 +201,14 @@
         ],
         [
           "Media press",
-          15
-        ],
-        [
-          "Fan page",
-          7
+          16
         ],
         [
           "Verified celebrity influencer",
+          7
+        ],
+        [
+          "Fan page",
           7
         ],
         [
@@ -223,11 +219,11 @@
       "postType": [
         [
           "Organic opinion",
-          49
+          44
         ],
         [
           "Fan amplified promo",
-          28
+          32
         ],
         [
           "Official promo",
@@ -249,7 +245,7 @@
         ],
         [
           "Acting / cast performance",
-          5
+          6
         ],
         [
           "Story",
@@ -281,7 +277,7 @@
       {
         "label": "Story",
         "posts": 14,
-        "score": 44,
+        "score": 45,
         "mood": "negative"
       },
       {

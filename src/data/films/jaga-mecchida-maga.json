@@ -36,43 +36,43 @@
   "postponed": null,
   "report": {
     "tracking": {
-      "start": "2025-12-24",
+      "start": "2026-01-01",
       "end": "2026-12-07"
     },
     "sentiment": {
-      "positive": 344,
-      "neutral": 127,
+      "positive": 326,
+      "neutral": 124,
       "negative": 19,
-      "people": 376
+      "people": 355
     },
     "phases": {
       "pre": {
-        "positive": 111,
-        "neutral": 21,
+        "positive": 94,
+        "neutral": 18,
         "negative": 14,
-        "people": 138
+        "people": 118
       },
       "post": {
-        "positive": 233,
+        "positive": 232,
         "neutral": 106,
         "negative": 5,
-        "people": 251
+        "people": 250
       }
     },
     "screened": {
-      "all": 835,
-      "promotional": 338,
+      "all": 815,
+      "promotional": 339,
       "copies": 7,
-      "irrelevant": 1
+      "irrelevant": 21
     },
-    "netSentiment": 21.5,
+    "netSentiment": 20.89,
     "awareness": {
       "level": "Medium",
       "views": 6266840
     },
-    "reach": 739,
+    "reach": 720,
     "mentions": {
-      "total": 809,
+      "total": 802,
       "daily": [
         1,
         0,
@@ -82,14 +82,6 @@
         0,
         0,
         0,
-        1,
-        0,
-        0,
-        1,
-        0,
-        1,
-        0,
-        0,
         0,
         0,
         0,
@@ -262,7 +254,6 @@
         0,
         0,
         0,
-        1,
         0,
         0,
         0,
@@ -311,11 +302,6 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        1,
-        1,
         0,
         0,
         0,
@@ -324,7 +310,13 @@
         1,
         0,
         0,
+        0,
+        0,
         1,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -361,7 +353,7 @@
         0,
         0,
         0,
-        1,
+        0,
         0,
         0,
         0,
@@ -445,7 +437,7 @@
       "who": [
         [
           "General public",
-          72
+          71
         ],
         [
           "Fan page",
@@ -467,11 +459,11 @@
       "postType": [
         [
           "Organic opinion",
-          61
+          60
         ],
         [
           "Fan amplified promo",
-          21
+          22
         ],
         [
           "Official promo",

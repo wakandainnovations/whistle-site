@@ -534,6 +534,15 @@ function canonicalRedirect(req, url) {
   return `${www ? `https://${CANONICAL_HOST}` : ''}${p}${url.search}`;
 }
 
+// GET /_w/geo: the visitor's country and state as Cloudflare saw them (CF-IPCountry, and CF-Region-Code from
+// the "Add visitor location headers" managed transform), so /race can open on South or North Indian films.
+// Read straight from the request headers: nothing is logged or stored, and no outside service is asked.
+function geo(req, res) {
+  const h = (k) => (req.headers[k] ? String(req.headers[k]).slice(0, 8).toUpperCase() : null);
+  res.writeHead(200, { 'content-type': 'application/json', 'cache-control': 'private, no-store' });
+  res.end(JSON.stringify({ country: h('cf-ipcountry'), region: h('cf-region-code') }));
+}
+
 const server = http.createServer((req, res) => {
   const url = new URL(req.url, 'http://x');
   const moved = canonicalRedirect(req, url);
@@ -542,6 +551,7 @@ const server = http.createServer((req, res) => {
     return res.end();
   }
   if (url.pathname === '/_w/e') return beacon(req, res);
+  if (url.pathname === '/_w/geo') return geo(req, res);
   if (url.pathname === '/admin/analytics' || url.pathname.startsWith('/admin/analytics/')) return admin(req, res, url);
   proxy(req, res);
 });

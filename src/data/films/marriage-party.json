@@ -40,39 +40,39 @@
       "end": "2026-12-07"
     },
     "sentiment": {
-      "positive": 45,
-      "neutral": 28,
-      "negative": 27,
-      "people": 91
+      "positive": 37,
+      "neutral": 30,
+      "negative": 23,
+      "people": 81
     },
     "phases": {
       "pre": {
-        "positive": 25,
-        "neutral": 3,
-        "negative": 16,
-        "people": 44
+        "positive": 17,
+        "neutral": 4,
+        "negative": 13,
+        "people": 34
       },
       "post": {
         "positive": 20,
-        "neutral": 25,
-        "negative": 11,
+        "neutral": 26,
+        "negative": 10,
         "people": 49
       }
     },
     "screened": {
-      "all": 257,
-      "promotional": 157,
+      "all": 256,
+      "promotional": 166,
       "copies": 0,
       "irrelevant": 4
     },
-    "netSentiment": 3.72,
+    "netSentiment": 4,
     "awareness": {
       "level": "Medium",
-      "views": 6318420
+      "views": 6318375
     },
     "reach": 20,
     "mentions": {
-      "total": 261,
+      "total": 260,
       "daily": [
         1,
         0,
@@ -140,7 +140,7 @@
         3,
         5,
         6,
-        30,
+        29,
         56,
         9,
         6,
@@ -153,7 +153,7 @@
     "regions": [
       [
         "Karnataka",
-        97
+        98
       ],
       [
         "Tamil Nadu",
@@ -161,10 +161,6 @@
       ],
       [
         "Andhra Telangana",
-        1
-      ],
-      [
-        "Hindi Belt North India",
         1
       ],
       [
@@ -212,7 +208,7 @@
       "postType": [
         [
           "Organic opinion",
-          44
+          42
         ],
         [
           "Official promo",
@@ -220,7 +216,7 @@
         ],
         [
           "Fan amplified promo",
-          23
+          24
         ],
         [
           "News press coverage",
@@ -276,7 +272,7 @@
       {
         "label": "Direction",
         "posts": 3,
-        "score": 42,
+        "score": 58,
         "mood": "neutral"
       },
       {
