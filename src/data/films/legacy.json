@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-12-04",
   "featured": false,
-  "poster": "/posters/legacy.jpg",
+  "poster": "/posters/legacy.jpg?v=ed7eae23",
   "backdrop": null,
   "trailer": null,
   "director": "Saikiran Daida",
@@ -25,7 +25,7 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
     "collected": 0,
     "trackFrom": "2026-12-02",

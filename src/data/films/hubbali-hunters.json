@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-12-11",
   "featured": false,
-  "poster": "/posters/hubbali-hunters.jpg",
+  "poster": "/posters/hubbali-hunters.jpg?v=50458615",
   "backdrop": null,
   "trailer": null,
   "director": "Samarth Kadkol",
@@ -25,51 +25,54 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 288,
+    "collected": 773,
     "trackFrom": "2026-12-09",
     "trackUntil": "2026-12-13",
-    "popularity": 0.3121
+    "popularity": 0.863
   },
   "trackingStopped": false,
   "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-01-23",
-      "end": "2026-12-08"
+      "end": "2026-12-14"
     },
     "sentiment": {
-      "positive": 36,
-      "neutral": 13,
-      "negative": 4
+      "positive": 271,
+      "neutral": 163,
+      "negative": 30,
+      "people": 408
     },
     "phases": {
       "pre": {
-        "positive": 36,
-        "neutral": 13,
-        "negative": 4
+        "positive": 127,
+        "neutral": 81,
+        "negative": 7,
+        "people": 202
       },
       "post": {
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0
+        "positive": 144,
+        "neutral": 82,
+        "negative": 23,
+        "people": 218
       }
     },
     "screened": {
-      "all": 172,
-      "promotional": 119,
-      "copies": 0,
-      "irrelevant": 0
+      "all": 713,
+      "promotional": 248,
+      "copies": 1,
+      "irrelevant": 3
     },
-    "netSentiment": 18.4,
+    "netSentiment": 10.83,
     "awareness": {
-      "level": "Low",
-      "views": 1836162
+      "level": "Medium",
+      "views": 13550714
     },
-    "reach": 224,
+    "reach": 599,
     "mentions": {
-      "total": 179,
+      "total": 716,
       "daily": [
         2,
         0,
@@ -80,6 +83,7 @@
         0,
         0,
         0,
+        1,
         0,
         0,
         0,
@@ -88,8 +92,8 @@
         0,
         0,
         0,
+        1,
         0,
-        2,
         0,
         0,
         0,
@@ -128,14 +132,15 @@
         0,
         0,
         0,
+        1,
         0,
         0,
         0,
         0,
         0,
+        1,
         0,
         0,
-        2,
         0,
         0,
         0,
@@ -149,6 +154,7 @@
         0,
         0,
         0,
+        1,
         0,
         0,
         0,
@@ -277,78 +283,27 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        1,
         4,
         0,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         1,
         1,
-        0,
-        0,
-        0,
-        3,
-        1,
-        0,
-        0,
+        2,
         2,
         0,
         0,
@@ -356,6 +311,7 @@
         0,
         0,
         0,
+        1,
         0,
         0,
         0,
@@ -365,11 +321,58 @@
         0,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        2,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        7,
         23,
-        0,
-        0,
-        0,
         1,
+        1,
+        3,
+        4,
         0,
         0,
         0,
@@ -380,66 +383,68 @@
         0,
         0,
         0,
-        0,
-        2,
+        20,
+        10,
+        8,
         4,
         3,
-        1,
-        5,
-        41,
-        20,
-        33,
-        17,
-        9
+        11,
+        45,
+        22,
+        47,
+        19,
+        14,
+        34,
+        25,
+        94,
+        114,
+        149,
+        11
       ]
     },
     "regions": [
       [
         "Karnataka",
-        100
+        99
       ]
     ],
     "audience": {
       "where": [
         [
           "Karnataka",
-          66
+          69
         ],
         [
           "Unknown",
-          34
+          31
         ]
       ],
       "who": [
         [
           "General public",
-          59
+          76
         ],
         [
           "Media press",
-          30
-        ],
-        [
-          "Verified celebrity influencer",
-          4
+          14
         ],
         [
           "Official studio",
-          4
+          5
+        ],
+        [
+          "Verified celebrity influencer",
+          3
         ],
         [
           "Fan page",
-          3
+          2
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          36
-        ],
-        [
-          "News press coverage",
-          30
+          54
         ],
         [
           "Fan amplified promo",
@@ -447,11 +452,105 @@
         ],
         [
           "Official promo",
-          8
+          9
+        ],
+        [
+          "News press coverage",
+          9
+        ],
+        [
+          "Trade box office update",
+          1
         ]
       ],
-      "topics": []
+      "topics": [
+        [
+          "General discussion",
+          74
+        ],
+        [
+          "Acting / cast performance",
+          11
+        ],
+        [
+          "Music / songs",
+          7
+        ],
+        [
+          "Story",
+          4
+        ],
+        [
+          "Screenplay",
+          2
+        ],
+        [
+          "Direction",
+          1
+        ]
+      ]
     },
-    "aspects": []
+    "aspects": [
+      {
+        "label": "Acting / cast performance",
+        "posts": 72,
+        "score": 74,
+        "mood": "positive"
+      },
+      {
+        "label": "Music / songs",
+        "posts": 45,
+        "score": 80,
+        "mood": "positive"
+      },
+      {
+        "label": "Story",
+        "posts": 30,
+        "score": 73,
+        "mood": "positive"
+      },
+      {
+        "label": "Screenplay",
+        "posts": 12,
+        "score": 57,
+        "mood": "negative"
+      },
+      {
+        "label": "Direction",
+        "posts": 6,
+        "score": 85,
+        "mood": "positive"
+      },
+      {
+        "label": "Runtime",
+        "posts": 3,
+        "score": 36,
+        "mood": "negative"
+      },
+      {
+        "label": "Climax",
+        "posts": 3,
+        "score": 82,
+        "mood": "positive"
+      },
+      {
+        "label": "First half",
+        "posts": 2,
+        "score": 92,
+        "mood": "positive"
+      },
+      {
+        "label": "Second half",
+        "posts": 2,
+        "score": 62,
+        "mood": "negative"
+      },
+      {
+        "label": "VFX",
+        "posts": 1,
+        "score": 89,
+        "mood": "positive"
+      }
+    ]
   }
 }

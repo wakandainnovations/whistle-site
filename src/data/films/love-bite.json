@@ -25,12 +25,12 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
     "collected": 0,
     "trackFrom": "2026-12-16",
     "trackUntil": "2026-12-20",
-    "popularity": 0.8478
+    "popularity": 1.1927
   },
   "trackingStopped": false,
   "postponed": null,

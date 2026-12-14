@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-12-04",
   "featured": false,
-  "poster": "/posters/marriage-party.jpg",
+  "poster": "/posters/marriage-party.jpg?v=f25e38bb",
   "backdrop": null,
   "trailer": null,
   "director": "Chayan Shetty",
@@ -25,9 +25,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 1706,
+    "collected": 1629,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
     "popularity": 0.6458
@@ -36,85 +36,87 @@
   "postponed": null,
   "report": {
     "tracking": {
-      "start": "2026-09-24",
+      "start": "2026-09-25",
       "end": "2026-12-07"
     },
     "sentiment": {
-      "positive": 29,
-      "neutral": 18,
-      "negative": 23
+      "positive": 45,
+      "neutral": 28,
+      "negative": 27,
+      "people": 91
     },
     "phases": {
       "pre": {
-        "positive": 15,
-        "neutral": 2,
-        "negative": 14
+        "positive": 25,
+        "neutral": 3,
+        "negative": 16,
+        "people": 44
       },
       "post": {
-        "positive": 14,
-        "neutral": 16,
-        "negative": 9
+        "positive": 20,
+        "neutral": 25,
+        "negative": 11,
+        "people": 49
       }
     },
     "screened": {
-      "all": 259,
-      "promotional": 189,
+      "all": 257,
+      "promotional": 157,
       "copies": 0,
       "irrelevant": 4
     },
-    "netSentiment": 3.43,
+    "netSentiment": 3.72,
     "awareness": {
       "level": "Medium",
       "views": 6318420
     },
     "reach": 20,
     "mentions": {
-      "total": 281,
+      "total": 261,
       "daily": [
         1,
+        0,
+        0,
+        0,
+        0,
+        0,
         1,
         0,
         0,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         1,
         1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        3,
         1,
         0,
-        2,
+        1,
         0,
-        24,
+        12,
         0,
         0,
         0,
@@ -144,7 +146,7 @@
         6,
         24,
         39,
-        35,
+        33,
         2
       ]
     },
@@ -174,11 +176,11 @@
       "where": [
         [
           "Karnataka",
-          76
+          75
         ],
         [
           "Unknown",
-          22
+          23
         ],
         [
           "Tamil Nadu",
@@ -192,7 +194,7 @@
         ],
         [
           "Media press",
-          20
+          21
         ],
         [
           "Official studio",
@@ -200,7 +202,7 @@
         ],
         [
           "Fan page",
-          9
+          8
         ],
         [
           "Verified celebrity influencer",
@@ -210,11 +212,11 @@
       "postType": [
         [
           "Organic opinion",
-          40
+          44
         ],
         [
           "Official promo",
-          26
+          24
         ],
         [
           "Fan amplified promo",
@@ -222,24 +224,24 @@
         ],
         [
           "News press coverage",
-          11
+          10
         ]
       ],
       "topics": [
         [
           "General discussion",
-          79
+          83
         ],
         [
           "Music / songs",
-          12
-        ],
-        [
-          "Acting / cast performance",
-          3
+          9
         ],
         [
           "Story",
+          3
+        ],
+        [
+          "Acting / cast performance",
           2
         ],
         [
@@ -247,7 +249,7 @@
           1
         ],
         [
-          "VFX",
+          "Screenplay",
           1
         ]
       ]
@@ -255,20 +257,20 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 35,
-        "score": 63,
-        "mood": "positive"
-      },
-      {
-        "label": "Acting / cast performance",
-        "posts": 9,
-        "score": 72,
+        "posts": 24,
+        "score": 64,
         "mood": "positive"
       },
       {
         "label": "Story",
         "posts": 7,
-        "score": 74,
+        "score": 72,
+        "mood": "positive"
+      },
+      {
+        "label": "Acting / cast performance",
+        "posts": 6,
+        "score": 76,
         "mood": "positive"
       },
       {
@@ -278,16 +280,16 @@
         "mood": "neutral"
       },
       {
-        "label": "VFX",
-        "posts": 3,
-        "score": 88,
-        "mood": "positive"
-      },
-      {
         "label": "Screenplay",
         "posts": 2,
         "score": 77,
         "mood": "neutral"
+      },
+      {
+        "label": "VFX",
+        "posts": 2,
+        "score": 88,
+        "mood": "positive"
       },
       {
         "label": "Runtime",

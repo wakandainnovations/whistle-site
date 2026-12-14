@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-12-11",
   "featured": false,
-  "poster": "/posters/idupu-kayitham.jpg",
+  "poster": "/posters/idupu-kayitham.jpg?v=f8c975c7",
   "backdrop": null,
   "trailer": null,
   "director": "Vamsi Reddy, Vamsi Reddy Dondapati",
@@ -26,302 +26,323 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 958,
+    "collected": 3644,
     "trackFrom": "2026-12-09",
     "trackUntil": "2026-12-13",
-    "popularity": 1.1644
+    "popularity": 5.9007
   },
   "trackingStopped": false,
   "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-06-25",
-      "end": "2026-12-08"
+      "end": "2026-12-14"
     },
     "sentiment": {
-      "positive": 78,
-      "neutral": 29,
-      "negative": 29
+      "positive": 656,
+      "neutral": 374,
+      "negative": 101,
+      "people": 921
     },
     "phases": {
       "pre": {
-        "positive": 78,
-        "neutral": 29,
-        "negative": 29
+        "positive": 203,
+        "neutral": 80,
+        "negative": 36,
+        "people": 289
       },
       "post": {
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0
+        "positive": 453,
+        "neutral": 294,
+        "negative": 65,
+        "people": 636
       }
     },
     "screened": {
-      "all": 842,
-      "promotional": 703,
-      "copies": 3,
+      "all": 3161,
+      "promotional": 2018,
+      "copies": 12,
       "irrelevant": 0
     },
-    "netSentiment": 9.62,
+    "netSentiment": 11.6,
     "awareness": {
       "level": "High",
-      "views": 57884934
+      "views": 109327665
     },
-    "reach": 377,
+    "reach": 1580,
     "mentions": {
-      "total": 333,
+      "total": 3160,
       "daily": [
-        3,
-        1,
-        1,
-        3,
-        6,
-        6,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         1,
         1,
         0,
         2,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        10,
-        8,
-        0,
-        0,
-        0,
         1,
-        1,
-        2,
-        0,
-        0,
-        0,
-        0,
-        4,
-        4,
-        2,
-        3,
-        9,
-        5,
         5,
         0,
-        23,
-        21,
-        9,
-        6,
-        4,
-        3,
-        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         5,
-        0,
-        1,
-        1,
-        1,
-        2,
-        0,
-        0,
-        1,
-        8,
         4,
+        0,
+        0,
+        0,
+        0,
         1,
         1,
-        2,
-        9,
-        2,
-        10,
-        67,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3,
+        1,
+        0,
+        5,
+        3,
+        3,
+        1,
         29,
-        32
+        28,
+        17,
+        12,
+        5,
+        6,
+        6,
+        5,
+        2,
+        2,
+        4,
+        3,
+        4,
+        0,
+        4,
+        4,
+        11,
+        7,
+        3,
+        5,
+        4,
+        11,
+        4,
+        12,
+        73,
+        31,
+        33,
+        581,
+        88,
+        711,
+        572,
+        680,
+        158
       ]
     },
     "regions": [
       [
         "Andhra Telangana",
-        97
+        94
       ],
       [
         "International",
-        3
+        5
       ]
     ],
     "audience": {
       "where": [
         [
           "Andhra Telangana",
-          57
+          56
         ],
         [
           "Unknown",
-          41
+          40
         ],
         [
           "International",
-          2
+          3
         ]
       ],
       "who": [
         [
           "General public",
-          47
+          56
         ],
         [
           "Media press",
-          38
-        ],
-        [
-          "Fan page",
-          8
+          29
         ],
         [
           "Official studio",
-          5
+          10
+        ],
+        [
+          "Fan page",
+          4
         ],
         [
           "Verified celebrity influencer",
-          2
+          1
         ]
       ],
       "postType": [
         [
+          "Organic opinion",
+          42
+        ],
+        [
           "News press coverage",
-          31
+          22
         ],
         [
           "Fan amplified promo",
-          31
-        ],
-        [
-          "Organic opinion",
-          27
+          14
         ],
         [
           "Official promo",
-          11
+          14
+        ],
+        [
+          "Trade box office update",
+          7
+        ],
+        [
+          "Ticket merch marketplace",
+          1
         ]
       ],
       "topics": [
         [
-          "Music / songs",
-          26
-        ],
-        [
-          "Story",
-          13
+          "General discussion",
+          73
         ],
         [
           "Acting / cast performance",
-          10
+          8
         ],
         [
-          "Lead pair",
-          3
+          "Story",
+          8
+        ],
+        [
+          "Music / songs",
+          5
+        ],
+        [
+          "First half",
+          1
         ],
         [
           "Direction",
@@ -331,34 +352,64 @@
     },
     "aspects": [
       {
-        "label": "Music / songs",
-        "posts": 18,
-        "score": 81,
+        "label": "Acting / cast performance",
+        "posts": 246,
+        "score": 83,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 9,
-        "score": 70,
+        "posts": 241,
+        "score": 77,
         "mood": "positive"
       },
       {
-        "label": "Acting / cast performance",
-        "posts": 7,
-        "score": 59,
-        "mood": "neutral"
+        "label": "Music / songs",
+        "posts": 149,
+        "score": 81,
+        "mood": "positive"
       },
       {
-        "label": "Lead pair",
-        "posts": 2,
-        "score": 76,
-        "mood": "neutral"
+        "label": "First half",
+        "posts": 44,
+        "score": 81,
+        "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 1,
-        "score": 88,
+        "posts": 41,
+        "score": 79,
         "mood": "positive"
+      },
+      {
+        "label": "Lead pair",
+        "posts": 37,
+        "score": 81,
+        "mood": "positive"
+      },
+      {
+        "label": "Climax",
+        "posts": 23,
+        "score": 75,
+        "mood": "positive"
+      },
+      {
+        "label": "Screenplay",
+        "posts": 20,
+        "score": 64,
+        "mood": "positive"
+      },
+      {
+        "label": "Second half",
+        "posts": 13,
+        "score": 74,
+        "mood": "positive"
+      },
+      {
+        "label": "Runtime",
+        "posts": 7,
+        "score": 60,
+        "mood": "neutral"
       }
     ]
   }

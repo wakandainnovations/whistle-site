@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-01-10",
   "featured": false,
-  "poster": "/posters/parasakthi.jpg",
+  "poster": "/posters/parasakthi.jpg?v=5d01c598",
   "backdrop": "https://image.tmdb.org/t/p/w1280/yMgpIzfqHZXbEN8ar9EAHJvdYJj.jpg",
   "trailer": {
     "kind": "trailer",
@@ -45,30 +45,33 @@
     "source": "https://www.bollywoodlife.com/news-gossip/parasakthi-ott-release-confirmed-sivakarthikeyan-and-ravi-mohans-adventure-drama-to-stream-on-zee5-3307751/",
     "streaming": true
   },
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": null,
   "trackingStopped": false,
   "postponed": null,
   "report": {
     "tracking": {
-      "start": "2026-01-17",
+      "start": "2026-01-18",
       "end": "2026-01-29"
     },
     "sentiment": {
       "positive": 1,
       "neutral": 2,
-      "negative": 6
+      "negative": 6,
+      "people": 9
     },
     "phases": {
       "pre": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       },
       "post": {
         "positive": 1,
         "neutral": 2,
-        "negative": 6
+        "negative": 6,
+        "people": 9
       }
     },
     "screened": {
@@ -84,21 +87,20 @@
     },
     "reach": 1729,
     "mentions": {
-      "total": 32,
+      "total": 16,
       "daily": [
+        5,
         1,
-        10,
-        1,
-        2,
-        0,
-        0,
-        0,
-        0,
-        9,
-        6,
         1,
         0,
-        2
+        0,
+        0,
+        0,
+        3,
+        4,
+        1,
+        0,
+        1
       ]
     },
     "regions": [
@@ -164,25 +166,25 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 4,
+        "posts": 2,
         "score": 83,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 4,
+        "posts": 2,
         "score": 52,
         "mood": "negative"
       },
       {
         "label": "Lead pair",
-        "posts": 4,
+        "posts": 2,
         "score": 57,
         "mood": "negative"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 2,
+        "posts": 1,
         "score": 92,
         "mood": "positive"
       }

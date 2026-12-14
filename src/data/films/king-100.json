@@ -1,0 +1,38 @@
+{
+  "sample": false,
+  "auraId": 9000107,
+  "auraName": "King 100",
+  "title": "King 100",
+  "aka": [],
+  "titleConfirmed": true,
+  "language": "Telugu",
+  "industry": "south",
+  "year": 2026,
+  "releaseDate": "2026-12-24",
+  "featured": false,
+  "poster": "/posters/king-100.jpg?v=afde1eaa",
+  "backdrop": null,
+  "trailer": null,
+  "director": "Ra. Karthik",
+  "cast": [],
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "runtime": null,
+  "tmdbId": 1511403,
+  "watch": [],
+  "watchCheckedOn": null,
+  "watchPlaceholder": false,
+  "ott": null,
+  "syncedOn": "2026-12-14",
+  "buzz": {
+    "collected": 0,
+    "trackFrom": "2026-12-22",
+    "trackUntil": "2026-12-26",
+    "popularity": 1.176
+  },
+  "trackingStopped": false,
+  "postponed": null,
+  "report": null
+}

@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": null,
   "featured": false,
-  "poster": "/posters/mahaveer-karna.jpg",
+  "poster": "/posters/mahaveer-karna.jpg?v=4daaf303",
   "backdrop": null,
   "trailer": null,
   "director": "Ramesh Varma",
@@ -26,9 +26,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 1412,
+    "collected": 797,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
     "popularity": 0.7036
@@ -46,28 +46,29 @@
       "end": "2026-12-06"
     },
     "sentiment": {
-      "positive": 10,
-      "neutral": 4,
-      "negative": 114
+      "positive": 12,
+      "neutral": 7,
+      "negative": 116,
+      "people": 135
     },
     "phases": null,
     "screened": {
       "all": 229,
-      "promotional": 100,
+      "promotional": 93,
       "copies": 1,
       "irrelevant": 104
     },
-    "netSentiment": 0.81,
+    "netSentiment": 0.87,
     "awareness": {
       "level": "High",
       "views": 59946404
     },
-    "reach": 513,
+    "reach": 512,
     "mentions": {
-      "total": 505,
+      "total": 283,
       "daily": [
-        3,
-        3,
+        1,
+        2,
         0,
         0,
         0,
@@ -84,6 +85,31 @@
         0,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
         0,
         0,
         0,
@@ -131,127 +157,98 @@
         0,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        69,
+        14,
+        4,
+        2,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
         0,
         0,
         4,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        23,
-        121,
-        23,
-        8,
-        3,
-        2,
-        2,
-        0,
-        0,
-        2,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        2,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
-        33,
-        62,
-        15,
-        0,
-        0,
-        0,
-        0,
-        2,
         42,
-        10,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        21,
         6,
-        2,
-        0,
-        0,
-        4,
-        2,
-        0,
-        2,
-        2,
-        0,
-        0,
+        3,
+        1,
         0,
         0,
         2,
+        1,
+        0,
+        0,
         2,
         0,
         0,
         0,
         0,
+        1,
+        1,
         0,
         0,
         0,
@@ -259,13 +256,17 @@
         0,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        23,
         2,
-        15,
-        31,
-        4,
         0,
         0,
-        2,
+        1,
         0,
         0,
         0,
@@ -309,7 +310,7 @@
       ],
       [
         "Hindi Belt North India",
-        32
+        33
       ],
       [
         "Andhra Telangana",
@@ -317,7 +318,7 @@
       ],
       [
         "Kerala",
-        3
+        2
       ],
       [
         "Karnataka",
@@ -328,19 +329,19 @@
       "where": [
         [
           "Unknown",
-          43
+          44
         ],
         [
           "Tamil Nadu",
-          23
+          22
         ],
         [
           "Hindi Belt North India",
-          18
+          19
         ],
         [
           "Andhra Telangana",
-          14
+          13
         ],
         [
           "Kerala",
@@ -354,11 +355,11 @@
       "who": [
         [
           "General public",
-          66
+          63
         ],
         [
           "Official studio",
-          16
+          20
         ],
         [
           "Media press",
@@ -366,21 +367,25 @@
         ],
         [
           "Fan page",
-          6
+          5
+        ],
+        [
+          "Verified celebrity influencer",
+          1
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          54
+          52
         ],
         [
           "Official promo",
-          19
+          23
         ],
         [
           "Fan amplified promo",
-          18
+          17
         ],
         [
           "News press coverage",
@@ -390,11 +395,11 @@
       "topics": [
         [
           "General discussion",
-          58
+          60
         ],
         [
           "VFX",
-          16
+          15
         ],
         [
           "Story",
@@ -407,32 +412,36 @@
         [
           "Direction",
           2
+        ],
+        [
+          "Music / songs",
+          1
         ]
       ]
     },
     "aspects": [
       {
         "label": "VFX",
-        "posts": 95,
+        "posts": 48,
         "score": 35,
         "mood": "negative"
       },
       {
         "label": "Story",
-        "posts": 80,
+        "posts": 42,
         "score": 45,
         "mood": "negative"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 60,
+        "posts": 31,
         "score": 64,
         "mood": "neutral"
       },
       {
         "label": "Direction",
-        "posts": 9,
-        "score": 75,
+        "posts": 5,
+        "score": 71,
         "mood": "neutral"
       },
       {
@@ -443,7 +452,7 @@
       },
       {
         "label": "Screenplay",
-        "posts": 2,
+        "posts": 1,
         "score": 92,
         "mood": "positive"
       }

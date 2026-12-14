@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-12-04",
   "featured": false,
-  "poster": "/posters/hello-kadhal.jpg",
+  "poster": "/posters/hello-kadhal.jpg?v=f4184d60",
   "backdrop": null,
   "trailer": null,
   "director": "Nikhil Muraly",
@@ -26,9 +26,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 2432,
+    "collected": 2296,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
     "popularity": 2.6528
@@ -41,38 +41,41 @@
       "end": "2026-12-06"
     },
     "sentiment": {
-      "positive": 147,
-      "neutral": 118,
-      "negative": 125
+      "positive": 159,
+      "neutral": 160,
+      "negative": 116,
+      "people": 381
     },
     "phases": {
       "pre": {
-        "positive": 88,
-        "neutral": 20,
-        "negative": 61
+        "positive": 92,
+        "neutral": 22,
+        "negative": 62,
+        "people": 142
       },
       "post": {
-        "positive": 59,
-        "neutral": 98,
-        "negative": 64
+        "positive": 67,
+        "neutral": 138,
+        "negative": 54,
+        "people": 246
       }
     },
     "screened": {
       "all": 1127,
-      "promotional": 733,
+      "promotional": 688,
       "copies": 4,
       "irrelevant": 0
     },
-    "netSentiment": 3.65,
+    "netSentiment": 3.91,
     "awareness": {
       "level": "High",
-      "views": 39053960
+      "views": 39125268
     },
     "reach": 934,
     "mentions": {
-      "total": 1165,
+      "total": 1127,
       "daily": [
-        2,
+        1,
         0,
         0,
         0,
@@ -138,36 +141,36 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        2,
-        2,
-        2,
-        2,
-        2,
         0,
         0,
         0,
         1,
-        13,
-        8,
-        4,
-        13,
-        3,
-        2,
+        0,
         1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        7,
         4,
         1,
+        7,
         2,
-        3,
         1,
         0,
+        2,
         1,
-        3,
         1,
+        1,
+        1,
+        0,
+        0,
+        2,
+        0,
         1,
         0,
         0,
@@ -210,7 +213,7 @@
       ],
       [
         "Kerala",
-        5
+        6
       ],
       [
         "International",
@@ -221,11 +224,11 @@
       "where": [
         [
           "Tamil Nadu",
-          49
+          50
         ],
         [
           "Unknown",
-          41
+          40
         ],
         [
           "Andhra Telangana",
@@ -243,11 +246,11 @@
       "who": [
         [
           "General public",
-          59
+          58
         ],
         [
           "Media press",
-          21
+          22
         ],
         [
           "Fan page",
@@ -255,7 +258,7 @@
         ],
         [
           "Official studio",
-          7
+          8
         ],
         [
           "Verified celebrity influencer",
@@ -269,7 +272,7 @@
         ],
         [
           "Fan amplified promo",
-          30
+          29
         ],
         [
           "Official promo",
@@ -287,15 +290,15 @@
       "topics": [
         [
           "General discussion",
-          66
+          67
         ],
         [
           "Music / songs",
-          14
+          13
         ],
         [
           "Acting / cast performance",
-          8
+          7
         ],
         [
           "Story",
@@ -307,21 +310,21 @@
         ],
         [
           "Runtime",
-          1
+          2
         ]
       ]
     },
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 166,
+        "posts": 149,
         "score": 76,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 88,
-        "score": 66,
+        "posts": 82,
+        "score": 67,
         "mood": "positive"
       },
       {
@@ -332,7 +335,7 @@
       },
       {
         "label": "Lead pair",
-        "posts": 25,
+        "posts": 23,
         "score": 76,
         "mood": "positive"
       },
@@ -350,8 +353,8 @@
       },
       {
         "label": "Direction",
-        "posts": 5,
-        "score": 45,
+        "posts": 4,
+        "score": 46,
         "mood": "negative"
       },
       {

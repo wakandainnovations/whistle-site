@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-07-17",
   "featured": false,
-  "poster": "/posters/arjunan-per-paththu.jpg",
+  "poster": "/posters/arjunan-per-paththu.jpg?v=db4fd792",
   "backdrop": null,
   "trailer": null,
   "director": "R. Rajmohan",
@@ -29,30 +29,33 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": null,
   "trackingStopped": false,
   "postponed": null,
   "report": {
     "tracking": {
-      "start": "2026-07-08",
+      "start": "2026-07-09",
       "end": "2026-07-16"
     },
     "sentiment": {
       "positive": 0,
       "neutral": 0,
-      "negative": 0
+      "negative": 0,
+      "people": 0
     },
     "phases": {
       "pre": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       },
       "post": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       }
     },
     "screened": {
@@ -68,17 +71,16 @@
     },
     "reach": 375,
     "mentions": {
-      "total": 164,
+      "total": 82,
       "daily": [
-        6,
-        64,
-        58,
-        14,
+        27,
+        35,
+        8,
         2,
-        2,
-        2,
-        10,
-        6
+        1,
+        0,
+        5,
+        4
       ]
     },
     "regions": [
@@ -160,31 +162,31 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 94,
+        "posts": 47,
         "score": 70,
         "mood": "neutral"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 8,
+        "posts": 4,
         "score": 74,
         "mood": "neutral"
       },
       {
         "label": "Screenplay",
-        "posts": 2,
+        "posts": 1,
         "score": 88,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 2,
+        "posts": 1,
         "score": 82,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 2,
+        "posts": 1,
         "score": 70,
         "mood": "neutral"
       }

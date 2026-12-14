@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-06-12",
   "featured": false,
-  "poster": "/posters/valluvan.jpg",
+  "poster": "/posters/valluvan.jpg?v=42dca1ab",
   "backdrop": null,
   "trailer": null,
   "director": "Shankar Sarathi",
@@ -28,30 +28,33 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": null,
   "trackingStopped": false,
   "postponed": null,
   "report": {
     "tracking": {
-      "start": "2026-06-05",
+      "start": "2026-06-06",
       "end": "2026-06-14"
     },
     "sentiment": {
       "positive": 0,
       "neutral": 0,
-      "negative": 0
+      "negative": 0,
+      "people": 0
     },
     "phases": {
       "pre": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       },
       "post": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       }
     },
     "screened": {
@@ -67,18 +70,17 @@
     },
     "reach": 470,
     "mentions": {
-      "total": 694,
+      "total": 347,
       "daily": [
-        17,
-        40,
-        89,
-        83,
-        121,
-        76,
-        75,
-        113,
-        52,
-        28
+        27,
+        44,
+        20,
+        77,
+        24,
+        57,
+        54,
+        20,
+        24
       ]
     },
     "regions": [
@@ -176,31 +178,31 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 64,
+        "posts": 32,
         "score": 83,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 56,
+        "posts": 28,
         "score": 85,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 16,
+        "posts": 8,
         "score": 83,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 12,
+        "posts": 6,
         "score": 77,
         "mood": "positive"
       },
       {
         "label": "Screenplay",
-        "posts": 6,
+        "posts": 3,
         "score": 90,
         "mood": "positive"
       }

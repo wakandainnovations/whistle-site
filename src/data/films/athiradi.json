@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-04-14",
   "featured": false,
-  "poster": "/posters/athiradi.jpg",
+  "poster": "/posters/athiradi.jpg?v=89fc33e6",
   "backdrop": null,
   "trailer": null,
   "director": "Arun Anirudhan",
@@ -37,30 +37,33 @@
     "source": "https://www.onmanorama.com/entertainment/entertainment-news/2026/06/18/missing-your-college-days-athiradi-locks-ott-release-date.amp.html",
     "streaming": true
   },
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": null,
   "trackingStopped": false,
   "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-05-20",
-      "end": "2026-05-21"
+      "end": "2026-05-22"
     },
     "sentiment": {
       "positive": 1,
       "neutral": 0,
-      "negative": 0
+      "negative": 0,
+      "people": 1
     },
     "phases": {
       "pre": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       },
       "post": {
         "positive": 1,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 1
       }
     },
     "screened": {
@@ -76,10 +79,11 @@
     },
     "reach": 2507,
     "mentions": {
-      "total": 26,
+      "total": 13,
       "daily": [
+        0,
         13,
-        13
+        0
       ]
     },
     "regions": [

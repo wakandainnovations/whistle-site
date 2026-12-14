@@ -1,0 +1,211 @@
+{
+  "sample": false,
+  "auraId": 9000119,
+  "auraName": "Sai Padananda",
+  "title": "Sai Padananda",
+  "aka": [],
+  "titleConfirmed": true,
+  "language": "Tamil",
+  "industry": "south",
+  "year": 2026,
+  "releaseDate": "2026-12-11",
+  "featured": false,
+  "poster": "/posters/sai-padananda.jpg?v=3062af85",
+  "backdrop": null,
+  "trailer": null,
+  "director": "P. Nithyanandam",
+  "cast": [],
+  "genres": [
+    "Drama"
+  ],
+  "runtime": "1h 48m",
+  "tmdbId": 1874987,
+  "watch": [],
+  "watchCheckedOn": null,
+  "watchPlaceholder": false,
+  "ott": null,
+  "syncedOn": "2026-12-14",
+  "buzz": {
+    "collected": 128,
+    "trackFrom": "2026-12-09",
+    "trackUntil": "2026-12-13",
+    "popularity": 0.3174
+  },
+  "trackingStopped": false,
+  "postponed": null,
+  "report": {
+    "tracking": {
+      "start": "2026-10-04",
+      "end": "2026-12-13"
+    },
+    "sentiment": {
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0,
+      "people": 1
+    },
+    "phases": {
+      "pre": {
+        "positive": 0,
+        "neutral": 2,
+        "negative": 0,
+        "people": 1
+      },
+      "post": {
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "people": 0
+      }
+    },
+    "screened": {
+      "all": 20,
+      "promotional": 18,
+      "copies": 0,
+      "irrelevant": 0
+    },
+    "netSentiment": null,
+    "awareness": {
+      "level": "Low",
+      "views": 20848
+    },
+    "reach": 115,
+    "mentions": {
+      "total": 20,
+      "daily": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        6,
+        2,
+        3
+      ]
+    },
+    "regions": [
+      [
+        "Tamil Nadu",
+        94
+      ],
+      [
+        "Karnataka",
+        6
+      ]
+    ],
+    "audience": {
+      "where": [
+        [
+          "Tamil Nadu",
+          80
+        ],
+        [
+          "Unknown",
+          15
+        ],
+        [
+          "Karnataka",
+          5
+        ]
+      ],
+      "who": [
+        [
+          "Media press",
+          70
+        ],
+        [
+          "General public",
+          25
+        ],
+        [
+          "Fan page",
+          5
+        ]
+      ],
+      "postType": [
+        [
+          "News press coverage",
+          75
+        ],
+        [
+          "Fan amplified promo",
+          15
+        ],
+        [
+          "Official promo",
+          10
+        ]
+      ],
+      "topics": [
+        [
+          "General discussion",
+          100
+        ]
+      ]
+    },
+    "aspects": []
+  }
+}

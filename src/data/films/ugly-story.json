@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-05-22",
   "featured": false,
-  "poster": "/posters/ugly-story.avif",
+  "poster": "/posters/ugly-story.avif?v=b2765076",
   "backdrop": null,
   "trailer": null,
   "director": "Pranava Swaroop",
@@ -38,7 +38,7 @@
     "source": "https://cinejosh.com/news/1/127552/ugly-story-ott-streaming-details.html",
     "streaming": true
   },
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": null,
   "trackingStopped": false,
   "postponed": null,
@@ -50,18 +50,21 @@
     "sentiment": {
       "positive": 3,
       "neutral": 2,
-      "negative": 0
+      "negative": 0,
+      "people": 5
     },
     "phases": {
       "pre": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       },
       "post": {
         "positive": 3,
         "neutral": 2,
-        "negative": 0
+        "negative": 0,
+        "people": 5
       }
     },
     "screened": {
@@ -77,11 +80,11 @@
     },
     "reach": 756,
     "mentions": {
-      "total": 28,
+      "total": 14,
       "daily": [
-        4,
-        12,
-        12
+        1,
+        5,
+        8
       ]
     },
     "regions": [
@@ -135,7 +138,7 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 14,
+        "posts": 7,
         "score": 93,
         "mood": "positive"
       }

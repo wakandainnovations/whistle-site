@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-11-13",
   "featured": false,
-  "poster": null,
+  "poster": "/posters/nee-nange-allava.jpg?v=e1624e5c",
   "backdrop": null,
   "trailer": null,
   "director": "Manoj P Nadalumane",
@@ -25,9 +25,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 1167,
+    "collected": 654,
     "trackFrom": "2026-11-06",
     "trackUntil": "2026-11-20",
     "popularity": 0.1708
@@ -40,25 +40,28 @@
       "end": "2026-11-20"
     },
     "sentiment": {
-      "positive": 5,
+      "positive": 9,
       "neutral": 2,
-      "negative": 2
+      "negative": 3,
+      "people": 11
     },
     "phases": {
       "pre": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       },
       "post": {
-        "positive": 5,
+        "positive": 9,
         "neutral": 2,
-        "negative": 2
+        "negative": 3,
+        "people": 11
       }
     },
     "screened": {
       "all": 82,
-      "promotional": 72,
+      "promotional": 67,
       "copies": 1,
       "irrelevant": 4
     },

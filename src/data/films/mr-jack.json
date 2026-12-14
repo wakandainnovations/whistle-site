@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-12-04",
   "featured": false,
-  "poster": "/posters/mr-jack.jpg",
+  "poster": "/posters/mr-jack.jpg?v=661d07cd",
   "backdrop": null,
   "trailer": null,
   "director": "Sumanth Gowda",
@@ -26,9 +26,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 2376,
+    "collected": 2269,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
     "popularity": 0.487
@@ -37,46 +37,100 @@
   "postponed": null,
   "report": {
     "tracking": {
-      "start": "2026-09-01",
+      "start": "2026-09-02",
       "end": "2026-12-06"
     },
     "sentiment": {
-      "positive": 58,
-      "neutral": 14,
-      "negative": 29
+      "positive": 97,
+      "neutral": 25,
+      "negative": 29,
+      "people": 137
     },
     "phases": {
       "pre": {
-        "positive": 10,
+        "positive": 17,
         "neutral": 1,
-        "negative": 23
+        "negative": 23,
+        "people": 40
       },
       "post": {
-        "positive": 48,
-        "neutral": 13,
-        "negative": 6
+        "positive": 80,
+        "neutral": 24,
+        "negative": 6,
+        "people": 98
       }
     },
     "screened": {
       "all": 276,
-      "promotional": 175,
+      "promotional": 125,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 4.44,
+    "netSentiment": 5.45,
     "awareness": {
       "level": "Medium",
       "views": 8789054
     },
     "reach": 60,
     "mentions": {
-      "total": 284,
+      "total": 275,
       "daily": [
         1,
+        0,
+        0,
+        0,
         1,
         0,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
         2,
         0,
         0,
@@ -84,59 +138,7 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0,
-        2,
-        4,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
+        1,
         0,
         0,
         0,
@@ -189,11 +191,11 @@
       "where": [
         [
           "Karnataka",
-          60
+          59
         ],
         [
           "Unknown",
-          39
+          40
         ]
       ],
       "who": [
@@ -233,7 +235,7 @@
         ],
         [
           "News press coverage",
-          8
+          9
         ]
       ],
       "topics": [
@@ -255,7 +257,7 @@
         ],
         [
           "Direction",
-          4
+          3
         ],
         [
           "Climax",
@@ -284,8 +286,8 @@
       },
       {
         "label": "Direction",
-        "posts": 12,
-        "score": 64,
+        "posts": 9,
+        "score": 70,
         "mood": "positive"
       },
       {

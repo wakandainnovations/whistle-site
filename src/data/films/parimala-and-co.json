@@ -40,7 +40,7 @@
     "source": "https://www.zee5.com/movies/details/parimala-and-co/0-0-1z5995057",
     "streaming": true
   },
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": null,
   "trackingStopped": false,
   "postponed": null,
@@ -52,18 +52,21 @@
     "sentiment": {
       "positive": 117,
       "neutral": 31,
-      "negative": 0
+      "negative": 0,
+      "people": 148
     },
     "phases": {
       "pre": {
         "positive": 1,
         "neutral": 1,
-        "negative": 0
+        "negative": 0,
+        "people": 2
       },
       "post": {
         "positive": 116,
         "neutral": 30,
-        "negative": 0
+        "negative": 0,
+        "people": 146
       }
     },
     "screened": {
@@ -79,14 +82,14 @@
     },
     "reach": 2071,
     "mentions": {
-      "total": 3936,
+      "total": 1968,
       "daily": [
-        563,
-        772,
-        644,
-        983,
-        598,
-        322,
+        198,
+        412,
+        308,
+        495,
+        331,
+        170,
         54
       ]
     },
@@ -193,61 +196,61 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 288,
+        "posts": 144,
         "score": 83,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 252,
+        "posts": 126,
         "score": 86,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 190,
+        "posts": 95,
         "score": 88,
         "mood": "positive"
       },
       {
         "label": "Screenplay",
-        "posts": 34,
+        "posts": 17,
         "score": 83,
         "mood": "positive"
       },
       {
         "label": "Lead pair",
-        "posts": 20,
+        "posts": 10,
         "score": 89,
         "mood": "positive"
       },
       {
         "label": "First half",
-        "posts": 16,
+        "posts": 8,
         "score": 90,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 14,
+        "posts": 7,
         "score": 83,
         "mood": "positive"
       },
       {
         "label": "Climax",
-        "posts": 8,
+        "posts": 4,
         "score": 87,
         "mood": "positive"
       },
       {
         "label": "Runtime",
-        "posts": 4,
+        "posts": 2,
         "score": 68,
         "mood": "neutral"
       },
       {
         "label": "Second half",
-        "posts": 4,
+        "posts": 2,
         "score": 65,
         "mood": "neutral"
       }

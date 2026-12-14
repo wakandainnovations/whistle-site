@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-07-31",
   "featured": false,
-  "poster": "/posters/tadviruddha.jpg",
+  "poster": "/posters/tadviruddha.jpg?v=aa47c977",
   "backdrop": null,
   "trailer": null,
   "director": "Vinod J. Raj",
@@ -29,30 +29,33 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": null,
   "trackingStopped": false,
   "postponed": null,
   "report": {
     "tracking": {
-      "start": "2026-07-25",
+      "start": "2026-07-26",
       "end": "2026-07-29"
     },
     "sentiment": {
       "positive": 0,
       "neutral": 0,
-      "negative": 0
+      "negative": 0,
+      "people": 0
     },
     "phases": {
       "pre": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       },
       "post": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       }
     },
     "screened": {
@@ -68,13 +71,12 @@
     },
     "reach": 257,
     "mentions": {
-      "total": 8,
+      "total": 4,
       "daily": [
         1,
-        1,
         0,
         0,
-        6
+        3
       ]
     },
     "regions": [

@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-12-11",
   "featured": false,
-  "poster": "/posters/arivu.jpg",
+  "poster": "/posters/arivu.jpg?v=05164688",
   "backdrop": null,
   "trailer": null,
   "director": "Sathyasiva",
@@ -24,53 +24,56 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 903,
+    "collected": 1636,
     "trackFrom": "2026-12-09",
     "trackUntil": "2026-12-13",
-    "popularity": 0.8589
+    "popularity": 1.7254
   },
   "trackingStopped": false,
   "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-03-08",
-      "end": "2026-12-08"
+      "end": "2026-12-14"
     },
     "sentiment": {
-      "positive": 34,
-      "neutral": 12,
-      "negative": 70
+      "positive": 155,
+      "neutral": 224,
+      "negative": 30,
+      "people": 384
     },
     "phases": {
       "pre": {
-        "positive": 34,
-        "neutral": 12,
-        "negative": 70
+        "positive": 83,
+        "neutral": 112,
+        "negative": 12,
+        "people": 200
       },
       "post": {
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0
+        "positive": 72,
+        "neutral": 112,
+        "negative": 18,
+        "people": 189
       }
     },
     "screened": {
-      "all": 485,
-      "promotional": 369,
-      "copies": 0,
-      "irrelevant": 72
+      "all": 963,
+      "promotional": 553,
+      "copies": 1,
+      "irrelevant": 75
     },
-    "netSentiment": 1.46,
+    "netSentiment": 5.31,
     "awareness": {
-      "level": "Medium",
-      "views": 15603603
+      "level": "High",
+      "views": 30909168
     },
-    "reach": 643,
+    "reach": 174,
     "mentions": {
-      "total": 439,
+      "total": 1037,
       "daily": [
-        2,
+        1,
         0,
         0,
         0,
@@ -98,7 +101,7 @@
         0,
         0,
         0,
-        2,
+        1,
         0,
         0,
         0,
@@ -130,11 +133,12 @@
         0,
         0,
         0,
-        2,
+        1,
         0,
         0,
         0,
-        2,
+        1,
+        0,
         0,
         0,
         0,
@@ -248,76 +252,56 @@
         0,
         0,
         1,
-        1,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
         0,
         0,
         1,
-        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -325,6 +309,25 @@
         1,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        1,
         1,
         2,
         11,
@@ -334,18 +337,24 @@
         4,
         1,
         0,
-        4,
-        0,
+        5,
+        32,
+        14,
         1,
-        1,
+        3,
         2,
-        2,
-        6,
+        8,
         4,
         2,
         48,
-        77,
-        226
+        76,
+        197,
+        165,
+        67,
+        112,
+        133,
+        84,
+        24
       ]
     },
     "regions": [
@@ -355,10 +364,6 @@
       ],
       [
         "International",
-        2
-      ],
-      [
-        "Kerala",
         1
       ]
     ],
@@ -366,21 +371,17 @@
       "where": [
         [
           "Unknown",
-          53
+          51
         ],
         [
           "Tamil Nadu",
-          46
-        ],
-        [
-          "International",
-          1
+          49
         ]
       ],
       "who": [
         [
           "General public",
-          60
+          64
         ],
         [
           "Media press",
@@ -388,11 +389,11 @@
         ],
         [
           "Official studio",
-          16
+          10
         ],
         [
           "Fan page",
-          5
+          6
         ],
         [
           "Verified celebrity influencer",
@@ -402,15 +403,15 @@
       "postType": [
         [
           "Organic opinion",
-          36
+          42
         ],
         [
           "Fan amplified promo",
-          28
+          30
         ],
         [
           "Official promo",
-          23
+          15
         ],
         [
           "News press coverage",
@@ -424,66 +425,84 @@
       "topics": [
         [
           "General discussion",
-          59
-        ],
-        [
-          "Acting / cast performance",
-          14
+          66
         ],
         [
           "Story",
-          9
-        ],
-        [
-          "Direction",
-          7
+          12
         ],
         [
           "Music / songs",
+          9
+        ],
+        [
+          "Acting / cast performance",
           7
         ],
         [
-          "Runtime",
-          2
+          "Lead pair",
+          3
+        ],
+        [
+          "Direction",
+          1
         ]
       ]
     },
     "aspects": [
       {
-        "label": "Acting / cast performance",
-        "posts": 6,
-        "score": 85,
-        "mood": "positive"
-      },
-      {
         "label": "Story",
-        "posts": 4,
-        "score": 67,
-        "mood": "positive"
-      },
-      {
-        "label": "Direction",
-        "posts": 3,
-        "score": 91,
+        "posts": 125,
+        "score": 75,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 3,
-        "score": 89,
+        "posts": 93,
+        "score": 77,
+        "mood": "positive"
+      },
+      {
+        "label": "Acting / cast performance",
+        "posts": 67,
+        "score": 76,
+        "mood": "positive"
+      },
+      {
+        "label": "Lead pair",
+        "posts": 27,
+        "score": 60,
+        "mood": "neutral"
+      },
+      {
+        "label": "Direction",
+        "posts": 13,
+        "score": 79,
+        "mood": "positive"
+      },
+      {
+        "label": "Screenplay",
+        "posts": 12,
+        "score": 82,
         "mood": "positive"
       },
       {
         "label": "Runtime",
-        "posts": 1,
-        "score": 88,
-        "mood": "positive"
+        "posts": 4,
+        "score": 67,
+        "mood": "neutral"
       },
       {
         "label": "VFX",
-        "posts": 1,
-        "score": 32,
+        "posts": 4,
+        "score": 63,
         "mood": "negative"
+      },
+      {
+        "label": "Second half",
+        "posts": 1,
+        "score": 88,
+        "mood": "positive"
       }
     ]
   }

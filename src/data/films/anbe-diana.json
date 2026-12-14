@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-07-17",
   "featured": false,
-  "poster": "/posters/anbe-diana.jpg",
+  "poster": "/posters/anbe-diana.jpg?v=11f90000",
   "backdrop": null,
   "trailer": null,
   "director": "Pari Elavazhagan",
@@ -38,30 +38,33 @@
     "source": "https://ianslive.in/pari-elavazhagans-anbe-diana-to-release-on-ott-on-august-28--20260822173643",
     "streaming": true
   },
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": null,
   "trackingStopped": false,
   "postponed": null,
   "report": {
     "tracking": {
-      "start": "2026-07-14",
+      "start": "2026-07-15",
       "end": "2026-07-16"
     },
     "sentiment": {
       "positive": 31,
       "neutral": 3,
-      "negative": 0
+      "negative": 0,
+      "people": 34
     },
     "phases": {
       "pre": {
         "positive": 31,
         "neutral": 3,
-        "negative": 0
+        "negative": 0,
+        "people": 34
       },
       "post": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       }
     },
     "screened": {
@@ -77,11 +80,10 @@
     },
     "reach": 1558,
     "mentions": {
-      "total": 2070,
+      "total": 1035,
       "daily": [
-        47,
-        1079,
-        944
+        387,
+        648
       ]
     },
     "regions": [
@@ -171,49 +173,49 @@
     "aspects": [
       {
         "label": "Story",
-        "posts": 116,
+        "posts": 58,
         "score": 84,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 96,
+        "posts": 48,
         "score": 82,
         "mood": "positive"
       },
       {
         "label": "First half",
-        "posts": 88,
+        "posts": 44,
         "score": 86,
         "mood": "positive"
       },
       {
         "label": "Runtime",
-        "posts": 56,
+        "posts": 28,
         "score": 81,
         "mood": "positive"
       },
       {
         "label": "Second half",
-        "posts": 40,
+        "posts": 20,
         "score": 87,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 34,
+        "posts": 17,
         "score": 75,
         "mood": "positive"
       },
       {
         "label": "Screenplay",
-        "posts": 6,
+        "posts": 3,
         "score": 92,
         "mood": "positive"
       },
       {
         "label": "Climax",
-        "posts": 6,
+        "posts": 3,
         "score": 82,
         "mood": "positive"
       }

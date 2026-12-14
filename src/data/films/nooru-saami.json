@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-06-19",
   "featured": false,
-  "poster": "/posters/nooru-saami.jpg",
+  "poster": "/posters/nooru-saami.jpg?v=d4118dc6",
   "backdrop": null,
   "trailer": null,
   "director": "Sasi",
@@ -36,7 +36,7 @@
     "source": "https://www.dtnext.in/entertainment/cinema/vijay-antonys-nooru-saami-debuts-on-zee5-in-august",
     "streaming": true
   },
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": null,
   "trackingStopped": false,
   "postponed": null,
@@ -48,18 +48,21 @@
     "sentiment": {
       "positive": 28,
       "neutral": 3,
-      "negative": 0
+      "negative": 0,
+      "people": 31
     },
     "phases": {
       "pre": {
         "positive": 23,
         "neutral": 3,
-        "negative": 0
+        "negative": 0,
+        "people": 26
       },
       "post": {
         "positive": 5,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 5
       }
     },
     "screened": {
@@ -75,28 +78,28 @@
     },
     "reach": 1735,
     "mentions": {
-      "total": 1846,
+      "total": 923,
       "daily": [
-        53,
-        124,
-        329,
-        299,
-        40,
-        72,
-        110,
-        310,
-        150,
-        84,
-        134,
+        12,
+        67,
+        121,
+        195,
+        27,
+        31,
+        28,
+        172,
+        76,
+        45,
+        76,
         5,
         0,
         0,
         0,
         0,
         0,
-        13,
-        73,
-        14,
+        0,
+        38,
+        12,
         0,
         0,
         0,
@@ -126,9 +129,9 @@
         0,
         0,
         0,
-        3,
-        17,
-        16
+        1,
+        5,
+        12
       ]
     },
     "regions": [
@@ -218,49 +221,49 @@
     "aspects": [
       {
         "label": "Story",
-        "posts": 368,
+        "posts": 184,
         "score": 84,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 298,
+        "posts": 149,
         "score": 79,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 176,
+        "posts": 88,
         "score": 82,
         "mood": "positive"
       },
       {
         "label": "Screenplay",
-        "posts": 16,
+        "posts": 8,
         "score": 89,
         "mood": "positive"
       },
       {
         "label": "Lead pair",
-        "posts": 8,
+        "posts": 4,
         "score": 81,
         "mood": "positive"
       },
       {
         "label": "Climax",
-        "posts": 4,
+        "posts": 2,
         "score": 85,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 4,
+        "posts": 2,
         "score": 83,
         "mood": "positive"
       },
       {
         "label": "Second half",
-        "posts": 2,
+        "posts": 1,
         "score": 88,
         "mood": "positive"
       }

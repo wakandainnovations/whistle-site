@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-07-31",
   "featured": false,
-  "poster": "/posters/shreemati-sindoora.jpg",
+  "poster": "/posters/shreemati-sindoora.jpg?v=b94d6b55",
   "backdrop": null,
   "trailer": null,
   "director": "R Anantha Raju",
@@ -29,7 +29,7 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": null,
   "trackingStopped": false,
   "postponed": null,
@@ -41,18 +41,21 @@
     "sentiment": {
       "positive": 0,
       "neutral": 0,
-      "negative": 0
+      "negative": 0,
+      "people": 0
     },
     "phases": {
       "pre": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       },
       "post": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       }
     },
     "screened": {
@@ -68,10 +71,10 @@
     },
     "reach": 182,
     "mentions": {
-      "total": 8,
+      "total": 4,
       "daily": [
         0,
-        8,
+        4,
         0
       ]
     },

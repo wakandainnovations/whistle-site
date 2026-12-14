@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-11-19",
   "featured": false,
-  "poster": "/posters/ene-repeat.jpg",
+  "poster": "/posters/ene-repeat.jpg?v=f65d71b7",
   "backdrop": null,
   "trailer": null,
   "director": "Tharun Bhascker",
@@ -25,9 +25,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 8137,
+    "collected": 7991,
     "trackFrom": "2026-11-17",
     "trackUntil": "2026-11-21",
     "popularity": 4.1731
@@ -40,25 +40,28 @@
       "end": "2026-11-21"
     },
     "sentiment": {
-      "positive": 2213,
-      "neutral": 362,
-      "negative": 893
+      "positive": 2159,
+      "neutral": 364,
+      "negative": 901,
+      "people": 2556
     },
     "phases": {
       "pre": {
-        "positive": 766,
-        "neutral": 204,
-        "negative": 345
+        "positive": 771,
+        "neutral": 207,
+        "negative": 353,
+        "people": 1044
       },
       "post": {
-        "positive": 1447,
-        "neutral": 158,
-        "negative": 548
+        "positive": 1388,
+        "neutral": 157,
+        "negative": 548,
+        "people": 1682
       }
     },
     "screened": {
       "all": 5960,
-      "promotional": 2459,
+      "promotional": 2503,
       "copies": 33,
       "irrelevant": 0
     },
@@ -69,9 +72,9 @@
     },
     "reach": 3273,
     "mentions": {
-      "total": 5964,
+      "total": 5960,
       "daily": [
-        2,
+        1,
         0,
         0,
         0,
@@ -129,13 +132,13 @@
         0,
         0,
         0,
-        2,
-        2,
+        1,
+        1,
         0,
         0,
         0,
         0,
-        2,
+        1,
         0,
         0,
         1,
@@ -173,7 +176,7 @@
       "where": [
         [
           "Andhra Telangana",
-          56
+          55
         ],
         [
           "Unknown",
@@ -326,8 +329,8 @@
       },
       {
         "label": "VFX",
-        "posts": 13,
-        "score": 73,
+        "posts": 12,
+        "score": 72,
         "mood": "positive"
       }
     ]

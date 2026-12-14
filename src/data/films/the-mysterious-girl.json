@@ -1,0 +1,37 @@
+{
+  "sample": false,
+  "auraId": 9000130,
+  "auraName": "The Mysterious Girl",
+  "title": "The Mysterious Girl",
+  "aka": [],
+  "titleConfirmed": true,
+  "language": "Gujarati",
+  "industry": "south",
+  "year": 2026,
+  "releaseDate": "2026-12-18",
+  "featured": false,
+  "poster": null,
+  "backdrop": null,
+  "trailer": null,
+  "director": "Hiralal Prajapati",
+  "cast": [],
+  "genres": [
+    "Drama"
+  ],
+  "runtime": null,
+  "tmdbId": null,
+  "watch": [],
+  "watchCheckedOn": null,
+  "watchPlaceholder": false,
+  "ott": null,
+  "syncedOn": "2026-12-14",
+  "buzz": {
+    "collected": 0,
+    "trackFrom": "2026-12-16",
+    "trackUntil": "2026-12-20",
+    "popularity": null
+  },
+  "trackingStopped": false,
+  "postponed": null,
+  "report": null
+}

@@ -1,0 +1,280 @@
+{
+  "sample": false,
+  "auraId": 9000117,
+  "auraName": "Cheranaattu Yaanai Thantham",
+  "title": "Cheranaattu Yaanai Thantham",
+  "aka": [],
+  "titleConfirmed": true,
+  "language": "Tamil",
+  "industry": "south",
+  "year": 2026,
+  "releaseDate": "2026-12-11",
+  "featured": false,
+  "poster": "/posters/cheranaattu-yaanai-thantham.jpg?v=ca7a3397",
+  "backdrop": null,
+  "trailer": null,
+  "director": "R. Boologam Ravi",
+  "cast": [],
+  "genres": [
+    "Action",
+    "Romance",
+    "Drama"
+  ],
+  "runtime": "1h 56m",
+  "tmdbId": 1875019,
+  "watch": [],
+  "watchCheckedOn": null,
+  "watchPlaceholder": false,
+  "ott": null,
+  "syncedOn": "2026-12-14",
+  "buzz": {
+    "collected": 102,
+    "trackFrom": "2026-12-09",
+    "trackUntil": "2026-12-13",
+    "popularity": 0.5461
+  },
+  "trackingStopped": false,
+  "postponed": null,
+  "report": {
+    "tracking": {
+      "start": "2026-09-23",
+      "end": "2026-12-14"
+    },
+    "sentiment": {
+      "positive": 42,
+      "neutral": 2,
+      "negative": 0,
+      "people": 37
+    },
+    "phases": {
+      "pre": {
+        "positive": 31,
+        "neutral": 1,
+        "negative": 0,
+        "people": 28
+      },
+      "post": {
+        "positive": 11,
+        "neutral": 1,
+        "negative": 0,
+        "people": 11
+      }
+    },
+    "screened": {
+      "all": 72,
+      "promotional": 28,
+      "copies": 0,
+      "irrelevant": 0
+    },
+    "netSentiment": null,
+    "awareness": {
+      "level": "Low",
+      "views": 63631
+    },
+    "reach": 79,
+    "mentions": {
+      "total": 71,
+      "daily": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        1,
+        0,
+        0,
+        2,
+        4,
+        0,
+        0,
+        1,
+        3,
+        11,
+        2,
+        1,
+        2,
+        2,
+        2,
+        0,
+        15,
+        3,
+        13,
+        3,
+        1
+      ]
+    },
+    "regions": [
+      [
+        "Tamil Nadu",
+        98
+      ],
+      [
+        "Kerala",
+        2
+      ]
+    ],
+    "audience": {
+      "where": [
+        [
+          "Tamil Nadu",
+          65
+        ],
+        [
+          "Unknown",
+          33
+        ],
+        [
+          "Kerala",
+          1
+        ]
+      ],
+      "who": [
+        [
+          "General public",
+          68
+        ],
+        [
+          "Official studio",
+          21
+        ],
+        [
+          "Media press",
+          8
+        ],
+        [
+          "Verified celebrity influencer",
+          3
+        ]
+      ],
+      "postType": [
+        [
+          "Organic opinion",
+          46
+        ],
+        [
+          "Official promo",
+          28
+        ],
+        [
+          "Fan amplified promo",
+          22
+        ],
+        [
+          "News press coverage",
+          4
+        ]
+      ],
+      "topics": [
+        [
+          "Music / songs",
+          49
+        ],
+        [
+          "Direction",
+          3
+        ],
+        [
+          "Screenplay",
+          1
+        ],
+        [
+          "Acting / cast performance",
+          1
+        ],
+        [
+          "Story",
+          1
+        ]
+      ]
+    },
+    "aspects": [
+      {
+        "label": "Music / songs",
+        "posts": 34,
+        "score": 76,
+        "mood": "positive"
+      },
+      {
+        "label": "Direction",
+        "posts": 2,
+        "score": 88,
+        "mood": "positive"
+      },
+      {
+        "label": "Screenplay",
+        "posts": 1,
+        "score": 81,
+        "mood": "positive"
+      },
+      {
+        "label": "Acting / cast performance",
+        "posts": 1,
+        "score": 82,
+        "mood": "positive"
+      },
+      {
+        "label": "Story",
+        "posts": 1,
+        "score": 89,
+        "mood": "positive"
+      }
+    ]
+  }
+}

@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-12-03",
   "featured": false,
-  "poster": "/posters/sri-sri.jpg",
+  "poster": "/posters/sri-sri.jpg?v=a5800deb",
   "backdrop": null,
   "trailer": null,
   "director": "Ravi Nelakuditi",
@@ -24,7 +24,7 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
     "collected": 0,
     "trackFrom": "2026-12-01",

@@ -25,53 +25,98 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 533,
+    "collected": 678,
     "trackFrom": "2026-12-09",
     "trackUntil": "2026-12-13",
-    "popularity": 0.691
+    "popularity": 1.3783
   },
   "trackingStopped": false,
   "postponed": null,
   "report": {
     "tracking": {
-      "start": "2025-12-28",
-      "end": "2026-10-04"
+      "start": "2025-12-29",
+      "end": "2026-12-13"
     },
     "sentiment": {
-      "positive": 1,
-      "neutral": 1,
-      "negative": 1
+      "positive": 27,
+      "neutral": 41,
+      "negative": 19,
+      "people": 86
     },
     "phases": {
       "pre": {
-        "positive": 1,
-        "neutral": 1,
-        "negative": 1
+        "positive": 26,
+        "neutral": 37,
+        "negative": 18,
+        "people": 80
       },
       "post": {
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0
+        "positive": 1,
+        "neutral": 4,
+        "negative": 1,
+        "people": 6
       }
     },
     "screened": {
-      "all": 3,
-      "promotional": 0,
+      "all": 92,
+      "promotional": 5,
       "copies": 0,
-      "irrelevant": 0
+      "irrelevant": 10
     },
-    "netSentiment": 1,
+    "netSentiment": 1.45,
     "awareness": {
-      "level": "Low",
-      "views": 3036011
+      "level": "Medium",
+      "views": 9120139
     },
-    "reach": 0,
+    "reach": 3,
     "mentions": {
-      "total": 6,
+      "total": 78,
       "daily": [
         1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         1,
         0,
         0,
@@ -240,6 +285,7 @@
         0,
         0,
         0,
+        4,
         0,
         0,
         0,
@@ -253,50 +299,7 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        1,
         0,
         0,
         0,
@@ -323,6 +326,33 @@
         0,
         0,
         1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
         1,
         0,
         0,
@@ -351,40 +381,166 @@
         0,
         0,
         0,
-        2
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        32,
+        8,
+        4,
+        1,
+        1,
+        2,
+        5,
+        12
       ]
     },
     "regions": [
       [
+        "Kerala",
+        91
+      ],
+      [
         "Hindi Belt North India",
-        100
+        9
       ]
     ],
     "audience": {
       "where": [
         [
-          "Hindi Belt North India",
-          67
+          "Unknown",
+          49
         ],
         [
-          "Unknown",
-          33
+          "Kerala",
+          46
+        ],
+        [
+          "Hindi Belt North India",
+          4
         ]
       ],
       "who": [
         [
           "General public",
-          100
+          90
+        ],
+        [
+          "Media press",
+          6
+        ],
+        [
+          "Fan page",
+          4
         ]
       ],
       "postType": [
         [
+          "Fan amplified promo",
+          56
+        ],
+        [
           "Organic opinion",
-          100
+          39
+        ],
+        [
+          "Official promo",
+          3
+        ],
+        [
+          "News press coverage",
+          3
         ]
       ],
-      "topics": []
+      "topics": [
+        [
+          "General discussion",
+          71
+        ],
+        [
+          "Story",
+          12
+        ],
+        [
+          "Direction",
+          6
+        ],
+        [
+          "Acting / cast performance",
+          5
+        ],
+        [
+          "Music / songs",
+          5
+        ],
+        [
+          "VFX",
+          2
+        ]
+      ]
     },
-    "aspects": []
+    "aspects": [
+      {
+        "label": "Story",
+        "posts": 8,
+        "score": 56,
+        "mood": "neutral"
+      },
+      {
+        "label": "Direction",
+        "posts": 4,
+        "score": 56,
+        "mood": "negative"
+      },
+      {
+        "label": "Acting / cast performance",
+        "posts": 3,
+        "score": 51,
+        "mood": "neutral"
+      },
+      {
+        "label": "Music / songs",
+        "posts": 3,
+        "score": 71,
+        "mood": "neutral"
+      },
+      {
+        "label": "VFX",
+        "posts": 1,
+        "score": 22,
+        "mood": "negative"
+      }
+    ]
   }
 }

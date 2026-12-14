@@ -1,0 +1,39 @@
+{
+  "sample": false,
+  "auraId": 9000110,
+  "auraName": "Raawadi",
+  "title": "Raawadi",
+  "aka": [],
+  "titleConfirmed": true,
+  "language": "Tamil",
+  "industry": "south",
+  "year": 2026,
+  "releaseDate": "2026-12-24",
+  "featured": false,
+  "poster": "/posters/raawadi.jpg?v=1a9047ad",
+  "backdrop": null,
+  "trailer": null,
+  "director": "Vignesh Vadivel",
+  "cast": [],
+  "genres": [
+    "Comedy",
+    "Action",
+    "Drama"
+  ],
+  "runtime": null,
+  "tmdbId": 1621270,
+  "watch": [],
+  "watchCheckedOn": null,
+  "watchPlaceholder": false,
+  "ott": null,
+  "syncedOn": "2026-12-14",
+  "buzz": {
+    "collected": 0,
+    "trackFrom": "2026-12-22",
+    "trackUntil": "2026-12-26",
+    "popularity": 0.7631
+  },
+  "trackingStopped": false,
+  "postponed": null,
+  "report": null
+}

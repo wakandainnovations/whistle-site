@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-12-04",
   "featured": false,
-  "poster": "/posters/alias-rukmini.jpg",
+  "poster": "/posters/alias-rukmini.jpg?v=0d5232f2",
   "backdrop": null,
   "trailer": null,
   "director": "Murali Kanth Devasoth",
@@ -25,9 +25,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 5988,
+    "collected": 5939,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
     "popularity": 3.8812
@@ -40,38 +40,41 @@
       "end": "2026-12-07"
     },
     "sentiment": {
-      "positive": 1370,
-      "neutral": 478,
-      "negative": 495
+      "positive": 1449,
+      "neutral": 572,
+      "negative": 493,
+      "people": 1931
     },
     "phases": {
       "pre": {
-        "positive": 449,
-        "neutral": 228,
-        "negative": 321
+        "positive": 493,
+        "neutral": 243,
+        "negative": 335,
+        "people": 874
       },
       "post": {
-        "positive": 921,
-        "neutral": 250,
-        "negative": 174
+        "positive": 956,
+        "neutral": 329,
+        "negative": 158,
+        "people": 1159
       }
     },
     "screened": {
       "all": 4768,
-      "promotional": 2399,
-      "copies": 26,
+      "promotional": 2227,
+      "copies": 27,
       "irrelevant": 0
     },
-    "netSentiment": 4.39,
+    "netSentiment": 4.58,
     "awareness": {
       "level": "High",
-      "views": 80952232
+      "views": 83086260
     },
     "reach": 3159,
     "mentions": {
-      "total": 4782,
+      "total": 4767,
       "daily": [
-        2,
+        1,
         0,
         0,
         0,
@@ -134,32 +137,18 @@
         0,
         0,
         0,
-        0,
-        2,
         0,
         1,
+        0,
+        0,
+        2,
         3,
-        6,
         0,
-        2,
         1,
-        1,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
         0,
         1,
         1,
         0,
-        2,
         0,
         0,
         0,
@@ -167,9 +156,23 @@
         0,
         0,
         0,
-        2,
+        1,
         0,
-        2,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
         0,
         0,
         0,
@@ -262,7 +265,7 @@
       "postType": [
         [
           "Organic opinion",
-          66
+          67
         ],
         [
           "Fan amplified promo",
@@ -311,8 +314,8 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 307,
-        "score": 83,
+        "posts": 305,
+        "score": 82,
         "mood": "positive"
       },
       {
@@ -323,7 +326,7 @@
       },
       {
         "label": "Music / songs",
-        "posts": 170,
+        "posts": 168,
         "score": 84,
         "mood": "positive"
       },
@@ -347,7 +350,7 @@
       },
       {
         "label": "Direction",
-        "posts": 42,
+        "posts": 41,
         "score": 84,
         "mood": "positive"
       },
@@ -372,8 +375,8 @@
       {
         "label": "VFX",
         "posts": 5,
-        "score": 46,
-        "mood": "negative"
+        "score": 58,
+        "mood": "neutral"
       }
     ]
   }

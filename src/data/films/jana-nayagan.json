@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-07-23",
   "featured": false,
-  "poster": "/posters/jana-nayagan.jpg",
+  "poster": "/posters/jana-nayagan.jpg?v=63293814",
   "backdrop": null,
   "trailer": null,
   "director": "H. Vinoth",
@@ -40,7 +40,7 @@
     "source": "https://www.businesstoday.in/trending/entertainment/story/jana-nayagan-ott-release-when-and-where-to-watch-thalapathy-vijays-farewell-film-check-details-here-550289-2026-08-21",
     "streaming": true
   },
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": null,
   "trackingStopped": false,
   "postponed": null,
@@ -52,18 +52,21 @@
     "sentiment": {
       "positive": 6,
       "neutral": 1,
-      "negative": 0
+      "negative": 0,
+      "people": 7
     },
     "phases": {
       "pre": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       },
       "post": {
         "positive": 6,
         "neutral": 1,
-        "negative": 0
+        "negative": 0,
+        "people": 7
       }
     },
     "screened": {
@@ -79,11 +82,11 @@
     },
     "reach": 5748,
     "mentions": {
-      "total": 366,
+      "total": 183,
       "daily": [
-        284,
-        22,
-        60
+        142,
+        5,
+        36
       ]
     },
     "regions": [
@@ -193,37 +196,37 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 20,
+        "posts": 10,
         "score": 89,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 12,
+        "posts": 6,
         "score": 87,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 10,
+        "posts": 5,
         "score": 84,
         "mood": "positive"
       },
       {
         "label": "VFX",
-        "posts": 10,
+        "posts": 5,
         "score": 86,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 6,
+        "posts": 3,
         "score": 78,
         "mood": "positive"
       },
       {
         "label": "Screenplay",
-        "posts": 4,
+        "posts": 2,
         "score": 88,
         "mood": "positive"
       }

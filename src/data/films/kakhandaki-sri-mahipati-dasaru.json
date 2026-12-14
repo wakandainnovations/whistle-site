@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-11-27",
   "featured": false,
-  "poster": "/posters/kakhandaki-sri-mahipati-dasaru.jpg",
+  "poster": "/posters/kakhandaki-sri-mahipati-dasaru.jpg?v=ff6dc8f3",
   "backdrop": null,
   "trailer": null,
   "director": "Dr. Madhusudhan Havaldar",
@@ -25,9 +25,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 309,
+    "collected": 174,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 0.2717
@@ -40,113 +40,41 @@
       "end": "2026-11-28"
     },
     "sentiment": {
-      "positive": 5,
+      "positive": 7,
       "neutral": 1,
-      "negative": 4
+      "negative": 4,
+      "people": 12
     },
     "phases": {
       "pre": {
-        "positive": 4,
+        "positive": 5,
         "neutral": 1,
-        "negative": 4
+        "negative": 4,
+        "people": 10
       },
       "post": {
-        "positive": 1,
+        "positive": 2,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 2
       }
     },
     "screened": {
       "all": 30,
-      "promotional": 20,
+      "promotional": 18,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 1.86,
+    "netSentiment": 2.75,
     "awareness": {
       "level": "Low",
       "views": 68899
     },
     "reach": 126,
     "mentions": {
-      "total": 48,
+      "total": 29,
       "daily": [
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        1,
         0,
         0,
         0,
@@ -164,6 +92,31 @@
         0,
         0,
         1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         1,
         0,
         0,
@@ -214,6 +167,7 @@
         0,
         0,
         0,
+        1,
         0,
         0,
         0,
@@ -253,7 +207,6 @@
         0,
         0,
         0,
-        2,
         0,
         0,
         0,
@@ -303,6 +256,7 @@
         0,
         0,
         0,
+        1,
         0,
         0,
         0,
@@ -388,7 +342,56 @@
         0,
         0,
         0,
-        14,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         14,
         0,
         0,
@@ -435,54 +438,54 @@
       ],
       "who": [
         [
-          "Media press",
-          56
+          "General public",
+          53
         ],
         [
-          "General public",
-          44
+          "Media press",
+          47
         ]
       ],
       "postType": [
         [
           "News press coverage",
-          56
+          47
         ],
         [
           "Organic opinion",
-          34
+          40
         ],
         [
           "Fan amplified promo",
-          10
+          13
         ]
       ],
       "topics": [
         [
           "General discussion",
-          80
+          73
         ],
         [
           "Music / songs",
-          12
+          17
         ],
         [
           "Story",
-          8
+          10
         ]
       ]
     },
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 6,
-        "score": 82,
+        "posts": 5,
+        "score": 85,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 4,
-        "score": 79,
+        "posts": 3,
+        "score": 73,
         "mood": "positive"
       }
     ]

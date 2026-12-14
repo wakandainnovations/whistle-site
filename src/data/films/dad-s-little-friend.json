@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-11-27",
   "featured": false,
-  "poster": "/posters/dad-s-little-friend.jpg",
+  "poster": "/posters/dad-s-little-friend.jpg?v=1272ce4e",
   "backdrop": null,
   "trailer": null,
   "director": "Sharath Kuppa Kumar",
@@ -22,9 +22,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 1498,
+    "collected": 1300,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 0.318
@@ -39,18 +39,21 @@
     "sentiment": {
       "positive": 34,
       "neutral": 0,
-      "negative": 5
+      "negative": 5,
+      "people": 39
     },
     "phases": {
       "pre": {
         "positive": 24,
         "neutral": 0,
-        "negative": 4
+        "negative": 4,
+        "people": 28
       },
       "post": {
         "positive": 10,
         "neutral": 0,
-        "negative": 1
+        "negative": 1,
+        "people": 11
       }
     },
     "screened": {
@@ -59,28 +62,28 @@
       "copies": 4,
       "irrelevant": 0
     },
-    "netSentiment": 7.73,
+    "netSentiment": 9.25,
     "awareness": {
       "level": "Medium",
       "views": 4359691
     },
     "reach": 539,
     "mentions": {
-      "total": 103,
+      "total": 89,
       "daily": [
-        10,
-        2,
-        0,
-        2,
-        0,
-        0,
-        0,
-        2,
+        5,
         1,
+        0,
         1,
         0,
         0,
-        8,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        3,
         2,
         0,
         0,
@@ -116,11 +119,11 @@
       "where": [
         [
           "Unknown",
-          52
+          49
         ],
         [
           "Andhra Telangana",
-          47
+          49
         ],
         [
           "Karnataka",
@@ -134,15 +137,15 @@
         ],
         [
           "Media press",
-          14
+          13
         ],
         [
           "Official studio",
-          8
+          7
         ],
         [
           "Fan page",
-          5
+          6
         ],
         [
           "Verified celebrity influencer",
@@ -152,41 +155,41 @@
       "postType": [
         [
           "Organic opinion",
-          68
+          70
         ],
         [
           "News press coverage",
-          13
+          12
         ],
         [
           "Official promo",
-          10
+          9
         ],
         [
           "Fan amplified promo",
-          10
+          9
         ]
       ],
       "topics": [
         [
           "Story",
-          18
+          21
         ],
         [
           "Music / songs",
-          15
-        ],
-        [
-          "Acting / cast performance",
           9
         ],
         [
+          "Acting / cast performance",
+          8
+        ],
+        [
           "Second half",
-          6
+          7
         ],
         [
           "Direction",
-          3
+          2
         ],
         [
           "Screenplay",
@@ -203,14 +206,14 @@
       },
       {
         "label": "Music / songs",
-        "posts": 15,
-        "score": 74,
+        "posts": 8,
+        "score": 75,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 9,
-        "score": 79,
+        "posts": 7,
+        "score": 83,
         "mood": "positive"
       },
       {
@@ -221,8 +224,8 @@
       },
       {
         "label": "Direction",
-        "posts": 3,
-        "score": 80,
+        "posts": 2,
+        "score": 76,
         "mood": "neutral"
       },
       {

@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-11-19",
   "featured": false,
-  "poster": "/posters/bachelor-party-d-eux.jpg",
+  "poster": "/posters/bachelor-party-d-eux.jpg?v=aa61deef",
   "backdrop": null,
   "trailer": null,
   "director": "Amal Neerad",
@@ -26,9 +26,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 3729,
+    "collected": 3610,
     "trackFrom": "2026-11-17",
     "trackUntil": "2026-11-21",
     "popularity": 6.8839
@@ -41,65 +41,42 @@
       "end": "2026-11-21"
     },
     "sentiment": {
-      "positive": 490,
-      "neutral": 175,
-      "negative": 1132
+      "positive": 512,
+      "neutral": 187,
+      "negative": 1206,
+      "people": 1573
     },
     "phases": {
       "pre": {
-        "positive": 127,
-        "neutral": 70,
-        "negative": 390
+        "positive": 143,
+        "neutral": 80,
+        "negative": 451,
+        "people": 555
       },
       "post": {
-        "positive": 363,
-        "neutral": 105,
-        "negative": 742
+        "positive": 369,
+        "neutral": 107,
+        "negative": 755,
+        "people": 1061
       }
     },
     "screened": {
       "all": 2470,
-      "promotional": 657,
+      "promotional": 549,
       "copies": 16,
       "irrelevant": 7
     },
-    "netSentiment": 0.47,
+    "netSentiment": 0.49,
     "awareness": {
       "level": "High",
       "views": 31346424
     },
     "reach": 2537,
     "mentions": {
-      "total": 2527,
+      "total": 2477,
       "daily": [
-        3,
-        3,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        4,
         1,
-        1,
-        1,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        1,
-        0,
+        2,
         0,
         0,
         0,
@@ -111,20 +88,46 @@
         0,
         0,
         2,
-        4,
-        6,
-        5,
-        1,
-        1,
+        0,
         1,
         0,
-        4,
-        37,
-        6,
-        8,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
         3,
+        2,
+        1,
         0,
-        6,
+        1,
+        0,
+        2,
+        17,
+        4,
+        4,
+        2,
+        0,
+        3,
         7,
         3,
         19,
@@ -194,7 +197,7 @@
         ],
         [
           "Fan page",
-          2
+          1
         ]
       ],
       "postType": [
@@ -204,7 +207,7 @@
         ],
         [
           "Fan amplified promo",
-          12
+          11
         ],
         [
           "Official promo",
@@ -249,32 +252,32 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 350,
+        "posts": 339,
         "score": 53,
         "mood": "negative"
       },
       {
         "label": "Direction",
-        "posts": 172,
+        "posts": 171,
         "score": 55,
         "mood": "negative"
       },
       {
         "label": "Music / songs",
-        "posts": 129,
+        "posts": 128,
         "score": 48,
         "mood": "negative"
       },
       {
         "label": "Story",
-        "posts": 96,
-        "score": 50,
+        "posts": 93,
+        "score": 51,
         "mood": "negative"
       },
       {
         "label": "Screenplay",
-        "posts": 40,
-        "score": 46,
+        "posts": 39,
+        "score": 47,
         "mood": "negative"
       },
       {

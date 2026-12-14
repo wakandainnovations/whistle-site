@@ -11,5 +11,15 @@
     "wrongDate": true,
     "expected": "2027",
     "source": "TMDB listed 4 Dec 2026; the makers announced a 2027 five-language release with the first look (Sept 2026), exact date not set (Sacnilk, Only Kollywood)"
+  },
+  "mysaa": {
+    "was": "2026-11-27",
+    "since": "2026-11-22",
+    "source": "Deccan Herald / Khaleej Times, Nov 22: release postponed five days before Nov 27, makers say a new date will be announced soon"
+  },
+  "haindava": {
+    "was": "2026-11-27",
+    "since": "2026-11-21",
+    "source": "Telangana Today / The Hans India, Nov 21: release postponed from Nov 27, new date to be announced (Gulte reports February 2027, unconfirmed)"
   }
 }

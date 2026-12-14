@@ -1,0 +1,225 @@
+{
+  "sample": false,
+  "auraId": 9000122,
+  "auraName": "Bapu No Aasaro",
+  "title": "Bapu No Aasaro",
+  "aka": [],
+  "titleConfirmed": true,
+  "language": "Gujarati",
+  "industry": "south",
+  "year": 2026,
+  "releaseDate": "2026-12-11",
+  "featured": false,
+  "poster": "/posters/bapu-no-aasaro.jpg?v=f66c114e",
+  "backdrop": null,
+  "trailer": null,
+  "director": "Hitesh Sorathiya",
+  "cast": [],
+  "genres": [
+    "Drama"
+  ],
+  "runtime": null,
+  "tmdbId": null,
+  "watch": [],
+  "watchCheckedOn": null,
+  "watchPlaceholder": false,
+  "ott": null,
+  "syncedOn": "2026-12-14",
+  "buzz": {
+    "collected": 179,
+    "trackFrom": "2026-12-09",
+    "trackUntil": "2026-12-13",
+    "popularity": null
+  },
+  "trackingStopped": false,
+  "postponed": null,
+  "report": {
+    "tracking": {
+      "start": "2026-11-01",
+      "end": "2026-12-14"
+    },
+    "sentiment": {
+      "positive": 43,
+      "neutral": 27,
+      "negative": 3,
+      "people": 68
+    },
+    "phases": {
+      "pre": {
+        "positive": 37,
+        "neutral": 23,
+        "negative": 3,
+        "people": 58
+      },
+      "post": {
+        "positive": 6,
+        "neutral": 4,
+        "negative": 0,
+        "people": 10
+      }
+    },
+    "screened": {
+      "all": 97,
+      "promotional": 24,
+      "copies": 0,
+      "irrelevant": 0
+    },
+    "netSentiment": 14,
+    "awareness": {
+      "level": "Low",
+      "views": 384665
+    },
+    "reach": 158,
+    "mentions": {
+      "total": 97,
+      "daily": [
+        3,
+        4,
+        5,
+        0,
+        2,
+        1,
+        0,
+        3,
+        1,
+        1,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        3,
+        0,
+        7,
+        3,
+        2,
+        15,
+        9,
+        12,
+        10,
+        7,
+        2,
+        1
+      ]
+    },
+    "regions": [
+      [
+        "Hindi Belt North India",
+        100
+      ]
+    ],
+    "audience": {
+      "where": [
+        [
+          "Unknown",
+          99
+        ],
+        [
+          "Hindi Belt North India",
+          1
+        ]
+      ],
+      "who": [
+        [
+          "General public",
+          94
+        ],
+        [
+          "Fan page",
+          3
+        ],
+        [
+          "Media press",
+          2
+        ],
+        [
+          "Official studio",
+          1
+        ]
+      ],
+      "postType": [
+        [
+          "Fan amplified promo",
+          80
+        ],
+        [
+          "Organic opinion",
+          15
+        ],
+        [
+          "Official promo",
+          2
+        ],
+        [
+          "News press coverage",
+          2
+        ]
+      ],
+      "topics": [
+        [
+          "General discussion",
+          84
+        ],
+        [
+          "Story",
+          11
+        ],
+        [
+          "Acting / cast performance",
+          3
+        ],
+        [
+          "Direction",
+          1
+        ],
+        [
+          "VFX",
+          1
+        ]
+      ]
+    },
+    "aspects": [
+      {
+        "label": "Story",
+        "posts": 8,
+        "score": 73,
+        "mood": "neutral"
+      },
+      {
+        "label": "Acting / cast performance",
+        "posts": 2,
+        "score": 91,
+        "mood": "positive"
+      },
+      {
+        "label": "Direction",
+        "posts": 1,
+        "score": 22,
+        "mood": "negative"
+      },
+      {
+        "label": "VFX",
+        "posts": 1,
+        "score": 32,
+        "mood": "negative"
+      }
+    ]
+  }
+}

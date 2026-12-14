@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-12-24",
   "featured": false,
-  "poster": "/posters/irandu-vaanam.jpg",
+  "poster": "/posters/irandu-vaanam.jpg?v=ea5bfeb2",
   "backdrop": null,
   "trailer": null,
   "director": "Ram Kumar",
@@ -26,12 +26,12 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
     "collected": 0,
     "trackFrom": "2026-12-23",
     "trackUntil": "2026-12-27",
-    "popularity": 1.4664
+    "popularity": 1.4548
   },
   "trackingStopped": false,
   "postponed": null,

@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-11-27",
   "featured": false,
-  "poster": "/posters/minnum-oar-iravu.jpg",
+  "poster": "/posters/minnum-oar-iravu.jpg?v=a1edc8c6",
   "backdrop": null,
   "trailer": null,
   "director": "Sivaprabhu Selvaraj",
@@ -26,9 +26,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 974,
+    "collected": 918,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 0.7129
@@ -41,38 +41,41 @@
       "end": "2026-11-29"
     },
     "sentiment": {
-      "positive": 74,
+      "positive": 101,
       "neutral": 6,
-      "negative": 4
+      "negative": 4,
+      "people": 81
     },
     "phases": {
       "pre": {
-        "positive": 66,
+        "positive": 93,
         "neutral": 5,
-        "negative": 3
+        "negative": 3,
+        "people": 75
       },
       "post": {
         "positive": 8,
         "neutral": 1,
-        "negative": 1
+        "negative": 1,
+        "people": 6
       }
     },
     "screened": {
       "all": 504,
-      "promotional": 420,
+      "promotional": 393,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 17.67,
+    "netSentiment": 17.58,
     "awareness": {
-      "level": "Low",
+      "level": "Medium",
       "views": 1595195
     },
     "reach": 310,
     "mentions": {
-      "total": 550,
+      "total": 504,
       "daily": [
-        2,
+        1,
         0,
         0,
         0,
@@ -249,9 +252,8 @@
         0,
         0,
         0,
-        2,
-        46,
         0,
+        24,
         0,
         0,
         0,
@@ -260,8 +262,9 @@
         0,
         0,
         0,
-        6,
-        36,
+        0,
+        3,
+        18,
         0,
         0,
         0,
@@ -295,11 +298,11 @@
       "where": [
         [
           "Unknown",
-          65
+          63
         ],
         [
           "Tamil Nadu",
-          35
+          37
         ]
       ],
       "who": [
@@ -313,25 +316,25 @@
         ],
         [
           "Official studio",
-          21
+          20
         ],
         [
           "Fan page",
-          11
+          12
         ]
       ],
       "postType": [
         [
           "Fan amplified promo",
-          39
+          38
         ],
         [
           "Official promo",
-          33
+          32
         ],
         [
           "Organic opinion",
-          20
+          22
         ],
         [
           "News press coverage",
@@ -341,7 +344,7 @@
       "topics": [
         [
           "General discussion",
-          86
+          85
         ],
         [
           "Music / songs",
@@ -376,8 +379,8 @@
       },
       {
         "label": "Acting / cast performance",
-        "posts": 12,
-        "score": 80,
+        "posts": 11,
+        "score": 81,
         "mood": "positive"
       },
       {

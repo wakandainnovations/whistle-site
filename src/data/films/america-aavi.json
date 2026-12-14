@@ -1,0 +1,293 @@
+{
+  "sample": false,
+  "auraId": 9000113,
+  "auraName": "America Aavi",
+  "title": "America Aavi",
+  "aka": [],
+  "titleConfirmed": true,
+  "language": "Tamil",
+  "industry": "south",
+  "year": 2026,
+  "releaseDate": "2026-12-11",
+  "featured": false,
+  "poster": "/posters/america-aavi.jpg?v=17658c6f",
+  "backdrop": null,
+  "trailer": null,
+  "director": "Thanjai JPR",
+  "cast": [],
+  "genres": [
+    "Horror",
+    "Comedy"
+  ],
+  "runtime": "2h 34m",
+  "tmdbId": 1874723,
+  "watch": [],
+  "watchCheckedOn": null,
+  "watchPlaceholder": false,
+  "ott": null,
+  "syncedOn": "2026-12-14",
+  "buzz": {
+    "collected": 528,
+    "trackFrom": "2026-12-09",
+    "trackUntil": "2026-12-13",
+    "popularity": 0.9017
+  },
+  "trackingStopped": false,
+  "postponed": null,
+  "report": {
+    "tracking": {
+      "start": "2026-10-08",
+      "end": "2026-12-13"
+    },
+    "sentiment": {
+      "positive": 60,
+      "neutral": 84,
+      "negative": 96,
+      "people": 176
+    },
+    "phases": {
+      "pre": {
+        "positive": 47,
+        "neutral": 24,
+        "negative": 47,
+        "people": 64
+      },
+      "post": {
+        "positive": 13,
+        "neutral": 60,
+        "negative": 49,
+        "people": 115
+      }
+    },
+    "screened": {
+      "all": 392,
+      "promotional": 152,
+      "copies": 0,
+      "irrelevant": 0
+    },
+    "netSentiment": 0.97,
+    "awareness": {
+      "level": "Medium",
+      "views": 6665212
+    },
+    "reach": 350,
+    "mentions": {
+      "total": 389,
+      "daily": [
+        1,
+        1,
+        16,
+        7,
+        5,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2,
+        2,
+        0,
+        3,
+        2,
+        5,
+        29,
+        6,
+        0,
+        2,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        4,
+        1,
+        1,
+        0,
+        0,
+        1,
+        13,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        7,
+        23,
+        15,
+        12,
+        36,
+        73,
+        29,
+        81
+      ]
+    },
+    "regions": [
+      [
+        "Tamil Nadu",
+        95
+      ],
+      [
+        "International",
+        5
+      ]
+    ],
+    "audience": {
+      "where": [
+        [
+          "Tamil Nadu",
+          55
+        ],
+        [
+          "Unknown",
+          42
+        ],
+        [
+          "International",
+          3
+        ]
+      ],
+      "who": [
+        [
+          "General public",
+          69
+        ],
+        [
+          "Media press",
+          24
+        ],
+        [
+          "Official studio",
+          5
+        ],
+        [
+          "Fan page",
+          1
+        ],
+        [
+          "Verified celebrity influencer",
+          1
+        ]
+      ],
+      "postType": [
+        [
+          "Organic opinion",
+          51
+        ],
+        [
+          "Fan amplified promo",
+          20
+        ],
+        [
+          "News press coverage",
+          18
+        ],
+        [
+          "Official promo",
+          11
+        ],
+        [
+          "Trade box office update",
+          1
+        ]
+      ],
+      "topics": [
+        [
+          "General discussion",
+          79
+        ],
+        [
+          "Music / songs",
+          7
+        ],
+        [
+          "Acting / cast performance",
+          6
+        ],
+        [
+          "VFX",
+          3
+        ],
+        [
+          "Direction",
+          2
+        ],
+        [
+          "Screenplay",
+          1
+        ]
+      ]
+    },
+    "aspects": [
+      {
+        "label": "Music / songs",
+        "posts": 20,
+        "score": 75,
+        "mood": "positive"
+      },
+      {
+        "label": "Acting / cast performance",
+        "posts": 19,
+        "score": 51,
+        "mood": "negative"
+      },
+      {
+        "label": "VFX",
+        "posts": 8,
+        "score": 35,
+        "mood": "negative"
+      },
+      {
+        "label": "Direction",
+        "posts": 5,
+        "score": 46,
+        "mood": "neutral"
+      },
+      {
+        "label": "Screenplay",
+        "posts": 4,
+        "score": 31,
+        "mood": "negative"
+      },
+      {
+        "label": "Story",
+        "posts": 4,
+        "score": 18,
+        "mood": "negative"
+      },
+      {
+        "label": "Runtime",
+        "posts": 3,
+        "score": 59,
+        "mood": "negative"
+      },
+      {
+        "label": "Climax",
+        "posts": 1,
+        "score": 60,
+        "mood": "neutral"
+      }
+    ]
+  }
+}

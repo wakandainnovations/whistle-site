@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-11-13",
   "featured": false,
-  "poster": "/posters/amalaamrutha.jpg",
+  "poster": "/posters/amalaamrutha.jpg?v=f887fa8c",
   "backdrop": null,
   "trailer": null,
   "director": null,
@@ -22,9 +22,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 333,
+    "collected": 167,
     "trackFrom": "2026-11-06",
     "trackUntil": "2026-11-20",
     "popularity": 0.0892

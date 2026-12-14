@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-11-27",
   "featured": false,
-  "poster": "/posters/mouna-mozhigal.jpg",
+  "poster": "/posters/mouna-mozhigal.jpg?v=1a277d09",
   "backdrop": null,
   "trailer": null,
   "director": "A C Soundar",
@@ -25,9 +25,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 401,
+    "collected": 383,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 0.249
@@ -40,38 +40,41 @@
       "end": "2026-11-29"
     },
     "sentiment": {
-      "positive": 5,
+      "positive": 8,
       "neutral": 0,
-      "negative": 3
+      "negative": 3,
+      "people": 11
     },
     "phases": {
       "pre": {
-        "positive": 4,
+        "positive": 7,
         "neutral": 0,
-        "negative": 3
+        "negative": 3,
+        "people": 10
       },
       "post": {
         "positive": 1,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 1
       }
     },
     "screened": {
       "all": 54,
-      "promotional": 46,
+      "promotional": 43,
       "copies": 0,
       "irrelevant": 11
     },
-    "netSentiment": 3.33,
+    "netSentiment": 3.25,
     "awareness": {
       "level": "High",
       "views": 47015856
     },
     "reach": 241,
     "mentions": {
-      "total": 66,
+      "total": 65,
       "daily": [
-        2,
+        1,
         0,
         0,
         0,
@@ -114,31 +117,31 @@
       "where": [
         [
           "Unknown",
-          58
+          57
         ],
         [
           "Tamil Nadu",
-          42
+          43
         ]
       ],
       "who": [
         [
           "General public",
-          48
+          49
         ],
         [
           "Media press",
-          44
+          45
         ],
         [
           "Fan page",
-          8
+          6
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          42
+          43
         ],
         [
           "News press coverage",
@@ -146,7 +149,7 @@
         ],
         [
           "Fan amplified promo",
-          18
+          17
         ],
         [
           "Official promo",
@@ -156,7 +159,7 @@
       "topics": [
         [
           "General discussion",
-          53
+          52
         ],
         [
           "Music / songs",

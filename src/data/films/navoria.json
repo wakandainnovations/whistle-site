@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-12-18",
   "featured": false,
-  "poster": "/posters/navoria.jpg",
+  "poster": "/posters/navoria.jpg?v=db915e9c",
   "backdrop": null,
   "trailer": null,
   "director": "Chimbu Deven",
@@ -26,12 +26,12 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
     "collected": 0,
     "trackFrom": "2026-12-30",
     "trackUntil": "2027-01-03",
-    "popularity": 1.0931
+    "popularity": 2.4904
   },
   "trackingStopped": false,
   "postponed": null,

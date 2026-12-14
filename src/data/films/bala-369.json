@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-11-27",
   "featured": false,
-  "poster": "/posters/bala-369.jpg",
+  "poster": "/posters/bala-369.jpg?v=07ef171f",
   "backdrop": null,
   "trailer": null,
   "director": "Vijay Kumar Kalivarapu",
@@ -26,9 +26,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 1162,
+    "collected": 924,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 0.3665
@@ -41,38 +41,41 @@
       "end": "2026-11-29"
     },
     "sentiment": {
-      "positive": 90,
+      "positive": 100,
       "neutral": 3,
-      "negative": 20
+      "negative": 23,
+      "people": 118
     },
     "phases": {
       "pre": {
-        "positive": 80,
+        "positive": 90,
         "neutral": 3,
-        "negative": 18
+        "negative": 21,
+        "people": 108
       },
       "post": {
         "positive": 10,
         "neutral": 0,
-        "negative": 2
+        "negative": 2,
+        "people": 12
       }
     },
     "screened": {
       "all": 288,
-      "promotional": 171,
+      "promotional": 158,
       "copies": 4,
       "irrelevant": 0
     },
-    "netSentiment": 7,
+    "netSentiment": 7.73,
     "awareness": {
       "level": "Medium",
       "views": 4634246
     },
     "reach": 497,
     "mentions": {
-      "total": 272,
+      "total": 252,
       "daily": [
-        2,
+        1,
         0,
         0,
         0,
@@ -194,9 +197,9 @@
         0,
         0,
         0,
-        2,
+        1,
         0,
-        2,
+        1,
         0,
         0,
         0,
@@ -280,9 +283,8 @@
         0,
         0,
         0,
-        2,
-        12,
         0,
+        7,
         0,
         0,
         0,
@@ -321,10 +323,9 @@
         0,
         0,
         0,
-        2,
-        4,
         0,
         0,
+        3,
         0,
         0,
         0,
@@ -349,8 +350,10 @@
         0,
         0,
         0,
-        12,
-        2,
+        0,
+        0,
+        6,
+        1,
         0,
         11,
         3,
@@ -374,22 +377,22 @@
     "regions": [
       [
         "Andhra Telangana",
-        99
+        98
       ],
       [
         "Tamil Nadu",
-        1
+        2
       ]
     ],
     "audience": {
       "where": [
         [
           "Andhra Telangana",
-          66
+          63
         ],
         [
           "Unknown",
-          33
+          36
         ],
         [
           "Tamil Nadu",
@@ -399,15 +402,15 @@
       "who": [
         [
           "General public",
-          80
+          78
         ],
         [
           "Media press",
-          9
+          10
         ],
         [
           "Fan page",
-          5
+          6
         ],
         [
           "Official studio",
@@ -421,15 +424,15 @@
       "postType": [
         [
           "Organic opinion",
-          61
+          56
         ],
         [
           "Fan amplified promo",
-          22
+          26
         ],
         [
           "News press coverage",
-          10
+          11
         ],
         [
           "Official promo",
@@ -439,19 +442,19 @@
       "topics": [
         [
           "General discussion",
-          68
+          67
         ],
         [
           "Acting / cast performance",
-          13
+          11
         ],
         [
           "Music / songs",
-          8
+          9
         ],
         [
           "Story",
-          7
+          8
         ],
         [
           "Direction",
@@ -462,26 +465,26 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 46,
-        "score": 80,
+        "posts": 32,
+        "score": 79,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 27,
+        "posts": 26,
         "score": 85,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 24,
-        "score": 83,
+        "posts": 23,
+        "score": 82,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 10,
-        "score": 74,
+        "posts": 9,
+        "score": 78,
         "mood": "positive"
       },
       {

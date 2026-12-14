@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-06-19",
   "featured": false,
-  "poster": "/posters/balan-the-boy.jpg",
+  "poster": "/posters/balan-the-boy.jpg?v=dba787a0",
   "backdrop": null,
   "trailer": null,
   "director": "Chidambaram",
@@ -39,30 +39,33 @@
     "source": "https://www.onmanorama.com/entertainment/entertainment-news/2026/07/20/chidambaram-acclaimed-film-balan-the-boy-is-coming-to-ott-soon.html",
     "streaming": true
   },
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": null,
   "trackingStopped": false,
   "postponed": null,
   "report": {
     "tracking": {
-      "start": "2026-06-12",
+      "start": "2026-06-13",
       "end": "2026-06-25"
     },
     "sentiment": {
       "positive": 22,
       "neutral": 3,
-      "negative": 0
+      "negative": 0,
+      "people": 25
     },
     "phases": {
       "pre": {
         "positive": 9,
         "neutral": 1,
-        "negative": 0
+        "negative": 0,
+        "people": 10
       },
       "post": {
         "positive": 13,
         "neutral": 2,
-        "negative": 0
+        "negative": 0,
+        "people": 15
       }
     },
     "screened": {
@@ -78,22 +81,21 @@
     },
     "reach": 2634,
     "mentions": {
-      "total": 2258,
+      "total": 1129,
       "daily": [
-        74,
-        570,
-        386,
-        351,
-        343,
+        262,
+        240,
+        178,
+        131,
         102,
         0,
         0,
         0,
         0,
         0,
-        55,
-        253,
-        124
+        0,
+        122,
+        94
       ]
     },
     "regions": [
@@ -207,43 +209,43 @@
     "aspects": [
       {
         "label": "Story",
-        "posts": 376,
+        "posts": 188,
         "score": 78,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 196,
+        "posts": 98,
         "score": 78,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 136,
+        "posts": 68,
         "score": 87,
         "mood": "positive"
       },
       {
         "label": "Screenplay",
-        "posts": 112,
+        "posts": 56,
         "score": 79,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 52,
+        "posts": 26,
         "score": 80,
         "mood": "positive"
       },
       {
         "label": "First half",
-        "posts": 2,
+        "posts": 1,
         "score": 90,
         "mood": "positive"
       },
       {
         "label": "Second half",
-        "posts": 2,
+        "posts": 1,
         "score": 63,
         "mood": "neutral"
       }

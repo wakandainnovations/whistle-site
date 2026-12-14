@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-08-07",
   "featured": false,
-  "poster": "/posters/ayogya-2.jpg",
+  "poster": "/posters/ayogya-2.jpg?v=63eff5d6",
   "backdrop": null,
   "trailer": null,
   "director": "Mahesh Kumar",
@@ -30,7 +30,7 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": null,
   "trackingStopped": false,
   "postponed": null,
@@ -42,18 +42,21 @@
     "sentiment": {
       "positive": 1,
       "neutral": 0,
-      "negative": 1
+      "negative": 1,
+      "people": 2
     },
     "phases": {
       "pre": {
         "positive": 1,
         "neutral": 0,
-        "negative": 1
+        "negative": 1,
+        "people": 2
       },
       "post": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       }
     },
     "screened": {
@@ -69,9 +72,9 @@
     },
     "reach": 773,
     "mentions": {
-      "total": 90,
+      "total": 45,
       "daily": [
-        2,
+        1,
         0,
         0,
         0,
@@ -90,22 +93,22 @@
         0,
         0,
         0,
-        0,
-        2,
-        0,
-        0,
-        7,
-        12,
-        7,
-        26,
-        6,
-        4,
-        2,
-        0,
-        13,
-        7,
         0,
         1,
+        0,
+        0,
+        3,
+        6,
+        2,
+        15,
+        3,
+        2,
+        1,
+        0,
+        3,
+        7,
+        0,
+        0,
         1
       ]
     },
@@ -180,19 +183,19 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 50,
+        "posts": 25,
         "score": 70,
         "mood": "neutral"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 10,
+        "posts": 5,
         "score": 65,
         "mood": "neutral"
       },
       {
         "label": "Direction",
-        "posts": 2,
+        "posts": 1,
         "score": 60,
         "mood": "neutral"
       }

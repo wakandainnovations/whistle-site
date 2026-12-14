@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-11-13",
   "featured": false,
-  "poster": "/posters/maya-lady.jpg",
+  "poster": "/posters/maya-lady.jpg?v=e37f9030",
   "backdrop": null,
   "trailer": null,
   "director": null,
@@ -25,9 +25,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 651,
+    "collected": 445,
     "trackFrom": "2026-11-06",
     "trackUntil": "2026-11-20",
     "popularity": 0.7185
@@ -40,26 +40,29 @@
       "end": "2026-11-19"
     },
     "sentiment": {
-      "positive": 23,
-      "neutral": 0,
-      "negative": 9
+      "positive": 29,
+      "neutral": 1,
+      "negative": 12,
+      "people": 38
     },
     "phases": {
       "pre": {
-        "positive": 9,
-        "neutral": 0,
-        "negative": 1
-      },
-      "post": {
         "positive": 14,
         "neutral": 0,
-        "negative": 8
+        "negative": 3,
+        "people": 15
+      },
+      "post": {
+        "positive": 15,
+        "neutral": 1,
+        "negative": 9,
+        "people": 23
       }
     },
     "screened": {
       "all": 145,
-      "promotional": 112,
-      "copies": 1,
+      "promotional": 101,
+      "copies": 2,
       "irrelevant": 0
     },
     "netSentiment": 4.77,

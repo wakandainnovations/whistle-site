@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-11-27",
   "featured": false,
-  "poster": "/posters/relax.jpg",
+  "poster": "/posters/relax.jpg?v=069a2a6b",
   "backdrop": null,
   "trailer": null,
   "director": "Srinivasa C. Mandya",
@@ -25,9 +25,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 1764,
+    "collected": 1724,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 0.194
@@ -40,39 +40,42 @@
       "end": "2026-11-27"
     },
     "sentiment": {
-      "positive": 9,
+      "positive": 10,
       "neutral": 1,
-      "negative": 40
+      "negative": 42,
+      "people": 51
     },
     "phases": {
       "pre": {
-        "positive": 9,
+        "positive": 10,
         "neutral": 1,
-        "negative": 40
+        "negative": 42,
+        "people": 51
       },
       "post": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       }
     },
     "screened": {
       "all": 63,
-      "promotional": 13,
+      "promotional": 10,
       "copies": 0,
       "irrelevant": 4
     },
-    "netSentiment": 0.24,
+    "netSentiment": 0.25,
     "awareness": {
       "level": "Medium",
       "views": 4739296
     },
     "reach": 0,
     "mentions": {
-      "total": 70,
+      "total": 67,
       "daily": [
-        2,
-        2,
+        1,
+        1,
         0,
         0,
         0,
@@ -96,7 +99,7 @@
         0,
         0,
         0,
-        2,
+        1,
         0,
         0,
         0,
@@ -147,7 +150,7 @@
       "where": [
         [
           "Unknown",
-          59
+          58
         ],
         [
           "Karnataka",
@@ -175,11 +178,11 @@
       "postType": [
         [
           "Organic opinion",
-          83
+          85
         ],
         [
           "Fan amplified promo",
-          17
+          15
         ]
       ],
       "topics": [

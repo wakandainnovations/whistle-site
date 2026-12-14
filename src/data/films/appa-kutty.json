@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-11-20",
   "featured": false,
-  "poster": "/posters/appa-kutty.jpg",
+  "poster": "/posters/appa-kutty.jpg?v=1a02ebcb",
   "backdrop": null,
   "trailer": null,
   "director": "Mu. Maran",
@@ -33,9 +33,9 @@
     "streaming": false,
     "source": "https://filmibeat.com/tamil/movies/appa-kutty.html"
   },
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 2531,
+    "collected": 2417,
     "trackFrom": "2026-11-18",
     "trackUntil": "2026-11-22",
     "popularity": 3.165
@@ -48,38 +48,41 @@
       "end": "2026-11-22"
     },
     "sentiment": {
-      "positive": 210,
-      "neutral": 50,
-      "negative": 114
+      "positive": 247,
+      "neutral": 52,
+      "negative": 137,
+      "people": 382
     },
     "phases": {
       "pre": {
-        "positive": 80,
-        "neutral": 20,
-        "negative": 52
+        "positive": 114,
+        "neutral": 22,
+        "negative": 73,
+        "people": 195
       },
       "post": {
-        "positive": 130,
+        "positive": 133,
         "neutral": 30,
-        "negative": 62
+        "negative": 64,
+        "people": 197
       }
     },
     "screened": {
       "all": 1629,
-      "promotional": 1252,
+      "promotional": 1190,
       "copies": 3,
       "irrelevant": 25
     },
-    "netSentiment": 2.93,
+    "netSentiment": 2.96,
     "awareness": {
       "level": "High",
       "views": 28862391
     },
     "reach": 636,
     "mentions": {
-      "total": 1664,
+      "total": 1654,
       "daily": [
-        4,
+        2,
         0,
         0,
         0,
@@ -107,39 +110,6 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        4,
         0,
         0,
         0,
@@ -177,18 +147,51 @@
         0,
         0,
         0,
-        2,
         0,
         0,
         0,
         0,
         0,
         0,
-        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         1,
-        3,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
         2,
+        1,
         0,
         1,
         7,
@@ -229,11 +232,11 @@
       "where": [
         [
           "Tamil Nadu",
-          49
+          50
         ],
         [
           "Unknown",
-          49
+          48
         ],
         [
           "Andhra Telangana",
@@ -251,7 +254,7 @@
         ],
         [
           "Media press",
-          30
+          31
         ],
         [
           "Official studio",
@@ -324,14 +327,14 @@
       },
       {
         "label": "Acting / cast performance",
-        "posts": 89,
+        "posts": 88,
         "score": 80,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 32,
-        "score": 82,
+        "posts": 31,
+        "score": 81,
         "mood": "positive"
       },
       {
@@ -359,16 +362,16 @@
         "mood": "positive"
       },
       {
-        "label": "Lead pair",
-        "posts": 7,
-        "score": 60,
-        "mood": "neutral"
-      },
-      {
         "label": "Second half",
         "posts": 6,
         "score": 86,
         "mood": "positive"
+      },
+      {
+        "label": "Lead pair",
+        "posts": 6,
+        "score": 64,
+        "mood": "neutral"
       },
       {
         "label": "Screenplay",

@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-11-20",
   "featured": false,
-  "poster": "/posters/o-m-operation-mole.jpg",
+  "poster": "/posters/o-m-operation-mole.jpg?v=abee560b",
   "backdrop": null,
   "trailer": null,
   "director": "Rajkumar Periasamy",
@@ -28,12 +28,12 @@
   "ott": {
     "platform": "Netflix",
     "date": null,
-    "checkedOn": "2026-12-06",
+    "checkedOn": "2026-12-13",
     "manual": true,
     "streaming": false,
-    "source": "https://www.filmibeat.com/tamil/movies/om-operation-mole.html"
+    "source": "https://www.deccanchronicle.com/amp/entertainment/ott/dhanushs-om-ott-release-date-2012212"
   },
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
     "collected": 4336,
     "trackFrom": "2026-11-18",
@@ -48,26 +48,29 @@
       "end": "2026-11-22"
     },
     "sentiment": {
-      "positive": 977,
-      "neutral": 221,
-      "negative": 654
+      "positive": 1081,
+      "neutral": 232,
+      "negative": 695,
+      "people": 1770
     },
     "phases": {
       "pre": {
-        "positive": 500,
-        "neutral": 121,
-        "negative": 340
+        "positive": 596,
+        "neutral": 132,
+        "negative": 380,
+        "people": 997
       },
       "post": {
-        "positive": 477,
+        "positive": 485,
         "neutral": 100,
-        "negative": 314
+        "negative": 315,
+        "people": 815
       }
     },
     "screened": {
       "all": 3578,
-      "promotional": 1712,
-      "copies": 14,
+      "promotional": 1558,
+      "copies": 12,
       "irrelevant": 0
     },
     "netSentiment": 2.2,

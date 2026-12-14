@@ -1,0 +1,215 @@
+{
+  "sample": false,
+  "auraId": 9000123,
+  "auraName": "Haioi Dhaba",
+  "title": "Haioi Dhaba",
+  "aka": [],
+  "titleConfirmed": true,
+  "language": "Assamese",
+  "industry": "south",
+  "year": 2026,
+  "releaseDate": "2026-12-11",
+  "featured": false,
+  "poster": "/posters/haioi-dhaba.webp?v=452c40ff",
+  "backdrop": null,
+  "trailer": null,
+  "director": "Deva Prasana",
+  "cast": [],
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "runtime": "2h 11m",
+  "tmdbId": null,
+  "watch": [],
+  "watchCheckedOn": null,
+  "watchPlaceholder": false,
+  "ott": null,
+  "syncedOn": "2026-12-14",
+  "buzz": {
+    "collected": 404,
+    "trackFrom": "2026-12-09",
+    "trackUntil": "2026-12-13",
+    "popularity": null
+  },
+  "trackingStopped": false,
+  "postponed": null,
+  "report": {
+    "tracking": {
+      "start": "2026-11-12",
+      "end": "2026-12-13"
+    },
+    "sentiment": {
+      "positive": 91,
+      "neutral": 33,
+      "negative": 27,
+      "people": 133
+    },
+    "phases": {
+      "pre": {
+        "positive": 78,
+        "neutral": 29,
+        "negative": 24,
+        "people": 118
+      },
+      "post": {
+        "positive": 13,
+        "neutral": 4,
+        "negative": 3,
+        "people": 18
+      }
+    },
+    "screened": {
+      "all": 178,
+      "promotional": 27,
+      "copies": 0,
+      "irrelevant": 0
+    },
+    "netSentiment": 3.59,
+    "awareness": {
+      "level": "Low",
+      "views": 1295076
+    },
+    "reach": 311,
+    "mentions": {
+      "total": 177,
+      "daily": [
+        2,
+        2,
+        5,
+        8,
+        5,
+        4,
+        1,
+        3,
+        5,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        7,
+        13,
+        3,
+        2,
+        0,
+        3,
+        24,
+        12,
+        2,
+        4,
+        9,
+        2,
+        13,
+        33,
+        8,
+        3
+      ]
+    },
+    "regions": [],
+    "audience": {
+      "where": [
+        [
+          "Unknown",
+          100
+        ]
+      ],
+      "who": [
+        [
+          "General public",
+          92
+        ],
+        [
+          "Media press",
+          5
+        ],
+        [
+          "Official studio",
+          2
+        ],
+        [
+          "Verified celebrity influencer",
+          2
+        ]
+      ],
+      "postType": [
+        [
+          "Organic opinion",
+          53
+        ],
+        [
+          "Fan amplified promo",
+          38
+        ],
+        [
+          "Official promo",
+          5
+        ],
+        [
+          "News press coverage",
+          4
+        ]
+      ],
+      "topics": [
+        [
+          "General discussion",
+          62
+        ],
+        [
+          "Music / songs",
+          21
+        ],
+        [
+          "Acting / cast performance",
+          10
+        ],
+        [
+          "Story",
+          4
+        ],
+        [
+          "Direction",
+          2
+        ],
+        [
+          "Screenplay",
+          1
+        ]
+      ]
+    },
+    "aspects": [
+      {
+        "label": "Music / songs",
+        "posts": 37,
+        "score": 68,
+        "mood": "positive"
+      },
+      {
+        "label": "Acting / cast performance",
+        "posts": 17,
+        "score": 72,
+        "mood": "positive"
+      },
+      {
+        "label": "Story",
+        "posts": 7,
+        "score": 64,
+        "mood": "positive"
+      },
+      {
+        "label": "Direction",
+        "posts": 4,
+        "score": 74,
+        "mood": "positive"
+      },
+      {
+        "label": "Screenplay",
+        "posts": 1,
+        "score": 42,
+        "mood": "negative"
+      }
+    ]
+  }
+}

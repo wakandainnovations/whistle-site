@@ -10,7 +10,7 @@
   "year": 2025,
   "releaseDate": "2025-11-28",
   "featured": false,
-  "poster": "/posters/tere-ishq-mein.jpg",
+  "poster": "/posters/tere-ishq-mein.jpg?v=eb5db1a7",
   "backdrop": null,
   "trailer": null,
   "director": "Aanand L. Rai",
@@ -37,30 +37,33 @@
     "source": "https://www.123telugu.com/?p=822076",
     "streaming": true
   },
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": null,
   "trackingStopped": false,
   "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-01-25",
-      "end": "2026-01-26"
+      "end": "2026-01-27"
     },
     "sentiment": {
       "positive": 4,
       "neutral": 0,
-      "negative": 0
+      "negative": 0,
+      "people": 4
     },
     "phases": {
       "pre": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       },
       "post": {
         "positive": 4,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 4
       }
     },
     "screened": {
@@ -76,10 +79,11 @@
     },
     "reach": 1200,
     "mentions": {
-      "total": 12,
+      "total": 6,
       "daily": [
-        3,
-        9
+        0,
+        6,
+        0
       ]
     },
     "regions": [
@@ -137,19 +141,19 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 4,
+        "posts": 2,
         "score": 76,
         "mood": "neutral"
       },
       {
         "label": "Music / songs",
-        "posts": 2,
+        "posts": 1,
         "score": 90,
         "mood": "positive"
       },
       {
         "label": "Lead pair",
-        "posts": 2,
+        "posts": 1,
         "score": 90,
         "mood": "positive"
       }

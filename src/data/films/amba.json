@@ -1,0 +1,328 @@
+{
+  "sample": false,
+  "auraId": 9000120,
+  "auraName": "Amba",
+  "title": "Amba",
+  "aka": [],
+  "titleConfirmed": true,
+  "language": "Gujarati",
+  "industry": "south",
+  "year": 2026,
+  "releaseDate": "2026-12-11",
+  "featured": false,
+  "poster": "/posters/amba.jpg?v=8c7e5a41",
+  "backdrop": null,
+  "trailer": null,
+  "director": "Vijaygiri Bava",
+  "cast": [],
+  "genres": [
+    "Drama"
+  ],
+  "runtime": null,
+  "tmdbId": null,
+  "watch": [],
+  "watchCheckedOn": null,
+  "watchPlaceholder": false,
+  "ott": null,
+  "syncedOn": "2026-12-14",
+  "buzz": {
+    "collected": 975,
+    "trackFrom": "2026-12-09",
+    "trackUntil": "2026-12-13",
+    "popularity": null
+  },
+  "trackingStopped": false,
+  "postponed": null,
+  "report": {
+    "tracking": {
+      "start": "2026-08-10",
+      "end": "2026-12-14"
+    },
+    "sentiment": {
+      "positive": 237,
+      "neutral": 86,
+      "negative": 5,
+      "people": 280
+    },
+    "phases": {
+      "pre": {
+        "positive": 68,
+        "neutral": 20,
+        "negative": 3,
+        "people": 86
+      },
+      "post": {
+        "positive": 169,
+        "neutral": 66,
+        "negative": 2,
+        "people": 202
+      }
+    },
+    "screened": {
+      "all": 483,
+      "promotional": 153,
+      "copies": 2,
+      "irrelevant": 0
+    },
+    "netSentiment": 58.4,
+    "awareness": {
+      "level": "Medium",
+      "views": 17958884
+    },
+    "reach": 82,
+    "mentions": {
+      "total": 483,
+      "daily": [
+        1,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        4,
+        4,
+        10,
+        11,
+        13,
+        13,
+        8,
+        11,
+        6,
+        5,
+        4,
+        1,
+        10,
+        7,
+        8,
+        12,
+        5,
+        18,
+        20,
+        63,
+        216,
+        13
+      ]
+    },
+    "regions": [
+      [
+        "Hindi Belt North India",
+        100
+      ]
+    ],
+    "audience": {
+      "where": [
+        [
+          "Unknown",
+          98
+        ],
+        [
+          "Hindi Belt North India",
+          2
+        ]
+      ],
+      "who": [
+        [
+          "General public",
+          72
+        ],
+        [
+          "Official studio",
+          14
+        ],
+        [
+          "Media press",
+          10
+        ],
+        [
+          "Fan page",
+          2
+        ],
+        [
+          "Verified celebrity influencer",
+          1
+        ]
+      ],
+      "postType": [
+        [
+          "Organic opinion",
+          44
+        ],
+        [
+          "Fan amplified promo",
+          31
+        ],
+        [
+          "Official promo",
+          16
+        ],
+        [
+          "News press coverage",
+          9
+        ]
+      ],
+      "topics": [
+        [
+          "General discussion",
+          68
+        ],
+        [
+          "Music / songs",
+          16
+        ],
+        [
+          "Story",
+          9
+        ],
+        [
+          "Acting / cast performance",
+          4
+        ],
+        [
+          "Direction",
+          1
+        ],
+        [
+          "VFX",
+          1
+        ]
+      ]
+    },
+    "aspects": [
+      {
+        "label": "Music / songs",
+        "posts": 76,
+        "score": 87,
+        "mood": "positive"
+      },
+      {
+        "label": "Story",
+        "posts": 40,
+        "score": 76,
+        "mood": "positive"
+      },
+      {
+        "label": "Acting / cast performance",
+        "posts": 19,
+        "score": 76,
+        "mood": "positive"
+      },
+      {
+        "label": "Direction",
+        "posts": 6,
+        "score": 82,
+        "mood": "positive"
+      },
+      {
+        "label": "VFX",
+        "posts": 6,
+        "score": 83,
+        "mood": "positive"
+      },
+      {
+        "label": "Screenplay",
+        "posts": 2,
+        "score": 65,
+        "mood": "negative"
+      }
+    ]
+  }
+}

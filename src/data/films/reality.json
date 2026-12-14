@@ -1,0 +1,38 @@
+{
+  "sample": false,
+  "auraId": 9000115,
+  "auraName": "Reality",
+  "title": "Reality",
+  "aka": [],
+  "titleConfirmed": true,
+  "language": "Telugu",
+  "industry": "south",
+  "year": 2026,
+  "releaseDate": "2026-12-25",
+  "featured": false,
+  "poster": "/posters/reality.jpg?v=72071119",
+  "backdrop": null,
+  "trailer": null,
+  "director": "Kiran Abbavaram",
+  "cast": [],
+  "genres": [
+    "Family",
+    "Drama"
+  ],
+  "runtime": null,
+  "tmdbId": 1443139,
+  "watch": [],
+  "watchCheckedOn": null,
+  "watchPlaceholder": false,
+  "ott": null,
+  "syncedOn": "2026-12-14",
+  "buzz": {
+    "collected": 0,
+    "trackFrom": "2026-12-23",
+    "trackUntil": "2026-12-27",
+    "popularity": 1.17
+  },
+  "trackingStopped": false,
+  "postponed": null,
+  "report": null
+}

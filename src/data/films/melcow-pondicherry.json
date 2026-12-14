@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-11-13",
   "featured": false,
-  "poster": "/posters/melcow-pondicherry.jpg",
+  "poster": "/posters/melcow-pondicherry.jpg?v=1c527dad",
   "backdrop": null,
   "trailer": null,
   "director": "Nikhil Mohan",
@@ -25,9 +25,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 446,
+    "collected": 427,
     "trackFrom": "2026-11-06",
     "trackUntil": "2026-11-20",
     "popularity": 0.9133
@@ -40,31 +40,34 @@
       "end": "2026-11-20"
     },
     "sentiment": {
-      "positive": 24,
-      "neutral": 7,
-      "negative": 81
+      "positive": 26,
+      "neutral": 10,
+      "negative": 95,
+      "people": 122
     },
     "phases": {
       "pre": {
         "positive": 2,
-        "neutral": 0,
-        "negative": 4
+        "neutral": 1,
+        "negative": 7,
+        "people": 10
       },
       "post": {
-        "positive": 22,
-        "neutral": 7,
-        "negative": 77
+        "positive": 24,
+        "neutral": 9,
+        "negative": 88,
+        "people": 113
       }
     },
     "screened": {
       "all": 185,
-      "promotional": 71,
+      "promotional": 52,
       "copies": 2,
       "irrelevant": 0
     },
     "netSentiment": 0.48,
     "awareness": {
-      "level": "Low",
+      "level": "Medium",
       "views": 2958813
     },
     "reach": 160,

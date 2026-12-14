@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-11-26",
   "featured": false,
-  "poster": "/posters/hail-mary.jpg",
+  "poster": "/posters/hail-mary.jpg?v=745f56e2",
   "backdrop": "https://image.tmdb.org/t/p/w1280/79U66ITUw5N0mbJ6v7s1BntJsv5.jpg",
   "trailer": null,
   "director": "Vishnu Revikumar",
@@ -28,10 +28,17 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "ott": null,
-  "syncedOn": "2026-12-08",
+  "ott": {
+    "platform": "Netflix",
+    "date": null,
+    "checkedOn": "2026-12-13",
+    "manual": true,
+    "streaming": false,
+    "source": "https://filmibeat.com/top-listing/hail-mary-online-release-kunchacko-bobans-latest-movie-to-stream-on-which-platform--9536.html"
+  },
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 1221,
+    "collected": 1105,
     "trackFrom": "2026-11-24",
     "trackUntil": "2026-11-28",
     "popularity": 2.4644
@@ -45,24 +52,27 @@
     },
     "sentiment": {
       "positive": 0,
-      "neutral": 0,
-      "negative": 0
+      "neutral": 1,
+      "negative": 1,
+      "people": 2
     },
     "phases": {
       "pre": {
         "positive": 0,
-        "neutral": 0,
-        "negative": 0
+        "neutral": 1,
+        "negative": 1,
+        "people": 2
       },
       "post": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       }
     },
     "screened": {
       "all": 3,
-      "promotional": 3,
+      "promotional": 1,
       "copies": 0,
       "irrelevant": 0
     },

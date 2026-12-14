@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-11-14",
   "featured": false,
-  "poster": "/posters/jayannth-the-jingo-pen.jpg",
+  "poster": "/posters/jayannth-the-jingo-pen.jpg?v=bfeb3f69",
   "backdrop": null,
   "trailer": null,
   "director": null,
@@ -25,9 +25,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 494,
+    "collected": 382,
     "trackFrom": "2026-11-12",
     "trackUntil": "2026-11-16",
     "popularity": 0.6451
@@ -40,38 +40,41 @@
       "end": "2026-11-21"
     },
     "sentiment": {
-      "positive": 5,
+      "positive": 19,
       "neutral": 1,
-      "negative": 14
+      "negative": 25,
+      "people": 39
     },
     "phases": {
       "pre": {
-        "positive": 0,
+        "positive": 1,
         "neutral": 0,
-        "negative": 8
+        "negative": 9,
+        "people": 6
       },
       "post": {
-        "positive": 5,
+        "positive": 18,
         "neutral": 1,
-        "negative": 6
+        "negative": 16,
+        "people": 33
       }
     },
     "screened": {
       "all": 86,
-      "promotional": 66,
+      "promotional": 41,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 0.75,
+    "netSentiment": 0.86,
     "awareness": {
       "level": "High",
       "views": 362628174
     },
     "reach": 304,
     "mentions": {
-      "total": 95,
+      "total": 86,
       "daily": [
-        2,
+        1,
         0,
         0,
         0,
@@ -100,25 +103,25 @@
         0,
         0,
         0,
-        2,
+        1,
         0,
         0,
         0,
         0,
         0,
-        2,
-        2,
+        1,
+        1,
         0,
         0,
-        2,
-        0,
-        0,
-        0,
+        1,
         0,
         0,
         0,
         0,
-        13,
+        0,
+        0,
+        0,
+        9,
         1,
         4,
         16,
@@ -149,11 +152,11 @@
       "where": [
         [
           "Andhra Telangana",
-          77
+          75
         ],
         [
           "Unknown",
-          21
+          22
         ],
         [
           "Karnataka",
@@ -167,15 +170,15 @@
       "who": [
         [
           "General public",
-          63
+          60
         ],
         [
           "Official studio",
-          21
+          23
         ],
         [
           "Media press",
-          11
+          10
         ],
         [
           "Fan page",
@@ -189,15 +192,15 @@
       "postType": [
         [
           "Fan amplified promo",
+          35
+        ],
+        [
+          "Official promo",
           34
         ],
         [
           "Organic opinion",
-          33
-        ],
-        [
-          "Official promo",
-          31
+          28
         ],
         [
           "News press coverage",
@@ -207,7 +210,7 @@
       "topics": [
         [
           "General discussion",
-          81
+          80
         ],
         [
           "Story",
@@ -215,11 +218,11 @@
         ],
         [
           "Acting / cast performance",
-          4
+          5
         ],
         [
           "Music / songs",
-          4
+          5
         ],
         [
           "Runtime",
@@ -230,8 +233,8 @@
     "aspects": [
       {
         "label": "Story",
-        "posts": 8,
-        "score": 81,
+        "posts": 7,
+        "score": 80,
         "mood": "positive"
       },
       {

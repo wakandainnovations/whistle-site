@@ -41,7 +41,7 @@
     "source": "https://www.dtnext.in/entertainment/ott/dhanush-starrer-kara-to-stream-on-netflix-from-may-28",
     "streaming": true
   },
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": null,
   "trackingStopped": false,
   "postponed": null,
@@ -53,18 +53,21 @@
     "sentiment": {
       "positive": 0,
       "neutral": 0,
-      "negative": 0
+      "negative": 0,
+      "people": 0
     },
     "phases": {
       "pre": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       },
       "post": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       }
     },
     "screened": {
@@ -80,16 +83,16 @@
     },
     "reach": 3071,
     "mentions": {
-      "total": 12,
+      "total": 6,
       "daily": [
-        2,
         1,
-        1,
-        2,
         0,
-        2,
         1,
-        3
+        1,
+        0,
+        1,
+        0,
+        2
       ]
     },
     "regions": [],
@@ -126,7 +129,7 @@
     "aspects": [
       {
         "label": "Story",
-        "posts": 10,
+        "posts": 5,
         "score": 25,
         "mood": "negative"
       }

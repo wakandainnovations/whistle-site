@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-06-19",
   "featured": false,
-  "poster": "/posters/kaalaghatta.jpg",
+  "poster": "/posters/kaalaghatta.jpg?v=d8e0e010",
   "backdrop": null,
   "trailer": null,
   "director": "K Prakash Ambale",
@@ -28,7 +28,7 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": null,
   "trackingStopped": false,
   "postponed": null,
@@ -40,18 +40,21 @@
     "sentiment": {
       "positive": 0,
       "neutral": 0,
-      "negative": 0
+      "negative": 0,
+      "people": 0
     },
     "phases": {
       "pre": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       },
       "post": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       }
     },
     "screened": {
@@ -67,10 +70,10 @@
     },
     "reach": 257,
     "mentions": {
-      "total": 2,
+      "total": 1,
       "daily": [
         0,
-        2,
+        1,
         0
       ]
     },

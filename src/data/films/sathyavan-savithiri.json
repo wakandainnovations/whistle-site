@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-11-20",
   "featured": false,
-  "poster": "/posters/sathyavan-savithiri.jpg",
+  "poster": "/posters/sathyavan-savithiri.jpg?v=ec7ea0a9",
   "backdrop": null,
   "trailer": null,
   "director": "Praveen S Vijaay",
@@ -24,10 +24,17 @@
   "watch": [],
   "watchCheckedOn": null,
   "watchPlaceholder": false,
-  "ott": null,
-  "syncedOn": "2026-12-08",
+  "ott": {
+    "platform": "ZEE5",
+    "date": null,
+    "checkedOn": "2026-12-13",
+    "manual": true,
+    "streaming": false,
+    "source": "https://www.filmibeat.com/top-listing/new-ott-releases-this-week-in-tamil-2026-netflix-aha-prime-video-sunnxt-zee5-jiohotstar-and-sonyliv-5-1080.html"
+  },
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 2342,
+    "collected": 2157,
     "trackFrom": "2026-11-18",
     "trackUntil": "2026-11-22",
     "popularity": 2.5417
@@ -40,63 +47,66 @@
       "end": "2026-11-22"
     },
     "sentiment": {
-      "positive": 152,
-      "neutral": 27,
-      "negative": 62
+      "positive": 172,
+      "neutral": 29,
+      "negative": 69,
+      "people": 229
     },
     "phases": {
       "pre": {
-        "positive": 80,
-        "neutral": 8,
-        "negative": 25
+        "positive": 99,
+        "neutral": 9,
+        "negative": 29,
+        "people": 114
       },
       "post": {
-        "positive": 72,
-        "neutral": 19,
-        "negative": 37
+        "positive": 73,
+        "neutral": 20,
+        "negative": 40,
+        "people": 121
       }
     },
     "screened": {
       "all": 714,
-      "promotional": 472,
+      "promotional": 443,
       "copies": 1,
       "irrelevant": 0
     },
-    "netSentiment": 2.09,
+    "netSentiment": 2.06,
     "awareness": {
       "level": "Medium",
       "views": 10868292
     },
     "reach": 539,
     "mentions": {
-      "total": 732,
+      "total": 714,
       "daily": [
-        5,
-        8,
-        3,
-        0,
-        0,
+        2,
+        4,
         2,
         0,
         0,
         1,
+        0,
+        0,
+        0,
         1,
         0,
-        2,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0,
-        5,
         1,
         0,
-        2,
-        2,
+        0,
+        1,
+        0,
+        0,
+        0,
         0,
         2,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
         0,
         1,
         14,
@@ -137,11 +147,11 @@
       "where": [
         [
           "Tamil Nadu",
-          63
+          62
         ],
         [
           "Unknown",
-          33
+          34
         ],
         [
           "Andhra Telangana",
@@ -159,7 +169,7 @@
       "who": [
         [
           "General public",
-          59
+          58
         ],
         [
           "Media press",
@@ -175,21 +185,21 @@
         ],
         [
           "Official studio",
-          2
+          3
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          47
+          48
         ],
         [
           "News press coverage",
-          24
+          25
         ],
         [
           "Fan amplified promo",
-          21
+          19
         ],
         [
           "Official promo",
@@ -199,11 +209,11 @@
       "topics": [
         [
           "General discussion",
-          62
+          63
         ],
         [
           "Acting / cast performance",
-          16
+          15
         ],
         [
           "Music / songs",
@@ -218,15 +228,15 @@
           4
         ],
         [
-          "Direction",
-          2
+          "Screenplay",
+          1
         ]
       ]
     },
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 116,
+        "posts": 109,
         "score": 77,
         "mood": "positive"
       },
@@ -238,32 +248,32 @@
       },
       {
         "label": "Story",
-        "posts": 42,
-        "score": 83,
-        "mood": "positive"
-      },
-      {
-        "label": "Climax",
-        "posts": 27,
+        "posts": 40,
         "score": 82,
         "mood": "positive"
       },
       {
-        "label": "Direction",
-        "posts": 12,
-        "score": 74,
+        "label": "Climax",
+        "posts": 26,
+        "score": 82,
         "mood": "positive"
       },
       {
         "label": "Screenplay",
-        "posts": 11,
-        "score": 73,
+        "posts": 10,
+        "score": 77,
         "mood": "positive"
       },
       {
         "label": "First half",
         "posts": 10,
         "score": 81,
+        "mood": "positive"
+      },
+      {
+        "label": "Direction",
+        "posts": 10,
+        "score": 77,
         "mood": "positive"
       },
       {

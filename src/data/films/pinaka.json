@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-10-02",
   "featured": false,
-  "poster": "/posters/pinaka.jpg",
+  "poster": "/posters/pinaka.jpg?v=47e3e62d",
   "backdrop": null,
   "trailer": null,
   "director": "Dhananjay B",
@@ -30,30 +30,33 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": null,
   "trackingStopped": false,
   "postponed": null,
   "report": {
     "tracking": {
       "start": "2026-07-25",
-      "end": "2026-07-26"
+      "end": "2026-07-27"
     },
     "sentiment": {
       "positive": 2,
       "neutral": 0,
-      "negative": 0
+      "negative": 0,
+      "people": 2
     },
     "phases": {
       "pre": {
         "positive": 2,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 2
       },
       "post": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       }
     },
     "screened": {
@@ -69,10 +72,11 @@
     },
     "reach": 275,
     "mentions": {
-      "total": 4,
+      "total": 2,
       "daily": [
-        1,
-        3
+        0,
+        2,
+        0
       ]
     },
     "regions": [],
@@ -105,7 +109,7 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 2,
+        "posts": 1,
         "score": 86,
         "mood": "positive"
       }

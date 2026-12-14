@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-07-10",
   "featured": false,
-  "poster": "/posters/idhayam-murali.jpg",
+  "poster": "/posters/idhayam-murali.jpg?v=341ceb28",
   "backdrop": null,
   "trailer": null,
   "director": "Aakash Baskaran",
@@ -40,30 +40,33 @@
     "source": "https://www.dtnext.in/entertainment/ott/atharvaas-idhayam-murali-locks-ott-release-date-heres-when-and-where-to-watch",
     "streaming": true
   },
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": null,
   "trackingStopped": false,
   "postponed": null,
   "report": {
     "tracking": {
-      "start": "2026-07-01",
+      "start": "2026-07-02",
       "end": "2026-07-16"
     },
     "sentiment": {
       "positive": 39,
       "neutral": 7,
-      "negative": 4
+      "negative": 4,
+      "people": 50
     },
     "phases": {
       "pre": {
         "positive": 36,
         "neutral": 5,
-        "negative": 0
+        "negative": 0,
+        "people": 41
       },
       "post": {
         "positive": 3,
         "neutral": 2,
-        "negative": 4
+        "negative": 4,
+        "people": 9
       }
     },
     "screened": {
@@ -79,24 +82,23 @@
     },
     "reach": 3833,
     "mentions": {
-      "total": 5566,
+      "total": 2783,
       "daily": [
-        11,
-        615,
-        444,
-        989,
-        1762,
-        529,
-        613,
+        255,
+        159,
+        557,
+        902,
+        178,
+        413,
         35,
-        246,
-        312,
-        1,
-        1,
-        2,
+        123,
+        156,
         0,
-        3,
-        3
+        1,
+        1,
+        0,
+        1,
+        2
       ]
     },
     "regions": [
@@ -210,55 +212,55 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 674,
+        "posts": 337,
         "score": 80,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 620,
+        "posts": 310,
         "score": 86,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 278,
+        "posts": 139,
         "score": 84,
         "mood": "positive"
       },
       {
         "label": "Lead pair",
-        "posts": 96,
+        "posts": 48,
         "score": 87,
         "mood": "positive"
       },
       {
         "label": "Direction",
-        "posts": 74,
+        "posts": 37,
         "score": 86,
         "mood": "positive"
       },
       {
         "label": "VFX",
-        "posts": 70,
+        "posts": 35,
         "score": 91,
         "mood": "positive"
       },
       {
         "label": "Screenplay",
-        "posts": 40,
+        "posts": 20,
         "score": 87,
         "mood": "positive"
       },
       {
         "label": "Runtime",
-        "posts": 26,
+        "posts": 13,
         "score": 67,
         "mood": "neutral"
       },
       {
         "label": "Climax",
-        "posts": 2,
+        "posts": 1,
         "score": 30,
         "mood": "negative"
       }

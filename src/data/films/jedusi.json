@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-11-27",
   "featured": false,
-  "poster": "/posters/jedusi.jpg",
+  "poster": "/posters/jedusi.jpg?v=a489823a",
   "backdrop": null,
   "trailer": null,
   "director": "Nataraj Ekambaram",
@@ -24,9 +24,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 498,
+    "collected": 383,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 0.2994
@@ -39,107 +39,41 @@
       "end": "2026-11-29"
     },
     "sentiment": {
-      "positive": 10,
+      "positive": 14,
       "neutral": 2,
-      "negative": 18
+      "negative": 18,
+      "people": 31
     },
     "phases": {
       "pre": {
-        "positive": 7,
+        "positive": 11,
         "neutral": 0,
-        "negative": 9
+        "negative": 9,
+        "people": 19
       },
       "post": {
         "positive": 3,
         "neutral": 2,
-        "negative": 9
+        "negative": 9,
+        "people": 13
       }
     },
     "screened": {
       "all": 141,
-      "promotional": 111,
+      "promotional": 107,
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 1.52,
+    "netSentiment": 1.21,
     "awareness": {
       "level": "Low",
       "views": 1266336
     },
     "reach": 222,
     "mentions": {
-      "total": 167,
+      "total": 141,
       "daily": [
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         1,
-        5,
         0,
         0,
         0,
@@ -163,7 +97,43 @@
         0,
         0,
         0,
-        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -173,6 +143,39 @@
         0,
         0,
         3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         3,
         0,
         0,
@@ -180,29 +183,29 @@
         0,
         0,
         0,
-        2,
-        1,
         1,
         0,
+        1,
         0,
         0,
         0,
         0,
-        0,
-        2,
-        0,
-        2,
         0,
         0,
         1,
-        11,
+        0,
+        1,
         0,
         0,
-        3,
-        9,
+        0,
+        6,
         0,
         0,
-        2,
+        0,
+        6,
+        0,
+        0,
+        0,
         2,
         0,
         0,
@@ -235,68 +238,68 @@
       "where": [
         [
           "Tamil Nadu",
-          57
+          60
         ],
         [
           "Unknown",
-          43
+          40
         ]
       ],
       "who": [
         [
           "General public",
-          49
+          48
         ],
         [
           "Media press",
-          30
+          33
         ],
         [
           "Official studio",
-          9
+          7
         ],
         [
           "Verified celebrity influencer",
-          8
+          6
         ],
         [
           "Fan page",
-          5
+          6
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          29
-        ],
-        [
-          "Official promo",
-          26
-        ],
-        [
-          "Fan amplified promo",
-          25
+          31
         ],
         [
           "News press coverage",
-          20
+          23
+        ],
+        [
+          "Official promo",
+          23
+        ],
+        [
+          "Fan amplified promo",
+          23
         ]
       ],
       "topics": [
         [
           "General discussion",
-          72
+          75
         ],
         [
           "Acting / cast performance",
-          11
-        ],
-        [
-          "Music / songs",
-          11
+          10
         ],
         [
           "Story",
+          8
+        ],
+        [
+          "Music / songs",
           7
         ]
       ]
@@ -304,20 +307,20 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 18,
-        "score": 68,
-        "mood": "positive"
-      },
-      {
-        "label": "Music / songs",
-        "posts": 18,
-        "score": 77,
+        "posts": 14,
+        "score": 66,
         "mood": "positive"
       },
       {
         "label": "Story",
         "posts": 11,
         "score": 81,
+        "mood": "positive"
+      },
+      {
+        "label": "Music / songs",
+        "posts": 10,
+        "score": 79,
         "mood": "positive"
       }
     ]

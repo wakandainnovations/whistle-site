@@ -1,0 +1,39 @@
+{
+  "sample": false,
+  "auraId": 9000111,
+  "auraName": "Thagappan",
+  "title": "Thagappan",
+  "aka": [],
+  "titleConfirmed": true,
+  "language": "Tamil",
+  "industry": "south",
+  "year": 2026,
+  "releaseDate": "2026-12-24",
+  "featured": false,
+  "poster": "/posters/thagappan.jpg?v=92e65334",
+  "backdrop": null,
+  "trailer": null,
+  "director": "Ra Venkat",
+  "cast": [],
+  "genres": [
+    "Action",
+    "Drama",
+    "Family"
+  ],
+  "runtime": "2h 23m",
+  "tmdbId": 1713187,
+  "watch": [],
+  "watchCheckedOn": null,
+  "watchPlaceholder": false,
+  "ott": null,
+  "syncedOn": "2026-12-14",
+  "buzz": {
+    "collected": 0,
+    "trackFrom": "2026-12-22",
+    "trackUntil": "2026-12-26",
+    "popularity": 3.1643
+  },
+  "trackingStopped": false,
+  "postponed": null,
+  "report": null
+}

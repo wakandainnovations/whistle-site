@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-08-26",
   "featured": false,
-  "poster": "/posters/toxic.jpg",
+  "poster": "/posters/toxic.jpg?v=ad05f28e",
   "backdrop": null,
   "trailer": null,
   "director": "Geetu Mohandas",
@@ -37,7 +37,7 @@
     "streaming": false,
     "source": "https://www.esquireindia.co.in/entertainment/what-to-stream/toxic-ott-release-date-when-and-where-to-watch-yash-nayanthara-kiara-advani-kannada-film-online-zee5-4-to-8-weeks"
   },
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": null,
   "trackingStopped": false,
   "postponed": null,
@@ -49,18 +49,21 @@
     "sentiment": {
       "positive": 0,
       "neutral": 0,
-      "negative": 2
+      "negative": 2,
+      "people": 2
     },
     "phases": {
       "pre": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       },
       "post": {
         "positive": 0,
         "neutral": 0,
-        "negative": 2
+        "negative": 2,
+        "people": 2
       }
     },
     "screened": {
@@ -76,24 +79,24 @@
     },
     "reach": 1265,
     "mentions": {
-      "total": 8,
+      "total": 4,
       "daily": [
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
         1,
-        3
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2
       ]
     },
     "regions": [

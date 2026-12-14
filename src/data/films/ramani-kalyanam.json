@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-05-22",
   "featured": false,
-  "poster": "/posters/ramani-kalyanam.jpg",
+  "poster": "/posters/ramani-kalyanam.jpg?v=8d8974a6",
   "backdrop": null,
   "trailer": null,
   "director": "Vijay Adireddy",
@@ -38,7 +38,7 @@
     "source": "https://www.sakshipost.com/news/entertainment/ramani-kalyanam-ott-release-when-and-where-watch-480214",
     "streaming": true
   },
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": null,
   "trackingStopped": false,
   "postponed": null,
@@ -50,18 +50,21 @@
     "sentiment": {
       "positive": 0,
       "neutral": 0,
-      "negative": 0
+      "negative": 0,
+      "people": 0
     },
     "phases": {
       "pre": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       },
       "post": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       }
     },
     "screened": {
@@ -77,9 +80,9 @@
     },
     "reach": 223,
     "mentions": {
-      "total": 8,
+      "total": 4,
       "daily": [
-        7,
+        3,
         1
       ]
     },

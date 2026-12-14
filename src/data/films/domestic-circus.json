@@ -1,0 +1,170 @@
+{
+  "sample": false,
+  "auraId": 9000102,
+  "auraName": "Domestic Circus",
+  "title": "Domestic Circus",
+  "aka": [],
+  "titleConfirmed": true,
+  "language": "Malayalam",
+  "industry": "south",
+  "year": 2026,
+  "releaseDate": "2026-12-16",
+  "featured": false,
+  "poster": "/posters/domestic-circus.jpg?v=1e991eac",
+  "backdrop": null,
+  "trailer": null,
+  "director": "Ajmal Hamsa",
+  "cast": [],
+  "genres": [
+    "Drama"
+  ],
+  "runtime": "1h 32m",
+  "tmdbId": 1775689,
+  "watch": [],
+  "watchCheckedOn": null,
+  "watchPlaceholder": false,
+  "ott": null,
+  "syncedOn": "2026-12-14",
+  "buzz": {
+    "collected": 94,
+    "trackFrom": "2026-12-14",
+    "trackUntil": "2026-12-18",
+    "popularity": 0.8163
+  },
+  "trackingStopped": false,
+  "postponed": null,
+  "report": {
+    "tracking": {
+      "start": "2026-11-15",
+      "end": "2026-12-11"
+    },
+    "sentiment": {
+      "positive": 8,
+      "neutral": 6,
+      "negative": 0,
+      "people": 13
+    },
+    "phases": {
+      "pre": {
+        "positive": 8,
+        "neutral": 6,
+        "negative": 0,
+        "people": 13
+      },
+      "post": {
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0,
+        "people": 0
+      }
+    },
+    "screened": {
+      "all": 18,
+      "promotional": 4,
+      "copies": 0,
+      "irrelevant": 0
+    },
+    "netSentiment": null,
+    "awareness": {
+      "level": "Low",
+      "views": 1102
+    },
+    "reach": 86,
+    "mentions": {
+      "total": 18,
+      "daily": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        7
+      ]
+    },
+    "regions": [
+      [
+        "Kerala",
+        100
+      ]
+    ],
+    "audience": {
+      "where": [
+        [
+          "Unknown",
+          67
+        ],
+        [
+          "Kerala",
+          33
+        ]
+      ],
+      "who": [
+        [
+          "General public",
+          89
+        ],
+        [
+          "Official studio",
+          6
+        ],
+        [
+          "Verified celebrity influencer",
+          6
+        ]
+      ],
+      "postType": [
+        [
+          "Fan amplified promo",
+          83
+        ],
+        [
+          "Official promo",
+          11
+        ],
+        [
+          "Organic opinion",
+          6
+        ]
+      ],
+      "topics": [
+        [
+          "General discussion",
+          88
+        ],
+        [
+          "Acting / cast performance",
+          13
+        ]
+      ]
+    },
+    "aspects": [
+      {
+        "label": "Acting / cast performance",
+        "posts": 2,
+        "score": 79,
+        "mood": "neutral"
+      }
+    ]
+  }
+}

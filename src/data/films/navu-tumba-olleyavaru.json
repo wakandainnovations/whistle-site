@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-12-18",
   "featured": false,
-  "poster": "/posters/navu-tumba-olleyavaru.jpg",
+  "poster": "/posters/navu-tumba-olleyavaru.jpg?v=c48fc151",
   "backdrop": null,
   "trailer": null,
   "director": "Ayush Malli",
@@ -25,12 +25,12 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
     "collected": 0,
     "trackFrom": "2026-12-16",
     "trackUntil": "2026-12-20",
-    "popularity": 0.4693
+    "popularity": 0.3359
   },
   "trackingStopped": false,
   "postponed": null,

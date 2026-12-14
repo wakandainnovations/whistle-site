@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-07-03",
   "featured": false,
-  "poster": "/posters/irumunai.jpg",
+  "poster": "/posters/irumunai.jpg?v=52c5d477",
   "backdrop": null,
   "trailer": null,
   "director": "Giri Babu",
@@ -28,7 +28,7 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": null,
   "trackingStopped": false,
   "postponed": null,
@@ -40,18 +40,21 @@
     "sentiment": {
       "positive": 0,
       "neutral": 0,
-      "negative": 0
+      "negative": 0,
+      "people": 0
     },
     "phases": {
       "pre": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       },
       "post": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       }
     },
     "screened": {
@@ -67,16 +70,16 @@
     },
     "reach": 156,
     "mentions": {
-      "total": 32,
+      "total": 16,
       "daily": [
+        2,
+        1,
+        1,
+        0,
+        1,
         4,
-        2,
-        2,
-        1,
-        1,
-        9,
-        6,
-        7
+        3,
+        4
       ]
     },
     "regions": [
@@ -142,7 +145,7 @@
     "aspects": [
       {
         "label": "Story",
-        "posts": 2,
+        "posts": 1,
         "score": 88,
         "mood": "positive"
       }

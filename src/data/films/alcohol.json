@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-12-18",
   "featured": false,
-  "poster": "/posters/alcohol.jpg",
+  "poster": "/posters/alcohol.jpg?v=a0cbc2ab",
   "backdrop": null,
   "trailer": null,
   "director": "Meher Tej",
@@ -25,12 +25,12 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
     "collected": 0,
     "trackFrom": "2026-12-16",
     "trackUntil": "2026-12-20",
-    "popularity": 0.6591
+    "popularity": 0.8395
   },
   "trackingStopped": false,
   "postponed": null,

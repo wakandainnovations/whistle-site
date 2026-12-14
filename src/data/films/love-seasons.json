@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-07-03",
   "featured": false,
-  "poster": "/posters/love-seasons.jpg",
+  "poster": "/posters/love-seasons.jpg?v=9e28ff98",
   "backdrop": null,
   "trailer": null,
   "director": "Kruthvik",
@@ -29,7 +29,7 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": null,
   "trackingStopped": false,
   "postponed": null,
@@ -41,18 +41,21 @@
     "sentiment": {
       "positive": 2,
       "neutral": 0,
-      "negative": 1
+      "negative": 1,
+      "people": 3
     },
     "phases": {
       "pre": {
         "positive": 2,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 2
       },
       "post": {
         "positive": 0,
         "neutral": 0,
-        "negative": 1
+        "negative": 1,
+        "people": 1
       }
     },
     "screened": {
@@ -68,22 +71,22 @@
     },
     "reach": 316,
     "mentions": {
-      "total": 82,
+      "total": 41,
       "daily": [
-        4,
-        28,
+        2,
+        14,
+        0,
+        0,
+        1,
+        2,
+        6,
+        3,
+        1,
+        2,
         0,
         0,
         2,
-        8,
-        9,
-        6,
-        1,
-        4,
-        0,
-        0,
-        8,
-        10,
+        7,
         0,
         0,
         0,
@@ -114,7 +117,7 @@
         0,
         0,
         0,
-        2
+        1
       ]
     },
     "regions": [
@@ -188,19 +191,19 @@
     "aspects": [
       {
         "label": "Story",
-        "posts": 14,
+        "posts": 7,
         "score": 86,
         "mood": "positive"
       },
       {
         "label": "Music / songs",
-        "posts": 12,
+        "posts": 6,
         "score": 78,
         "mood": "positive"
       },
       {
         "label": "Acting / cast performance",
-        "posts": 6,
+        "posts": 3,
         "score": 73,
         "mood": "positive"
       }

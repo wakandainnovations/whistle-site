@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-12-11",
   "featured": false,
-  "poster": "/posters/love-cocktail.jpg",
+  "poster": "/posters/love-cocktail.jpg?v=7caba675",
   "backdrop": null,
   "trailer": null,
   "director": "Harish Raj",
@@ -22,53 +22,74 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 380,
+    "collected": 592,
     "trackFrom": "2026-12-09",
     "trackUntil": "2026-12-13",
-    "popularity": 0.4531
+    "popularity": 0.7413
   },
   "trackingStopped": false,
   "postponed": null,
   "report": {
     "tracking": {
-      "start": "2026-09-07",
-      "end": "2026-12-08"
+      "start": "2026-09-05",
+      "end": "2026-12-13"
     },
     "sentiment": {
-      "positive": 58,
-      "neutral": 6,
-      "negative": 16
+      "positive": 113,
+      "neutral": 20,
+      "negative": 24,
+      "people": 153
     },
     "phases": {
       "pre": {
-        "positive": 58,
-        "neutral": 6,
-        "negative": 16
+        "positive": 108,
+        "neutral": 15,
+        "negative": 22,
+        "people": 142
       },
       "post": {
-        "positive": 0,
-        "neutral": 0,
-        "negative": 0
+        "positive": 5,
+        "neutral": 5,
+        "negative": 2,
+        "people": 12
       }
     },
     "screened": {
-      "all": 199,
-      "promotional": 119,
+      "all": 330,
+      "promotional": 173,
       "copies": 0,
-      "irrelevant": 1
+      "irrelevant": 30
     },
-    "netSentiment": 9.24,
+    "netSentiment": 6.33,
     "awareness": {
-      "level": "Medium",
-      "views": 5471234
+      "level": "High",
+      "views": 24882932
     },
-    "reach": 266,
+    "reach": 452,
     "mentions": {
-      "total": 155,
+      "total": 314,
       "daily": [
         1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         1,
         0,
         0,
@@ -118,29 +139,9 @@
         0,
         0,
         0,
+        3,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        1,
         0,
         0,
         0,
@@ -150,74 +151,143 @@
         0,
         0,
         0,
-        1,
+        2,
         1,
         0,
         0,
+        8,
+        23,
+        8,
+        1,
         93,
         39,
         0,
-        6,
-        6,
-        4,
-        2
+        8,
+        7,
+        7,
+        21,
+        5,
+        7,
+        15,
+        11,
+        49
       ]
     },
     "regions": [
       [
         "Karnataka",
-        100
+        98
+      ],
+      [
+        "Hindi Belt North India",
+        2
       ]
     ],
     "audience": {
       "where": [
         [
           "Karnataka",
-          55
+          67
         ],
         [
           "Unknown",
-          45
+          32
+        ],
+        [
+          "Hindi Belt North India",
+          2
         ]
       ],
       "who": [
         [
           "General public",
-          96
+          75
+        ],
+        [
+          "Media press",
+          13
         ],
         [
           "Fan page",
-          4
+          8
         ],
         [
           "Official studio",
+          3
+        ],
+        [
+          "Verified celebrity influencer",
           1
         ]
       ],
       "postType": [
         [
-          "Fan amplified promo",
-          58
+          "Organic opinion",
+          43
         ],
         [
-          "Organic opinion",
-          41
+          "Fan amplified promo",
+          39
         ],
         [
           "Official promo",
-          1
+          11
+        ],
+        [
+          "News press coverage",
+          7
         ]
       ],
       "topics": [
         [
+          "General discussion",
+          63
+        ],
+        [
+          "Music / songs",
+          25
+        ],
+        [
           "Acting / cast performance",
-          50
+          6
+        ],
+        [
+          "Story",
+          5
+        ],
+        [
+          "Lead pair",
+          1
         ]
       ]
     },
     "aspects": [
       {
+        "label": "Music / songs",
+        "posts": 77,
+        "score": 86,
+        "mood": "positive"
+      },
+      {
         "label": "Acting / cast performance",
+        "posts": 19,
+        "score": 75,
+        "mood": "positive"
+      },
+      {
+        "label": "Story",
+        "posts": 15,
+        "score": 70,
+        "mood": "positive"
+      },
+      {
+        "label": "Lead pair",
+        "posts": 3,
+        "score": 86,
+        "mood": "positive"
+      },
+      {
+        "label": "Screenplay",
         "posts": 1,
         "score": 81,
         "mood": "positive"

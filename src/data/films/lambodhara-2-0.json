@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-11-13",
   "featured": false,
-  "poster": "/posters/lambodhara-2-0.jpg",
+  "poster": "/posters/lambodhara-2-0.jpg?v=4ebb476b",
   "backdrop": null,
   "trailer": null,
   "director": "Suni",
@@ -26,9 +26,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 353,
+    "collected": 269,
     "trackFrom": "2026-11-06",
     "trackUntil": "2026-11-20",
     "popularity": 0.6922
@@ -43,18 +43,21 @@
     "sentiment": {
       "positive": 10,
       "neutral": 0,
-      "negative": 5
+      "negative": 5,
+      "people": 15
     },
     "phases": {
       "pre": {
         "positive": 2,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 2
       },
       "post": {
         "positive": 8,
         "neutral": 0,
-        "negative": 5
+        "negative": 5,
+        "people": 13
       }
     },
     "screened": {
@@ -63,20 +66,20 @@
       "copies": 0,
       "irrelevant": 0
     },
-    "netSentiment": 11.4,
+    "netSentiment": 10.8,
     "awareness": {
       "level": "Low",
       "views": 900355
     },
     "reach": 10,
     "mentions": {
-      "total": 66,
+      "total": 63,
       "daily": [
-        4,
+        2,
         0,
         0,
         0,
-        1,
+        0,
         1,
         0,
         3,
@@ -97,11 +100,11 @@
       "where": [
         [
           "Unknown",
-          70
+          73
         ],
         [
           "Karnataka",
-          30
+          27
         ]
       ],
       "who": [
@@ -121,7 +124,7 @@
         ],
         [
           "Fan amplified promo",
-          15
+          14
         ],
         [
           "News press coverage",
@@ -131,11 +134,7 @@
       "topics": [
         [
           "Story",
-          30
-        ],
-        [
-          "Music / songs",
-          11
+          32
         ],
         [
           "Acting / cast performance",
@@ -144,6 +143,10 @@
         [
           "Direction",
           6
+        ],
+        [
+          "Music / songs",
+          6
         ]
       ]
     },
@@ -151,12 +154,6 @@
       {
         "label": "Story",
         "posts": 20,
-        "score": 86,
-        "mood": "positive"
-      },
-      {
-        "label": "Music / songs",
-        "posts": 7,
         "score": 86,
         "mood": "positive"
       },
@@ -170,6 +167,12 @@
         "label": "Direction",
         "posts": 4,
         "score": 70,
+        "mood": "positive"
+      },
+      {
+        "label": "Music / songs",
+        "posts": 4,
+        "score": 84,
         "mood": "positive"
       }
     ]

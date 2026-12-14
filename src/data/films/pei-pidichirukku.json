@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-11-27",
   "featured": false,
-  "poster": "/posters/pei-pidichirukku.jpg",
+  "poster": "/posters/pei-pidichirukku.jpg?v=af85a3b9",
   "backdrop": null,
   "trailer": null,
   "director": "Ilavarasan V",
@@ -24,9 +24,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 183,
+    "collected": 155,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 1.0245
@@ -39,69 +39,40 @@
       "end": "2026-11-27"
     },
     "sentiment": {
-      "positive": 10,
+      "positive": 13,
       "neutral": 0,
-      "negative": 2
+      "negative": 2,
+      "people": 15
     },
     "phases": {
       "pre": {
-        "positive": 10,
+        "positive": 13,
         "neutral": 0,
-        "negative": 2
+        "negative": 2,
+        "people": 15
       },
       "post": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       }
     },
     "screened": {
       "all": 33,
-      "promotional": 21,
+      "promotional": 18,
       "copies": 0,
       "irrelevant": 7
     },
-    "netSentiment": 4.11,
+    "netSentiment": 3.71,
     "awareness": {
       "level": "High",
       "views": 493559031
     },
     "reach": 101,
     "mentions": {
-      "total": 54,
+      "total": 40,
       "daily": [
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
-        3,
-        3,
-        0,
-        1,
         1,
         0,
         0,
@@ -123,60 +94,92 @@
         0,
         0,
         0,
-        2,
         0,
         0,
         0,
         0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        1,
         0,
         0,
         0,
         3,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
         1,
         0,
         0,
@@ -200,32 +203,32 @@
     "regions": [
       [
         "Tamil Nadu",
-        97
+        96
       ],
       [
         "International",
-        3
+        4
       ]
     ],
     "audience": {
       "where": [
         [
           "Tamil Nadu",
-          71
+          73
         ],
         [
           "Unknown",
-          26
+          24
         ],
         [
           "International",
-          2
+          3
         ]
       ],
       "who": [
         [
           "General public",
-          74
+          70
         ],
         [
           "Media press",
@@ -233,51 +236,51 @@
         ],
         [
           "Fan page",
-          9
+          13
         ],
         [
           "Verified celebrity influencer",
-          2
+          3
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          48
+          45
         ],
         [
           "Fan amplified promo",
-          37
+          40
         ],
         [
           "News press coverage",
-          11
+          13
         ],
         [
           "Official promo",
-          4
+          3
         ]
       ],
       "topics": [
         [
           "General discussion",
-          89
+          85
         ],
         [
           "Acting / cast performance",
-          6
+          8
         ],
         [
           "Music / songs",
-          2
+          3
         ],
         [
           "Story",
-          2
+          3
         ],
         [
           "Lead pair",
-          2
+          3
         ]
       ]
     },

@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-11-27",
   "featured": false,
-  "poster": "/posters/signal-at-11-30.jpg",
+  "poster": "/posters/signal-at-11-30.jpg?v=2137b22b",
   "backdrop": null,
   "trailer": null,
   "director": "Malarvizhi Natesan",
@@ -25,9 +25,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 3461,
+    "collected": 3363,
     "trackFrom": "2026-11-25",
     "trackUntil": "2026-11-29",
     "popularity": 1.4041
@@ -36,144 +36,146 @@
   "postponed": null,
   "report": {
     "tracking": {
-      "start": "2026-07-31",
+      "start": "2026-08-01",
       "end": "2026-11-29"
     },
     "sentiment": {
-      "positive": 30,
+      "positive": 35,
       "neutral": 6,
-      "negative": 16
+      "negative": 17,
+      "people": 56
     },
     "phases": {
       "pre": {
-        "positive": 28,
+        "positive": 32,
         "neutral": 5,
-        "negative": 15
+        "negative": 16,
+        "people": 51
       },
       "post": {
-        "positive": 2,
+        "positive": 3,
         "neutral": 1,
-        "negative": 1
+        "negative": 1,
+        "people": 5
       }
     },
     "screened": {
       "all": 325,
-      "promotional": 272,
+      "promotional": 266,
       "copies": 1,
       "irrelevant": 0
     },
-    "netSentiment": 5.21,
+    "netSentiment": 4.39,
     "awareness": {
-      "level": "Low",
+      "level": "Medium",
       "views": 2954949
     },
     "reach": 158,
     "mentions": {
-      "total": 399,
+      "total": 325,
       "daily": [
         1,
+        0,
+        0,
         1,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        0,
+        0,
+        1,
+        14,
+        6,
         2,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        24,
-        0,
-        0,
-        2,
-        31,
-        10,
         3,
         1,
-        5,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        17,
+        11,
         2,
         0,
         0,
-        1,
-        1,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
-        38,
-        18,
-        4,
-        0,
-        0,
-        0,
-        1,
         1,
         0,
         0,
@@ -203,47 +205,39 @@
       [
         "Hindi Belt North India",
         1
-      ],
-      [
-        "International",
-        1
       ]
     ],
     "audience": {
       "where": [
         [
           "Tamil Nadu",
-          77
+          80
         ],
         [
           "Unknown",
-          21
+          19
         ],
         [
           "Hindi Belt North India",
-          1
-        ],
-        [
-          "International",
           1
         ]
       ],
       "who": [
         [
           "General public",
-          48
+          42
         ],
         [
           "Fan page",
-          34
+          37
         ],
         [
           "Media press",
-          14
+          17
         ],
         [
           "Official studio",
-          3
+          4
         ],
         [
           "Verified celebrity influencer",
@@ -257,29 +251,29 @@
         ],
         [
           "Organic opinion",
-          33
+          31
         ],
         [
           "News press coverage",
-          10
+          11
         ],
         [
           "Official promo",
-          7
+          8
         ]
       ],
       "topics": [
         [
           "General discussion",
-          60
+          54
         ],
         [
           "Music / songs",
-          20
+          23
         ],
         [
           "Story",
-          11
+          14
         ],
         [
           "Acting / cast performance",
@@ -298,8 +292,8 @@
     "aspects": [
       {
         "label": "Music / songs",
-        "posts": 81,
-        "score": 77,
+        "posts": 76,
+        "score": 76,
         "mood": "neutral"
       },
       {
@@ -310,8 +304,8 @@
       },
       {
         "label": "Acting / cast performance",
-        "posts": 28,
-        "score": 64,
+        "posts": 24,
+        "score": 67,
         "mood": "positive"
       },
       {
@@ -322,8 +316,8 @@
       },
       {
         "label": "Direction",
-        "posts": 3,
-        "score": 86,
+        "posts": 2,
+        "score": 82,
         "mood": "neutral"
       },
       {

@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-11-13",
   "featured": false,
-  "poster": "/posters/itllu-arjuna.jpg",
+  "poster": "/posters/itllu-arjuna.jpg?v=fda9b314",
   "backdrop": "https://image.tmdb.org/t/p/w1280/w2wlWZwPeQFGpSlkOv7RPFjNFPg.jpg",
   "trailer": null,
   "director": "Mahesh Uppala",
@@ -27,20 +27,22 @@
   ],
   "runtime": "2h 44m",
   "tmdbId": 1440539,
-  "watch": [],
-  "watchCheckedOn": null,
+  "watch": [
+    "JioHotstar"
+  ],
+  "watchCheckedOn": "2026-12-13",
   "watchPlaceholder": false,
   "ott": {
-    "platform": "Prime Video",
-    "date": null,
-    "checkedOn": "2026-12-06",
+    "platform": "JioHotstar",
+    "date": "2026-12-11",
+    "checkedOn": "2026-12-13",
     "manual": true,
-    "streaming": false,
-    "source": "https://www.filmibeat.com/telugu/news/2026/itllu-arjuna-ott-release-date-when-where-to-watch-aniesh-anaswara-rajan-film-online-540097.html"
+    "source": "https://www.filmibeat.com/telugu/news/2026/itllu-arjuna-ott-release-date-platform-when-where-to-watch-aniesh-anaswara-rajan-film-online-540535.html",
+    "streaming": true
   },
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 2207,
+    "collected": 2054,
     "trackFrom": "2026-11-06",
     "trackUntil": "2026-11-20",
     "popularity": 3.5516
@@ -53,26 +55,29 @@
       "end": "2026-11-20"
     },
     "sentiment": {
-      "positive": 184,
-      "neutral": 57,
-      "negative": 77
+      "positive": 193,
+      "neutral": 42,
+      "negative": 73,
+      "people": 271
     },
     "phases": {
       "pre": {
-        "positive": 5,
-        "neutral": 1,
-        "negative": 4
+        "positive": 7,
+        "neutral": 2,
+        "negative": 6,
+        "people": 15
       },
       "post": {
-        "positive": 179,
-        "neutral": 56,
-        "negative": 73
+        "positive": 186,
+        "neutral": 40,
+        "negative": 67,
+        "people": 256
       }
     },
     "screened": {
       "all": 1350,
-      "promotional": 993,
-      "copies": 39,
+      "promotional": 1019,
+      "copies": 23,
       "irrelevant": 0
     },
     "netSentiment": 5.35,

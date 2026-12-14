@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-11-20",
   "featured": false,
-  "poster": "/posters/brindavihari.jpg",
+  "poster": "/posters/brindavihari.jpg?v=0a811484",
   "backdrop": null,
   "trailer": null,
   "director": "Srinivasa Raju",
@@ -25,9 +25,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 1636,
+    "collected": 1349,
     "trackFrom": "2026-11-18",
     "trackUntil": "2026-11-22",
     "popularity": 0.744
@@ -40,96 +40,40 @@
       "end": "2026-11-22"
     },
     "sentiment": {
-      "positive": 108,
-      "neutral": 59,
-      "negative": 233
+      "positive": 112,
+      "neutral": 61,
+      "negative": 237,
+      "people": 352
     },
     "phases": {
       "pre": {
-        "positive": 26,
-        "neutral": 17,
-        "negative": 41
+        "positive": 29,
+        "neutral": 19,
+        "negative": 43,
+        "people": 82
       },
       "post": {
-        "positive": 82,
+        "positive": 83,
         "neutral": 42,
-        "negative": 192
+        "negative": 194,
+        "people": 276
       }
     },
     "screened": {
       "all": 825,
-      "promotional": 422,
+      "promotional": 412,
       "copies": 3,
       "irrelevant": 0
     },
-    "netSentiment": 0.69,
+    "netSentiment": 0.71,
     "awareness": {
       "level": "High",
       "views": 39934207
     },
     "reach": 969,
     "mentions": {
-      "total": 897,
+      "total": 825,
       "daily": [
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
         1,
         0,
         0,
@@ -173,6 +117,7 @@
         0,
         0,
         0,
+        1,
         0,
         0,
         0,
@@ -185,21 +130,78 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        5,
-        5,
-        0,
-        2,
         0,
         0,
         0,
         1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
         3,
         0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
         0,
         0,
         0,
@@ -214,30 +216,31 @@
         0,
         0,
         0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        13,
         3,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        27,
-        4,
+        2,
+        3,
+        5,
         6,
         4,
-        11,
-        12,
-        8,
         1,
-        6,
-        5,
-        9,
         3,
+        2,
+        4,
+        2,
         1,
         0,
         0,
@@ -245,22 +248,22 @@
         0,
         0,
         0,
-        2,
-        2,
-        2,
+        1,
+        1,
+        1,
         0,
         0,
-        2,
+        1,
         0,
         0,
-        2,
-        0,
-        0,
-        0,
+        1,
         0,
         0,
         0,
-        9,
+        0,
+        0,
+        0,
+        4,
         1,
         0,
         6,
@@ -312,41 +315,41 @@
       "who": [
         [
           "General public",
-          64
+          66
         ],
         [
           "Media press",
-          20
+          19
         ],
         [
           "Fan page",
-          10
-        ],
-        [
-          "Official studio",
-          3
+          9
         ],
         [
           "Verified celebrity influencer",
+          3
+        ],
+        [
+          "Official studio",
           3
         ]
       ],
       "postType": [
         [
           "Organic opinion",
-          63
-        ],
-        [
-          "Fan amplified promo",
-          13
+          65
         ],
         [
           "News press coverage",
           13
         ],
         [
+          "Fan amplified promo",
+          13
+        ],
+        [
           "Official promo",
-          9
+          8
         ],
         [
           "Trade box office update",
@@ -363,12 +366,12 @@
           8
         ],
         [
-          "Music / songs",
+          "Story",
           8
         ],
         [
-          "Story",
-          7
+          "Music / songs",
+          6
         ],
         [
           "Runtime",
@@ -383,14 +386,8 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 70,
-        "score": 69,
-        "mood": "positive"
-      },
-      {
-        "label": "Music / songs",
-        "posts": 68,
-        "score": 64,
+        "posts": 66,
+        "score": 68,
         "mood": "positive"
       },
       {
@@ -398,6 +395,12 @@
         "posts": 66,
         "score": 51,
         "mood": "negative"
+      },
+      {
+        "label": "Music / songs",
+        "posts": 49,
+        "score": 66,
+        "mood": "positive"
       },
       {
         "label": "Runtime",
@@ -413,20 +416,20 @@
       },
       {
         "label": "Screenplay",
-        "posts": 20,
-        "score": 45,
+        "posts": 19,
+        "score": 43,
         "mood": "negative"
       },
       {
         "label": "First half",
-        "posts": 11,
-        "score": 52,
+        "posts": 10,
+        "score": 53,
         "mood": "negative"
       },
       {
         "label": "Lead pair",
-        "posts": 11,
-        "score": 78,
+        "posts": 10,
+        "score": 81,
         "mood": "positive"
       },
       {

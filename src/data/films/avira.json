@@ -1,0 +1,39 @@
+{
+  "sample": false,
+  "auraId": 9000114,
+  "auraName": "Avira",
+  "title": "Avira",
+  "aka": [],
+  "titleConfirmed": true,
+  "language": "Tamil",
+  "industry": "south",
+  "year": 2026,
+  "releaseDate": "2026-12-25",
+  "featured": false,
+  "poster": "/posters/avira.jpg?v=1cdf96d1",
+  "backdrop": null,
+  "trailer": null,
+  "director": "Prabhakaran D",
+  "cast": [],
+  "genres": [
+    "Fantasy",
+    "Adventure",
+    "Action"
+  ],
+  "runtime": "2h 18m",
+  "tmdbId": 1842444,
+  "watch": [],
+  "watchCheckedOn": null,
+  "watchPlaceholder": false,
+  "ott": null,
+  "syncedOn": "2026-12-14",
+  "buzz": {
+    "collected": 0,
+    "trackFrom": "2026-12-23",
+    "trackUntil": "2026-12-27",
+    "popularity": 0.5533
+  },
+  "trackingStopped": false,
+  "postponed": null,
+  "report": null
+}

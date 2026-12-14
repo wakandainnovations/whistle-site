@@ -1,0 +1,39 @@
+{
+  "sample": false,
+  "auraId": 9000116,
+  "auraName": "Rowdy Janardhana",
+  "title": "Rowdy Janardhana",
+  "aka": [],
+  "titleConfirmed": true,
+  "language": "Telugu",
+  "industry": "south",
+  "year": 2026,
+  "releaseDate": "2026-12-25",
+  "featured": false,
+  "poster": "/posters/rowdy-janardhana.jpg?v=db475a35",
+  "backdrop": null,
+  "trailer": null,
+  "director": "Ravikiran Kola",
+  "cast": [],
+  "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+  ],
+  "runtime": null,
+  "tmdbId": 1389373,
+  "watch": [],
+  "watchCheckedOn": null,
+  "watchPlaceholder": false,
+  "ott": null,
+  "syncedOn": "2026-12-14",
+  "buzz": {
+    "collected": 0,
+    "trackFrom": "2026-12-23",
+    "trackUntil": "2026-12-27",
+    "popularity": 1.3282
+  },
+  "trackingStopped": false,
+  "postponed": null,
+  "report": null
+}

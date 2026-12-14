@@ -29,30 +29,33 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": null,
   "trackingStopped": false,
   "postponed": null,
   "report": {
     "tracking": {
-      "start": "2026-06-10",
+      "start": "2026-06-11",
       "end": "2026-06-15"
     },
     "sentiment": {
       "positive": 0,
       "neutral": 0,
-      "negative": 0
+      "negative": 0,
+      "people": 0
     },
     "phases": {
       "pre": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       },
       "post": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       }
     },
     "screened": {
@@ -68,14 +71,13 @@
     },
     "reach": 154,
     "mentions": {
-      "total": 4,
+      "total": 2,
       "daily": [
         1,
-        1,
         0,
         0,
         0,
-        2
+        1
       ]
     },
     "regions": [

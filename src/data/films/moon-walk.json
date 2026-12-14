@@ -1,0 +1,38 @@
+{
+  "sample": false,
+  "auraId": 9000108,
+  "auraName": "Moon Walk",
+  "title": "Moon Walk",
+  "aka": [],
+  "titleConfirmed": true,
+  "language": "Tamil",
+  "industry": "south",
+  "year": 2026,
+  "releaseDate": "2026-12-24",
+  "featured": false,
+  "poster": "/posters/moon-walk.jpg?v=75235ea9",
+  "backdrop": null,
+  "trailer": null,
+  "director": "Manoj Nirmala Sreedharan",
+  "cast": [],
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "runtime": null,
+  "tmdbId": 1306500,
+  "watch": [],
+  "watchCheckedOn": null,
+  "watchPlaceholder": false,
+  "ott": null,
+  "syncedOn": "2026-12-14",
+  "buzz": {
+    "collected": 0,
+    "trackFrom": "2026-12-22",
+    "trackUntil": "2026-12-26",
+    "popularity": 1.3022
+  },
+  "trackingStopped": false,
+  "postponed": null,
+  "report": null
+}

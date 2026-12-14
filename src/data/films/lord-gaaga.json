@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-10-23",
   "featured": false,
-  "poster": "/posters/lord-gaaga.jpg",
+  "poster": "/posters/lord-gaaga.jpg?v=680de032",
   "backdrop": null,
   "trailer": null,
   "director": "YK",
@@ -26,7 +26,7 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": null,
   "trackingStopped": false,
   "postponed": null,
@@ -36,25 +36,28 @@
       "end": "2026-11-14"
     },
     "sentiment": {
-      "positive": 1,
+      "positive": 3,
       "neutral": 0,
-      "negative": 0
+      "negative": 0,
+      "people": 3
     },
     "phases": {
       "pre": {
         "positive": 0,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 0
       },
       "post": {
-        "positive": 1,
+        "positive": 3,
         "neutral": 0,
-        "negative": 0
+        "negative": 0,
+        "people": 3
       }
     },
     "screened": {
       "all": 3,
-      "promotional": 2,
+      "promotional": 0,
       "copies": 0,
       "irrelevant": 0
     },

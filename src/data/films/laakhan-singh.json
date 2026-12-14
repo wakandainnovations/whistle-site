@@ -1,0 +1,251 @@
+{
+  "sample": false,
+  "auraId": 9000125,
+  "auraName": "Laakhan Singh",
+  "title": "Laakhan Singh",
+  "aka": [],
+  "titleConfirmed": true,
+  "language": "Bhojpuri",
+  "industry": "south",
+  "year": 2026,
+  "releaseDate": "2026-12-11",
+  "featured": false,
+  "poster": "/posters/laakhan-singh.jpg?v=695a3f5e",
+  "backdrop": null,
+  "trailer": null,
+  "director": null,
+  "cast": [],
+  "genres": [],
+  "runtime": null,
+  "tmdbId": null,
+  "watch": [],
+  "watchCheckedOn": null,
+  "watchPlaceholder": false,
+  "ott": null,
+  "syncedOn": "2026-12-14",
+  "buzz": {
+    "collected": 896,
+    "trackFrom": "2026-12-09",
+    "trackUntil": "2026-12-13",
+    "popularity": null
+  },
+  "trackingStopped": false,
+  "postponed": null,
+  "report": {
+    "tracking": {
+      "start": "2026-09-15",
+      "end": "2026-12-13"
+    },
+    "sentiment": {
+      "positive": 144,
+      "neutral": 111,
+      "negative": 17,
+      "people": 229
+    },
+    "phases": {
+      "pre": {
+        "positive": 73,
+        "neutral": 77,
+        "negative": 15,
+        "people": 157
+      },
+      "post": {
+        "positive": 71,
+        "neutral": 34,
+        "negative": 2,
+        "people": 74
+      }
+    },
+    "screened": {
+      "all": 317,
+      "promotional": 44,
+      "copies": 1,
+      "irrelevant": 45
+    },
+    "netSentiment": 9.3,
+    "awareness": {
+      "level": "High",
+      "views": 29229698
+    },
+    "reach": 399,
+    "mentions": {
+      "total": 313,
+      "daily": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        2,
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        21,
+        16,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        2,
+        0,
+        1,
+        1,
+        8,
+        4,
+        2,
+        4,
+        4,
+        1,
+        1,
+        0,
+        0,
+        5,
+        1,
+        1,
+        2,
+        6,
+        0,
+        0,
+        1,
+        3,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        5,
+        12,
+        9,
+        10,
+        8,
+        1,
+        152
+      ]
+    },
+    "regions": [
+      [
+        "Hindi Belt North India",
+        100
+      ]
+    ],
+    "audience": {
+      "where": [
+        [
+          "Hindi Belt North India",
+          88
+        ],
+        [
+          "Unknown",
+          12
+        ]
+      ],
+      "who": [
+        [
+          "General public",
+          90
+        ],
+        [
+          "Fan page",
+          6
+        ],
+        [
+          "Official studio",
+          4
+        ]
+      ],
+      "postType": [
+        [
+          "Fan amplified promo",
+          60
+        ],
+        [
+          "Organic opinion",
+          35
+        ],
+        [
+          "Official promo",
+          5
+        ]
+      ],
+      "topics": [
+        [
+          "General discussion",
+          70
+        ],
+        [
+          "Music / songs",
+          16
+        ],
+        [
+          "Acting / cast performance",
+          13
+        ],
+        [
+          "Story",
+          1
+        ]
+      ]
+    },
+    "aspects": [
+      {
+        "label": "Music / songs",
+        "posts": 34,
+        "score": 81,
+        "mood": "positive"
+      },
+      {
+        "label": "Acting / cast performance",
+        "posts": 27,
+        "score": 82,
+        "mood": "positive"
+      },
+      {
+        "label": "Story",
+        "posts": 2,
+        "score": 62,
+        "mood": "negative"
+      }
+    ]
+  }
+}

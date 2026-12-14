@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-12-04",
   "featured": false,
-  "poster": "/posters/train.jpg",
+  "poster": "/posters/train.jpg?v=1404c5a6",
   "backdrop": "https://image.tmdb.org/t/p/w1280/fUoV7p1nzoajpGFsEMRfAPD4T8.jpg",
   "trailer": null,
   "director": "Mysskin",
@@ -30,9 +30,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 3078,
+    "collected": 2806,
     "trackFrom": "2026-12-02",
     "trackUntil": "2026-12-06",
     "popularity": 6.4421
@@ -45,42 +45,46 @@
       "end": "2026-12-07"
     },
     "sentiment": {
-      "positive": 147,
-      "neutral": 173,
-      "negative": 194
+      "positive": 179,
+      "neutral": 258,
+      "negative": 196,
+      "people": 585
     },
     "phases": {
       "pre": {
-        "positive": 21,
-        "neutral": 32,
-        "negative": 54
+        "positive": 34,
+        "neutral": 61,
+        "negative": 60,
+        "people": 146
       },
       "post": {
-        "positive": 126,
-        "neutral": 141,
-        "negative": 140
+        "positive": 145,
+        "neutral": 197,
+        "negative": 136,
+        "people": 443
       }
     },
     "screened": {
       "all": 1034,
-      "promotional": 519,
-      "copies": 1,
+      "promotional": 399,
+      "copies": 2,
       "irrelevant": 16
     },
-    "netSentiment": 1.31,
+    "netSentiment": 1.41,
     "awareness": {
       "level": "High",
-      "views": 87317918
+      "views": 87350162
     },
     "reach": 272,
     "mentions": {
-      "total": 1090,
+      "total": 1050,
       "daily": [
-        2,
-        2,
+        1,
+        1,
         0,
         0,
-        2,
+        1,
+        0,
         0,
         0,
         0,
@@ -97,85 +101,84 @@
         0,
         1,
         1,
-        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
         0,
         2,
         0,
         0,
         0,
+        1,
+        1,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        12,
+        2,
+        1,
         2,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        1,
+        1,
         2,
         2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        2,
-        0,
-        0,
-        0,
-        2,
-        0,
-        2,
-        0,
-        4,
-        0,
-        0,
-        0,
-        2,
-        2,
-        0,
-        2,
-        23,
-        3,
-        2,
-        4,
-        0,
-        0,
-        3,
-        2,
-        4,
-        3,
         0,
         0,
         1,
@@ -207,15 +210,15 @@
     "regions": [
       [
         "Tamil Nadu",
-        81
+        82
       ],
       [
         "Kerala",
-        10
+        11
       ],
       [
         "Hindi Belt North India",
-        6
+        5
       ],
       [
         "Karnataka",
@@ -242,7 +245,7 @@
         ],
         [
           "Hindi Belt North India",
-          4
+          3
         ],
         [
           "Karnataka",
@@ -256,22 +259,22 @@
       "who": [
         [
           "General public",
-          67
+          66
         ],
         [
           "Media press",
-          15
+          16
         ],
         [
           "Verified celebrity influencer",
-          10
-        ],
-        [
-          "Official studio",
-          4
+          11
         ],
         [
           "Fan page",
+          4
+        ],
+        [
+          "Official studio",
           4
         ]
       ],
@@ -290,7 +293,7 @@
         ],
         [
           "Official promo",
-          10
+          9
         ],
         [
           "Trade box office update",
@@ -300,11 +303,11 @@
       "topics": [
         [
           "General discussion",
-          77
+          78
         ],
         [
           "Acting / cast performance",
-          7
+          6
         ],
         [
           "Story",
@@ -327,20 +330,20 @@
     "aspects": [
       {
         "label": "Acting / cast performance",
-        "posts": 71,
-        "score": 67,
+        "posts": 63,
+        "score": 68,
         "mood": "positive"
       },
       {
         "label": "Story",
-        "posts": 66,
-        "score": 57,
+        "posts": 58,
+        "score": 59,
         "mood": "negative"
       },
       {
         "label": "Direction",
-        "posts": 54,
-        "score": 75,
+        "posts": 51,
+        "score": 74,
         "mood": "positive"
       },
       {
@@ -357,14 +360,8 @@
       },
       {
         "label": "Screenplay",
-        "posts": 9,
-        "score": 39,
-        "mood": "negative"
-      },
-      {
-        "label": "VFX",
-        "posts": 7,
-        "score": 45,
+        "posts": 8,
+        "score": 42,
         "mood": "negative"
       },
       {
@@ -377,6 +374,12 @@
         "label": "Runtime",
         "posts": 5,
         "score": 33,
+        "mood": "negative"
+      },
+      {
+        "label": "VFX",
+        "posts": 5,
+        "score": 53,
         "mood": "negative"
       },
       {

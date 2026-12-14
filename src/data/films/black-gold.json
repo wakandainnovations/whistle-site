@@ -10,7 +10,7 @@
   "year": 2026,
   "releaseDate": "2026-07-16",
   "featured": false,
-  "poster": "/posters/black-gold.jpg",
+  "poster": "/posters/black-gold.jpg?v=f2cdc50f",
   "backdrop": null,
   "trailer": null,
   "director": "Dheeran Arunkumar",
@@ -28,9 +28,9 @@
   "watchCheckedOn": null,
   "watchPlaceholder": false,
   "ott": null,
-  "syncedOn": "2026-12-08",
+  "syncedOn": "2026-12-14",
   "buzz": {
-    "collected": 2351,
+    "collected": 1180,
     "trackFrom": "2026-11-06",
     "trackUntil": "2026-11-20",
     "popularity": 0.9031
