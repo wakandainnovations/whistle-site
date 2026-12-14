@@ -15,10 +15,10 @@ import Waves from '../../components/Waves.astro';
 import CrowdMood from '../../components/CrowdMood.astro';
 import Locked from '../../components/Locked.astro';
 import { plain, plainDriver, inTen, buzzWord, cheersPerBoo } from '../../lib/plain';
-import { TIERS, headWhistle, whistlePhases, minGenuinePosts, FEW_POSTS_TAG, totalPosts, whistleScore, tierFor, scoreLabel, compact, formatDate, daysBetween, sentimentShares } from '../../lib/score';
+import { TIERS, headWhistle, whistlePhases, minGenuinePeople, FEW_POSTS_TAG, totalPosts, whistleScore, tierFor, scoreLabel, compact, formatDate, daysBetween, sentimentShares } from '../../lib/score';
 import { dailyBuzz } from '../../lib/buzz';
 import { filmSummary } from '../../lib/summary';
-import { audienceVerdict, verdictFrom, VERDICT_AFTER_DAYS, ottSentence, ottStatus, releaseSentence, creditsSentence, todayIST, daysFrom, longDay } from '../../lib/seo';
+import { audienceVerdict, verdictFrom, VERDICT_AFTER_DAYS, ottSentence, ottStatus, releaseSentence, creditsSentence, todayIST, daysFrom, longDay, ottPath, titleVariants, hasOttPage } from '../../lib/seo';
 
 export async function getStaticPaths() {
   const films = await getFilms();
@@ -33,13 +33,17 @@ const r = f.report;
 const upcoming = !!f.postponed || (!!f.releaseDate && Date.parse(`${f.releaseDate}T00:00:00Z`) > Date.now());
 // The headline is the Current Whistle Score (posts from release day on) once the film is out, else the
 // pre-release Whistle; the other one is shown beside it (whistlePhases in lib/score.ts). Each needs
-// MIN_GENUINE_POSTS genuine viewer posts. With fewer (but some), this page still shows the Whistle from
+// MIN_GENUINE_PEOPLE people posting genuine posts. With fewer (but some), this page still shows the Whistle from
 // them, tagged FEW_POSTS_TAG (fewPosts); lists, the Race and the badge leave such a film unscored.
-const minPosts = minGenuinePosts(f.language); // fewer for Kannada films
+const minPosts = minGenuinePeople(f.language); // fewer for Kannada films
 const phases = r ? whistlePhases(r, f.releaseDate, f.language) : null;
 const fewPosts = phases?.head.kind === 'none' && totalPosts(phases.head.sentiment) > 0;
 const score = phases?.head.score ?? (fewPosts ? whistleScore(phases!.head.sentiment) : null);
 const tier = score !== null ? tierFor(score) : null;
+// Tracking was stopped (its title mostly matched posts about something else) and no genuine post about the film
+// is left: it will never get a score, so the page says so instead of "Score coming soon" (Sidhu, 2026-12-13,
+// whose posts were all about Sidhu Moose Wala, VJ Sidhu and Navjot Sidhu).
+const untracked = !!f.trackingStopped && !upcoming && score === null && !(phases && totalPosts(phases.head.sentiment) > 0);
 // The site never shows post or poster counts: shares and buzz (lib/buzz.ts) only
 const shares = phases ? sentimentShares(phases.head.sentiment) : null;
 const buzz = r ? dailyBuzz(film, films) : [];
@@ -66,6 +70,7 @@ const lead = f.cast[0] ? `${f.cast[0]}'s ` : f.director ? `${f.director}'s ` : '
 const kind = f.genres.length ? `${f.genres.slice(0, 2).join(' ').toLowerCase()} film` : 'film';
 const ott = ottStatus(f, today);
 const ottLine = ottSentence(f, today);
+const ottPage = hasOttPage(f, today) ? ottPath(film.id) : null; // only with a confirmed platform
 const ottShort = ott.kind === 'streaming' ? ` Streaming on ${ott.platform}.` : ott.kind === 'announced' ? ` Coming to ${ott.platform}.` : ott.kind === 'dated' ? ` OTT release ${formatDate(ott.date, longDate)}${ott.platform ? ` on ${ott.platform}` : ''}.` : '';
 const releasedOn = f.releaseDate ? formatDate(f.releaseDate, longDate) : null;
 // The audience's hit-or-flop verdict (word of mouth, not box office), shown only once VERDICT_AFTER_DAYS
@@ -88,14 +93,16 @@ const description = r && score !== null
     : `${f.title} (${f.language}, ${f.year}) review & rating: ${score}% audience Whistle for ${lead}${kind}. ${verdictOf ? 'Hit or flop? The crowd\'s verdict, what fans loved and the OTT release date.' : 'What fans loved, what they didn\'t, and the OTT release date.'}${ottShort}`
   : upcoming
     ? `${f.title} (${f.language}, ${f.year}) release date ${releasedOn ?? 'TBA'}, trailer, cast and audience buzz for ${lead}${kind}. Audience rating after release.${ottShort}`
-    : `${f.title} (${f.language}, ${f.year}) review and public talk for ${lead}${kind}: release date, cast, OTT release date and audience buzz. Audience rating coming soon.${ottShort}`;
+    : `${f.title} (${f.language}, ${f.year}) review and public talk for ${lead}${kind}: release date, cast, OTT release date and audience buzz.${untracked ? '' : ' Audience rating coming soon.'}${ottShort}`;
 
 // Quick answers: one question per thing people search, answered in a sentence. Shown on the page and
 // marked up as FAQPage (the text is what counts for search; FAQ rich results are rare now).
 const scoreAnswer = score === null
   ? upcoming
     ? `${f.title} hasn't released yet, so there's no audience rating. The Whistle Score fills in from public posts once it's out.`
-    : `There isn't an audience rating for ${f.title} yet: a Whistle needs at least ${minPosts} genuine viewer posts, and it doesn't have that many so far.`
+    : untracked
+      ? `Whistle doesn't have an audience rating for ${f.title}. Its name mostly turned up posts about other things, so we couldn't find enough public posts about the film itself to rate it.`
+      : `There isn't an audience rating for ${f.title} yet: a Whistle needs genuine posts from at least ${minPosts} different people, and it doesn't have that many so far.`
   : upcoming
     ? `Before release, ${f.title} has a ${score}% pre-release Whistle: ${score}% of the public talk so far is looking forward to it.`
     : `${f.title}'s audience rating is a ${score}% Whistle${phases?.head.kind === 'current' ? ', from public posts since its release' : ''}. That puts it in the "${tier!.name}" band: ${tier!.text}${fewPosts ? ` It rests on fewer than ${minPosts} genuine posts, so it can still change a lot.` : ''}`;
@@ -114,9 +121,10 @@ function recommendationFor(s: number) { return s >= 75 ? 'Worth your night.' : s
 
 // "2h 36m" -> "PT2H36M"
 const isoRuntime = f.runtime ? (() => { const m = f.runtime!.match(/(?:(\d+)\s*h)?\s*(?:(\d+)\s*m)?/i); return m && (m[1] || m[2]) ? `PT${m[1] ? `${m[1]}H` : ''}${m[2] ? `${m[2]}M` : ''}` : undefined; })() : undefined;
-const LANG_CODE: Record<string, string> = { Tamil: 'ta', Telugu: 'te', Malayalam: 'ml', Kannada: 'kn', Hindi: 'hi', English: 'en' };
+const LANG_CODE: Record<string, string> = { Tamil: 'ta', Telugu: 'te', Malayalam: 'ml', Kannada: 'kn', Hindi: 'hi', English: 'en',
+  Gujarati: 'gu', Odia: 'or', Assamese: 'as', Bhojpuri: 'bho', Tulu: 'tcy', Haryanvi: 'bgc' };
 const absolute = (u: string | null) => (u ? new URL(u, site).href : undefined);
-const shareImage = f.backdrop ?? (f.poster && !f.poster.endsWith('.avif') ? f.poster : null);
+const shareImage = f.backdrop ?? (f.poster && !/\.avif(\?|$)/.test(f.poster) ? f.poster : null);
 // No aggregateRating: Google only allows it for ratings people gave on this site, and the Whistle is
 // read from social posts. Marking it up as stars risks a manual action.
 const movieLd = {
@@ -124,7 +132,7 @@ const movieLd = {
   '@type': 'Movie',
   '@id': `${pageUrl}#movie`,
   name: f.title,
-  ...(f.aka.length && { alternateName: f.aka }),
+  ...((f.aka.length || titleVariants(f.title, f.aka).length) && { alternateName: [...f.aka, ...titleVariants(f.title, f.aka)] }),
   url: pageUrl,
   description,
   ...(absolute(f.poster) && { image: absolute(f.poster) }),
@@ -234,7 +242,7 @@ const verdict = r && score !== null ? filmSummary(film.id, r, score, upcoming) :
               <Dial score={score} size={190} />
               <div class="score-meta">
                 <TierChip score={score} />
-                {fewPosts && <span class="few-tag" title={`Fewer than ${minPosts} genuine viewer posts so far, so this score can still swing a lot.`}>{FEW_POSTS_TAG}</span>}
+                {fewPosts && <span class="few-tag" title={`Fewer than ${minPosts} people have posted genuine posts so far, so this score can still swing a lot.`}>{FEW_POSTS_TAG}</span>}
                 <span class="basis">{phases!.head.from === 'post' ? 'How much of the talk since release cheered it' : phases!.head.from === 'pre' ? 'How much of the talk before release cheered it' : 'How much of the public talk cheered it'}</span>
               </div>
               {r!.phases && (
@@ -260,9 +268,11 @@ const verdict = r && score !== null ? filmSummary(film.id, r, score, upcoming) :
             <div class="ticket scorebox pending">
               <span class="mono">Whistle Score</span>
               <div class="pending-dial" aria-hidden="true"><span>?</span></div>
-              <span class="tier muted-tier">{r ? 'Not enough talk yet' : 'Score coming soon'}</span>
-              <span class="basis">{r
-                ? `A Whistle needs at least ${minPosts} genuine viewer posts. Promotion, news and copied captions don't count.`
+              <span class="tier muted-tier">{untracked ? 'Not rated' : r ? 'Not enough talk yet' : 'Score coming soon'}</span>
+              <span class="basis">{untracked
+                ? `Posts that mention "${f.title}" were mostly about other things, and none about the film itself were left once those were taken out, so there's nothing to rate.`
+                : r
+                ? `A Whistle needs genuine posts from at least ${minPosts} different people. Promotion, news, campaign waves and copied captions don't count.`
                 : "We're counting the posts from the month before release to the month after."}</span>
               <div class="perf" aria-hidden="true"></div>
               <div class="actions">
@@ -368,7 +378,7 @@ const verdict = r && score !== null ? filmSummary(film.id, r, score, upcoming) :
                   </div>
                   <p>
                     With a <b>{scoreLabel(score!)}</b>{phases!.head.kind === 'current' ? ' from the talk since its release' : ''}, {f.title} is <b>{verdictOf.label}</b>. {tier!.text}
-                    {fewPosts && <> That rests on fewer than {minPosts} genuine posts, so the verdict can still change.</>}
+                    {fewPosts && <> That rests on posts from fewer than {minPosts} people, so the verdict can still change.</>}
                   </p>
                   <p class="hf-note">This is the verdict of the crowd's word of mouth on social media, not box office collections.</p>
                 </div>
@@ -381,7 +391,7 @@ const verdict = r && score !== null ? filmSummary(film.id, r, score, upcoming) :
                   <span class="eyebrow">Whistle Pro</span>
                   <h2>Go deeper on {f.title}</h2>
                 </div>
-                <a class="btn gold" href="#pro" data-pro>Get Whistle Pro</a>
+                <a class="btn gold" href="/contact?topic=pro" data-pro>Get Whistle Pro</a>
               </div>
               <div class="pro-grid">
                 <Locked title="Will it last?" teaser="Our forecast for week two and beyond." shape="line" seed={score + 1} />
@@ -389,7 +399,6 @@ const verdict = r && score !== null ? filmSummary(film.id, r, score, upcoming) :
                 <Locked title="Scenes people whistled at" teaser="The moments the crowd couldn't stop posting about. Spoiler-safe." shape="list" seed={score + 3} />
                 <Locked title="Box office pulse" teaser="How the buzz lines up with ticket sales, city by city." shape="bars" seed={score + 4} />
               </div>
-              <p class="pro-toast" id="pro-toast" hidden>Whistle Pro is coming soon.</p>
             </div>
 
             <div class="panel method">
@@ -397,7 +406,7 @@ const verdict = r && score !== null ? filmSummary(film.id, r, score, upcoming) :
                 <div class="panel-head" style="margin-bottom:10px"><div><h3>How we got {score}%</h3></div></div>
                 <p>We read the public posts about {f.title}{phases!.head.kind === 'current' ? ' from its release day on' : phases!.head.kind === 'pre' ? ' before its release' : ''}, leaving out promotion, the film's own team, news and box office posts, and counting a caption copied by many accounts once. <b>{shares!.positive}%</b> cheered the film, <b>{shares!.negative}%</b> complained, and {shares!.neutral}% didn't take a side.</p>
                 <p>Counting the on-the-fence posts as part of a cheer, that is <b>{scoreLabel(score)}</b>.</p>
-                {fewPosts && <p>That rests on fewer than {minPosts} genuine posts, so it can still move a lot. Until it has {minPosts}, {f.title} isn't ranked or listed with a score anywhere else on Whistle.</p>}
+                {fewPosts && <p>That rests on posts from fewer than {minPosts} people, so it can still move a lot. Until {minPosts} people have posted, {f.title} isn't ranked or listed with a score anywhere else on Whistle.</p>}
               </div>
               <div>
                 <div class="panel-head" style="margin-bottom:10px"><div><h3>What the whistles mean</h3></div></div>
@@ -424,7 +433,7 @@ const verdict = r && score !== null ? filmSummary(film.id, r, score, upcoming) :
         <div class="panel ott" id="ott">
           <div class="panel-head"><div>
             <span class="eyebrow">Where to watch</span>
-            <h2>{f.title} OTT release date</h2>
+            <h2>{ottPage ? <a href={ottPage}>{f.title} OTT release date</a> : `${f.title} OTT release date`}</h2>
           </div></div>
           <dl class="ott-facts">
             <div><dt>Theatrical release</dt><dd>{releasedOn ?? 'Not announced'}</dd></div>
@@ -434,7 +443,7 @@ const verdict = r && score !== null ? filmSummary(film.id, r, score, upcoming) :
           <p>{ottLine}</p>
           <p class="where-note">
             {ott.kind === 'unannounced' && ott.checkedOn && <>Last checked {formatDate(ott.checkedOn, longDate)}. </>}
-            <a href="/ott-releases">New OTT releases</a> · <a href="/release-dates">Upcoming release dates</a>
+            {ottPage && <><a href={ottPage}>{f.title} OTT release date &amp; platform details</a> · </>}<a href="/ott-releases">New OTT releases</a> · <a href="/release-dates">Upcoming release dates</a>
           </p>
         </div>
 
@@ -499,6 +508,7 @@ const verdict = r && score !== null ? filmSummary(film.id, r, score, upcoming) :
 
   /* hit or flop, OTT release date, quick answers */
   .hitflop, .ott, .faq { scroll-margin-top: 90px; }
+  .ott h2 a { color: inherit; }
   .hitflop h2, .ott h2, .faq h2 { font-family: var(--font-display); font-weight: 800; font-size: clamp(26px, 3.4vw, 36px); text-transform: uppercase; line-height: 1; margin-top: 8px; }
   .hf-body { display: grid; grid-template-columns: auto 1fr; gap: 14px 28px; align-items: center; margin-top: 18px; }
   .hf-body p { margin: 0; color: var(--muted); }
@@ -548,17 +558,18 @@ const verdict = r && score !== null ? filmSummary(film.id, r, score, upcoming) :
   .pro-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
   .pro-head h2 { font-family: var(--font-display); font-weight: 800; font-size: clamp(30px, 4vw, 42px); text-transform: uppercase; line-height: 1; margin-top: 8px; }
   .pro-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
-  .pro-toast { font-size: 14px; color: var(--gold-text); }
   .method b { color: var(--fg); font-weight: 600; }
   @media (max-width: 960px) { .headline { grid-template-columns: 1fr; } .quick, .pro-grid { grid-template-columns: 1fr 1fr; } }
   @media (max-width: 520px) { .quick, .pro-grid { grid-template-columns: 1fr; } .q-v { font-size: 40px; } }
 </style>
 
 <script>
-  // Whistle Pro isn't on sale yet: the buttons say so instead of going anywhere
-  document.querySelectorAll('[data-pro], .locked').forEach((el) => el.addEventListener('click', (e) => {
-    e.preventDefault();
-    const t = document.getElementById('pro-toast');
-    if (t) { t.hidden = false; setTimeout(() => (t.hidden = true), 2400); }
+  // A locked Pro panel (or its "Unlock with Whistle Pro" pill) and the Get Whistle Pro button lead to the Contact page
+  document.querySelectorAll('.locked').forEach((el) => el.addEventListener('click', (e) => {
+    if (e.target instanceof Element && e.target.closest('a')) return;
+    location.href = '/contact?topic=pro';
+  }));
+  document.querySelectorAll('.locked').forEach((el) => el.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' && e.target === el) location.href = '/contact?topic=pro';
   }));
 </script>

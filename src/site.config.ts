@@ -18,17 +18,21 @@ export const SITE = {
     formEndpoint: '',
     grievanceOfficer: '', // name of the Grievance Officer (India's DPDP Act and IT Rules)
     grievanceEmail: '', // the Grievance Officer's email, printed on /privacy (the law asks for real contact details)
-    host: '', // who hosts the site and where, e.g. 'Cloudflare Pages (servers worldwide)'
-    postRetention: '', // how long collected posts are kept before deletion, e.g. '30 days for YouTube comments and 6 months for other posts'
+    host: 'Cloudflare', // who hosts the site and where, e.g. 'Cloudflare Pages (servers worldwide)'
+    postRetention: '28 days', // post text and links are deleted this long after publishing (AuraDataCopierService PostRetention, data.retention.days)
     courts: '', // city whose courts handle disputes, e.g. 'Chennai'
-    updated: '2026-11-26',
+    updated: '2026-12-14',
     draft: true, // shows "Draft, to be reviewed before launch" on both pages
   },
   previewNote: '', // set text here to show a ribbon at the top of every page
 };
 
-// Language filters on the homepage, in launch order.
-export const LANGUAGES = ['Tamil', 'Telugu', 'Malayalam', 'Kannada', 'Hindi', 'English'] as const;
+// Language filters on the homepage, in launch order. Regional languages added 2026-12-12 come last.
+export const LANGUAGES = ['Tamil', 'Telugu', 'Malayalam', 'Kannada', 'Hindi', 'English',
+  'Gujarati', 'Odia', 'Assamese', 'Bhojpuri', 'Tulu', 'Haryanvi'] as const;
+// These are only shown in language menus and filters while at least one film is in them, since most weeks
+// have none.
+export const OPTIONAL_LANGUAGES: ReadonlySet<string> = new Set(['Gujarati', 'Odia', 'Assamese', 'Bhojpuri', 'Tulu', 'Haryanvi']);
 
 // Films kept off the Whistle Race page entirely (timeline, leaderboard and movers), e.g. pulled from
 // theatres early. They stay everywhere else on the site. Film ids (file names).

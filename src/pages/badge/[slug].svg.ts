@@ -6,7 +6,7 @@ import { headWhistle, tierFor, scoreLabel } from '../../lib/score';
 
 export const getStaticPaths: GetStaticPaths = async () => {
   const films = await getFilms();
-  // Only films with a Whistle (500+ genuine posts) get a badge
+  // Only films with a Whistle (enough people posting, score.ts hasWhistle) get a badge
   return films.filter((film) => headWhistle(film.data.report, film.data.releaseDate, film.data.language) !== null).map((film) => ({ params: { slug: film.id }, props: { film } }));
 };
 

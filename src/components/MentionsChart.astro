@@ -46,7 +46,11 @@ const pts = values.slice(first, last + 1).map((v, j) => [first + j, y(v ?? 0)] a
 const line = pts.length > 1 ? monotonePath(pts) : '';
 
 const peak = values.indexOf(peakValue);
-const labelLeft = peak - t.winStart > VIEW * 0.7 || peak === days - 1;
+// tracking stopped after release with calendar days still to show: those empty days carry the Pro teaser,
+// drawn over the chart when there's room (3+ days), else as a caption line under it
+const proGap = t.release !== null && last >= t.release ? days - 1 - last : 0;
+const proInChart = proGap >= 3;
+const labelLeft = peak - t.winStart > VIEW * 0.7 || peak === days - 1 || (proInChart && peak > last - 3);
 // a date under every other day, counted from the release so the release day always gets one
 const anchor = t.release ?? t.winStart;
 const xTicks = Array.from({ length: days }, (_, i) => i).filter((i) => (i - anchor) % 2 === 0);
@@ -84,6 +88,12 @@ const dateAt = (i: number) => formatDate(t.dateAt(i));
         <span class="hguide" hidden></span>
         <span class="hdot" hidden></span>
         <span class="htip" hidden></span>
+        {proInChart && (
+          <a class="more-pro" href="/contact?topic=pro" data-pro style={`left:${pct(last)};right:0`}>
+            <span class="pro-tag"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5" /><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" /></svg>Pro</span>
+            <span class="pro-msg">See the bigger picture.<span class="pro-rest"> Upgrade to Whistle Pro for extended tracking metrics.</span></span>
+          </a>
+        )}
         {windowEmpty && <span class="nodata" style={`left:${pct(t.winStart + RELEASE_WINDOW_DAYS)}`}>No talk tracked around release</span>}
       </div>
       <div class="xaxis" aria-hidden="true">
@@ -92,6 +102,7 @@ const dateAt = (i: number) => formatDate(t.dateAt(i));
     </div>
   </div>
   {more && <figcaption>Showing the week either side of release. Scroll for {more} days.</figcaption>}
+  {proGap > 0 && <figcaption class:list={{ 'pro-cap': proInChart }}><a href="/contact?topic=pro" data-pro>See the bigger picture. Upgrade to Whistle Pro for extended tracking metrics.</a></figcaption>}
 </figure>
 <script>
   // open each timeline on its release window
@@ -125,6 +136,7 @@ const dateAt = (i: number) => formatDate(t.dateAt(i));
     const hide = () => { guide.hidden = dot.hidden = tip.hidden = true; fig.classList.remove('hovering'); };
     const show = (e: PointerEvent) => {
       if (firstDay < 0) return;
+      if ((e.target as Element).closest('.more-pro')) return hide();
       const box = area.getBoundingClientRect();
       const x = Math.min(lastDay, Math.max(firstDay, ((e.clientX - box.left) / box.width) * span));
       const day = Math.round(x);
@@ -164,6 +176,16 @@ const dateAt = (i: number) => formatDate(t.dateAt(i));
   .hdot { position: absolute; width: 10px; height: 10px; border-radius: 50%; background: var(--bar); box-shadow: 0 0 0 2.5px var(--surface); transform: translate(-50%, -50%); pointer-events: none; }
   .htip { position: absolute; transform: translate(12px, -130%); white-space: nowrap; padding: 4px 8px; border-radius: 6px; background: var(--surface-2); border: 1px solid var(--line); font: 600 12px var(--font-body); color: var(--fg); pointer-events: none; z-index: 2; }
   .hovering .peak { opacity: .25; }
+  .more-pro { position: absolute; top: 0; bottom: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 0 10px; text-align: center; text-decoration: none; cursor: pointer; border-left: 1px dashed var(--faint);
+    background: repeating-linear-gradient(135deg, transparent 0 8px, color-mix(in srgb, var(--line) 45%, transparent) 8px 9px), linear-gradient(90deg, color-mix(in srgb, var(--surface) 30%, transparent), var(--surface)); }
+  .more-pro .pro-tag { display: inline-flex; align-items: center; gap: 5px; font: 600 11px var(--font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--gold-ink); background: var(--gold); padding: 3px 8px 3px 6px; border-radius: 6px; }
+  .more-pro svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; }
+  .more-pro .pro-msg { max-width: 220px; font: 600 12.5px/1.35 var(--font-body); color: var(--fg); }
+  .more-pro:hover .pro-msg, .more-pro:focus-visible .pro-msg { text-decoration: underline; text-decoration-color: var(--gold); }
+  .more-pro:focus-visible { outline: 2px solid var(--gold); outline-offset: -2px; }
+  .pro-cap { display: none; }
+  @media (max-width: 640px) { .more-pro .pro-rest { display: none; } .more-pro .pro-msg { font-size: 11.5px; } .pro-cap { display: block; } }
+  figcaption a { color: var(--fg); text-decoration-color: var(--gold); }
   .nodata { position: absolute; top: 45%; transform: translateX(-50%); font: 13px var(--font-body); color: var(--faint); white-space: nowrap; }
   .xaxis { position: relative; height: 30px; }
   .xaxis span { position: absolute; top: 10px; transform: translateX(-50%); white-space: nowrap; font: 11px var(--font-mono); color: var(--faint); }

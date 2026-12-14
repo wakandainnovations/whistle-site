@@ -134,7 +134,7 @@ async function flush() {
     // Fold human events into web_visitors, one upsert per visitor in this batch.
     const byVisitor = new Map();
     for (const ev of batch) {
-      if (!ev.visitor_id || ev.is_bot || ev.kind === 'api') continue;
+      if (!ev.visitor_id || ev.is_bot || ev.kind === 'api' || ev.kind === 'time') continue; // time reports aren't visits
       const v = byVisitor.get(ev.visitor_id);
       if (!v) byVisitor.set(ev.visitor_id, { first: ev, last: ev, pages: ev.kind === 'page' ? 1 : 0 });
       else { v.last = ev; if (ev.kind === 'page') v.pages++; }
@@ -240,13 +240,17 @@ function beacon(req, res) {
     done();
     let msg;
     try { msg = JSON.parse(body); } catch { return; }
-    if (!msg || !['view', 'ui'].includes(msg.k) || typeof msg.p !== 'string' || !msg.p.startsWith('/')) return;
+    if (!msg || !['view', 'ui', 'time'].includes(msg.k) || typeof msg.p !== 'string' || !msg.p.startsWith('/')) return;
+    // 'time': seconds the page was visible, sent when the tab is hidden or closed (maybe in several pieces)
+    const secs = msg.k === 'time' ? Number(msg.l) : null;
+    if (msg.k === 'time' && !(secs > 0 && secs <= 6 * 3600)) return;
     const u = new URL(msg.p.slice(0, 500), 'http://x');
     const p = normPath(u.pathname);
     record({
       ...baseEvent(req, visitorFor(req, { mint: false })), kind: msg.k, method: null, path: p,
       query: u.search.slice(1) || null, route: routeOf(p),
-      label: typeof msg.l === 'string' ? msg.l.slice(0, 120) : null, status: null, duration_ms: null,
+      label: msg.k !== 'time' && typeof msg.l === 'string' ? msg.l.slice(0, 120) : null, status: null,
+      duration_ms: secs == null ? null : Math.round(secs * 1000),
       referrer: null,
     });
   });
@@ -267,15 +271,15 @@ function authorised(req) {
 const HUMAN = `NOT is_bot`;
 const q = async (sql, params) => (await pool.query(sql, params)).rows;
 
-async function metrics(days) {
+async function metrics(days, source = null, minSec = 0) {
   const since = `now() - make_interval(days => $1)`;
   const P = [days];
   const [summary] = await q(`
     SELECT
-      (SELECT count(DISTINCT visitor_id) FROM web_events WHERE ts >= ${since} AND ${HUMAN} AND kind <> 'api')             AS visitors,
+      (SELECT count(DISTINCT visitor_id) FROM web_events WHERE ts >= ${since} AND ${HUMAN} AND kind IN ('page', 'view', 'ui')) AS visitors,
       (SELECT count(*) FROM web_visitors WHERE first_seen >= ${since})                                                   AS new_visitors,
       (SELECT count(DISTINCT e.visitor_id) FROM web_events e JOIN web_visitors v USING (visitor_id)
-         WHERE e.ts >= ${since} AND NOT e.is_bot AND e.kind <> 'api' AND v.first_seen < ${since})                       AS returning_visitors,
+         WHERE e.ts >= ${since} AND NOT e.is_bot AND e.kind IN ('page', 'view', 'ui') AND v.first_seen < ${since})                       AS returning_visitors,
       (SELECT count(*) FROM web_visitors WHERE last_seen >= ${since} AND visits > 1)                                     AS multi_visit_visitors,
       (SELECT count(*) FROM web_events WHERE ts >= ${since} AND ${HUMAN} AND kind = 'page')                              AS page_views,
       (SELECT count(*) FROM web_events WHERE ts >= ${since} AND ${HUMAN} AND kind = 'page' AND visitor_id IS NULL)       AS anonymous_page_views,
@@ -287,7 +291,7 @@ async function metrics(days) {
     WITH d AS (SELECT generate_series(date_trunc('day', ${since}), date_trunc('day', now()), '1 day') AS day),
     e AS (SELECT date_trunc('day', e.ts) AS day, e.kind, e.visitor_id, v.first_seen
           FROM web_events e LEFT JOIN web_visitors v USING (visitor_id)
-          WHERE e.ts >= date_trunc('day', ${since}) AND NOT e.is_bot AND e.kind <> 'api')
+          WHERE e.ts >= date_trunc('day', ${since}) AND NOT e.is_bot AND e.kind IN ('page', 'view', 'ui'))
     SELECT to_char(d.day, 'YYYY-MM-DD') AS day,
            count(*) FILTER (WHERE e.kind = 'page')                                           AS page_views,
            count(DISTINCT e.visitor_id) FILTER (WHERE e.first_seen >= d.day)                 AS new_visitors,
@@ -350,8 +354,141 @@ async function metrics(days) {
     FROM web_visitors WHERE last_seen >= ${since}
     ORDER BY page_views DESC, last_seen DESC LIMIT 25`, P);
 
-  return { days, tz: TZ, generated: new Date().toISOString(), pending: queue.length,
-    summary, daily, pages, routes, apis, apiTop, views, referrers, countries, devices, bots, visitors };
+  const referred = await referredSessions(days, source, minSec);
+
+  return { days, source, minSec, tz: TZ, generated: new Date().toISOString(), pending: queue.length,
+    summary, daily, pages, routes, apis, apiTop, views, referrers, countries, devices, bots, visitors, referred };
+}
+
+// ---------- visitors who arrived from another website ----------
+// Events are grouped into sessions per visitor (the wid cookie, or the hashed IP when there is no cookie): a session
+// starts after 30 min idle or whenever a page is opened from another site, like most analytics tools count it.
+// A session's source is the external host of the page that started it; sessions started directly or from our own
+// pages have no source and are left out here.
+const REF_HOST = `substring(referrer from '^[a-z][a-z0-9+.-]*://([^/]+)')`;
+const EXTERNAL_HOST = `CASE WHEN split_part(${REF_HOST}, ':', 1) IN ('whistle.ing', 'www.whistle.ing', 'localhost', '127.0.0.1')
+  THEN NULL ELSE ${REF_HOST} END`;
+
+// Time on a page: the visible seconds the page's beacon reported ('time' events, matched to the latest load of the
+// same path by the same visitor). Pages from before that beacon existed, or whose report never arrived (a killed
+// mobile tab), fall back to an estimate: the wait until the visitor's next page in the same session, or their last
+// click/filter change on it. The last page of a visit with neither has no time (null).
+const sessionsCte = (since) => `
+  ev AS (
+    SELECT id, ts, kind, path, query, label, referrer, country, device, user_agent, visitor_id, duration_ms,
+           coalesce(visitor_id::text, 'ip:' || ip_hash) AS who,
+           CASE WHEN kind = 'page' THEN ${EXTERNAL_HOST} END AS ext
+    FROM web_events
+    WHERE ts >= ${since} AND NOT is_bot AND kind IN ('page', 'view', 'ui', 'time') AND (kind <> 'page' OR status < 400)
+      AND (visitor_id IS NOT NULL OR ip_hash IS NOT NULL)
+  ),
+  keyed AS (
+    SELECT id, who, path, kind, duration_ms,
+           count(*) FILTER (WHERE kind = 'page') OVER (PARTITION BY who, path ORDER BY ts, id ROWS UNBOUNDED PRECEDING) AS k
+    FROM ev WHERE kind IN ('page', 'time')
+  ),
+  measured AS (
+    SELECT min(id) FILTER (WHERE kind = 'page') AS page_id, sum(duration_ms) FILTER (WHERE kind = 'time') AS ms
+    FROM keyed WHERE k > 0 GROUP BY who, path, k
+  ),
+  marked AS (
+    SELECT *, CASE WHEN lag(ts) OVER w IS NULL OR ts - lag(ts) OVER w > interval '30 minutes' OR ext IS NOT NULL
+                   THEN 1 ELSE 0 END AS starts
+    FROM ev WHERE kind <> 'time' WINDOW w AS (PARTITION BY who ORDER BY ts, id)
+  ),
+  numbered AS (
+    SELECT *, sum(starts) OVER (PARTITION BY who ORDER BY ts, id ROWS UNBOUNDED PRECEDING) AS sn FROM marked
+  ),
+  nexts AS (
+    SELECT *,
+           min(ts) FILTER (WHERE kind = 'page') OVER after AS next_page,
+           max(ts) OVER after                              AS last_after
+    FROM numbered WINDOW after AS (PARTITION BY who, sn ORDER BY ts, id ROWS BETWEEN 1 FOLLOWING AND UNBOUNDED FOLLOWING)
+  ),
+  timed AS (
+    SELECT x.*,
+           CASE WHEN x.kind <> 'page' THEN NULL
+                WHEN m.ms IS NOT NULL THEN round(m.ms / 1000.0, 1)
+                ELSE round(extract(epoch FROM coalesce(x.next_page, x.last_after) - x.ts)::numeric, 1) END AS dwell,
+           x.kind = 'page' AND m.ms IS NULL AS estimated
+    FROM nexts x LEFT JOIN measured m ON m.page_id = x.id
+  ),
+  sess AS (
+    SELECT who, sn,
+           (array_agg(ext ORDER BY ts))[1]                                              AS source,
+           (array_agg(referrer ORDER BY ts))[1]                                         AS referrer,
+           min(ts)                                                                      AS started,
+           max(ts)                                                                      AS ended,
+           greatest(extract(epoch FROM max(ts) - min(ts)), coalesce(sum(dwell), 0))::int AS seconds,
+           max(dwell)                                                                   AS max_dwell,
+           count(*) FILTER (WHERE kind = 'page')                                        AS pages,
+           count(*)                                                                     AS events,
+           (array_agg(path || coalesce('?' || query, '') ORDER BY ts))[1]               AS landing,
+           (array_agg(country ORDER BY ts) FILTER (WHERE country IS NOT NULL))[1]       AS country,
+           (array_agg(device ORDER BY ts) FILTER (WHERE device IS NOT NULL))[1]         AS device,
+           (array_agg(user_agent ORDER BY ts) FILTER (WHERE user_agent IS NOT NULL))[1] AS user_agent,
+           (array_agg(visitor_id) FILTER (WHERE visitor_id IS NOT NULL))[1]             AS visitor_id
+    FROM timed GROUP BY who, sn
+  )`;
+
+// source: null = every other website, '*' = every visit including direct ones, else one host.
+// minSec: only visits with at least one page looked at for longer than this many seconds (0 = no filter).
+async function referredSessions(days, source, minSec) {
+  const since = `now() - make_interval(days => $1)`;
+  const cte = `WITH ${sessionsCte(since)}`;
+
+  // Every source, unfiltered by source, so the dashboard can offer them all.
+  const sources = await q(`${cte}
+    SELECT source,
+           count(*)                                                        AS sessions,
+           count(DISTINCT who)                                             AS visitors,
+           count(*) FILTER (WHERE max_dwell > $2)                          AS stayed,
+           count(*) FILTER (WHERE events = 1)                              AS bounces,
+           round(avg(pages), 1)                                            AS avg_pages,
+           round(avg(seconds))                                             AS avg_seconds,
+           string_agg(DISTINCT country, ' ')                               AS countries,
+           to_char(max(started), 'YYYY-MM-DD HH24:MI')                     AS last_arrival
+    FROM sess WHERE source IS NOT NULL
+    GROUP BY source ORDER BY sessions DESC, source`, [days, minSec]);
+
+  const P = [days, source, minSec];
+  const bySource = (s) => `($2::text = '*' OR (${s} IS NOT NULL AND ($2::text IS NULL OR ${s} = $2)))`;
+  const filter = `${bySource('source')} AND ($3 = 0 OR max_dwell > $3)`;
+
+  const sessions = await q(`${cte},
+    picked AS (SELECT *, count(*) OVER () AS total FROM sess WHERE ${filter} ORDER BY started DESC LIMIT 200)
+    SELECT left(coalesce(p.visitor_id::text, p.who), 8)                     AS id,
+           p.visitor_id IS NULL                                            AS no_cookie,
+           coalesce(p.source, '(direct)') AS source, p.referrer, p.landing, p.pages, p.events,
+           p.country, p.device, p.user_agent, p.seconds, p.max_dwell, p.total,
+           to_char(p.started, 'YYYY-MM-DD HH24:MI:SS')                     AS started,
+           to_char(v.first_seen, 'YYYY-MM-DD HH24:MI')                     AS first_seen,
+           v.first_seen < p.started - interval '5 seconds'                 AS returning,
+           v.visits                                                        AS total_visits,
+           v.page_views                                                    AS total_pages,
+           (SELECT json_agg(json_build_object('t', to_char(n.ts, 'HH24:MI:SS'), 'k', n.kind,
+                     'p', n.path || coalesce('?' || n.query, ''), 'l', n.label, 'd', n.dwell, 'e', n.estimated) ORDER BY n.ts, n.id)
+              FROM timed n WHERE n.who = p.who AND n.sn = p.sn)            AS steps
+    FROM picked p LEFT JOIN web_visitors v ON v.visitor_id = p.visitor_id
+    ORDER BY p.started DESC`, P);
+
+  // With a time filter, only page views longer than it count here.
+  const pages = await q(`${cte}
+    SELECT n.path || coalesce('?' || n.query, '')                          AS page,
+           count(*)                                                        AS views,
+           count(DISTINCT n.who)                                           AS visitors,
+           count(*) FILTER (WHERE n.starts = 1)                            AS landings,
+           round(avg(n.dwell), 1)                                          AS avg_dwell
+    FROM timed n JOIN sess s USING (who, sn)
+    WHERE n.kind = 'page' AND ${bySource('s.source')} AND ($3 = 0 OR n.dwell > $3)
+    GROUP BY 1 ORDER BY views DESC, landings DESC LIMIT 25`, P);
+
+  const countries = await q(`${cte}
+    SELECT coalesce(country, '?') AS country, count(*) AS sessions, count(DISTINCT who) AS visitors
+    FROM sess WHERE ${filter}
+    GROUP BY 1 ORDER BY sessions DESC LIMIT 20`, P);
+
+  return { sources, sessions, pages, countries, total: sessions[0]?.total ?? 0 };
 }
 
 const DASHBOARD = path.join(here, 'dashboard.html');
@@ -366,7 +503,9 @@ async function admin(req, res, url) {
   if (url.pathname === '/admin/analytics/data') {
     const days = Math.min(365, Math.max(1, parseInt(url.searchParams.get('days') ?? '30', 10) || 30));
     try {
-      const body = JSON.stringify(await metrics(days));
+      const source = (url.searchParams.get('source') ?? '').trim().slice(0, 200) || null;
+      const minSec = Math.min(86400, Math.max(0, Number(url.searchParams.get('min') ?? 0) || 0));
+      const body = JSON.stringify(await metrics(days, source, minSec));
       res.writeHead(200, { ...noStore, 'content-type': 'application/json' });
       return res.end(body);
     } catch (e) {

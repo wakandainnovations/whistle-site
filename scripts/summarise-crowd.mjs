@@ -71,7 +71,7 @@ function prompt(film, counts, pos, neg) {
   const fmt = (posts) => posts.map((p, i) => `${i + 1}. ${p.text}`).join('\n');
   return `You are writing a short crowd summary for a movie-review website, for someone deciding whether to watch "${film.title}" (${film.language}, ${film.genres.join(', ') || 'film'}${film.cast.length ? `, starring ${film.cast.slice(0, 3).join(', ')}` : ''}${film.director ? `, directed by ${film.director}` : ''}).
 ${upcoming ? `The film releases on ${film.releaseDate}; these posts are pre-release reactions to its trailer, songs and promos.` : 'These are social media posts from people after release.'}
-Overall the reaction was ${lean}. Posts may be in Tamil, Telugu, Malayalam, Kannada, Hindi or English, or transliterated; read them all.
+Overall the reaction was ${lean}. Posts may be in Tamil, Telugu, Malayalam, Kannada, Hindi, English, Gujarati, Odia, Assamese, Bhojpuri, Tulu or Haryanvi, or transliterated; read them all.
 
 POSITIVE POSTS:
 ${fmt(pos) || '(none)'}
@@ -84,13 +84,18 @@ Write 2 to 3 plain-English sentences that:
 - name specific things: performances (by actor name if posts name them), story, music, direction, pacing, climax, visuals;
 - mention anything that stood out (a scene, cameo, performance) or a warning, if posts mention them.
 Do not end with a recommendation or verdict of your own (no "it is recommended", "a must-watch", "worth watching", "skip it"); the site adds its own.
-Do not quote posts, give numbers, percentages or ratios, mention social media, promotions, fans or hashtags, or invent anything the posts don't say. Silently ignore posts unrelated to this film. Also leave out off-screen matters: controversies, disputes, allegations or news about the cast, crew or production, box-office talk and release or ticketing issues; summarise only what people thought of the film itself. Never comment on the posts themselves (how many there were, that some were unrelated, or that one side had none); if one side has nothing relevant, just leave it out. Reply with only the summary.`;
+Do not quote posts, give numbers, percentages or ratios, mention social media, promotions, fans or hashtags, or invent anything the posts don't say. Silently ignore posts unrelated to this film. Also leave out off-screen matters: controversies, disputes, allegations or news about the cast, crew or production, box-office talk and release or ticketing issues; summarise only what people thought of the film itself. Never comment on the posts themselves (how many there were, that some were unrelated, or that one side had none); if one side has nothing relevant, just leave it out. If none of the posts are about this film, reply with only the word NONE. Otherwise reply with only the summary.`;
 }
 
 // aura-llm answers HTTP 200 even when the model fails, with "Error from Ollama: <status>" or
 // "Internal Server Error: <exception message>" (e.g. "request timed out") as the body
 const LLM_ERROR = /^(error|internal server error)\b/i;
-const isLlmError = (text) => !text || LLM_ERROR.test(text.trim()) || text.trim().length < 40;
+const isLlmError = (text) => !text || LLM_ERROR.test(text.trim()) || (text.trim().length < 40 && !NO_TALK.test(text));
+// The model's way of saying none of the sampled posts were about the film (Sidhu, 2026-12-13: every post was
+// about Sidhu Moose Wala, and it wrote "There is no available crowd feedback ... comments pertain to unrelated
+// music, sports personalities, and political figures", which the film page then showed). Never stored or shown;
+// src/lib/summary.ts has the same check for summaries already written.
+const NO_TALK = /^\W*none\W*$|\bno (available |relevant |actual )?(crowd )?(feedback|reviews?|opinions?|reactions?|discussion)\b|\b(unrelated|not related) to (the|this) (film|movie)\b|\bpertain to unrelated\b|\bnone of the (posts|comments)\b/i;
 const ATTEMPTS = 3;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -150,12 +155,20 @@ async function main() {
         // summary written from the fuller set is kept rather than redone from what is left (except around
         // release, when the newest reactions matter more than the old pre-release ones)
         if (!FORCE && !daily && !preRelease && prev && posts < prev.posts) { skipped++; continue; }
-        if (posts < 10) { skipped++; continue; }
+        // too few genuine posts (e.g. after off-topic posts were cleaned out): drop any old summary, which was
+        // written from posts that no longer count
+        if (posts < 10) { if (store[slug]) { delete store[slug]; console.log(`  ${slug.padEnd(34)} summary removed (${posts} genuine posts)`); } skipped++; continue; }
         // sample in proportion to each side, so a mostly negative film shows the model mostly complaints
         const share = counts.POSITIVE / posts;
         const nPos = Math.max(8, Math.round(PER_SIDE * 2 * share)), nNeg = Math.max(8, Math.round(PER_SIDE * 2 * (1 - share)));
         const [pos, neg] = await Promise.all([samplePosts(film.auraId, 'POSITIVE', nPos), samplePosts(film.auraId, 'NEGATIVE', nNeg)]);
         const text = await summarise(prompt(film, counts, pos, neg));
+        if (NO_TALK.test(text)) {
+          delete store[slug];
+          done++;
+          console.log(`  ${slug.padEnd(34)} no summary: none of the sampled posts are about the film`);
+          continue;
+        }
         store[slug] = { text, posts, on: today };
         done++;
         console.log(`  ${slug.padEnd(34)} ${text}`);

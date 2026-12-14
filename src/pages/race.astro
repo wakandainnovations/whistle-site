@@ -8,7 +8,7 @@
 // before that move comes from src/data/score-history.json (see src/lib/history.ts).
 import Layout from '../layouts/Layout.astro';
 import { getListedFilms } from '../lib/films';
-import { whistlePhases, whistleScore, totalPosts, TIERS, FEW_POSTS_TAG, minGenuinePosts } from '../lib/score';
+import { whistlePhases, whistleScore, totalPosts, TIERS, FEW_POSTS_TAG, minGenuinePeople } from '../lib/score';
 import { LANGUAGES, RACE_HIDDEN } from '../site.config';
 import { inRace } from '../lib/now';
 import { scoreChanges } from '../lib/history';
@@ -19,8 +19,8 @@ const raceFilms = (await getListedFilms())
   .filter((f) => inRace(f) && !RACE_HIDDEN.includes(f.id)) // RACE_HIDDEN: e.g. pulled from theatres early
   .map((f) => {
     // Released films show their Current Whistle Score (posts from release day on), or their Whistle from all
-    // posts until MIN_GENUINE_POSTS genuine posts since release are in; upcoming ones their pre-release
-    // Whistle (whistlePhases). A film below MIN_GENUINE_POSTS genuine posts still races with the Whistle
+    // posts until MIN_GENUINE_PEOPLE people have posted since release; upcoming ones their pre-release
+    // Whistle (whistlePhases). A film with fewer than MIN_GENUINE_PEOPLE people posting still races with the Whistle
     // from the posts it has, marked `few` (dashed score, FEW_POSTS_TAG), as on its own page.
     const r = f.data.report;
     const ph = r ? whistlePhases(r, f.data.releaseDate, f.data.language) : null;
@@ -33,7 +33,7 @@ const raceFilms = (await getListedFilms())
       poster: f.data.poster ? f.data.poster.replace('/w500/', '/w185/') : null,
       score: ph?.head.score ?? (few ? whistleScore(ph!.head.sentiment) : null),
       few,
-      minPosts: minGenuinePosts(f.data.language),
+      minPosts: minGenuinePeople(f.data.language),
       label: ph?.head.label ?? null,
       pre: ph?.head.kind === 'current' ? ph.pre : null, // shown beside the Current Whistle Score
       // all posts, before and after release: drives "Loudest today" (posts in the last 24 hours)
@@ -83,7 +83,7 @@ const tiers = TIERS.map((t) => ({ name: t.name, min: t.min, max: t.max, waves: t
                   <b class="pop-title">{f.title}</b>
                   <span class="pop-when" data-when></span>
                   {f.label && <span class="pop-phase">{f.label}{f.pre !== null && <> · Pre-release {f.pre}%</>}</span>}
-                  {f.few && <span class="pop-few">{FEW_POSTS_TAG}: fewer than {f.minPosts} so far</span>}
+                  {f.few && <span class="pop-few">{FEW_POSTS_TAG}: fewer than {f.minPosts} people so far</span>}
                   <span class="pop-row"><span class="pop-tier" data-tier></span><span class="pop-chg" data-chg></span></span>
                 </span>
               </span>
@@ -95,7 +95,7 @@ const tiers = TIERS.map((t) => ({ name: t.name, min: t.min, max: t.max, waves: t
       <div class="wrap tl-legend">
         <span><i class="lg released"></i>In theatres: Current Whistle Score, from posts since release</span>
         <span><i class="lg upcoming"></i>Coming soon: pre-release buzz</span>
-        <span><i class="lg few"></i>Dashed score: very few genuine posts, can still swing</span>
+        <span><i class="lg few"></i>Dashed score: very few people posting, can still swing</span>
         <span class="lg-tip">Point at a poster for details</span>
       </div>
     </section>
@@ -528,7 +528,7 @@ const tiers = TIERS.map((t) => ({ name: t.name, min: t.min, max: t.max, waves: t
   function renderPins() {
     for (const pin of pins) {
       const st = snap.get(pin.dataset.id!);
-      if (!st) { pin.querySelector('[data-tier]')!.textContent = 'Too few genuine posts yet'; continue; }
+      if (!st) { pin.querySelector('[data-tier]')!.textContent = 'Too few people posting yet'; continue; }
       const tier = tierFor(st.now);
       pin.querySelector('[data-live]')!.textContent = String(st.now);
       pin.querySelector<HTMLElement>('.chip-score')!.dataset.band = String(tier.waves);

@@ -25,12 +25,13 @@ CREATE INDEX IF NOT EXISTS web_visitors_last_seen  ON web_visitors (last_seen);
 --   api  : a data endpoint: /data/*.json, /badge/*.svg, /sitemap.xml, robots.txt (logged by the proxy)
 --   view : an in-page view change without a reload, e.g. a films filter (sent by the page's beacon)
 --   ui   : a click on a tracked control, e.g. the race's "Coming soon" tab (sent by the beacon)
+--   time : seconds a page was visible, in duration_ms, sent by the beacon when the tab is hidden or closed
 CREATE TABLE IF NOT EXISTS web_events (
   id             bigserial   PRIMARY KEY,
   ts             timestamptz NOT NULL DEFAULT now(),
   visitor_id     uuid,
   is_new_visitor boolean     NOT NULL DEFAULT false, -- the cookie was issued on this request
-  kind           text        NOT NULL CHECK (kind IN ('page', 'api', 'view', 'ui')),
+  kind           text        NOT NULL CHECK (kind IN ('page', 'api', 'view', 'ui', 'time')),
   method         text,
   path           text        NOT NULL,              -- without the query string
   query          text,
@@ -45,6 +46,9 @@ CREATE TABLE IF NOT EXISTS web_events (
   country        text,
   ip_hash        text                               -- salted SHA-256 of the IP, never the IP itself
 );
+-- Older tables were created before 'time' existed.
+ALTER TABLE web_events DROP CONSTRAINT IF EXISTS web_events_kind_check;
+ALTER TABLE web_events ADD CONSTRAINT web_events_kind_check CHECK (kind IN ('page', 'api', 'view', 'ui', 'time')) NOT VALID;
 CREATE INDEX IF NOT EXISTS web_events_ts         ON web_events (ts);
 CREATE INDEX IF NOT EXISTS web_events_kind_ts    ON web_events (kind, ts);
 CREATE INDEX IF NOT EXISTS web_events_visitor_ts ON web_events (visitor_id, ts);

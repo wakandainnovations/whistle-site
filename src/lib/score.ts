@@ -6,7 +6,11 @@ import { TIERS, type Tier } from './tiers';
 /** 62 -> "62% Whistle" */
 export const scoreLabel = (score: number) => `${score}% Whistle`;
 
-export type Sentiment = { positive: number; neutral: number; negative: number };
+/**
+ * Genuine viewer posts by tone. `people`: how many different accounts posted them (the sync counts it,
+ * scripts/sync-aura.mjs peopleCounts); missing in a file synced before 2026-12-09, when the post count stands in.
+ */
+export type Sentiment = { positive: number; neutral: number; negative: number; people?: number };
 
 // ---------- the formula ----------
 //
@@ -22,11 +26,12 @@ export type Sentiment = { positive: number; neutral: number; negative: number };
 //    20 posts sits near μ; one with 2,000 is almost entirely its own. So the more posts we read, the
 //    more the score is the film's own.
 // 3. Only genuine viewer posts count. The sync leaves out promotion, the film's own team, news and box
-//    office posts, and counts a caption pasted by many accounts once (report.sentiment, see
+//    office posts, campaign waves, and counts a caption pasted by many accounts once (report.sentiment, see
 //    scripts/sync-aura.mjs screenedCounts). A Whistle is listed, ranked and promoted only once at least
-//    MIN_GENUINE_POSTS of them are in (hasWhistle): a small film's few posts are too easily one paid
-//    campaign. Below that the film's own page still shows it, tagged FEW_POSTS_TAG; elsewhere the film
-//    carries the FEW_POSTS_SHORT tag instead of a number.
+//    MIN_GENUINE_PEOPLE different people have posted them (hasWhistle; posts until 2026-12-09, changed at the
+//    user's request): one fan can post twenty times, and a campaign is many posts from few accounts, so the
+//    number of people says how many really talked about the film. Below that the film's own page still shows
+//    it, tagged FEW_POSTS_TAG; elsewhere the film carries the FEW_POSTS_SHORT tag instead of a number.
 
 /** Every sentiment-scored post: the evidence behind a Whistle. */
 export const totalPosts = (s: Sentiment) => s.positive + s.neutral + s.negative;
@@ -46,29 +51,35 @@ export function neutralWeight(posts: number): number {
 /** m: how many posts the catalog prior is worth. Past this, a film's own posts outweigh it. */
 export const PRIOR_WEIGHT = 50;
 
-/** A Whistle is listed, ranked and promoted only with at least this many genuine viewer posts behind it. */
-export const MIN_GENUINE_POSTS = 200;
+/** A Whistle is listed, ranked and promoted only once at least this many different people posted its genuine posts. */
+export const MIN_GENUINE_PEOPLE = 200;
 /**
  * Languages whose films are talked about online far less, so the minimum is lower: even Kannada's
  * biggest releases of Nov-Dec 2026 drew 100-425 genuine posts (Telugu's 1,300-3,400), and at 200 none
  * but one was ever listed. 100 posts still pin a Whistle to about ±8 points.
  */
-export const MIN_GENUINE_POSTS_BY_LANGUAGE: Record<string, number> = { Kannada: 100 };
-/** The genuine posts a film in this language needs for a listed Whistle. */
-export const minGenuinePosts = (language?: string | null) =>
-  (language && MIN_GENUINE_POSTS_BY_LANGUAGE[language]) || MIN_GENUINE_POSTS;
-/** Shown with a Whistle worked out from fewer than minGenuinePosts genuine posts (film page only). */
-export const FEW_POSTS_TAG = 'Very few genuine posts';
+export const MIN_GENUINE_PEOPLE_BY_LANGUAGE: Record<string, number> = {
+  Kannada: 100,
+  // Regional languages tracked from 2026-12-12 (user's choice: 100, like Kannada).
+  Gujarati: 100, Odia: 100, Assamese: 100, Bhojpuri: 100, Tulu: 100, Haryanvi: 100,
+};
+/** The people a film in this language needs posting genuine posts for a listed Whistle. */
+export const minGenuinePeople = (language?: string | null) =>
+  (language && MIN_GENUINE_PEOPLE_BY_LANGUAGE[language]) || MIN_GENUINE_PEOPLE;
+/** How many different people posted these genuine posts (the post count for a file synced before people were counted). */
+export const genuinePeople = (s: Sentiment) => s.people ?? totalPosts(s);
+/** Shown with a Whistle worked out from posts by fewer than minGenuinePeople people (film page only). */
+export const FEW_POSTS_TAG = 'Very few people posting';
 /** Where a film has posts but too few genuine ones for a listed Whistle (cards, boards, Race). */
 export const FEW_POSTS_SHORT = 'Few posts';
-/** Enough genuine posts to show a Whistle (minGenuinePosts for the film's language). */
-export const hasWhistle = (s: Sentiment, language?: string | null) => totalPosts(s) >= minGenuinePosts(language);
+/** Enough people behind the genuine posts to show a Whistle (minGenuinePeople for the film's language). */
+export const hasWhistle = (s: Sentiment, language?: string | null) => genuinePeople(s) >= minGenuinePeople(language);
 
 const cheers = (s: Sentiment) => s.positive + neutralWeight(totalPosts(s)) * s.neutral;
 
 // μ: the typical film's share, each real film counted once (so blockbusters don't set it), worked out
 // from the film files at build time. Sample films (invented numbers) and films with no posts are left
-// out, and so are films below MIN_GENUINE_POSTS (no Whistle of their own). Falls back to 0.65 before there
+// out, and so are films with fewer than MIN_GENUINE_PEOPLE people posting (no Whistle of their own). Falls back to 0.65 before there
 // are any such films.
 const filmFiles = import.meta.glob<{ sample?: boolean; language?: string; report?: { sentiment: Sentiment } | null }>(
   '../data/films/*.json',
@@ -88,7 +99,7 @@ export function whistleScore(s: Sentiment): number {
   return Math.round(whistleShare(s) * 100);
 }
 
-/** The Whistle lists and cards show for these counts: null below minGenuinePosts (FEW_POSTS_SHORT). */
+/** The Whistle lists and cards show for these counts: null below minGenuinePeople (FEW_POSTS_SHORT). */
 export function filmWhistle(s: Sentiment, language?: string | null): number | null {
   return hasWhistle(s, language) ? whistleScore(s) : null;
 }
@@ -105,9 +116,9 @@ export function whistleMargin(s: Sentiment): number {
 // half gets its own Whistle, worked out with the formula above:
 //   pre      posts before release day: the pre-release buzz
 //   current  posts from release day on: the "Current Whistle Score", what the crowd says having seen it
-// Each needs minGenuinePosts (by language) genuine posts of its own. The headline is the Current Whistle Score once the
+// Each needs minGenuinePeople (by language) people posting in that half. The headline is the Current Whistle Score once the
 // film is out and has enough posts since release. A released film without that falls back to the Whistle
-// from all its posts if those reach MIN_GENUINE_POSTS. An upcoming film shows its pre-release Whistle. With
+// from all its posts if MIN_GENUINE_PEOPLE people posted them. An upcoming film shows its pre-release Whistle. With
 // neither, there is no listed score ('none'): head.sentiment is then the posts the film page still scores,
 // tagged FEW_POSTS_TAG: for a released film its posts from release day on once there are
 // MIN_POSTS_SINCE_RELEASE of them (since 2026-12-07; before, all its posts, so trailer hype and comment bots
@@ -119,8 +130,8 @@ export const MIN_POSTS_SINCE_RELEASE = 10;
 
 export type HeadKind = 'current' | 'pre' | 'overall' | 'none';
 export type Phases = {
-  pre: number | null; // null below MIN_GENUINE_POSTS pre-release posts
-  current: number | null; // null until there are MIN_GENUINE_POSTS posts from release day on
+  pre: number | null; // null below MIN_GENUINE_PEOPLE people posting before release
+  current: number | null; // null until MIN_GENUINE_PEOPLE people have posted from release day on
   // `sentiment` is what the headline is (or, for 'none', would be) worked out from; `score` is null for 'none'
   head: { kind: HeadKind; label: string; sentiment: Sentiment; score: number | null; from: 'pre' | 'post' | 'all' };
 };
@@ -225,7 +236,7 @@ export function releaseTimeline(daily: number[], start: string, end: string, rel
 }
 
 /**
- * The Whistle from the genuine posts a film has when they are fewer than MIN_GENUINE_POSTS (headWhistle is
+ * The Whistle from the genuine posts a film has when fewer than MIN_GENUINE_PEOPLE people posted them (headWhistle is
  * null then): the score its own page shows tagged FEW_POSTS_TAG. null when the film has a listed Whistle, or
  * no genuine posts at all. Shown with a dashed outline wherever it appears.
  */

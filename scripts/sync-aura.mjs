@@ -21,16 +21,19 @@
 //   Different people posted      /dashboard/{id}/reach-direct
 //   When people were talking     /dashboard/sentiment-over-time-range, one total per day over a year that ends
 //                                today, or 300 days after release for older films
-//   Archived posts               AuraDataCopierService deletes posts older than 28 days after folding them into
-//                                mention_daily_archive / mention_caption_archive / collected_post_archive (its
-//                                PostRetention). Every count above that comes from posts (Whistle %, daily
-//                                totals, sentiment totals, posts collected) adds those archived counts back, so a
-//                                film keeps its score and trend after its posts are gone. The panels below
-//                                (topics, regions, accounts, post types, aspects), reach and views add back
-//                                mention_breakdown_archive / mention_views_archive / mention_author_archive the
-//                                same way; if those can't be read, keepPanels() keeps the last values instead.
+//   Archived posts               AuraDataCopierService deletes posts older than 28 days (its PostRetention), keeping
+//                                them in mentions_history / mention_entities_history and folding counts into
+//                                mention_daily_archive and the other *_archive tables. Since 2026-12-06 AuraService
+//                                reads live + history (the *_all views), so its totals, daily trend and panels
+//                                (topics, regions, accounts, post types, aspects) already cover deleted posts and
+//                                are used as they are. Adding the archive on top, as the sync did before
+//                                2026-12-09, counted every deleted post twice. The Whistle (screenedCounts), people,
+//                                reach and views are worked out here in psql from live posts + the archive tables.
 //   Loudest day                  the busiest day in that same year of daily totals
 //   Pre-release / Current      the same screened counts, split at the release day (screenedCounts)
+//   People behind the Whistle    psql table mention_people (scripts/sql/mention-people.sql): how many different
+//                                accounts posted the genuine posts, overall and per phase (sentiment.people);
+//                                a Whistle is listed once enough people are behind it (src/lib/score.ts)
 //   Out of every 100 posts       the same screened counts
 //   What got people talking      /dashboard/{id}/review-aspect-breakdown   ("Mention Drivers", Volume)
 //   Where the noise came from    /dashboard/{id}/audience-pulse            ("Top Regions by Buzz")
@@ -43,6 +46,7 @@
 
 import { readFile, writeFile, readdir, mkdir, rm } from 'node:fs/promises';
 import path from 'node:path';
+import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
@@ -63,6 +67,8 @@ const CONCURRENCY = 4;
 const AURA_DB = process.env.AURA_DB || 'aura'; // local Postgres holding `mentions`, for the screened counts
 const SIGNALS_SQL = path.join(ROOT, 'scripts/sql/mention-signals.sql');
 let signalsReady = false; // set once mention_signals is (re)created this run
+const PEOPLE_SQL = path.join(ROOT, 'scripts/sql/mention-people.sql');
+let peopleReady = false; // set once mention_people is refreshed this run (needs mention_signals and the archive)
 let archiveReady = false; // AuraDataCopierService's archive tables exist (it creates them on its first run)
 let breakdownReady = false; // ...and its breakdown / views / author archives (PostRetention since 2026-12-05)
 let awarenessById = null; // awarenessWithArchive(): id -> { views, level }, once per run
@@ -274,6 +280,12 @@ async function screenedCounts(id, releaseDate, warnings) {
       neutral: ph.pre.neutral + ph.post.neutral,
       negative: ph.pre.negative + ph.post.negative,
     };
+    const people = await peopleCounts(id, phase);
+    if (people) {
+      sentiment.people = people.all;
+      ph.pre.people = people.pre;
+      ph.post.people = people.post;
+    }
     return { sentiment, phases: dated ? ph : null, screened };
   } catch (e) {
     warnings.push(`screened counts: ${e.message.split('\n')[0]}`);
@@ -282,119 +294,40 @@ async function screenedCounts(id, releaseDate, warnings) {
 }
 
 /**
- * What AuraDataCopierService archived for the film before deleting its old posts: posts per day (every
- * post, like sentiment-over-time-range) and per sentiment (like platform-mentions). Empty when there is no
- * archive; null if psql fails.
+ * How many different people posted the film's genuine posts (table mention_people, scripts/sql/mention-people.sql):
+ * { all, pre, post }, `phase` being screenedCounts' split at the release day. A person who posted both before and
+ * after release counts once in `all`. Genuine posts deleted before mention_people existed (archived for a day
+ * before mention_people_meta 'since') have no account on record and count one person each. null when
+ * mention_people wasn't refreshed this run (the caller keeps the film file's last counts).
  */
-async function archivedCounts(id, warnings) {
-  const empty = { daily: [], sentiment: { positive: 0, neutral: 0, negative: 0 } };
-  if (!archiveReady || !Number.isInteger(id)) return empty;
-  const sql = `SELECT day, sentiment, sum(posts) FROM mention_daily_archive WHERE entity_id = ${id} GROUP BY 1, 2`;
-  try {
-    const { stdout } = await execFileP('psql', ['-d', AURA_DB, '-v', 'ON_ERROR_STOP=1', '-AtF', '|', '-c', sql]);
-    const out = { daily: [], sentiment: { positive: 0, neutral: 0, negative: 0 } };
-    for (const line of stdout.trim().split('\n').filter(Boolean)) {
-      const [day, sentiment, n] = line.split('|');
-      out.daily.push({ date: day, total: Number(n) });
-      const k = sentiment.toLowerCase();
-      if (k in out.sentiment) out.sentiment[k] += Number(n);
-    }
-    return out;
-  } catch (e) {
-    warnings.push(`archived counts: ${e.message.split('\n')[0]}`);
-    return null;
-  }
-}
-
-// ---------- the breakdown panels, reach and views, with archived posts added back ----------
-// AuraService builds these from posts that are not deleted yet. AuraDataCopierService's PostRetention folds
-// every post it deletes into mention_breakdown_archive / mention_views_archive / mention_author_archive, and
-// these add them back, with the same rules as AuraService's MentionRepository queries.
-
-async function psqlRows(sql) {
-  const { stdout } = await execFileP('psql', ['-d', AURA_DB, '-v', 'ON_ERROR_STOP=1', '-AtF', '|', '-c', sql], { maxBuffer: 64 << 20 });
-  return stdout.split('\n').filter(Boolean).map((l) => l.split('|'));
-}
-
-/** The film's archived breakdown rows, { dimension: [{ category, sentiment, posts, scoreSum }] }; null if psql fails. */
-async function archivedBreakdowns(id, warnings) {
-  if (!breakdownReady || !Number.isInteger(id)) return {};
-  try {
-    const out = {};
-    for (const [dimension, category, sentiment, posts, scoreSum] of await psqlRows(
-      `SELECT dimension, category, sentiment, posts, score_sum FROM mention_breakdown_archive WHERE entity_id = ${id}`)) {
-      (out[dimension] ??= []).push({ category, sentiment, posts: Number(posts), scoreSum: Number(scoreSum) });
-    }
-    return out;
-  } catch (e) {
-    warnings.push(`archived breakdowns: ${e.message.split('\n')[0]}`);
-    return null;
-  }
-}
-
-/**
- * Adds archived counts to one of AuraService's count lists (audience-pulse regions, author types, content
- * intents) and works the shares out again. `items` are AuraService's rows, `key` their category field and
- * `countKey` their count field. Left alone (null) when AuraService didn't answer: archive-only counts would
- * look complete while missing every live post.
- */
-function addArchived(items, key, countKey, archivedRows) {
-  if (!Array.isArray(items)) return items;
-  if (!archivedRows?.length) return items;
-  const counts = new Map(items.map((i) => [i[key], Number(i[countKey]) || 0]));
-  for (const r of archivedRows) counts.set(r.category, (counts.get(r.category) ?? 0) + r.posts);
-  const total = [...counts.values()].reduce((s, n) => s + n, 0);
-  return [...counts.entries()].sort((a, b) => b[1] - a[1])
-    .map(([k, n]) => ({ [key]: k, [countKey]: n, sharePct: total > 0 ? (n / total) * 100 : 0 }));
-}
-
-/** The film's live posts per review aspect and sentiment (for the majority sentiment), "ASPECT" -> { SENTIMENT: n }. */
-async function liveAspectSentiments(id) {
-  const out = new Map();
-  for (const [category, sentiment, n] of await psqlRows(
-    `SELECT m.review_aspect_category, coalesce(m.sentiment, ''), count(*) FROM mentions m
-     JOIN mention_entities me ON me.mention_id = m.id
-     WHERE me.managed_entity_id = ${id} AND m.review_aspect_category IS NOT NULL GROUP BY 1, 2`)) {
-    out.set(category, { ...(out.get(category) ?? {}), [sentiment]: Number(n) });
+async function peopleCounts(id, phase) {
+  if (!peopleReady) return null;
+  const byDay = phase.replace(/post_date/g, 'day');
+  const rows = await psqlRows(`
+    SELECT 'all', 'live', count(DISTINCT person) FROM mention_people WHERE entity_id = ${id}
+    UNION ALL
+    SELECT ${byDay}, 'live', count(DISTINCT person) FROM mention_people WHERE entity_id = ${id} GROUP BY 1
+    UNION ALL
+    SELECT ${byDay}, 'archived', sum(posts) FROM mention_daily_archive
+    WHERE entity_id = ${id} AND kind = 'genuine' AND day < (SELECT value::date FROM mention_people_meta WHERE key = 'since')
+    GROUP BY 1`).catch(() => null);
+  if (!rows) return null;
+  const out = { all: 0, pre: 0, post: 0 };
+  for (const [when, source, n] of rows) {
+    out[when] += Number(n);
+    if (source === 'archived') out.all += Number(n); // one person per archived post, in its phase and overall
   }
   return out;
 }
 
-/**
- * review-aspect-breakdown with archived posts added: posts, average sentiment score, share, and the majority
- * sentiment (MODE() over every post, ties going to the first sentiment alphabetically, as Postgres does).
- */
-async function aspectsWithArchive(id, breakdown, archivedRows, warnings) {
-  if (!breakdown || !archivedRows?.length) return breakdown;
-  try {
-    const live = await liveAspectSentiments(id);
-    const byCat = new Map();
-    for (const a of breakdown.aspects ?? []) {
-      byCat.set(a.category.toUpperCase(), { posts: a.totalPosts, scoreSum: (a.averageSentimentScore ?? 0) * a.totalPosts, moods: { ...(live.get(a.category.toUpperCase()) ?? {}) } });
-    }
-    for (const r of archivedRows) {
-      const c = byCat.get(r.category) ?? { posts: 0, scoreSum: 0, moods: {} };
-      c.posts += r.posts;
-      c.scoreSum += r.scoreSum;
-      if (r.sentiment) c.moods[r.sentiment] = (c.moods[r.sentiment] ?? 0) + r.posts;
-      byCat.set(r.category, c);
-    }
-    const total = [...byCat.values()].reduce((s, c) => s + c.posts, 0);
-    const aspects = [...byCat.entries()].map(([cat, c]) => {
-      const moods = Object.entries(c.moods).filter(([, n]) => n > 0).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-      return {
-        category: cat.toLowerCase(),
-        totalPosts: c.posts,
-        averageSentimentScore: c.posts > 0 ? c.scoreSum / c.posts : null,
-        sharePct: total > 0 ? (c.posts / total) * 100 : 0,
-        majoritySentiment: moods[0]?.[0]?.toLowerCase() ?? null,
-      };
-    }).sort((a, b) => b.totalPosts - a.totalPosts);
-    return { ...breakdown, aspects, totalClassifiedPosts: total };
-  } catch (e) {
-    warnings.push(`aspects with archive: ${e.message.split('\n')[0]}`);
-    return breakdown;
-  }
+// ---------- reach and views over live and archived posts ----------
+// Worked out here rather than taken from AuraService: they replace its answer (nothing is added to it), match it
+// for 100 of 103 films (2026-12-09), and leave out a film's archived posts when they were removed by hand (Rayavalasa, 2026-12-09:
+// AuraService's reach matches deleted posts by keyword and would still count them).
+
+async function psqlRows(sql) {
+  const { stdout } = await execFileP('psql', ['-d', AURA_DB, '-v', 'ON_ERROR_STOP=1', '-AtF', '|', '-c', sql], { maxBuffer: 64 << 20 });
+  return stdout.split('\n').filter(Boolean).map((l) => l.split('|'));
 }
 
 const RAW = [['X', 'x_posts'], ['YOUTUBE', 'youtube_comments'], ['REDDIT', 'reddit_posts'], ['INSTAGRAM', 'instagram_posts']];
@@ -571,7 +504,10 @@ async function savePoster(id, slug, warnings) {
     // drop an older copy saved with a different extension
     for (const f of await readdir(POSTERS_DIR)) if (f.startsWith(`${slug}.`) && f !== file) await rm(path.join(POSTERS_DIR, f));
     await writeFile(path.join(POSTERS_DIR, file), buf);
-    return `/posters/${file}`;
+    // content hash in the URL: Cloudflare tells browsers to cache images for 4h, so a poster replaced
+    // under the same file name would otherwise keep showing the old image
+    const v = createHash('sha1').update(buf).digest('hex').slice(0, 8);
+    return `/posters/${file}?v=${v}`;
   } catch (e) {
     if (e.status !== 404) warnings.push(`poster: ${e.message}`);
     return null;
@@ -597,7 +533,7 @@ async function syncFilm({ movie, slug, stats, release, tmdbId: trackedTmdbId }) 
   const releaseEnd = knownRelease ? addDays(knownRelease, AFTER_RELEASE_DAYS) : null;
   const end = releaseEnd && releaseEnd < today ? releaseEnd : today, start = addDays(end, -(LOOKBACK_DAYS - 1));
 
-  const [detail, platform, awarenessAura, reachAura, overTime, aspectsAura, pulseAura, intentAura, authorAura, poster, archived, brk, reachArch] = await Promise.all([
+  const [detail, platform, awarenessAura, reachAura, overTime, aspects, pulse, intentB, authorB, poster, reachArch] = await Promise.all([
     optional('details', `/entities/movie/${id}`, warnings),
     optional('sentiment', `/dashboard/${id}/platform-mentions`, warnings),
     optional('awareness', `/dashboard/${id}/awareness`, warnings),
@@ -608,17 +544,11 @@ async function syncFilm({ movie, slug, stats, release, tmdbId: trackedTmdbId }) 
     optional('top drivers', `/dashboard/${id}/content-intent-breakdown`, warnings),
     optional('author types', `/dashboard/${id}/author-type-breakdown`, warnings),
     savePoster(id, slug, warnings),
-    archivedCounts(id, warnings),
-    archivedBreakdowns(id, warnings),
     reachWithArchive(id, warnings),
   ]);
 
-  // AuraService's panels only see posts not deleted yet: the archived ones are added back. If the archive
-  // can't be read (brk null), AuraService's answers are used as they are and keepPanels() keeps what it lost.
-  const pulse = pulseAura && { ...pulseAura, regions: addArchived(pulseAura.regions, 'region', 'mentionCount', brk?.region) };
-  const authorB = authorAura && { ...authorAura, authorTypes: addArchived(authorAura.authorTypes, 'authorType', 'count', brk?.author_type) };
-  const intentB = intentAura && { ...intentAura, intents: addArchived(intentAura.intents, 'contentIntent', 'count', brk?.content_intent) };
-  const aspects = await aspectsWithArchive(id, aspectsAura, brk?.review_aspect, warnings);
+  // AuraService's panels cover deleted posts too (mentions_all): used as they are. keepPanels() keeps the last
+  // ones only for a panel AuraService didn't answer this run.
   const reach = reachArch !== null ? { uniqueUsers: reachArch, fromArchive: true } : reachAura;
   const archAwareness = awarenessById?.get(id);
   const awareness = archAwareness ? { totalViews: archAwareness.views, awarenessLevel: archAwareness.level, fromArchive: true } : awarenessAura;
@@ -631,30 +561,36 @@ async function syncFilm({ movie, slug, stats, release, tmdbId: trackedTmdbId }) 
   // AuraService's totals decide whether the film has a report at all; the Whistle uses the screened counts.
   // If psql can't be read this run, the last screened counts in the film file are kept, so a score never
   // falls back to counting promotion.
-  // AuraService only sees the posts not yet deleted; the archived ones are added back
+  // AuraService's counts cover deleted posts too (mentions_all)
   const auraSentiment = sentimentCounts(platform);
-  for (const k of Object.keys(auraSentiment)) auraSentiment[k] += archived?.sentiment[k] ?? 0;
   const posts = auraSentiment.positive + auraSentiment.neutral + auraSentiment.negative;
   const counted = posts > 0
     ? (await screenedCounts(id, releaseDate, warnings))
       ?? (existing?.report?.screened ? { sentiment: existing.report.sentiment, phases: existing.report.phases ?? null, screened: existing.report.screened } : null)
     : null;
   if (posts > 0 && !counted) warnings.push('no screened counts: Whistle counts every post this run');
+  // people behind the posts not counted this run (mention_people unreadable): keep the film file's last counts
+  if (counted && counted.sentiment.people === undefined) {
+    const old = existing?.report;
+    if (old?.sentiment?.people !== undefined) counted.sentiment.people = old.sentiment.people;
+    if (counted.phases && old?.phases?.pre?.people !== undefined) {
+      counted.phases.pre.people = old.phases.pre.people;
+      counted.phases.post.people = old.phases.post.people;
+    }
+    warnings.push('no people counts this run: kept the last ones');
+  }
   const sentiment = counted?.sentiment ?? auraSentiment;
-  // archived days are added to AuraService's (live) days; if the archive can't be read this run, the last
-  // trend in the film file is kept rather than one missing its deleted posts
-  const series = archived === null && existing?.report?.tracking && existing.report.mentions
+  // AuraService's days cover deleted posts too; if it couldn't be read this run, the last trend is kept
+  const series = overTime === null && existing?.report?.tracking && existing.report.mentions
     ? { ...existing.report.tracking, daily: existing.report.mentions.daily }
-    : dailyMentions(overTime && [...overTime, ...(archived?.daily ?? []).filter((d) => d.date >= start && d.date <= end)]);
+    : dailyMentions(overTime);
 
   let report = null;
   if (posts > 0) {
     const { top, where } = regions(pulse);
     // positive ÷ negative, straight from AuraService's Net Sentiment Score when it has one
-    // (AuraService's covers only posts not yet deleted, so once any are archived it is worked out here)
-    const hasArchive = (archived?.daily.length ?? 0) > 0;
     const net = auraSentiment.negative > 0
-      ? +((hasArchive ? 0 : stats?.netSentimentScore) || auraSentiment.positive / auraSentiment.negative).toFixed(2)
+      ? +(stats?.netSentimentScore || auraSentiment.positive / auraSentiment.negative).toFixed(2)
       : null;
     const tracking = series ?? { start: addDays(today, -89), end: today, daily: [] };
     report = {
@@ -674,11 +610,9 @@ async function syncFilm({ movie, slug, stats, release, tmdbId: trackedTmdbId }) 
       audience: { where, who: authorTypes(authorB), postType: intents(intentB), topics: topics(aspects) },
       aspects: aspectMoods(aspects),
     };
-    // with the archive read, an empty panel is really empty (e.g. only "unknown" regions): nothing is kept then
-    const fresh = breakdownReady && brk !== null;
+    // a panel AuraService answered is complete, so an empty one is really empty (e.g. only "unknown" regions)
     keepPanels(report, existing?.report, warnings, {
-      regions: fresh && !!pulseAura, where: fresh && !!pulseAura, who: fresh && !!authorAura,
-      postType: fresh && !!intentAura, topics: fresh && !!aspectsAura, aspects: fresh && !!aspectsAura,
+      regions: !!pulse, where: !!pulse, who: !!authorB, postType: !!intentB, topics: !!aspects, aspects: !!aspects,
     });
   }
 
@@ -782,6 +716,14 @@ async function main() {
   } catch (e) {
     console.log(`  ! archive tables: ${e.message.split('\n')[0]}`);
   }
+  if (signalsReady && archiveReady) {
+    try {
+      await execFileP('psql', ['-d', AURA_DB, '-q', '-v', 'ON_ERROR_STOP=1', '-f', PEOPLE_SQL]);
+      peopleReady = true;
+    } catch (e) {
+      console.log(`  ! mention_people: ${e.message.split('\n')[0]} (keeping each film's last people counts)`);
+    }
+  }
   try {
     awarenessById = await awarenessWithArchive();
   } catch (e) {
@@ -815,28 +757,8 @@ async function main() {
     for (const e of r.platformEntities ?? []) releaseById.set(e.entityId, r);
     releaseByName.set(String(r.entityName).toLowerCase(), r);
   }
-  // posts the collector gathered that AuraDataCopierService has since deleted, by entity name
-  const archivedCollected = new Map(); // lower-cased entity -> { x, instagram, ... }
-  if (archiveReady) {
-    try {
-      const { stdout } = await execFileP('psql', ['-d', AURA_DB, '-v', 'ON_ERROR_STOP=1', '-AtF', '|', '-c',
-        'SELECT entity, platform, posts FROM collected_post_archive']);
-      for (const line of stdout.trim().split('\n').filter(Boolean)) {
-        const [entity, platform, n] = line.split('|');
-        const k = entity.toLowerCase();
-        archivedCollected.set(k, { ...(archivedCollected.get(k) ?? {}), [platform]: Number(n) });
-      }
-    } catch (e) {
-      console.log(`  ! collected_post_archive: ${e.message.split('\n')[0]} (collected counts leave out deleted posts this run)`);
-    }
-  }
-  for (const r of releases) {
-    const extra = archivedCollected.get(String(r.entityName).toLowerCase());
-    if (!extra) continue;
-    r.collected = { ...(r.collected ?? {}) };
-    for (const [k, n] of Object.entries(extra)) r.collected[k] = (Number(r.collected[k]) || 0) + n;
-    r.collectedTotal = (r.collectedTotal ?? 0) + Object.values(extra).reduce((a, b) => a + b, 0);
-  }
+  // collected counts cover deleted posts too: AuraService reads the *_all views (live + history) since 2026-12-06,
+  // so collected_post_archive is not added on top (that counted every deleted post twice until 2026-12-09)
   // TMDB ids of the collector's tracked releases, by entity name (for cast, streaming and OTT dates)
   const tmdbByName = new Map();
   if (tmdbEnabled()) {

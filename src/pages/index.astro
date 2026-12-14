@@ -8,7 +8,7 @@ import Waves from '../components/Waves.astro';
 import TierChip from '../components/TierChip.astro';
 import WatchChips from '../components/WatchChips.astro';
 import Sparkline from '../components/Sparkline.astro';
-import { SITE, LANGUAGES } from '../site.config';
+import { SITE, LANGUAGES, OPTIONAL_LANGUAGES } from '../site.config';
 import { TIERS, headWhistle, fewWhistle, whistlePhases, FEW_POSTS_SHORT, FEW_POSTS_TAG, tierFor, scoreLabel, sentimentShares, releaseTimeline } from '../lib/score';
 import { plain } from '../lib/plain';
 import { recentByScore, RECENT_DAYS, runLabel, mostTalked, inRace, scoreSolid, daysToRelease } from '../lib/now';
@@ -21,7 +21,7 @@ const all = await getFilms();
 const listed = all.filter(isListed);
 const scoreOf = (f: Film) => headWhistle(f.data.report, f.data.releaseDate, f.data.language) ?? -1; // the film page's headline; -1: no Whistle yet
 const byScore = [...all].filter((f) => scoreOf(f) >= 0).sort((a, b) => scoreOf(b) - scoreOf(a));
-// Scores worth promoting: MIN_GENUINE_POSTS+ genuine posts behind the % (scoreSolid, src/lib/now.ts)
+// Scores worth promoting: MIN_GENUINE_PEOPLE+ people posting behind the % (scoreSolid, src/lib/now.ts)
 const topScores = byScore.filter((f) => isListed(f) && scoreSolid(f));
 const byNewest = [...listed].sort((a, b) => (b.data.releaseDate ?? '').localeCompare(a.data.releaseDate ?? ''));
 
@@ -235,7 +235,7 @@ const whyLine = (f: Film) => {
             {talked.map((film, i) => {
               const d = film.data;
               const s = scoreOf(film);
-              const few = s < 0 ? fewWhistle(d.report, d.releaseDate, d.language) : null; // too few genuine posts for a listed Whistle
+              const few = s < 0 ? fewWhistle(d.report, d.releaseDate, d.language) : null; // too few people posting for a listed Whistle
               const when = runLabel(film);
               return (
                 <li data-lang={d.language} hidden={i >= TALKED_SHOWN}>
@@ -309,7 +309,7 @@ const whyLine = (f: Film) => {
           ))}
         </div>
         <div class="langs">
-          {LANGUAGES.map((l) => <a class="pill" href={`/films?lang=${l}`}>{l} <span class="num">{all.filter((f) => f.data.language === l).length}</span></a>)}
+          {LANGUAGES.filter((l) => !OPTIONAL_LANGUAGES.has(l) || all.some((f) => f.data.language === l)).map((l) => <a class="pill" href={`/films?lang=${l}`}>{l} <span class="num">{all.filter((f) => f.data.language === l).length}</span></a>)}
           <a class="pill all" href="/films">All {all.length} films →</a>
         </div>
       </div>

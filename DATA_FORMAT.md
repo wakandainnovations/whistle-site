@@ -47,6 +47,7 @@ A film needs both `backdrop` and `trailer` to appear in the homepage's "Now on W
 |---|---|---|---|
 | `report.tracking.start`, `.end` | `"YYYY-MM-DD"` | First and last day of data collection | Date range |
 | `report.sentiment.positive` / `neutral` / `negative` | whole numbers | Post counts by tone | Sentiment distribution |
+| `report.sentiment.people` (also in `report.phases.pre` / `post`) | whole number, optional | How many different people posted those genuine posts. A Whistle is listed once enough people are behind it (200, Kannada 100). Without it the post count stands in. Set by the sync | Whether a film has a listed Whistle |
 | `report.netSentiment` | number or `null` | Positive ÷ negative, e.g. `1.6`. `null` when there are no negative posts | Net sentiment score |
 | `report.awareness.level` | text | e.g. `"High"` | Awareness |
 | `report.awareness.views` | whole number | Total views, e.g. `30100000` | Awareness (views) |

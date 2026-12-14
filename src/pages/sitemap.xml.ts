@@ -2,7 +2,7 @@
 // pages are also noindex), and so are the badge SVGs.
 import type { APIRoute } from 'astro';
 import { getFilms } from '../lib/films';
-import { ottLists } from '../lib/seo';
+import { ottLists, ottPath, hasOttPage } from '../lib/seo';
 
 // No trailing slashes: the canonical form (the server 301s /x/ to /x)
 const PAGES = ['/', '/films', '/release-dates', '/race', '/how', '/creators', '/contact', '/privacy', '/terms'];
@@ -18,6 +18,8 @@ export const GET: APIRoute = async ({ site }) => {
   const urls = [
     ...pages.map((p) => ({ loc: new URL(p, site).href, lastmod: built })),
     ...films.map((f) => ({ loc: new URL(`/films/${f.id}`, site).href, lastmod: f.data.syncedOn ?? f.data.watchCheckedOn ?? built })),
+    // one OTT page per film (src/pages/films/[slug]/ott.astro), dated by the last OTT check
+    ...films.filter((f) => hasOttPage(f.data)).map((f) => ({ loc: new URL(ottPath(f.id), site).href, lastmod: f.data.ott?.checkedOn ?? f.data.watchCheckedOn ?? f.data.syncedOn ?? built })),
   ];
   const body = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

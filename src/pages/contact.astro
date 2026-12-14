@@ -9,9 +9,9 @@ const L = SITE.legal;
 const topics = [
   { id: 'general', label: 'A general question' },
   { id: 'score', label: 'Something looks wrong with a score' },
-  { id: 'posts', label: 'Leave my posts out of the counts' },
   { id: 'privacy', label: 'A privacy request or complaint' },
   { id: 'creators', label: 'Creators and badges' },
+  { id: 'pro', label: 'Whistle Pro' },
   { id: 'partners', label: 'Press, studios and partnerships' },
 ];
 // Reversed, then base64: enough to keep the address out of scrapers' reach without a server.
@@ -78,7 +78,7 @@ const endpoint = L.formEndpoint;
   const send = document.getElementById('c-send');
   const topicSel = document.getElementById('c-topic');
 
-  // ?topic=privacy preselects the subject (used by links from the legal pages).
+  // ?topic=privacy preselects the subject (used by links from the legal pages; ?topic=pro from the film pages' Whistle Pro links).
   const want = new URLSearchParams(location.search).get('topic');
   if (want && topics.some((t) => t.id === want)) topicSel.value = want;
 

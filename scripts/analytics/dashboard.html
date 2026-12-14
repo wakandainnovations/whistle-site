@@ -65,6 +65,25 @@
   .err { background: #c0392b; color: #fff; padding: 10px 14px; border-radius: 10px; margin-bottom: 14px; }
   details { margin-top: 8px; }
   summary { cursor: pointer; color: var(--muted); font-size: 12.5px; }
+  .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+  .bar h2 { margin: 0; }
+  select { font: inherit; font-size: 13px; color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 4px 8px; }
+  .sub { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; margin: 12px 0; }
+  .sub h3 { font-size: 12px; font-weight: 600; color: var(--muted); margin: 0 0 6px; }
+  .note { color: var(--muted); font-size: 12.5px; margin: 0 0 10px; }
+  .pill { display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
+  .pill.new { color: var(--s-new); border-color: var(--s-new); }
+  .pill.ret { color: var(--s-ret); border-color: var(--s-ret); }
+  tr.sess { cursor: pointer; }
+  tr.sess:hover td { background: var(--grid); }
+  tr.sess td:first-child::before { content: "▸ "; color: var(--muted); }
+  tr.sess.open td:first-child::before { content: "▾ "; }
+  tr.steps td { background: var(--bg); padding: 8px 12px 10px 28px; }
+  tr.steps ol { margin: 0; padding-left: 18px; }
+  tr.steps li { margin: 2px 0; word-break: break-all; }
+  tr.steps .t { color: var(--muted); font-variant-numeric: tabular-nums; margin-right: 8px; }
+  .small { color: var(--muted); font-size: 12px; }
+  a.src { color: inherit; text-decoration: underline dotted; cursor: pointer; }
 </style>
 </head>
 <body>
@@ -93,6 +112,31 @@
     <details><summary>Show as table</summary><div class="scroll" id="daily-table"></div></details>
   </section>
 
+  <section class="card" style="margin-top:14px" id="referred-card">
+    <div class="bar">
+      <h2 id="ref-title">Visitors from other websites</h2>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+        <label class="small">Source <select id="source"><option value="">All other websites</option></select></label>
+        <div class="range" role="group" aria-label="Time on a page" id="stay">
+          <button type="button" data-min="0" title="Every visit">Any stay</button>
+          <button type="button" data-min="5" title="Stayed longer than 5 seconds on at least one page">&gt;5s</button>
+          <button type="button" data-min="10">&gt;10s</button>
+          <button type="button" data-min="30">&gt;30s</button>
+          <button type="button" data-min="60">&gt;1m</button>
+          <button type="button" data-min="300">&gt;5m</button>
+        </div>
+      </div>
+    </div>
+    <p class="note">Each row is one visit that started from a link on another site (search engines, social apps, other websites). Visitors are anonymous: there is no login, so a visitor is a random id kept in a cookie, and their IP address is never stored. Click a visit to see every page they opened, in order, and how long they stayed on each. The stay filter keeps visits where at least one page was looked at for longer than that. Time on a page is the time the tab was actually on screen; <b>~</b> marks an estimate (the wait until their next page) for visits from before this was measured. Times are in <span id="tz"></span>.</p>
+    <div class="scroll" id="ref-sources"></div>
+    <div class="sub">
+      <div><h3>Pages these visitors opened most</h3><div class="scroll" id="ref-pages"></div></div>
+      <div><h3>Their countries</h3><div class="scroll" id="ref-countries"></div></div>
+    </div>
+    <h3 class="small" style="margin:14px 0 6px" id="ref-count">Visits, newest first</h3>
+    <div class="scroll" id="ref-sessions"></div>
+  </section>
+
   <div class="grid">
     <section class="card"><h2>Most viewed pages</h2><div class="scroll" id="pages"></div></section>
     <section class="card"><h2>Page types</h2><div class="scroll" id="routes"></div></section>
@@ -115,7 +159,7 @@ const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<
 function table(el, rows, cols) {
   if (!rows.length) { el.innerHTML = '<div class="empty">Nothing yet in this range.</div>'; return; }
   el.innerHTML = `<table><thead><tr>${cols.map((c) => `<th class="${c.n ? 'n' : ''}">${c.h}</th>`).join('')}</tr></thead><tbody>${
-    rows.map((r) => `<tr>${cols.map((c) => `<td class="${c.n ? 'n' : c.p ? 'p' : ''}">${c.n ? fmt(r[c.k]) : esc(r[c.k])}</td>`).join('')}</tr>`).join('')
+    rows.map((r) => `<tr>${cols.map((c) => `<td class="${c.n ? 'n' : c.p ? 'p' : ''}">${c.html ? c.html(r) : c.n ? fmt(r[c.k]) : esc(r[c.k])}</td>`).join('')}</tr>`).join('')
   }</tbody></table>`;
 }
 
@@ -163,6 +207,140 @@ function chart(daily) {
   ]);
 }
 
+// ---------- visitors from other websites ----------
+let regionNames;
+try { regionNames = new Intl.DisplayNames(['en'], { type: 'region' }); } catch {}
+function countryName(code) {
+  if (!code || code === '?' || code === 'XX') return 'Unknown';
+  if (code === 'T1') return 'Tor network';
+  let name = code;
+  try { name = regionNames?.of(code) ?? code; } catch {}
+  const flag = /^[A-Z]{2}$/.test(code) ? String.fromCodePoint(...[...code].map((c) => 0x1f1a5 + c.charCodeAt(0))) : '';
+  return `${flag} ${name}`.trim();
+}
+
+function browserOf(ua = '') {
+  let m;
+  const b = (m = /Edg(?:A|iOS)?\/(\d+)/.exec(ua)) ? `Edge ${m[1]}`
+    : (m = /OPR\/(\d+)/.exec(ua)) ? `Opera ${m[1]}`
+    : (m = /SamsungBrowser\/(\d+)/.exec(ua)) ? `Samsung Internet ${m[1]}`
+    : /FBAN|FBAV/.test(ua) ? 'Facebook app' : /Instagram/.test(ua) ? 'Instagram app'
+    : (m = /(?:CriOS|Chrome)\/(\d+)/.exec(ua)) ? `Chrome ${m[1]}`
+    : (m = /(?:FxiOS|Firefox)\/(\d+)/.exec(ua)) ? `Firefox ${m[1]}`
+    : (m = /Version\/([\d.]+).*Safari/.exec(ua)) ? `Safari ${m[1]}`
+    : 'Other browser';
+  const os = /Windows NT 10/.test(ua) ? 'Windows 10/11' : /Windows/.test(ua) ? 'Windows'
+    : (m = /Android ([\d.]+)/.exec(ua)) ? `Android ${m[1]}`
+    : (m = /(?:iPhone|CPU) OS ([\d_]+)/.exec(ua)) ? `iOS ${m[1].replace(/_/g, '.')}`
+    : /iPad/.test(ua) ? 'iPadOS' : /Mac OS X/.test(ua) ? 'macOS' : /CrOS/.test(ua) ? 'ChromeOS' : /Linux/.test(ua) ? 'Linux' : 'Other OS';
+  return `${b} · ${os}`;
+}
+
+function duration(s) {
+  s = Math.round(+s || 0);
+  if (s < 60) return `${s}s`;
+  if (s < 3600) return `${Math.floor(s / 60)}m ${s % 60}s`;
+  return `${Math.floor(s / 3600)}h ${Math.floor((s % 3600) / 60)}m`;
+}
+
+const openKeys = new Set();
+let source = '', minSec = 0;
+try { source = localStorage.getItem('wa-source') || ''; minSec = +localStorage.getItem('wa-min') || 0; } catch {}
+const stayLabel = (m) => (m >= 60 ? `${m / 60}m` : `${m}s`);
+const dwell = (d, est) => (d == null ? '<span class="small">time unknown</span>' : `${est ? '~' : ''}${duration(d)}`);
+
+function setMin(m) {
+  minSec = m;
+  try { localStorage.setItem('wa-min', String(m)); } catch {}
+  load();
+}
+
+function setSource(s) {
+  source = s || '';
+  try { localStorage.setItem('wa-source', source); } catch {}
+  load();
+  $('referred-card').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function referred(r) {
+  $('tz').textContent = last.tz;
+  const sel = $('source');
+  const known = r.sources.map((x) => x.source);
+  if (source && !known.includes(source)) known.unshift(source);
+  sel.innerHTML = `<option value="">All other websites</option><option value="*">Everyone, including direct visits</option>${
+    known.filter((s) => s !== '*').map((s) => `<option value="${esc(s)}">${esc(s)}</option>`).join('')}`;
+  sel.value = source;
+  document.querySelectorAll('[data-min]').forEach((b) => b.setAttribute('aria-pressed', String(+b.dataset.min === minSec)));
+  $('ref-title').textContent = source === '*' ? 'All visits' : source ? `Visitors from ${source}` : 'Visitors from other websites';
+  const stay = minSec ? ` who stayed longer than ${stayLabel(minSec)} on a page` : '';
+  $('ref-count').textContent = r.total > r.sessions.length
+    ? `Newest ${fmt(r.sessions.length)} of ${fmt(r.total)} visits${stay}` : `${fmt(r.total)} visit(s)${stay}, newest first`;
+
+  table($('ref-sources'), r.sources, [
+    { h: 'Website', k: 'source', html: (x) => `<a class="src" data-src="${esc(x.source)}" title="Show only visits from this site">${esc(x.source)}</a>` },
+    { h: 'Visits', k: 'sessions', n: 1 }, { h: 'Visitors', k: 'visitors', n: 1 },
+    ...(minSec ? [{ h: `Stayed &gt;${stayLabel(minSec)}`, k: 'stayed', n: 1 }] : []),
+    { h: 'Left after 1 page', k: 'bounces', n: 1, html: (x) => `${fmt(x.bounces)} <span class="small">(${Math.round(100 * x.bounces / Math.max(1, x.sessions))}%)</span>` },
+    { h: 'Pages / visit', k: 'avg_pages', n: 1, html: (x) => esc(x.avg_pages) },
+    { h: 'Avg time', k: 'avg_seconds', n: 1, html: (x) => duration(x.avg_seconds) },
+    { h: 'Countries', k: 'countries', html: (x) => esc((x.countries ?? '').split(' ').filter(Boolean).map(countryName).join(', ')) },
+    { h: 'Last arrival', k: 'last_arrival' },
+  ]);
+  table($('ref-pages'), r.pages, [
+    { h: 'Page', k: 'page', p: 1 }, { h: minSec ? `Views &gt;${stayLabel(minSec)}` : 'Views', k: 'views', n: 1 }, { h: 'Visitors', k: 'visitors', n: 1 },
+    { h: 'Landed here', k: 'landings', n: 1 }, { h: 'Avg time', k: 'avg_dwell', n: 1, html: (x) => (x.avg_dwell == null ? '–' : duration(x.avg_dwell)) },
+  ]);
+  table($('ref-countries'), r.countries, [
+    { h: 'Country', k: 'country', html: (x) => esc(countryName(x.country)) }, { h: 'Visits', k: 'sessions', n: 1 }, { h: 'Visitors', k: 'visitors', n: 1 },
+  ]);
+
+  const el = $('ref-sessions');
+  if (!r.sessions.length) { el.innerHTML = `<div class="empty">No visits${minSec ? ` with a page looked at for longer than ${stayLabel(minSec)}` : ''} in this range.</div>`; return; }
+  el.innerHTML = `<table><thead><tr><th>Arrived</th><th>From</th><th>Visitor</th><th>Country</th><th>Device</th><th>Landed on</th><th class="n">Pages</th><th class="n">Longest on a page</th><th class="n">Time on site</th></tr></thead><tbody>${
+    r.sessions.map((x, i) => {
+      const who = x.no_cookie
+        ? `<span title="This browser blocks cookies or sends Do Not Track, so its pages are grouped by a hashed IP">${esc(x.id)}</span> <span class="pill">no cookie</span>`
+        : `<span title="Anonymous visitor id">${esc(x.id)}</span> ${x.returning
+            ? `<span class="pill ret" title="First seen ${esc(x.first_seen)}">returning · ${fmt(x.total_visits)} visits</span>`
+            : '<span class="pill new">new</span>'}`;
+      const steps = (x.steps ?? []).map((s) => `<li><span class="t">${esc(s.t)}</span>${
+        s.k === 'page' ? `${esc(s.p)} <span class="pill" title="${s.e ? 'Estimated: the wait until their next page' : 'Time the page was on screen'}">${dwell(s.d, s.e)}</span>`
+          : s.k === 'view' ? `<span class="small">changed view to</span> ${esc(s.p)}`
+          : `<span class="small">clicked</span> ${esc(s.l ?? '')} <span class="small">on ${esc(s.p)}</span>`
+      }</li>`).join('');
+      const key = esc(`${x.id}|${x.started}`), open = openKeys.has(`${x.id}|${x.started}`);
+      return `<tr class="sess${open ? ' open' : ''}" data-key="${key}">
+        <td style="white-space:nowrap">${esc(x.started)}</td>
+        <td style="white-space:nowrap" title="${esc(x.referrer ?? '')}">${esc(x.source)}</td>
+        <td style="white-space:nowrap">${who}</td>
+        <td style="white-space:nowrap">${esc(countryName(x.country))}</td>
+        <td><span title="${esc(x.user_agent)}">${esc(x.device ?? '?')} · ${esc(browserOf(x.user_agent ?? ''))}</span></td>
+        <td class="p">${esc(x.landing)}</td>
+        <td class="n">${fmt(x.pages)}</td>
+        <td class="n">${x.max_dwell == null ? '–' : duration(x.max_dwell)}</td>
+        <td class="n">${duration(x.seconds)}</td>
+      </tr><tr class="steps"${open ? '' : ' hidden'}><td colspan="9">
+        <div class="small">${!x.referrer ? 'Direct visit (typed the address, a bookmark, or an app that hides the link)' : `Came from ${esc(x.referrer)}`}${x.first_seen ? ` · first ever visit ${esc(x.first_seen)} · ${fmt(x.total_visits)} visit(s), ${fmt(x.total_pages)} page(s) all time` : ''}</div>
+        <div class="small" style="margin:2px 0 6px">${esc(x.user_agent ?? '')}</div>
+        <ol>${steps}</ol></td></tr>`;
+    }).join('')
+  }</tbody></table>`;
+}
+
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a.src');
+  if (a) { e.preventDefault(); setSource(a.dataset.src); return; }
+  const row = e.target.closest('tr.sess');
+  if (row) {
+    const open = row.classList.toggle('open');
+    const next = row.nextElementSibling;
+    if (next?.classList.contains('steps')) next.hidden = !open;
+    if (open) openKeys.add(row.dataset.key); else openKeys.delete(row.dataset.key);
+  }
+});
+$('source').addEventListener('change', (e) => setSource(e.target.value));
+document.querySelectorAll('[data-min]').forEach((b) => b.addEventListener('click', () => setMin(+b.dataset.min)));
+
 let days = 30;
 try { days = +localStorage.getItem('wa-days') || 30; } catch {}
 let last;
@@ -170,7 +348,7 @@ let last;
 async function load() {
   document.querySelectorAll('[data-days]').forEach((b) => b.setAttribute('aria-pressed', String(+b.dataset.days === days)));
   try {
-    const res = await fetch(`/admin/analytics/data?days=${days}`, { cache: 'no-store' });
+    const res = await fetch(`/admin/analytics/data?days=${days}${source ? `&source=${encodeURIComponent(source)}` : ''}${minSec ? `&min=${minSec}` : ''}`, { cache: 'no-store' });
     const d = await res.json();
     if (d.error) throw new Error(d.error);
     $('err').hidden = true;
@@ -183,13 +361,14 @@ async function load() {
     table($('apis'), d.apis, [{ h: 'Endpoint', k: 'route', p: 1 }, { h: 'Calls', k: 'calls', n: 1 }, { h: 'Callers', k: 'callers', n: 1 }, { h: 'Bot calls', k: 'bot_calls', n: 1 }, { h: 'Errors', k: 'errors', n: 1 }]);
     table($('apiTop'), d.apiTop, [{ h: 'URL', k: 'path', p: 1 }, { h: 'Calls', k: 'calls', n: 1 }, { h: 'Callers', k: 'callers', n: 1 }]);
     table($('views'), d.views, [{ h: 'Kind', k: 'kind' }, { h: 'View or control', k: 'what', p: 1 }, { h: 'Times', k: 'times', n: 1 }, { h: 'Visitors', k: 'visitors', n: 1 }]);
-    table($('referrers'), d.referrers, [{ h: 'Source', k: 'source', p: 1 }, { h: 'Views', k: 'views', n: 1 }, { h: 'Visitors', k: 'visitors', n: 1 }]);
-    table($('countries'), d.countries, [{ h: 'Country', k: 'country' }, { h: 'Visitors', k: 'visitors', n: 1 }, { h: 'Views', k: 'views', n: 1 }]);
+    referred(d.referred);
+    table($('referrers'), d.referrers, [{ h: 'Source', k: 'source', p: 1, html: (x) => x.source === '(direct)' ? esc(x.source) : `<a class="src" data-src="${esc(x.source)}" title="See these visitors">${esc(x.source)}</a>` }, { h: 'Views', k: 'views', n: 1 }, { h: 'Visitors', k: 'visitors', n: 1 }]);
+    table($('countries'), d.countries, [{ h: 'Country', k: 'country', html: (x) => esc(countryName(x.country)) }, { h: 'Visitors', k: 'visitors', n: 1 }, { h: 'Views', k: 'views', n: 1 }]);
     table($('devices'), d.devices, [{ h: 'Device', k: 'device' }, { h: 'Visitors', k: 'visitors', n: 1 }, { h: 'Views', k: 'views', n: 1 }]);
     table($('bots'), d.bots, [{ h: 'Agent', k: 'agent', p: 1 }, { h: 'Hits', k: 'hits', n: 1 }]);
     table($('visitors'), d.visitors, [
       { h: 'Visitor', k: 'id' }, { h: 'First seen', k: 'first_seen' }, { h: 'Last seen', k: 'last_seen' }, { h: 'Visits', k: 'visits', n: 1 },
-      { h: 'Pages', k: 'page_views', n: 1 }, { h: 'Device', k: 'device' }, { h: 'Country', k: 'country' }, { h: 'Landed on', k: 'first_path', p: 1 },
+      { h: 'Pages', k: 'page_views', n: 1 }, { h: 'Device', k: 'device' }, { h: 'Country', k: 'country', html: (x) => esc(countryName(x.country)) }, { h: 'Landed on', k: 'first_path', p: 1 },
     ]);
   } catch (e) {
     $('err').textContent = `Couldn't load metrics: ${e.message}`;

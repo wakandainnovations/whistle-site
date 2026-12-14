@@ -16,7 +16,7 @@ import { getFilms, isListed } from '../lib/films';
 import Logo from '../components/Logo.astro';
 import FramehouseLockup from '../components/FramehouseLockup.astro';
 import Waves from '../components/Waves.astro';
-import { SITE, LANGUAGES } from '../site.config';
+import { SITE, LANGUAGES, OPTIONAL_LANGUAGES } from '../site.config';
 import { TIERS, headWhistle, tierFor, scoreLabel } from '../lib/score';
 import { recentByScore } from '../lib/now';
 import { PLATFORMS } from '../lib/watch';
@@ -105,7 +105,7 @@ const here = Astro.url.pathname.replace(/\/$/, '');
               <div class="wrap mega-grid films-menu">
                 <div class="mega-col">
                   <span class="mega-h">By language</span>
-                  {LANGUAGES.map((l) => <a href={`/films?lang=${l}`}>{l}<span class="num">{langCount(l)}</span></a>)}
+                  {LANGUAGES.filter((l) => !OPTIONAL_LANGUAGES.has(l) || langCount(l) > 0).map((l) => <a href={`/films?lang=${l}`}>{l}<span class="num">{langCount(l)}</span></a>)}
                 </div>
                 <div class="mega-col">
                   <span class="mega-h">By whistle</span>
@@ -293,6 +293,20 @@ const here = Astro.url.pathname.replace(/\/$/, '');
             return out;
           };
         }
+        // Time on page ('time'): seconds the page was actually visible, sent whenever the tab is hidden or closed
+        // (the server adds the pieces up). Background tabs don't count.
+        const page = location.pathname;
+        let shownAt = document.visibilityState === 'visible' ? Date.now() : 0;
+        const report = () => {
+          if (!shownAt) return;
+          const s = Math.round((Date.now() - shownAt) / 100) / 10;
+          shownAt = 0;
+          if (s >= 0.5) send('time', page, String(s));
+        };
+        const resume = () => { if (!shownAt && document.visibilityState === 'visible') shownAt = Date.now(); };
+        document.addEventListener('visibilitychange', () => (document.visibilityState === 'hidden' ? report() : resume()));
+        addEventListener('pagehide', report);
+        addEventListener('pageshow', resume); // back/forward cache restores the page without a reload
         // data-* attribute on a control -> what to call it in the dashboard
         const CONTROLS = { show: 'race show', rlang: 'race language', pick: 'picks platform', langPick: 'picks language', langf: 'films language', band: 'films band', pro: 'pro', track: 'click' };
         const sel = '[data-show],[data-rlang],[data-pick],[data-lang-pick],[data-langf],[data-band],[data-pro],.locked,[data-track],[data-copy],[data-copy-from]';

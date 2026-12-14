@@ -1,0 +1,226 @@
+---
+// /films/<slug>/ott: one page per film answering what people type about streaming it:
+// "<film> ott", "<film> ott release", "<film> ott release date", "<film> movie ott", "<film> ott platform",
+// "where to watch <film>". The film page keeps a short OTT section that links here; this page is the
+// one built for those searches (its title, h1 and answers lead with the OTT status). Only films with a
+// confirmed OTT platform get this page (lib/seo.ts hasOttPage).
+//
+// Only real data: film.ott (set by hand from an announcement, or TMDB) and real `watch` lists. When nothing
+// is announced the page says so and gives the usual 4-to-8-week window, always labelled as an estimate.
+import type { CollectionEntry } from 'astro:content';
+import { getFilms } from '../../../lib/films';
+import Layout from '../../../layouts/Layout.astro';
+import Poster from '../../../components/Poster.astro';
+import WatchChips from '../../../components/WatchChips.astro';
+import { headWhistle, tierFor, scoreLabel, formatDate } from '../../../lib/score';
+import { ottStatus, ottSentence, releaseSentence, creditsSentence, todayIST, longDay, ottLists, ottPath, titleVariants, ottWindow, hasOttPage } from '../../../lib/seo';
+
+export async function getStaticPaths() {
+  const films = (await getFilms()).filter((f) => !f.data.sample);
+  return films.filter((film) => hasOttPage(film.data)).map((film) => ({ params: { slug: film.id }, props: { film, films } }));
+}
+
+const { film, films } = Astro.props as { film: CollectionEntry<'films'>; films: CollectionEntry<'films'>[] };
+const f = film.data;
+const site = Astro.site!;
+const today = todayIST();
+const filmUrl = new URL(`/films/${film.id}`, site).href;
+const pageUrl = new URL(ottPath(film.id), site).href;
+const ott = ottStatus(f, today);
+const ottLine = ottSentence(f, today);
+const upcoming = !!f.postponed || (!!f.releaseDate && f.releaseDate > today);
+const released = !!f.releaseDate && !upcoming;
+const score = headWhistle(f.report, f.releaseDate, f.language);
+const variants = titleVariants(f.title, f.aka);
+const short = (iso: string) => formatDate(iso, { month: 'short', day: 'numeric', year: 'numeric' });
+
+// The usual window, only while nothing is announced (an announced platform with no date still gets it)
+const window = ott.kind === 'unannounced' || ott.kind === 'announced' ? ottWindow(f.releaseDate) : null;
+const windowAhead = window && window.to >= today ? window : null;
+const windowText = windowAhead
+  ? `Most ${f.language} films reach OTT four to eight weeks after their theatrical release, so ${f.title} would usually arrive between ${longDay(windowAhead.from)} and ${longDay(windowAhead.to)}. That's an estimate from the usual window, not an announcement: this page changes as soon as the date is confirmed.`
+  : window
+    ? `Most ${f.language} films reach OTT within eight weeks of release, and ${f.title} is past that point. Some films take longer to sell their streaming rights; this page changes as soon as a date is confirmed.`
+    : null;
+
+// ---------- title and description: the status first, since that's what the searcher wants ----------
+const fullTitle = ott.kind === 'streaming'
+  ? `${f.title} OTT Release Date: Streaming on ${ott.platform} Now | Whistle`
+  : ott.kind === 'dated'
+    ? `${f.title} OTT Release Date: ${short(ott.date)}${ott.platform ? ` on ${ott.platform}` : ''} | Whistle`
+    : ott.kind === 'announced'
+      ? `${f.title} OTT Release Date & Platform: Coming to ${ott.platform} | Whistle`
+      : `${f.title} OTT Release Date & Platform: When & Where to Watch | Whistle`;
+// Kept under ~160 characters so search results show all of it: status, theatrical date, what's on the page
+const statusShort = ott.kind === 'streaming' ? `streaming on ${ott.platform}${ott.since ? ` since ${short(ott.since)}` : ''}`
+  : ott.kind === 'dated' ? `on ${ott.platform ?? 'OTT'} from ${short(ott.date)}`
+  : ott.kind === 'announced' ? `coming to ${ott.platform}, date not announced yet`
+  : 'not announced yet';
+const description = `${f.title} (${f.language}) movie OTT release date & platform: ${statusShort}.${f.releaseDate ? ` ${released ? 'In theatres since' : 'In theatres'} ${short(f.releaseDate)}.` : ''} Where to watch ${f.title} online.`;
+// The headline answer. With nothing announced for a film already out, the window panel below explains the
+// usual timing, so the answer doesn't repeat it.
+const heroLine = ott.kind === 'unannounced' && released ? `The OTT release date and platform for ${f.title} haven't been announced yet.` : ottLine;
+
+// ---------- quick answers (shown and marked up as FAQPage) ----------
+const platformAnswer = ott.kind === 'streaming'
+  ? `${f.title} is streaming on ${ott.platform} in India${f.watch.length > 1 ? `, and also on ${f.watch.slice(1).join(' and ')}` : ''}.`
+  : ott.kind === 'dated' && ott.platform
+    ? `${f.title} will stream on ${ott.platform} from ${longDay(ott.date)}.`
+    : ott.kind === 'announced'
+      ? `${f.title}'s streaming rights are with ${ott.platform}. The OTT release date hasn't been announced yet.`
+      : `The OTT platform for ${f.title} hasn't been announced yet.${upcoming ? ' It releases in theatres first.' : ''}`;
+const faq: [string, string][] = [
+  [`What is the ${f.title} OTT release date?`, ott.kind === 'unannounced' || ott.kind === 'announced' ? `${heroLine}${windowText ? ` ${windowText}` : ''}` : ottLine],
+  [`Which OTT platform has ${f.title}?`, platformAnswer],
+  [`Where can I watch ${f.title} online?`, ott.kind === 'streaming'
+    ? `Watch ${f.title} on ${ott.platform}${f.watch.length > 1 ? ` or ${f.watch.slice(1).join(' or ')}` : ''} with a subscription in India.`
+    : released ? `${f.title} isn't streaming yet. ${ott.kind === 'dated' ? `It starts on ${ott.platform ?? 'OTT'} on ${longDay(ott.date)}.` : 'For now it is only in theatres.'}` : `${f.title} releases in theatres first, then on OTT.`],
+  [`When did ${f.title} release in theatres?`, releaseSentence(f, today)],
+  ...(score !== null && released ? [[`Is ${f.title} worth watching?`, `${f.title} has a ${score}% Whistle from public posts (${tierFor(score).name}). Read the full ${f.title} review and audience rating on Whistle.`] as [string, string]] : []),
+];
+
+// ---------- more films on OTT, linked to their OTT pages ----------
+const lists = ottLists(films, today);
+const samePlatform = (p: string | null) => (x: { film: CollectionEntry<'films'> }) => x.film.id !== film.id && (!p || ('platform' in x && (x as { platform: string | null }).platform === p));
+const platform = ott.kind === 'unannounced' ? null : ott.platform;
+const others = [
+  ...lists.coming.filter(samePlatform(platform)),
+  ...lists.fresh.filter(samePlatform(platform)),
+  ...lists.announced.filter(samePlatform(platform)),
+].filter((x) => hasOttPage(x.film.data, today));
+const more = (others.length >= 3 ? others : [...lists.coming, ...lists.fresh, ...lists.announced].filter((x) => x.film.id !== film.id && hasOttPage(x.film.data, today))).slice(0, 6);
+const moreTitle = others.length >= 3 && platform ? `More on ${platform}` : 'More new OTT releases';
+
+// ---------- structured data ----------
+const webPageLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  '@id': pageUrl,
+  url: pageUrl,
+  name: fullTitle,
+  description,
+  inLanguage: 'en-IN',
+  isPartOf: { '@id': new URL('/#website', site).href },
+  about: { '@type': 'Movie', '@id': `${filmUrl}#movie`, name: f.title, ...(f.aka.length + variants.length && { alternateName: [...f.aka, ...variants] }), url: filmUrl },
+  ...((f.ott?.checkedOn ?? f.watchCheckedOn ?? f.syncedOn) && { dateModified: f.ott?.checkedOn ?? f.watchCheckedOn ?? f.syncedOn }),
+};
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+};
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: new URL('/', site).href },
+    { '@type': 'ListItem', position: 2, name: 'OTT releases', item: new URL('/ott-releases', site).href },
+    { '@type': 'ListItem', position: 3, name: f.title, item: filmUrl },
+    { '@type': 'ListItem', position: 4, name: 'OTT release date', item: pageUrl },
+  ],
+};
+const shareImage = f.backdrop ?? (f.poster && !/\.avif(\?|$)/.test(f.poster) ? f.poster : null);
+const checked = f.ott?.checkedOn ?? f.watchCheckedOn;
+---
+<Layout fullTitle={fullTitle} description={description} image={shareImage ?? undefined} jsonLd={[webPageLd, breadcrumbLd, faqLd]}>
+  <main>
+    <section class="wrap ott-page">
+      <nav class="crumb" aria-label="Breadcrumb"><a href="/ott-releases">OTT releases</a> / <a href={`/films/${film.id}`}>{f.title}</a> / OTT</nav>
+
+      <header class="ott-hero">
+        <Poster language={f.language} year={f.year} title={f.title} poster={f.poster} eager />
+        <div>
+          <span class="eyebrow">Where to watch · {f.language} movie</span>
+          <h1>{f.title} OTT release date &amp; platform</h1>
+          {variants.length > 0 && <p class="aka">Also spelled {variants.join(', ')}</p>}
+          <p class="answer">{heroLine}</p>
+          {ott.kind === 'streaming' && f.watch.length > 0 && <div class="chips"><WatchChips watch={f.watch} tmdbId={f.tmdbId} title={f.title} size="md" label /></div>}
+          <dl class="ott-facts">
+            <div><dt>OTT platform</dt><dd>{ott.kind === 'unannounced' ? 'Not announced yet' : ott.platform ?? 'Not confirmed'}</dd></div>
+            <div><dt>OTT release date</dt><dd>{ott.kind === 'dated' ? longDay(ott.date) : ott.kind === 'streaming' ? (ott.since ? longDay(ott.since) : 'Streaming now') : 'Not announced yet'}</dd></div>
+            <div><dt>In theatres</dt><dd>{f.releaseDate ? longDay(f.releaseDate) : 'Date not announced'}</dd></div>
+            {windowAhead && <div class="est"><dt>Usual OTT window (estimate)</dt><dd>{short(windowAhead.from)} to {short(windowAhead.to)}</dd></div>}
+          </dl>
+          <p class="note">
+            {f.ott?.manual && f.ott.source ? <>Source: <a href={f.ott.source} target="_blank" rel="noopener nofollow">the announcement</a>. </> : null}
+            {checked && <>Last checked {longDay(checked)}.</>}
+          </p>
+        </div>
+      </header>
+
+      <div class="rows">
+        {windowText && (
+          <div class="panel">
+            <h2>When will {f.title} come to OTT?</h2>
+            <p>{windowText}</p>
+          </div>
+        )}
+
+        <div class="panel">
+          <h2>About {f.title}</h2>
+          <p>
+            {creditsSentence(f) || `${f.title} is a ${f.language} film.`}
+            {' '}{releaseSentence(f, today)}
+            {f.genres.length > 0 && <> Genre: {f.genres.join(', ')}.</>}
+            {f.runtime && <> Runtime: {f.runtime}.</>}
+          </p>
+          {score !== null ? (
+            <p class="whistle">The crowd gave it <b>{scoreLabel(score)}</b> ({tierFor(score).name}) from public posts. <a href={`/films/${film.id}`}>Read the {f.title} review &amp; audience rating →</a></p>
+          ) : (
+            <p class="whistle"><a href={`/films/${film.id}`}>See the {f.title} audience buzz, trailer and release details →</a></p>
+          )}
+        </div>
+
+        <div class="panel faq">
+          <h2>{f.title} OTT: quick answers</h2>
+          <dl class="faq-list">
+            {faq.map(([q, a]) => <div><dt><h3>{q}</h3></dt><dd>{a}</dd></div>)}
+          </dl>
+        </div>
+
+        {more.length > 0 && (
+          <div class="panel">
+            <h2>{moreTitle}</h2>
+            <ul class="more">
+              {more.map((x) => {
+                const s = ottStatus(x.film.data, today);
+                const when = s.kind === 'streaming' ? `Streaming on ${s.platform}` : s.kind === 'dated' ? `${s.platform ?? 'OTT'} from ${short(s.date)}` : s.kind === 'announced' ? `Coming to ${s.platform}` : '';
+                return <li><a href={ottPath(x.film.id)}><b>{x.film.data.title} OTT</b><span>{x.film.data.language} · {when}</span></a></li>;
+              })}
+            </ul>
+            <p class="note"><a href="/ott-releases">Every new OTT release →</a></p>
+          </div>
+        )}
+      </div>
+    </section>
+  </main>
+</Layout>
+
+<style>
+  .ott-page { padding-block: 20px 72px; max-width: 980px; }
+  .crumb { font-size: 14px; color: var(--faint); margin-bottom: 20px; }
+  .crumb a { color: var(--muted); }
+  .ott-hero { display: grid; grid-template-columns: 150px 1fr; gap: 28px; align-items: start; margin-bottom: 32px; }
+  @media (max-width: 640px) { .ott-hero { grid-template-columns: 96px 1fr; gap: 16px; } }
+  h1 { font-family: var(--font-display); font-weight: 900; font-size: clamp(34px, 5vw, 60px); text-transform: uppercase; line-height: .95; margin: 8px 0 0; }
+  .aka { margin-top: 8px; font-size: 15px; color: var(--muted); }
+  .answer { font-size: 19px; margin: 16px 0 0; }
+  .chips { margin-top: 12px; }
+  .ott-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 18px 0 10px; }
+  .ott-facts div { padding: 14px 16px; border-radius: var(--radius); border: 1px solid var(--line); background: var(--surface-2); }
+  .ott-facts .est { border-style: dashed; }
+  .ott-facts dt { font-family: var(--font-mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--faint); }
+  .ott-facts dd { margin: 4px 0 0; font-weight: 600; font-size: 17px; }
+  .note { font-size: 14px; color: var(--faint); margin: 6px 0 0; }
+  .note a, .whistle a, .faq a { color: var(--gold-text); }
+  .panel h2 { font-family: var(--font-display); font-weight: 800; font-size: clamp(24px, 3vw, 32px); text-transform: uppercase; line-height: 1; margin: 0 0 12px; }
+  .panel p { color: var(--muted); margin: 0 0 8px; }
+  .faq-list { margin: 8px 0 0; display: flex; flex-direction: column; }
+  .faq-list div { padding: 14px 0; border-top: 1px dashed var(--line); }
+  .faq-list dt h3 { font-size: 17px; font-weight: 600; margin: 0; }
+  .faq-list dd { margin: 6px 0 0; color: var(--muted); }
+  .more { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
+  .more a { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border: 1px solid var(--line); border-radius: var(--radius); }
+  .more a:hover { border-color: var(--gold-text); }
+  .more span { font-size: 14px; color: var(--faint); }
+</style>

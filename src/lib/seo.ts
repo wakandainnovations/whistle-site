@@ -119,3 +119,47 @@ export function ottLists(films: Film[], today = todayIST()) {
   announced.sort((a, b) => (b.film.data.releaseDate ?? '').localeCompare(a.film.data.releaseDate ?? ''));
   return { coming, fresh, announced };
 }
+
+// ---------- /films/<slug>/ott ----------
+/** The film's OTT page. For "<film> ott", "<film> ott release date", "<film> movie ott platform". */
+export const ottPath = (id: string) => `/films/${id}/ott`;
+/** Only films whose OTT platform is confirmed (streaming, dated on a named platform, or announced) get an
+ *  OTT page; with nothing announced there's nothing for that page to answer. */
+export const hasOttPage = (f: Film['data'], today = todayIST()) => {
+  const s = ottStatus(f, today);
+  return s.kind !== 'unannounced' && !!s.platform;
+};
+
+// Telugu/Tamil/Kannada/Malayalam postpositions people often write joined to the word before them
+// ("Aakasam Lo" -> "Aakasamlo").
+const PARTICLES = new Set(['lo', 'ki', 'ku', 'ni', 'nu', 'na', 'le', 'la', 'il', 'ul']);
+/**
+ * Other ways people spell a transliterated title in search: doubled vowels written single
+ * ("Aakasam" -> "Akasam") and a postposition joined to the word before it ("Aakasam Lo" -> "Aakasamlo").
+ * Used for alternateName and one "also spelled" line, never repeated keyword lists.
+ */
+export function titleVariants(title: string, aka: string[] = [], max = 3): string[] {
+  const join = (s: string) => s.split(' ').reduce<string[]>((out, w) => {
+    if (out.length && PARTICLES.has(w.toLowerCase())) out[out.length - 1] += w.toLowerCase();
+    else out.push(w);
+    return out;
+  }, []).join(' ');
+  const single = (s: string) => s.replace(/([aeiou])\1/gi, '$1');
+  const seen = new Set([title.toLowerCase(), ...aka.map((a) => a.toLowerCase())]);
+  const out: string[] = [];
+  for (const v of [single(join(title)), join(title), single(title)]) {
+    if (!/^[\x20-\x7E]+$/.test(v) || seen.has(v.toLowerCase())) continue;
+    seen.add(v.toLowerCase());
+    out.push(v);
+  }
+  return out.slice(0, max);
+}
+
+/** Days after the theatrical release most South Indian films reach OTT (the usual 4 to 8 weeks). */
+export const OTT_WINDOW_DAYS = [28, 56] as const;
+/** The usual OTT window from the theatrical date: an estimate, labelled as one wherever it's shown. */
+export function ottWindow(releaseDate: string | null): { from: string; to: string } | null {
+  if (!releaseDate) return null;
+  const at = (n: number) => { const d = new Date(`${releaseDate}T00:00:00Z`); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+  return { from: at(OTT_WINDOW_DAYS[0]), to: at(OTT_WINDOW_DAYS[1]) };
+}

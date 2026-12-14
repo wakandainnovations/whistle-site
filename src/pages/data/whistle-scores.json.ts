@@ -9,7 +9,7 @@
 // Shape:
 //   { generatedAt, films: [{ slug, auraId, auraName, title, aka, language, releaseDate, whistle,
 //                            buzz: { "YYYY-MM-DD": 0-100, ... } }] }
-// `whistle` is 0-100, or null for a film listed without a score (or with fewer than MIN_GENUINE_POSTS genuine posts). `buzz` has one entry per tracked day
+// `whistle` is 0-100, or null for a film listed without a score (or with fewer than MIN_GENUINE_PEOPLE people posting). `buzz` has one entry per tracked day
 // (tracking.start to tracking.end); a day the collector never tracked has no entry, the way the chart
 // draws it as no data.
 import type { APIRoute } from 'astro';

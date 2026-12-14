@@ -2,14 +2,16 @@
 // /ott-releases: films with an announced OTT date ahead, and films that started streaming recently, with
 // their Whistle. For "new OTT releases", "<language> OTT release this week". Built from film.ott (TMDB or
 // set by hand) and real streaming data only, never the placeholder platforms (lib/seo.ts ottLists).
-// With nothing to list, the page is kept out of search (noindex) and out of the sitemap.
+// With nothing to list, the page is kept out of search (noindex) and out of the sitemap. Rows link to the
+// film's OTT page (/films/<slug>/ott), which exists for every film listed here (a confirmed platform).
 import Layout from '../layouts/Layout.astro';
 import ReleaseRow from '../components/ReleaseRow.astro';
 import { getFilms } from '../lib/films';
-import { todayIST, ottLists, daysFrom } from '../lib/seo';
+import { todayIST, ottLists, daysFrom, ottPath, hasOttPage } from '../lib/seo';
 
 const today = todayIST();
-const { coming, fresh, announced } = ottLists((await getFilms()).filter((f) => !f.data.sample), today);
+const films = (await getFilms()).filter((f) => !f.data.sample);
+const { coming, fresh, announced } = ottLists(films, today);
 const empty = coming.length + fresh.length + announced.length === 0;
 const year = today.slice(0, 4);
 const note = (date: string) => {
@@ -23,7 +25,7 @@ const itemList = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
   name: 'New and upcoming OTT releases',
-  itemListElement: [...coming, ...fresh, ...announced].map((x, i) => ({ '@type': 'ListItem', position: i + 1, url: new URL(`/films/${x.film.id}`, site).href, name: `${x.film.data.title} on ${x.platform ?? 'OTT'}` })),
+  itemListElement: [...coming, ...fresh, ...announced].map((x, i) => ({ '@type': 'ListItem', position: i + 1, url: new URL(hasOttPage(x.film.data, today) ? ottPath(x.film.id) : `/films/${x.film.id}`, site).href, name: `${x.film.data.title} on ${x.platform ?? 'OTT'}` })),
 };
 ---
 <Layout
@@ -43,19 +45,19 @@ const itemList = {
       {coming.length > 0 && (
         <div class="rel-group">
           <h2>Coming to OTT</h2>
-          <ul class="list-plain">{coming.map((x) => <ReleaseRow film={x.film} date={x.date} dateNote={note(x.date)} extra={x.platform ?? 'Platform not confirmed'} />)}</ul>
+          <ul class="list-plain">{coming.map((x) => <ReleaseRow film={x.film} href={hasOttPage(x.film.data, today) ? ottPath(x.film.id) : undefined} date={x.date} dateNote={note(x.date)} extra={x.platform ?? 'Platform not confirmed'} />)}</ul>
         </div>
       )}
       {announced.length > 0 && (
         <div class="rel-group">
           <h2>OTT platform confirmed, date to be announced</h2>
-          <ul class="list-plain">{announced.map((x) => <ReleaseRow film={x.film} date={null} noDate="TBA" extra={x.platform} />)}</ul>
+          <ul class="list-plain">{announced.map((x) => <ReleaseRow film={x.film} href={hasOttPage(x.film.data, today) ? ottPath(x.film.id) : undefined} date={null} noDate="TBA" extra={x.platform} />)}</ul>
         </div>
       )}
       {fresh.length > 0 && (
         <div class="rel-group">
           <h2>Now streaming</h2>
-          <ul class="list-plain">{fresh.map((x) => <ReleaseRow film={x.film} date={x.date} extra={x.platform} />)}</ul>
+          <ul class="list-plain">{fresh.map((x) => <ReleaseRow film={x.film} href={hasOttPage(x.film.data, today) ? ottPath(x.film.id) : undefined} date={x.date} extra={x.platform} />)}</ul>
         </div>
       )}
       {empty && <p class="empty">No OTT release dates have been announced for the films we track yet. Check back soon, or see <a href="/release-dates">what's releasing in theatres</a>.</p>}

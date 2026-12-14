@@ -13,6 +13,9 @@ const sentiment = z.object({
   positive: z.number().int().min(0),
   neutral: z.number().int().min(0),
   negative: z.number().int().min(0),
+  // how many different people posted these posts (scripts/sync-aura.mjs peopleCounts); a Whistle is listed once
+  // enough people are behind it (src/lib/score.ts). Missing in files synced before 2026-12-09.
+  people: z.number().int().min(0).optional(),
 });
 
 const report = z.object({

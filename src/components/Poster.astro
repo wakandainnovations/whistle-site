@@ -1,7 +1,7 @@
 ---
 // Film poster, or a typographic stand-in until the real poster is added.
-// score null shows `pending` ("Soon" by default; "Few posts" for a film with too few genuine posts).
-// `few` marks a score worked out from fewer than MIN_GENUINE_POSTS genuine posts: dashed outline, as on the Race.
+// score null shows `pending` ("Soon" by default; "Few posts" for a film with too few people posting).
+// `few` marks a score worked out from posts by fewer than MIN_GENUINE_PEOPLE people: dashed outline, as on the Race.
 interface Props { language: string; year: number; title: string; poster?: string | null; score?: number | null; pending?: string; label?: string; showMeta?: boolean; eager?: boolean; few?: boolean }
 const { language, year, title, poster, score, pending = 'Soon', label, showMeta = !poster, eager = false, few = false } = Astro.props;
 import Waves from './Waves.astro';

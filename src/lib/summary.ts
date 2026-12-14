@@ -41,9 +41,11 @@ function fromAspects(r: FilmReport, negative: boolean, upcoming: boolean): strin
 // aura-llm reports failures as text ("Internal Server Error: request timed out", "Error from Ollama: 429");
 // never show one as a summary
 const LLM_ERROR = /^(error|internal server error)\b/i;
+// the model saying no post was about the film (scripts/summarise-crowd.mjs NO_TALK): not a summary either
+const NO_TALK = /^\W*none\W*$|\bno (available |relevant |actual )?(crowd )?(feedback|reviews?|opinions?|reactions?|discussion)\b|\b(unrelated|not related) to (the|this) (film|movie)\b|\bpertain to unrelated\b|\bnone of the (posts|comments)\b/i;
 
 export function filmSummary(slug: string, r: FilmReport, score: number, upcoming: boolean): string {
   const text = crowd[slug]?.text?.trim();
-  const said = text && !LLM_ERROR.test(text) ? text : '';
+  const said = text && !LLM_ERROR.test(text) && !NO_TALK.test(text) ? text : '';
   return (said ? [said] : fromAspects(r, score < 40, upcoming)).join(' ');
 }

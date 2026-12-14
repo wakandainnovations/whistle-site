@@ -6,11 +6,12 @@ import Layout from '../../layouts/Layout.astro';
 import { getFilms } from '../../lib/films';
 import FilmCard from '../../components/FilmCard.astro';
 import Waves from '../../components/Waves.astro';
-import { LANGUAGES } from '../../site.config';
+import { LANGUAGES, OPTIONAL_LANGUAGES } from '../../site.config';
 import { TIERS, headWhistle } from '../../lib/score';
 import { scoreSolid } from '../../lib/now';
 
 const all = await getFilms();
+const shownLangs = LANGUAGES.filter((l) => !OPTIONAL_LANGUAGES.has(l) || all.some((f) => f.data.language === l));
 const scoreOf = (f: (typeof all)[number]) => headWhistle(f.data.report, f.data.releaseDate, f.data.language) ?? -1;
 // newest first, the default sort, so the page reads right before the script runs
 const released = (f: (typeof all)[number]) => f.data.releaseDate ?? `${f.data.year}-01-01`; // as FilmCard's data-release
@@ -26,7 +27,7 @@ const bandCount = (t: (typeof TIERS)[number]) =>
     <section class="wrap page-head">
       <span class="eyebrow">Films</span>
       <h1>Every film, <em>ranked by the crowd</em></h1>
-      <p>{all.length} films across {LANGUAGES.length} languages. Filter by language, band or where it streams.</p>
+      <p>{all.length} films across {shownLangs.length} languages. Filter by language, band or where it streams.</p>
     </section>
 
     <section class="wrap discover">
@@ -37,7 +38,7 @@ const bandCount = (t: (typeof TIERS)[number]) =>
         </form>
         <div class="pill-row" role="group" aria-label="Language">
           <button class="pill" type="button" data-langf="all" aria-pressed="true">All <span class="num">{all.length}</span></button>
-          {LANGUAGES.map((l) => (
+          {shownLangs.map((l) => (
             <button class="pill" type="button" data-langf={l} aria-pressed="false">{l} <span class="num">{all.filter((f) => f.data.language === l).length}</span></button>
           ))}
         </div>

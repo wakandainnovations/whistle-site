@@ -2,6 +2,7 @@
 // positive the talk is. Used by the homepage carousel and the "Featured" spot in the Films menu.
 import type { CollectionEntry } from 'astro:content';
 import { headWhistle, totalPosts } from './score';
+import { OPTIONAL_LANGUAGES } from '../site.config';
 
 type Film = CollectionEntry<'films'>;
 
@@ -11,8 +12,13 @@ export const COMING_SOON_DAYS = 30; // and as "coming soon" this long before it
 // A film the collector tracks is on the site (and in the Whistle Race) with more collected posts than this
 // (talkOf). See hasEnoughTalk.
 export const MIN_COLLECTED_SHOWN = 1000;
+// Regional languages (OPTIONAL_LANGUAGES: Gujarati, Odia, Assamese, Bhojpuri, Tulu, Haryanvi) get far less
+// online talk, so they need only this many (user's choice, 2026-12-12). Every other language keeps 1,000.
+export const MIN_COLLECTED_SHOWN_REGIONAL = 300;
+export const minCollectedShown = (language: string) =>
+  OPTIONAL_LANGUAGES.has(language) ? MIN_COLLECTED_SHOWN_REGIONAL : MIN_COLLECTED_SHOWN;
 // The bar for being on the site at all for a film the collector doesn't track (no buzz): more
-// sentiment-scored posts than this. (A Whistle itself needs MIN_GENUINE_POSTS genuine posts, score.ts.)
+// sentiment-scored posts than this. (A Whistle itself needs MIN_GENUINE_PEOPLE people posting genuine posts, score.ts.)
 export const MIN_POSTS_SHOWN = 100;
 export const TALKED_SOON_DAYS = 7;
 export const RECENT_DAYS = 60; // the homepage leads with films released in the last two months // "Most talked about" also takes films releasing within a week
@@ -134,7 +140,7 @@ export function mostTalked(films: Film[], n = 5, today = Date.now()): Film[] {
  */
 export function hasEnoughTalk(f: Film) {
   if (posts(f) === 0) return false;
-  return f.data.buzz ? talkOf(f) > MIN_COLLECTED_SHOWN : posts(f) > MIN_POSTS_SHOWN;
+  return f.data.buzz ? talkOf(f) > minCollectedShown(f.data.language) : posts(f) > MIN_POSTS_SHOWN;
 }
 
 /** In the Whistle Race: a real AuraService film with a release date and enough talk (hasEnoughTalk). */
@@ -144,7 +150,7 @@ export function inRace(f: Film) {
 
 /**
  * A film's Whistle % can be shown, promoted (carousel, "Top scores" ticker, Picks, the Race teaser's
- * leaders) or banded only when it has one: MIN_GENUINE_POSTS genuine viewer posts behind its headline (headWhistle, as on the film page).
+ * leaders) or banded only when it has one: MIN_GENUINE_PEOPLE people posting behind its headline (headWhistle, as on the film page).
  * A film with plenty of posts that are mostly promotion stays on the site, just without a score.
  */
 export function scoreSolid(f: Film) {
